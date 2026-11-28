@@ -1,5 +1,5 @@
 {
- "_about": "Catalogue of the laws, rules and regulations administered by the Securities and Exchange Commission of Pakistan, built from a search engine's index of SECP's website on 1 November 2026 (SECP blocks automated access, so its pages were not opened) and from documents the user saved. Titles, S.R.O. numbers and edition dates are as shown in SECP's listing titles or the saved documents and are to be confirmed. `library` names the instrument's id when its text is in the library; `register` names the Act whose register records it; `saved` means a PDF is in the user's OneDrive folder. Not a complete list yet: directives, circulars, guidelines and orders are not covered.",
+ "_about": "Catalogue of the laws, rules and regulations administered by the Securities and Exchange Commission of Pakistan, built from a search engine's index of SECP's website on 1 November 2026 (SECP blocks automated access, so its pages were not opened) and from documents the user saved. Titles, S.R.O. numbers and edition dates are as shown in SECP's listing titles or the saved documents and are to be confirmed. `library` names the instrument's id when its text is in the library; `register` names the Act whose register records it; `saved` means a PDF is in the user's OneDrive folder. Notifications, circulars, directives, guidelines and orders are covered as one row per kind with counts (the documents themselves are in Notices, from the PDFs the editor saved); SECP's full lists are not complete in our copy.",
  "checked": "2026-11-01",
  "categories": [
   {
@@ -206,12 +206,13 @@
     {
      "title": "Central Depository Company of Pakistan Regulations (CDC Regulations)",
      "type": "regulations",
-     "note": "Rules of the Central Depository Company itself, approved by SECP. Saved: master copy updated October 2025 and an Urdu version of March 2025.",
+     "note": "In the library as the master-copy PDF (updated October 2025); not converted to text. An Urdu version of March 2025 is also saved.",
      "saved": true,
      "found": {
       "date": "2026-11-01",
       "how": "search-index"
-     }
+     },
+     "library": "cdc-regulations"
     },
     {
      "title": "Clearing Houses (Licensing and Operations) Regulations, 2016",
@@ -319,7 +320,9 @@
      "found": {
       "date": "2026-11-01",
       "how": "search-index"
-     }
+     },
+     "saved": true,
+     "note": "Only the draft was found: S.R.O. 348(I)/2016 of 20 April 2016 (a scanned Gazette notice, saved by the editor) is a draft published for objections and suggestions, not issued regulations, so it is not in the library. In Notices if listed there; the issued edition is still to be found."
     },
     {
      "title": "Centralized Know Your Customer (KYC) Organization Rules, 2017",
@@ -530,7 +533,43 @@
      "library": "secp-search-seizure-rules-2019"
     }
    ]
+  },
+  {
+   "id": "notices",
+   "name": "Notifications, circulars, directives, guidelines and orders",
+   "items": [
+    {
+     "title": "Notifications (S.R.O.s)",
+     "type": "notice",
+     "notices": "notifications",
+     "note": "1106 PDFs saved from SECP's site (1981–2027), listed in Notices with search; not converted to text and not checked by a person."
+    },
+    {
+     "title": "Circulars",
+     "type": "notice",
+     "notices": "circulars",
+     "note": "116 PDFs saved from SECP's site (1984–2026), listed in Notices with search; not converted to text and not checked by a person."
+    },
+    {
+     "title": "Directives",
+     "type": "notice",
+     "notices": "directives",
+     "note": "49 PDFs saved from SECP's site (2014–2025), listed in Notices with search; not converted to text and not checked by a person."
+    },
+    {
+     "title": "Guidelines",
+     "type": "notice",
+     "notices": "guidelines",
+     "note": "50 PDFs saved from SECP's site (2002–2023), listed in Notices with search; not converted to text and not checked by a person."
+    },
+    {
+     "title": "Orders",
+     "type": "notice",
+     "notices": "notifications",
+     "note": "24 of the saved PDFs are orders (the word is in the title); they sit in Notices under Notifications and Directives. Orders in individual cases are not collected."
+    }
+   ]
   }
  ],
- "intro": "Built on 1 November 2026 from a search engine's index of SECP's website (SECP blocks automated access, so its pages were not opened) and from documents saved from SECP. Titles, S.R.O. numbers and edition dates are as SECP lists them and are still to be confirmed against each instrument. Directives, circulars, guidelines and orders are not listed yet. Which items the library holds was last updated on 25 November 2026."
+ "intro": "Built on 1 November 2026 from a search engine's index of SECP's website (SECP blocks automated access, so its pages were not opened) and from documents saved from SECP. Titles, S.R.O. numbers and edition dates are as SECP lists them and are still to be confirmed against each instrument. Directives, circulars, guidelines and orders are listed by kind at the end, with what the library holds in Notices. Which items the library holds was last updated on 25 November 2026."
 }
