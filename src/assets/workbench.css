@@ -12,7 +12,7 @@ kbd { font: 500 0.72rem/1 ui-monospace, 'IBM Plex Mono', Menlo, monospace; paddi
 
 /* ---------- top bar ---------- */
 .topbar { flex-wrap: wrap; gap: 8px 14px; }
-.nav { margin-left: 0; flex: 1 1 auto; }
+.nav { margin-inline-start: 0; flex: 1 1 auto; }
 .palette-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 10px 0 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--muted); text-decoration: none; font-size: 0.9rem; flex: 0 1 260px; min-width: 0; }
 .palette-btn span { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .palette-btn:hover { border-color: var(--accent); color: var(--text); }
@@ -61,7 +61,7 @@ kbd { font: 500 0.72rem/1 ui-monospace, 'IBM Plex Mono', Menlo, monospace; paddi
 
 /* ---------- reader ---------- */
 .reader-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 4px 0 12px; }
-.reader-actions { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; }
+.reader-actions { margin-inline-start: auto; display: flex; flex-wrap: wrap; gap: 8px; }
 .reader-tabs { position: sticky; top: 57px; z-index: 4; display: flex; flex-wrap: wrap; gap: 2px; margin: 0 0 16px; background: var(--bg); border-bottom: 1px solid var(--border); }
 .reader-tabs a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; color: var(--muted); text-decoration: none; border-bottom: 3px solid transparent; font-size: 0.93rem; }
 .reader-tabs a:hover { color: var(--text); }
@@ -155,3 +155,49 @@ html:has(.reader-tabs) { scroll-padding-top: 128px; }
 @media print { .palette-btn, .pal, .rel-panel, .reader-tabs, .reader-actions { display: none !important; } }
 .search-page > * { min-width: 0; }
 .search-help p { overflow-wrap: anywhere; }
+
+/* ---------- text size (Display menu) ---------- */
+html[data-size='lg'] { font-size: 118%; }
+html[data-size='lg'] body { font-size: 19px; }
+html[data-size='xl'] { font-size: 138%; }
+html[data-size='xl'] body { font-size: 22px; }
+html[data-size='lg'] .reader-tabs, html[data-size='xl'] .reader-tabs { top: 0; position: static; }
+html[data-size='xl'] .cmp-body { height: 60vh; }
+
+/* ---------- display menu ---------- */
+.disp-btn { font-weight: 600; font-size: 0.82rem; }
+.disp { position: absolute; z-index: 40; width: 250px; padding: 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25); }
+.disp[hidden] { display: none; }
+.disp h2 { margin: 0 0 8px; font-size: 0.8rem; color: var(--muted); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+.disp-row { display: flex; gap: 6px; margin-bottom: 14px; }
+.disp-row button { flex: 1; min-height: 44px; padding: 0 6px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; font-size: 0.88rem; cursor: pointer; }
+.disp-row button[aria-pressed='true'] { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+.disp p { margin: 0; }
+.facet-h { margin: 0 0 6px; font-size: 0.85rem; }
+.facets > .btn-sm { align-self: flex-start; }
+
+/* ---------- Urdu / right-to-left: the interface mirrors, the law stays left-to-right English ---------- */
+html[lang='ur'] body { font-family: 'Noto Naskh Arabic', var(--sans); line-height: 1.8; }
+html[lang='ur'] h1, html[lang='ur'] h2, html[lang='ur'] h3 { font-family: 'Noto Naskh Arabic', var(--serif); line-height: 1.5; }
+html[dir='rtl'] .nav { margin-left: 0; margin-right: 0; }
+html[dir='rtl'] .reader-actions { margin-left: 0; margin-inline-start: auto; }
+html[dir='rtl'] .toggle { margin-left: 0; margin-inline-start: 14px; }
+html[dir='rtl'] .to-top { float: left; }
+html[dir='rtl'] .searchbar input { text-align: right; }
+html[dir='rtl'] .palette-btn kbd { direction: ltr; }
+html[dir='rtl'] .prov-body, html[dir='rtl'] .prov-fns, html[dir='rtl'] .prov-head h3, html[dir='rtl'] .tbl-wrap, html[dir='rtl'] .cmp-body,
+html[dir='rtl'] .toc-list, html[dir='rtl'] .act-list, html[dir='rtl'] .act-title, html[dir='rtl'] .act-meta, html[dir='rtl'] .result, html[dir='rtl'] .preamble,
+html[dir='rtl'] .rel-panel li a, html[dir='rtl'] .pin a, html[dir='rtl'] .col-item a, html[dir='rtl'] .ws-list a, html[dir='rtl'] .pal-list li a span,
+html[dir='rtl'] .changes a, html[dir='rtl'] .area-name, html[dir='rtl'] .area-eg, html[dir='rtl'] h1 .badge + *, html[dir='rtl'] .act > h1 {
+  direction: ltr; text-align: left; unicode-bidi: plaintext;
+}
+html[dir='rtl'] .act > h1, html[dir='rtl'] .cmp-sec h3 { text-align: left; }
+html[dir='rtl'] .pal-box input, html[dir='rtl'] .cmp-jump { text-align: right; }
+/* off-screen skip link must not make the page scroll sideways in right-to-left */
+.skip { left: auto; inset-inline-start: -9999px; }
+.skip:focus { inset-inline-start: 8px; }
+html[dir='rtl'] .skip { right: -9999px; left: auto; }
+html[dir='rtl'] .skip:focus { right: 8px; }
+html[dir='rtl'] body { overflow-x: hidden; }
+html[dir='rtl'] { overflow-x: hidden; }
+html[dir='rtl'] .reader-bar .muted, html[dir='rtl'] .changes time { direction: ltr; unicode-bidi: plaintext; }

@@ -4,7 +4,7 @@
   'use strict';
   var BASE = document.body.dataset.base || '';
   var PAGE = document.body.dataset.page || '';
-  var K = { pins: 'ldb-pins', cols: 'ldb-collections', hist: 'ldb-history', shelf: 'ldb-shelf' };
+  var K = { pins: 'ldb-pins', cols: 'ldb-collections', hist: 'ldb-history', shelf: 'ldb-shelf', searches: 'ldb-searches', size: 'ldb-size', lang: 'ldb-lang' };
 
   function load(key, dflt) {
     try { var v = JSON.parse(localStorage.getItem(key) || 'null'); return v == null ? dflt : v; } catch (_) { return dflt; }
@@ -121,6 +121,7 @@
       if (!q) {
         load(K.hist, []).slice(0, 5).forEach(function (h) { out.push({ head: 'Recent', t: h.title, s: h.label || '', href: actUrl(h.act, h.anchor) }); });
         pins().slice(0, 5).forEach(function (p) { out.push({ head: 'Pinned', t: p.title, s: '', href: actUrl(p.id) }); });
+        load(K.searches, []).slice(0, 3).forEach(function (x) { out.push({ head: 'Saved searches', t: x.name, s: '', href: BASE + 'search.html' + x.qs }); });
         [['Workspace', 'workspace.html'], ['Compare two laws', 'compare.html'], ['Notices', 'notices.html'], ['Index by subject', 'contents.html'], ['Search', 'search.html']].forEach(function (g) { out.push({ head: 'Go to', t: g[0], s: '', href: BASE + g[1] }); });
       } else {
         var hits = acts.filter(function (a) { var hay = (a.t + ' ' + a.n + ' ' + a.k).toLowerCase(); return words.every(function (w) { return hay.indexOf(w) >= 0; }); });
@@ -202,7 +203,7 @@
       f.addEventListener('submit', function (e) { e.preventDefault(); var v = $('#col-name').value.trim(); if (!v) return; cols.unshift({ name: v, note: '', items: [], ts: Date.now() }); saveCols(); f.remove(); renderCols(); });
     });
     $('#ws-export').addEventListener('click', function () {
-      var data = { v: 1, exported: new Date().toISOString(), pins: pins(), collections: cols, history: load(K.hist, []), shelf: load(K.shelf, []) };
+      var data = { v: 1, exported: new Date().toISOString(), pins: pins(), collections: cols, history: load(K.hist, []), shelf: load(K.shelf, []), searches: load(K.searches, []) };
       var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' })); a.download = 'legal-databank-workspace.json'; a.click();
     });
     $('#ws-import').addEventListener('change', function (e) {
@@ -213,10 +214,17 @@
         save(K.pins, merge(pins(), d.pins, function (x) { return x.id; }));
         cols = merge(cols, d.collections, function (x) { return x.name + x.ts; }); saveCols();
         save(K.shelf, merge(load(K.shelf, []), d.shelf, function (x) { return x.act + '#' + x.no; }));
+        save(K.searches, merge(load(K.searches, []), d.searches, function (x) { return x.qs; }));
         renderContinue(); renderPins(); renderCols(); location.reload();
       }).catch(function () { alert('That file is not a Legal Databank workspace export.'); });
     });
-    renderContinue(); renderPins(); renderCols();
+    renderContinue(); renderPins(); renderCols(); renderSearches($('#ws-searches'));
+    var offBtn = $('#ws-offline');
+    if (offBtn) offBtn.addEventListener('click', function () {
+      var urls = []; pins().forEach(function (p) { urls.push('acts/' + p.id + '/index.html', 'text/' + p.id + '.json'); });
+      cols.forEach(function (c) { c.items.forEach(function (it) { var id = it.t === 'act' ? it.id : it.act; urls.push('acts/' + id + '/index.html', 'text/' + id + '.json'); }); });
+      keepOffline(urls, $('#ws-offline-status'));
+    });
   }
 
   // ---------- compare ----------
@@ -235,6 +243,7 @@
       selA.addEventListener('change', go); selB.addEventListener('change', go);
       $('#cmp-swap').addEventListener('click', function () { var t = selA.value; selA.value = selB.value; selB.value = t; go(); });
       diffBox.addEventListener('change', function () { renderAll(); });
+      $('#cmp-offline').addEventListener('click', function () { keepOffline(['compare.html', 'palette-index.json', 'comparison/pairs.json', 'text/' + selA.value + '.json', 'text/' + selB.value + '.json', 'acts/' + selA.value + '/index.html', 'acts/' + selB.value + '/index.html'], $('#cmp-offline-status')); });
       go();
     });
     function fetchText(id) { return fetch(BASE + 'text/' + id + '.json').then(function (r) { return r.json(); }); }
@@ -325,4 +334,100 @@
       };
     }
   }
+
+  // ---------- saved searches ----------
+  function renderSearches(el) {
+    if (!el) return;
+    var list = load(K.searches, []);
+    el.innerHTML = list.length ? list.map(function (x, i) { return '<li><a href="' + BASE + 'search.html' + esc(x.qs) + '">' + esc(x.name) + '</a><button type="button" class="linkish" data-unsave="' + i + '">Remove</button></li>'; }).join('') : '<li class="ws-empty">No saved searches. On the search page, press Save this search.</li>';
+    $$('[data-unsave]', el).forEach(function (b) { b.addEventListener('click', function () { var l = load(K.searches, []); l.splice(+b.dataset.unsave, 1); save(K.searches, l); renderSearches(el); renderSearches($('#saved-searches')); }); });
+  }
+  if (PAGE === 'search') {
+    var form = $('#search-form'), facets = $('.facets');
+    if (form && facets) {
+      var sb = document.createElement('button'); sb.type = 'button'; sb.className = 'btn-sm'; sb.id = 'save-search'; sb.textContent = 'Save this search';
+      var box = document.createElement('section'); box.innerHTML = '<h2 class="facet-h">Saved searches</h2><ul class="ws-list" id="saved-searches"></ul>';
+      facets.insertBefore(box, facets.firstChild); facets.insertBefore(sb, facets.firstChild);
+      renderSearches($('#saved-searches'));
+      sb.addEventListener('click', function () {
+        var q = ($('#q') || {}).value || ''; if (!q.trim()) { sb.textContent = 'Type a search first'; setTimeout(function () { sb.textContent = 'Save this search'; applyLang(sb.parentNode); }, 1800); return; }
+        var sp = new URLSearchParams(location.search), bits = [];
+        ['cat', 'type', 'status'].forEach(function (k) { if (sp.get(k)) bits.push(k + ': ' + sp.get(k)); });
+        var list = load(K.searches, []).filter(function (x) { return x.qs !== location.search; });
+        list.unshift({ name: q.trim() + (bits.length ? ' (' + bits.join(', ') + ')' : ''), qs: location.search, ts: Date.now() });
+        save(K.searches, list.slice(0, 30)); renderSearches($('#saved-searches'));
+        sb.textContent = 'Saved'; setTimeout(function () { sb.textContent = 'Save this search'; }, 1500);
+      });
+    }
+  }
+
+  // ---------- offline copies (the service worker answers from any cache when the network is down) ----------
+  function keepOffline(urls, statusEl) {
+    var uniq = urls.filter(function (u, i) { return urls.indexOf(u) === i; });
+    if (!('caches' in window)) { if (statusEl) statusEl.textContent = 'Offline copies are not supported in this browser.'; return; }
+    if (statusEl) statusEl.textContent = 'Saving ' + uniq.length + ' files…';
+    caches.open('user-offline-v1').then(function (cache) {
+      return Promise.all(uniq.map(function (u) { return fetch(BASE + u).then(function (r) { if (r.ok) return cache.put(BASE + u, r); }); }));
+    }).then(function () {
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+      if (statusEl) statusEl.textContent = 'Saved for offline use.'; applyLang(statusEl);
+    }).catch(function () { if (statusEl) statusEl.textContent = 'Could not save for offline use.'; });
+  }
+
+  // ---------- display menu: text size and language ----------
+  function setSize(v) { if (v) document.documentElement.dataset.size = v; else delete document.documentElement.dataset.size; save(K.size, v || ''); }
+  var UR = null, observer = null;
+  function trString(str) {
+    var key = str.replace(/\s+/g, ' ').trim();
+    return key && UR[key] ? str.replace(key, UR[key]) : null;
+  }
+  function trNode(root) {
+    if (!UR || !root) return;
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n, nodes = [];
+    while ((n = w.nextNode())) { var pn = n.parentNode && n.parentNode.nodeName; if (pn !== 'SCRIPT' && pn !== 'STYLE' && pn !== 'TEXTAREA') nodes.push(n); }
+    nodes.forEach(function (t) { var r = trString(t.nodeValue); if (r) t.nodeValue = r; });
+    var els = root.querySelectorAll ? root.querySelectorAll('[placeholder],[aria-label],[title]') : [];
+    Array.prototype.forEach.call(els, function (el) { ['placeholder', 'aria-label', 'title'].forEach(function (a) { var v = el.getAttribute(a); if (v && UR[v]) el.setAttribute(a, UR[v]); }); });
+  }
+  function applyLang(root) { if (UR) trNode(root || document.body); }
+  function startUrdu() {
+    var f = document.createElement('link'); f.rel = 'stylesheet'; f.href = 'https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600&display=swap'; document.head.appendChild(f);
+    var sc = document.createElement('script'); sc.src = BASE + 'assets/i18n-ur.js';
+    sc.onload = function () {
+      UR = window.LDB_UR; trNode(document.body);
+      observer = new MutationObserver(function (muts) { muts.forEach(function (m) { Array.prototype.forEach.call(m.addedNodes, function (nd) { if (nd.nodeType === 1) trNode(nd); else if (nd.nodeType === 3 && nd.parentNode) { var r = trString(nd.nodeValue); if (r) nd.nodeValue = r; } }); }); });
+      observer.observe(document.body, { childList: true, subtree: true });
+    };
+    document.head.appendChild(sc);
+  }
+  function setLang(l) {
+    save(K.lang, l);
+    if (l === 'ur') { document.documentElement.lang = 'ur'; document.documentElement.dir = 'rtl'; if (!UR) startUrdu(); }
+    else location.reload();
+  }
+  (function displayMenu() {
+    var theme = $('#theme-toggle'); if (!theme) return;
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'icon-btn disp-btn'; btn.id = 'display-btn'; btn.textContent = 'Aa'; btn.setAttribute('aria-label', 'Display: text size and language'); btn.setAttribute('aria-expanded', 'false'); btn.title = 'Display';
+    theme.parentNode.insertBefore(btn, theme);
+    var m = document.createElement('div'); m.className = 'disp'; m.hidden = true; m.setAttribute('role', 'dialog'); m.setAttribute('aria-label', 'Display');
+    m.innerHTML = '<h2>Text size</h2><div class="disp-row" role="group" aria-label="Text size"><button type="button" data-size="">Normal</button><button type="button" data-size="lg">Large</button><button type="button" data-size="xl">Extra large</button></div><h2>Language</h2><div class="disp-row" role="group" aria-label="Language"><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="ur" lang="ur" dir="rtl">اردو</button></div><p class="muted small">The law itself stays in English, as published.</p>';
+    document.body.appendChild(m);
+    function mark() {
+      var sz = document.documentElement.dataset.size || '', lg = load(K.lang, 'en') || 'en';
+      $$('[data-size]', m).forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.size === sz ? 'true' : 'false'); });
+      $$('[data-lang]', m).forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === lg ? 'true' : 'false'); });
+    }
+    mark();
+    function place() { var r = btn.getBoundingClientRect(); m.style.top = (r.bottom + window.scrollY + 6) + 'px'; m.style.insetInlineEnd = 'auto'; m.style.left = Math.max(8, Math.min(window.innerWidth - m.offsetWidth - 8, r.right - m.offsetWidth)) + 'px'; }
+    btn.addEventListener('click', function () { m.hidden = !m.hidden; btn.setAttribute('aria-expanded', m.hidden ? 'false' : 'true'); if (!m.hidden) place(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) { m.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.focus(); } });
+    document.addEventListener('click', function (e) { if (!m.hidden && !m.contains(e.target) && e.target !== btn) { m.hidden = true; btn.setAttribute('aria-expanded', 'false'); } });
+    m.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      if ('size' in b.dataset) { setSize(b.dataset.size); mark(); }
+      if (b.dataset.lang) { setLang(b.dataset.lang); mark(); }
+    });
+    if (load(K.lang, 'en') === 'ur') { document.documentElement.lang = 'ur'; document.documentElement.dir = 'rtl'; startUrdu(); }
+  })();
 })();

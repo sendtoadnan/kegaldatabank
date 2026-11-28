@@ -129,7 +129,7 @@ export function build({ outDir = path.join(ROOT, 'dist'), dataDir } = {}) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
 <link rel="stylesheet" href="${base}assets/styles.css">
 <link rel="stylesheet" href="${base}assets/workbench.css">
-<script>try{var t=localStorage.getItem('ldb-theme');if(t)document.documentElement.dataset.theme=t;}catch(_){}</script>
+<script>try{var d=document.documentElement,t=localStorage.getItem('ldb-theme');if(t)d.dataset.theme=t;var z=JSON.parse(localStorage.getItem('ldb-size')||'""');if(z)d.dataset.size=z;if(JSON.parse(localStorage.getItem('ldb-lang')||'"en"')==='ur'){d.lang='ur';d.dir='rtl';}}catch(_){}</script>
 </head>
 <body data-page="${page}" data-base="${base}">
 <a class="skip" href="#main">Skip to content</a>
@@ -769,6 +769,8 @@ ${body}
       <section class="ws-card" id="changes" aria-labelledby="h-chg"><h2 id="h-chg">What changed in the library</h2><ul class="changes">${changelog.map((c) => `<li><span class="chg-kind chg-${c.kind.toLowerCase()}">${e(c.kind)}</span> ${c.act && byId.has(c.act) ? `<a href="acts/${c.act}/index.html">${e(c.text)}</a>` : e(c.text)} <time class="muted small" datetime="${c.date}">${dateLabel(c.date)}</time></li>`).join('')}</ul></section>
       <section class="ws-card ws-wide" aria-labelledby="h-pin"><h2 id="h-pin">Pinned laws</h2><div id="ws-pinned" class="pin-grid"></div></section>
       <section class="ws-card ws-wide" aria-labelledby="h-col"><div class="ws-row"><h2 id="h-col">Collections</h2><button type="button" class="btn-sm" id="col-new">New collection</button></div><div id="ws-collections"></div></section>
+      <section class="ws-card" aria-labelledby="h-ss"><h2 id="h-ss">Saved searches</h2><ul class="ws-list" id="ws-searches"></ul></section>
+      <section class="ws-card" aria-labelledby="h-off"><h2 id="h-off">Offline</h2><p class="muted small">Pinned laws and the laws in your collections can be kept on this device, with the text the Compare page needs, so they open without a connection.</p><p><button type="button" class="btn-sm" id="ws-offline">Keep pinned laws offline</button> <span class="muted small" id="ws-offline-status" aria-live="polite"></span></p></section>
       <section class="ws-card ws-wide" aria-labelledby="h-sh"><h2 id="h-sh">Saved provisions</h2><div id="shelf"></div></section>
       <section class="ws-card ws-wide" aria-labelledby="h-tools"><h2 id="h-tools">Tools</h2>
         <ul class="tool-list">
@@ -811,8 +813,10 @@ ${body}
         <label>Right <select id="cmp-b" aria-label="Right instrument"></select></label>
         <label class="toggle"><input type="checkbox" id="cmp-sync" checked> Scroll together</label>
         <label class="toggle"><input type="checkbox" id="cmp-diff"> Highlight differences</label>
+        <button type="button" class="btn-sm" id="cmp-offline">Keep these two offline</button>
       </div>
       <p class="muted small" id="cmp-note" aria-live="polite"></p>
+      <p class="muted small" id="cmp-offline-status" aria-live="polite"></p>
     </header>
     <div class="cmp-panes">
       <section class="cmp-pane" id="pane-a" aria-label="Left instrument"><div class="cmp-bar"><input class="cmp-jump" type="search" placeholder="Jump to a section or word" aria-label="Jump in the left instrument"><span class="cmp-count muted small"></span></div><div class="cmp-body" tabindex="0"></div></section>
@@ -1276,7 +1280,7 @@ ${body}
 
   // The service worker precaches the app shell and search index; instrument pages and PDFs
   // are cached as they are opened, so everything a reader has used stays available offline.
-  const precache = written.filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && !f.startsWith('comparison/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
+  const precache = written.filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
   const version = crypto.createHash('sha256').update(precache.map((f) => f + fs.statSync(path.join(outDir, f)).size).join('|')).update(JSON.stringify(index)).digest('hex').slice(0, 12);
   const sw = fs.readFileSync(path.join(ROOT, 'src', 'sw.template.js'), 'utf8').replace('__VERSION__', version).replace('__PRECACHE__', JSON.stringify(precache.map((f) => `./${f}`)));
   write('sw.js', sw);
