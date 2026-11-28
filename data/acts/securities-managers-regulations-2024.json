@@ -19,8 +19,10 @@
     "url": "https://www.secp.gov.pk"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "official PDF from the SECP website (secp.gov.pk), downloaded 29 Nov 2026; 99.0% of the words of this text were found in it by a word comparison on 29 Nov 2026; the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "S.R.O. 1805(I)/2024 dated November 06, 2024.- In exercise of powers conferred by section 169 read with sections 68, 69, 75, 78, 79, 80, 82, 84 and 151 of the Securities Act, 2015 (III of 2015), the Securities and Exchange Commission of Pakistan hereby makes the following regulations, the same being previously published in the official Gazette vide S.R.O. 728(I)/2024 dated 17th May, 2024 and also placed on its website as required under sub-section (4) of section 169 of the said Act, namely: Chapter I Preliminary",
   "parts": [
@@ -595,5 +597,6 @@
     }
   ],
   "frontNotes": [],
-  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified."
+  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified.",
+  "sourcePdf": "securities-managers-regulations-2024.pdf"
 }

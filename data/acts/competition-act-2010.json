@@ -18,8 +18,10 @@
     "url": "https://www.secp.gov.pk"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "official PDF from the Competition Commission of Pakistan website (cc.gov.pk), downloaded 29 Nov 2026; 98.2% of the words of this text were found in it by a word comparison on 29 Nov 2026 (the PDF is a scan, read by text recognition); the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "No. F. 22(30)/2009-Legis, dated October 13, 2010.- The following Act of Majlis-e-Shoora (Parliament) received the assent of the President on the 06th October, 2010 and is hereby published for general information:- ACT No. XIX OF 2010 An Act to provide for free competition in all spheres of commercial and economic activity to enhance economic efficiency and to protect consumers from anti competitive behaviour. WHEREAS, it is expedient to make provisions to ensure free competition in all spheres of commercial and economic activity to enhance economic efficiency and to protect consumers from anti-competitive behaviour and to provide for the establishment of the Competition Commission of Pakistan to maintain and enhance competition; and for matters connected therewith or incidental thereto; It is hereby enacted as follows:- CHAPTER-I PRELIMINARY 1.",
   "parts": [
@@ -804,6 +806,7 @@
   ],
   "schedules": [],
   "frontNotes": [],
-  "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. An official Gazette copy (scanned, no text layer) is held by the editor; the text here stays as read from the printed edition so it can be read and searched.",
-  "enacted": "2010-10-06"
+  "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Checked against the official PDF by word comparison (editor-declared; see the verification note). An official Gazette copy (scanned, no text layer) is held by the editor; the text here stays as read from the printed edition so it can be read and searched.",
+  "enacted": "2010-10-06",
+  "sourcePdf": "competition-act-2010.pdf"
 }

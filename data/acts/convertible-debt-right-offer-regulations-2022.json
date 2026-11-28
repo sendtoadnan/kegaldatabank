@@ -19,8 +19,10 @@
     "url": "https://www.secp.gov.pk"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "official PDF from the SECP website (secp.gov.pk), downloaded 29 Nov 2026; 98.9% of the words of this text were found in it by a word comparison on 29 Nov 2026; the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "S.R.O. 1767(I)/2022 dated September 21, 2022.- In exercise of the powers conferred by sections 512, 63 and 66 of the Companies Act, 2017 (XIX of 2017), read with section 169 of the Securities Act, 2015 (III of 2015), the Securities and Exchange Commission of Pakistan hereby makes the following regulations, the same have been previously published in the Official Gazette vide Notification S.R.O. 869 (I)/2022 dated June 23, 2022 as required by sub-section (4) of section 169 of the Securities Act, 2015, namely:- Chapter I Preliminary",
   "parts": [
@@ -164,5 +166,6 @@
     }
   ],
   "frontNotes": [],
-  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified."
+  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified.",
+  "sourcePdf": "convertible-debt-right-offer-regulations-2022.pdf"
 }

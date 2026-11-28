@@ -20,8 +20,10 @@
     "url": "https://www.secp.gov.pk"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "official PDF from the SECP website (secp.gov.pk), downloaded 29 Nov 2026 (with 1 amendment PDF); 98.8% of the words of this text were found in it by a word comparison on 29 Nov 2026 (the PDF is a scan, read by text recognition); the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "SRO 1036(I)/2013, Islamabad dated December 04, 2013.- In exercise of the powers conferred by sub-section (1) of section 506A of the Companies Ordinance, 1984 (XLVII of 1984), read with clause (a) of sub-section (4) of section 20 of the Securities and Exchange Commission of Pakistan Act, 1997 (XLII of' S1-31-05-17 1997), and having been previously published in the official Gazette vide Notification No. S.R.O. 71(I)/2013 dated February 4, 2013 as required by subsection (1) of Section 506A of the said Ordinance, the Securities and Exchange Commission of Pakistan hereby makes the following Regulations:- Ill - 69 Preliminary",
   "parts": [
@@ -217,5 +219,12 @@
     }
   ],
   "schedules": [],
-  "frontNotes": []
+  "frontNotes": [],
+  "sourcePdf": "commercial-papers-regulations-2013.pdf",
+  "numberingGaps": [
+    6,
+    9,
+    11
+  ],
+  "sourceNotes": " Regulations 6, 9 and 11 were deleted by S.R.O. 315(I)/2017, so the numbering skips them."
 }

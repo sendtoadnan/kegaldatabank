@@ -20,8 +20,10 @@
     "url": "https://www.secp.gov.pk"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "official PDF from the SECP website (secp.gov.pk), downloaded 29 Nov 2026 (with 2 amendment PDFs); 98.9% of the words of this text were found in it by a word comparison on 29 Nov 2026; the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "S.R.O. 1224(I)/2018 dated October 05, 2018.- In exercise of the powers conferred under sub-section (1) of section 512 of the Gompanies Act, 2017 (XIX of 2017), the Securities and Exchange Commission of Pakistan is pleased to make the following regulations, the same having been previously published vide S.R.O. 1209(I)/2017 dated 22nd November, 2017 as required by proviso to sub-section (1) of section 512, namely:- PRELIMINARY",
   "parts": [
@@ -572,5 +574,6 @@
     }
   ],
   "frontNotes": [],
-  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified."
+  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified.",
+  "sourcePdf": "foreign-companies-regulations-2018.pdf"
 }
