@@ -111,6 +111,8 @@ export function build({ outDir = path.join(ROOT, 'dist'), dataDir } = {}) {
     written.push(rel);
   };
 
+  const changelog = JSON.parse(fs.readFileSync(path.join(dataDir || path.join(ROOT, 'data'), 'changelog.json'), 'utf8')).entries;
+
   // ---------- shared chrome ----------
   const layout = ({ title, description, base, body, page }) => `<!doctype html>
 <html lang="en">
@@ -126,6 +128,7 @@ export function build({ outDir = path.join(ROOT, 'dist'), dataDir } = {}) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
 <link rel="stylesheet" href="${base}assets/styles.css">
+<link rel="stylesheet" href="${base}assets/workbench.css">
 <script>try{var t=localStorage.getItem('ldb-theme');if(t)document.documentElement.dataset.theme=t;}catch(_){}</script>
 </head>
 <body data-page="${page}" data-base="${base}">
@@ -137,14 +140,14 @@ export function build({ outDir = path.join(ROOT, 'dist'), dataDir } = {}) {
   </a>
   <nav class="nav" aria-label="Main">
     <a href="${base}index.html"${page === 'home' ? ' aria-current="page"' : ''}>Library</a>
-    <a href="${base}search.html"${page === 'search' ? ' aria-current="page"' : ''}>Search</a>
     <a href="${base}contents.html"${page === 'contents' ? ' aria-current="page"' : ''}>Index</a>
-    <a href="${base}shelf.html"${page === 'shelf' ? ' aria-current="page"' : ''}>My shelf</a>
-    <a href="${base}laws.html"${page === 'laws' ? ' aria-current="page"' : ''}>SECP laws</a>
+    <a href="${base}workspace.html"${page === 'workspace' || page === 'shelf' || page === 'compare' ? ' aria-current="page"' : ''}>Workspace</a>
     <a href="${base}notices.html"${page === 'notices' ? ' aria-current="page"' : ''}>Notices</a>
+    <a href="${base}laws.html"${page === 'laws' ? ' aria-current="page"' : ''}>SECP laws</a>
     <a href="${base}sources.html"${page === 'sources' ? ' aria-current="page"' : ''}>Sources</a>
     <a href="${base}about.html"${page === 'about' ? ' aria-current="page"' : ''}>About</a>
   </nav>
+  <a class="palette-btn" href="${base}search.html" id="palette-open" aria-label="Search or jump to a law (Ctrl or Command K)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg><span>Search or jump to…</span><kbd>Ctrl K</kbd></a>
   <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
     <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg>
   </button>
@@ -158,6 +161,7 @@ ${body}
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="${base}assets/app.js" defer></script>
+<script src="${base}assets/workbench.js" defer></script>
 <div class="read-progress" aria-hidden="true"></div>
 <a class="fab-top" href="#" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">↑</a>
 </body>
@@ -271,22 +275,45 @@ ${body}
 
     const total = acts.reduce((n, a) => n + provisionCount(a), 0);
     const body = `
-  <section class="hero" id="top">
-    <h1>${e(site.name)}</h1>
-    <p class="lede">${e(site.tagline)}</p>
-    <form class="searchbar" action="search.html" method="get" role="search">
+  <section class="hero hero-wide" id="top">
+    <p class="eyebrow">Pakistan law, from the regulators' own texts</p>
+    <h1>Find the provision, the rule that carries it out, and the form to file.</h1>
+    <form class="searchbar searchbar-lg" action="search.html" method="get" role="search">
       <label class="sr-only" for="q">Search the library</label>
-      <input id="q" name="q" type="search" placeholder="Search, or jump: s 3 STA" autocomplete="off">
+      <input id="q" name="q" type="search" placeholder="Search by words or meaning, or jump: s 162 CA 2017" autocomplete="off">
       <button type="submit">Search</button>
     </form>
-    <p class="hint">Try <a href="search.html?q=withholding%20tax">withholding tax</a>, <a href="search.html?q=GST">GST</a>, <a href="search.html?q=related%20party">related party</a> or <a href="search.html?q=KYC">KYC</a> · <a href="search-guide.html">Search guide</a></p>
+    <div class="scope-chips" role="group" aria-label="Search scope">
+      <a class="chip" href="search.html">Everything</a>
+      <a class="chip" href="search.html?type=act">Acts</a>
+      <a class="chip" href="search.html?type=rules">Rules</a>
+      <a class="chip" href="search.html?type=regulations">Regulations</a>
+      <a class="chip" href="notices.html">Notices</a>
+      <a class="chip" href="contents.html">Index by subject</a>
+    </div>
+    <p class="hint">Try <a href="search.html?q=withholding%20tax">withholding tax</a>, <a href="search.html?q=GST">GST</a>, <a href="search.html?q=related%20party">related party</a> or <a href="search.html?q=KYC">KYC</a> · <a href="search-guide.html">Search guide</a> · press <kbd>Ctrl K</kbd> anywhere</p>
     <ul class="stat-tiles">
       <li><strong>${acts.length}</strong><span>laws, rules and regulations</span></li>
       <li><strong>${total.toLocaleString('en')}</strong><span>provisions</span></li>
       <li><strong>${catalog.categories.length}</strong><span>practice areas</span></li>
       <li><a href="about.html#verification"><strong>${verifiedCount}</strong><span>converted from the regulator's own PDF (editor-declared)</span></a></li>
     </ul>
-    <p class="stats small"><a href="contents.html">Index by subject</a> · <a href="laws.html">What SECP administers and what the library covers</a> · <a href="sources.html">Editions checked against the regulators' websites</a></p>
+  </section>
+  <div id="continue-reading" class="continue" hidden></div>
+  <section class="home-cols">
+    <div>
+      <h2 class="section-label">Recently updated</h2>
+      <ul class="changes">${changelog.slice(0, 5).map((c) => `<li><span class="chg-kind chg-${c.kind.toLowerCase()}">${e(c.kind)}</span> ${c.act && byId.has(c.act) ? `<a href="acts/${c.act}/index.html">${e(c.text)}</a>` : e(c.text)} <time class="muted small" datetime="${c.date}">${dateLabel(c.date)}</time></li>`).join('')}</ul>
+      <p class="small"><a href="workspace.html#changes">All changes</a> · <a href="sources.html">Editions checked against the regulators' websites</a></p>
+    </div>
+    <div>
+      <h2 class="section-label">Tools</h2>
+      <ul class="tool-list">
+        <li><a href="compare.html"><strong>Compare</strong><span>Two laws side by side, or the Companies Act 2017 against the 1984 Ordinance, section by section</span></a></li>
+        <li><a href="workspace.html"><strong>Workspace</strong><span>Pinned laws, collections, notes and where you left off: kept in this browser</span></a></li>
+        <li><a href="laws.html"><strong>What SECP administers</strong><span>And how much of it the library covers</span></a></li>
+      </ul>
+    </div>
   </section>
   <div id="shelf-preview"></div>
   <h2 class="section-label">Browse by practice area</h2>
@@ -442,8 +469,16 @@ ${body}
       <p><a class="btn" href="${pdf}" target="_blank" rel="noopener">Open the PDF in a new tab</a></p>`
       : '';
 
+    const nForms = Object.keys(formsIndex[act.id] || {}).length;
+    const relPanel = `<aside class="rel-panel" id="related" aria-label="Related material">
+      ${parent || kids.length ? `<section><h2>Related instruments</h2><ul>${parent ? `<li><span class="muted small">Made under</span><br><a href="../${parent.id}/index.html">${e(parent.title)}</a></li>` : ''}${kids.slice(0, 8).map((k) => `<li><a href="../${k.id}/index.html">${e(k.title)}</a></li>`).join('')}${kids.length > 8 ? `<li class="muted small">and ${kids.length - 8} more below</li>` : ''}</ul></section>` : ''}
+      ${register ? '<section><h2>Rules by section</h2><p class="small"><a href="related.html">Every rule, regulation and notification under this Act, section by section</a></p></section>' : ''}
+      ${cmp ? `<section><h2>Earlier law</h2><p class="small"><a href="${cmp.otherId}.html">${e(cmp.otherTitle)}: matching sections</a><br><a href="${base}compare.html?a=${act.id}&amp;b=${cmp.otherId}">Open both side by side</a></p></section>` : ''}
+      ${nForms ? `<section><h2>Forms</h2><p class="small"><a href="#schedules">${nForms} schedule${nForms === 1 ? '' : 's'}, annexure${nForms === 1 ? '' : 's'} and forms to download as PDF or Word</a></p></section>` : ''}
+      <section><h2>Source and checks</h2><p class="small">${verificationBadge(act)} ${act.verification.status === 'verified' ? e(act.verification.verifiedBy || '') : 'Not yet checked by a person.'}<br>${pdf ? `<a href="${pdf}" target="_blank" rel="noopener">Official PDF</a> · ` : ''}<a href="#about">Details of this edition</a></p></section>
+    </aside>`;
     const body = `
-  <div class="act-layout${act.pdfOnly || !act.parts.length ? ' no-toc' : ''}" data-act="${act.id}" data-act-title="${e(act.title)}" data-unit="${e(act.unit)}">
+  <div class="act-layout${act.pdfOnly || !act.parts.length ? ' no-toc' : ''} has-rel" data-act="${act.id}" data-act-title="${e(act.title)}" data-unit="${e(act.unit)}">
     ${act.parts.length ? `<aside class="toc" aria-label="Contents">
       <details open>
         <summary>Contents</summary>
@@ -456,9 +491,20 @@ ${body}
     <article class="act">
       <p class="crumbs"><a href="${base}index.html">Library</a>${parent ? ` / <a href="../${parent.id}/index.html">${e(parent.title)}</a>` : ''}</p>
       <h1>${e(act.title)} ${verificationBadge(act)}</h1>
+      <div class="reader-bar">
+        <span class="badge ${act.status === 'repealed' ? 'bad' : 'ok'}">${act.status === 'repealed' ? 'Repealed' : 'In force'}</span>
+        ${act.amendedUpToLabel ? `<span class="muted small">${e(act.amendedUpToLabel)}</span>` : ''}
+        <span class="reader-actions">
+          ${pdf ? `<a class="btn-sm" href="${pdf}" target="_blank" rel="noopener">Official PDF</a>` : ''}
+          <button type="button" class="btn-sm" id="pin-act" data-act="${act.id}" data-title="${e(act.title)}" aria-pressed="false">Pin</button>
+          <a class="btn-sm" href="${base}compare.html?a=${act.id}${cmp ? `&amp;b=${cmp.otherId}` : ''}">Compare</a>
+        </span>
+      </div>
+      <nav class="reader-tabs" aria-label="This instrument"><a href="#top-text" class="on">Text</a>${act.schedules?.length ? '<a href="#schedules">Schedules and forms</a>' : ''}${kids.length || register || cmp ? '<a href="#related">Related</a>' : ''}<a href="#about">About this edition</a></nav>
+      <span id="top-text"></span>
       ${act.preamble ? `<p class="preamble">${e(stripMarkers(act.preamble))}</p>` : ''}
       ${noteList(act.frontNotes, 'Amendment notes on the title and enacting text', 'front')}
-      <details class="meta-wrap" open><summary>Details of this instrument</summary><dl class="meta">${meta}</dl></details>
+      <details class="meta-wrap" id="about" open><summary>Details of this instrument</summary><dl class="meta">${meta}</dl></details>
       ${verification}
       ${caution}
       ${sourceNotes}
@@ -469,6 +515,7 @@ ${body}
       ${schedules}
       ${subsidiary}
     </article>
+    ${relPanel}
   </div>`;
 
     write(
@@ -635,12 +682,16 @@ ${body}
       <input id="q" name="q" type="search" placeholder="Words or phrases, or jump: &ldquo;s 204 CA 2017&rdquo;" autocomplete="off" autofocus>
       <button type="submit">Search</button>
     </form>
+    <aside class="facets" aria-label="Narrow the results">
     <div class="filters">
       <label>Practice area
         <select id="f-cat"><option value="">All</option>${catalog.categories.map((c) => `<option value="${c.id}">${e(c.name)}</option>`).join('')}</select>
       </label>
       <label>Instrument type
         <select id="f-type"><option value="">All</option>${[...new Set(acts.map((a) => a.type))].map((t) => `<option value="${t}">${typeLabel(t)}</option>`).join('')}</select>
+      </label>
+      <label>Status
+        <select id="f-status"><option value="">Any</option><option value="in-force">In force</option><option value="repealed">Repealed (past periods)</option><option value="verified">Checked by a person</option></select>
       </label>
     </div>
     <fieldset class="search-in">
@@ -649,9 +700,12 @@ ${body}
       <label><input type="checkbox" id="in-notes"> Amendment notes (footnotes)</label>
       <label><input type="checkbox" id="in-meaning"> Search by meaning (AI)</label>
     </fieldset>
+    </aside>
+    <div class="search-body">
     <p class="muted small">Search by meaning finds sections on your topic even when the words differ: try a plain question such as <em>can a director borrow money from the company?</em> It runs on your own device, so what you type is not sent anywhere. The first use downloads about 35&nbsp;MB. It shows only the law's own text, but can miss sections, so do not rely on it alone.</p>
     <p class="muted small">Tips: use quotes for an exact phrase (<code>"proceeds of crime"</code>). All words must match. Laws and rules can be found by short names and topics too: see the <a href="search-guide.html">Search guide</a>.</p>
     <div id="results" aria-live="polite"></div>
+    </div>
     <section id="search-help" class="search-help">
       <h2>How to search</h2>
       <div class="help-grid">
@@ -685,6 +739,101 @@ ${body}
   </section>`,
     })
   );
+
+  // ---------- workspace (pinned laws, collections, notes, what changed) ----------
+  {
+    const nNotices = ['notifications', 'circulars', 'directives', 'guidelines'].reduce((n, k) => {
+      const f = path.join(dataDir || path.join(ROOT, 'data'), 'notices', `secp-${k}.json`);
+      return n + (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).items.length : 0);
+    }, 0);
+    const nForms = Object.values(formsIndex).reduce((n, byNo) => n + Object.keys(byNo).length, 0);
+    const total = acts.reduce((n, a) => n + provisionCount(a), 0);
+    const verifiedCount = acts.filter((a) => a.verification.status === 'verified').length;
+    write(
+      'workspace.html',
+      layout({
+        title: `Workspace — ${site.name}`,
+        description: 'Pinned laws, collections, notes and where you left off, kept in your own browser.',
+        base: '',
+        page: 'workspace',
+        body: `
+  <section class="ws" id="ws">
+    <header class="ws-head">
+      <div><h1>Workspace</h1><p class="muted">Your pinned laws, collections, notes and reading history. Everything here is kept in this browser only: nothing is sent anywhere. Export a file to back it up or move to another device.</p></div>
+      <div class="ws-actions"><button type="button" class="btn-sm" id="ws-export">Export</button><label class="btn-sm" for="ws-import">Import</label><input type="file" id="ws-import" accept="application/json" hidden></div>
+    </header>
+    <form class="searchbar searchbar-lg" action="search.html" method="get" role="search"><label class="sr-only" for="wq">Search or jump to</label><input id="wq" name="q" type="search" placeholder="Search laws, sections, forms and notices, or jump: s 162 CA 2017" autocomplete="off"><button type="submit">Search</button></form>
+    <p class="muted small ws-hint">Press <kbd>Ctrl K</kbd> (<kbd>⌘ K</kbd> on a Mac) on any page to search or jump to a law.</p>
+    <div class="ws-grid">
+      <section class="ws-card" aria-labelledby="h-cont"><h2 id="h-cont">Continue reading</h2><ul class="ws-list" id="ws-continue"></ul></section>
+      <section class="ws-card" id="changes" aria-labelledby="h-chg"><h2 id="h-chg">What changed in the library</h2><ul class="changes">${changelog.map((c) => `<li><span class="chg-kind chg-${c.kind.toLowerCase()}">${e(c.kind)}</span> ${c.act && byId.has(c.act) ? `<a href="acts/${c.act}/index.html">${e(c.text)}</a>` : e(c.text)} <time class="muted small" datetime="${c.date}">${dateLabel(c.date)}</time></li>`).join('')}</ul></section>
+      <section class="ws-card ws-wide" aria-labelledby="h-pin"><h2 id="h-pin">Pinned laws</h2><div id="ws-pinned" class="pin-grid"></div></section>
+      <section class="ws-card ws-wide" aria-labelledby="h-col"><div class="ws-row"><h2 id="h-col">Collections</h2><button type="button" class="btn-sm" id="col-new">New collection</button></div><div id="ws-collections"></div></section>
+      <section class="ws-card ws-wide" aria-labelledby="h-sh"><h2 id="h-sh">Saved provisions</h2><div id="shelf"></div></section>
+      <section class="ws-card ws-wide" aria-labelledby="h-tools"><h2 id="h-tools">Tools</h2>
+        <ul class="tool-list">
+          <li><a href="compare.html"><strong>Compare</strong><span>Two laws side by side, with synchronised scrolling and highlighted differences</span></a></li>
+          <li><a href="compare.html?a=companies-act-2017&amp;b=companies-ordinance-1984"><strong>Act 2017 against Ordinance 1984</strong><span>Each section beside the section it replaced</span></a></li>
+          <li><a href="search.html"><strong>Search by meaning</strong><span>Describe it in your own words; runs on your device</span></a></li>
+          <li><a href="notices.html"><strong>Notices</strong><span>${nNotices.toLocaleString('en')} SECP notifications, circulars, directives and guidelines (PDF)</span></a></li>
+        </ul></section>
+      <section class="ws-card ws-wide" aria-labelledby="h-snap"><h2 id="h-snap">The library at a glance</h2>
+        <ul class="stat-tiles stat-tiles-sm"><li><strong>${acts.length}</strong><span>instruments</span></li><li><strong>${total.toLocaleString('en')}</strong><span>provisions</span></li><li><strong>${nNotices.toLocaleString('en')}</strong><span>notices</span></li><li><strong>${nForms.toLocaleString('en')}</strong><span>forms to download</span></li><li><strong>${verifiedCount}</strong><span>checked (editor-declared)</span></li></ul></section>
+    </div>
+  </section>`,
+      })
+    );
+    // small list of instruments for the command palette, the workspace and the compare page
+    write(
+      'palette-index.json',
+      JSON.stringify(
+        acts.map((a) => ({ id: a.id, t: a.title, n: a.number || '', ty: a.type, st: a.status || 'in-force', v: a.verification.status === 'verified' ? 1 : 0, pdf: a.pdfOnly ? 1 : 0, k: [...(a.aliases || []), ...(extras.searchTerms[a.id] || [])].join(' | ') }))
+      )
+    );
+  }
+
+  // ---------- compare: two laws side by side ----------
+  {
+    write(
+      'compare.html',
+      layout({
+        title: `Compare — ${site.name}`,
+        description: 'Read two laws side by side, or each section of a law beside the section of the earlier law it replaced.',
+        base: '',
+        page: 'compare',
+        body: `
+  <section class="cmp" id="cmp">
+    <header class="cmp-head">
+      <h1>Compare</h1>
+      <div class="cmp-controls">
+        <label>Left <select id="cmp-a" aria-label="Left instrument"></select></label>
+        <button type="button" class="btn-sm" id="cmp-swap" aria-label="Swap left and right">⇄</button>
+        <label>Right <select id="cmp-b" aria-label="Right instrument"></select></label>
+        <label class="toggle"><input type="checkbox" id="cmp-sync" checked> Scroll together</label>
+        <label class="toggle"><input type="checkbox" id="cmp-diff"> Highlight differences</label>
+      </div>
+      <p class="muted small" id="cmp-note" aria-live="polite"></p>
+    </header>
+    <div class="cmp-panes">
+      <section class="cmp-pane" id="pane-a" aria-label="Left instrument"><div class="cmp-bar"><input class="cmp-jump" type="search" placeholder="Jump to a section or word" aria-label="Jump in the left instrument"><span class="cmp-count muted small"></span></div><div class="cmp-body" tabindex="0"></div></section>
+      <section class="cmp-pane" id="pane-b" aria-label="Right instrument"><div class="cmp-bar"><input class="cmp-jump" type="search" placeholder="Jump to a section or word" aria-label="Jump in the right instrument"><span class="cmp-count muted small"></span></div><div class="cmp-body" tabindex="0"></div></section>
+    </div>
+    <p class="muted small">Where a law replaced another, choosing a section on the left shows the matching section on the right. Those matches were found automatically (by heading and wording, or from a printed comparison) and are leads to confirm, not a published table. Highlighting marks words that are in only one of the two texts.</p>
+  </section>`,
+      })
+    );
+    // text of every instrument that has sections, one file each, fetched by the compare page
+    for (const a of acts) {
+      if (a.pdfOnly || !a.parts.length) continue;
+      write(
+        `text/${a.id}.json`,
+        JSON.stringify({ id: a.id, title: a.title, unit: a.unit, status: a.status || 'in-force', verified: a.verification.status === 'verified' ? 1 : 0, p: a.parts.flatMap((p) => p.sections.map((s) => ({ no: displayNo(s.no), key: s.no, title: stripMarkers(s.title), part: p.heading, anchor: provisionAnchor(s.no), text: plainText(s) }))) })
+      );
+    }
+    // section matches between an Act and the law it replaced
+    const pairsIndex = (extras.comparisons || []).map((c) => ({ a: c.act, b: c.otherId, pairs: c.pairs.map((p) => [p.a, p.o, p.src || '']) }));
+    write('comparison/pairs.json', JSON.stringify(pairsIndex));
+  }
 
   // ---------- sources & updates ----------
   {
@@ -1017,6 +1166,7 @@ ${body}
       aliases: a.aliases || [],
       terms: extras.searchTerms[a.id] || [],
       verified: a.verification.status === 'verified',
+      status: a.status || 'in-force',
       placeholder: !!a.placeholder,
     })),
     provisions: acts.flatMap((a) => {
@@ -1126,7 +1276,7 @@ ${body}
 
   // The service worker precaches the app shell and search index; instrument pages and PDFs
   // are cached as they are opened, so everything a reader has used stays available offline.
-  const precache = written.filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
+  const precache = written.filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && !f.startsWith('comparison/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
   const version = crypto.createHash('sha256').update(precache.map((f) => f + fs.statSync(path.join(outDir, f)).size).join('|')).update(JSON.stringify(index)).digest('hex').slice(0, 12);
   const sw = fs.readFileSync(path.join(ROOT, 'src', 'sw.template.js'), 'utf8').replace('__VERSION__', version).replace('__PRECACHE__', JSON.stringify(precache.map((f) => `./${f}`)));
   write('sw.js', sw);

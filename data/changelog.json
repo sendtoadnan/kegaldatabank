@@ -1,0 +1,14 @@
+{
+ "_about": "What changed in the library, newest first. Shown on the Workspace page and the home page. Each entry: date (YYYY-MM-DD), kind (New | Updated | Checked | Forms), text, optional act (instrument id) to link to.",
+ "entries": [
+  {"date": "2026-11-29", "kind": "New", "text": "CDC Regulations (master copy, October 2025) added as an official PDF", "act": "cdc-regulations"},
+  {"date": "2026-11-29", "kind": "Checked", "text": "Indian Companies Act, 1913 marked checked (editor confirmed it against an official PDF)", "act": "companies-act-1913"},
+  {"date": "2026-11-29", "kind": "Forms", "text": "Companies (Court) Rules, 1997: Appendix I now has all 146 pages (Forms 1 to 115) as PDF and Word", "act": "companies-court-rules-1997"},
+  {"date": "2026-11-29", "kind": "Updated", "text": "Seven more schedules shown as text: AML Act, Modaraba Rules, Banking Companies Ordinance, ESOS Rules, Trade Marks Ordinance", "act": "trade-marks-ordinance-2001"},
+  {"date": "2026-11-28", "kind": "Forms", "text": "Every schedule, annexure and form can be downloaded as PDF and Word"},
+  {"date": "2026-11-27", "kind": "New", "text": "Foreign Exchange Manual: Appendix III (36 State Bank notifications)", "act": "foreign-exchange-manual"},
+  {"date": "2026-11-27", "kind": "Updated", "text": "Schedules with tables shown as real tables, words checked against the official PDF"},
+  {"date": "2026-11-23", "kind": "New", "text": "State Bank laws: Banking Companies Ordinance 1962, SBP Act 1956 and eleven more", "act": "banking-companies-ordinance-1962"},
+  {"date": "2026-11-22", "kind": "New", "text": "Indian Companies Act, 1913 and the Companies Ordinance 1984 comparison", "act": "companies-ordinance-1984"}
+ ]
+}

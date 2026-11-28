@@ -396,6 +396,8 @@
       var a = acts[p.act];
       if (cat && a.categories.indexOf(cat) === -1) return;
       if (type && a.type !== type) return;
+      var st = (document.getElementById('f-status') || {}).value;
+      if ((st === 'repealed' && a.status !== 'repealed') || (st === 'in-force' && a.status === 'repealed') || (st === 'verified' && !a.verified)) return;
       var title = p.title.toLowerCase();
       var text = p.text.toLowerCase();
       var actHay = (a.title + ' ' + a.aliases.join(' ')).toLowerCase();
@@ -574,6 +576,7 @@
     var input = document.getElementById('q');
     var fCat = document.getElementById('f-cat');
     var fType = document.getElementById('f-type');
+    var fStatus = document.getElementById('f-status');
     var inText = document.getElementById('in-text');
     var inNotes = document.getElementById('in-notes');
     var inMeaning = document.getElementById('in-meaning');
@@ -583,9 +586,10 @@
     input.value = params.get('q') || '';
     fCat.value = params.get('cat') || '';
     fType.value = params.get('type') || '';
+    fStatus.value = params.get('status') || '';
     inText.checked = params.get('text') !== '0';
     inNotes.checked = params.get('notes') === '1';
-    inMeaning.checked = params.has('ai') ? params.get('ai') === '1' : store('ldb-ai-search') === true;
+    inMeaning.checked = params.has('ai') ? params.get('ai') === '1' : params.get('meaning') === '1' || store('ldb-ai-search') === true;
     var meaningBox = document.createElement('div');
     meaningBox.id = 'meaning-results';
     var meaningTimer;
@@ -612,10 +616,11 @@
     var render = function () {
       var q = input.value.trim();
       var url = new URL(location.href);
-      ['q', 'cat', 'type', 'text', 'notes', 'ai'].forEach(function (k) { url.searchParams.delete(k); });
+      ['q', 'cat', 'type', 'status', 'text', 'notes', 'ai', 'meaning'].forEach(function (k) { url.searchParams.delete(k); });
       if (q) url.searchParams.set('q', q);
       if (fCat.value) url.searchParams.set('cat', fCat.value);
       if (fType.value) url.searchParams.set('type', fType.value);
+      if (fStatus.value) url.searchParams.set('status', fStatus.value);
       if (!inText.checked) url.searchParams.set('text', '0');
       if (inNotes.checked) url.searchParams.set('notes', '1');
       if (inMeaning.checked) url.searchParams.set('ai', '1');
@@ -684,6 +689,7 @@
     });
     fCat.addEventListener('change', render);
     fType.addEventListener('change', render);
+    fStatus.addEventListener('change', render);
     inText.addEventListener('change', render);
     inNotes.addEventListener('change', render);
     inMeaning.addEventListener('change', function () {
@@ -717,7 +723,7 @@
     if (preview) renderShelf(preview, 5);
   }
 
-  if (PAGE === 'shelf') renderShelf(document.getElementById('shelf'));
+  if ((PAGE === 'shelf' || PAGE === 'workspace') && document.getElementById('shelf')) renderShelf(document.getElementById('shelf'));
 
   // Keyboard: "/" focuses search.
   document.addEventListener('keydown', function (ev) {

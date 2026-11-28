@@ -1,0 +1,328 @@
+// Legal Databank: command palette, reading history, pinned laws, collections (Workspace) and the Compare page.
+// Everything personal is kept in this browser only (localStorage); nothing is sent anywhere.
+(function () {
+  'use strict';
+  var BASE = document.body.dataset.base || '';
+  var PAGE = document.body.dataset.page || '';
+  var K = { pins: 'ldb-pins', cols: 'ldb-collections', hist: 'ldb-history', shelf: 'ldb-shelf' };
+
+  function load(key, dflt) {
+    try { var v = JSON.parse(localStorage.getItem(key) || 'null'); return v == null ? dflt : v; } catch (_) { return dflt; }
+  }
+  function save(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch (_) { /* private mode */ } }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function ago(ts) {
+    var m = Math.round((Date.now() - ts) / 60000);
+    if (m < 1) return 'just now';
+    if (m < 60) return m + ' min ago';
+    var h = Math.round(m / 60);
+    if (h < 24) return h + ' h ago';
+    var d = Math.round(h / 24);
+    return d === 1 ? 'yesterday' : d + ' days ago';
+  }
+  var paletteData = null;
+  function loadActs() {
+    if (paletteData) return paletteData;
+    paletteData = fetch(BASE + 'palette-index.json').then(function (r) { return r.json(); });
+    return paletteData;
+  }
+  function actUrl(id, anchor) { return BASE + 'acts/' + id + '/index.html' + (anchor ? '#' + anchor : ''); }
+
+  // ---------- pins ----------
+  function pins() { return load(K.pins, []); }
+  function isPinned(id) { return pins().some(function (p) { return p.id === id; }); }
+  function togglePin(id, title) {
+    var list = pins(), on = list.some(function (p) { return p.id === id; });
+    list = on ? list.filter(function (p) { return p.id !== id; }) : [{ id: id, title: title, ts: Date.now() }].concat(list);
+    save(K.pins, list);
+    return !on;
+  }
+
+  // ---------- reading history (instrument pages) ----------
+  var layoutEl = $('.act-layout[data-act]');
+  if (layoutEl) {
+    var actId = layoutEl.dataset.act, actTitle = layoutEl.dataset.actTitle;
+    var record = function (anchor, label) {
+      var h = load(K.hist, []).filter(function (x) { return x.act !== actId; });
+      h.unshift({ act: actId, title: actTitle, anchor: anchor || '', label: label || '', ts: Date.now() });
+      save(K.hist, h.slice(0, 20));
+    };
+    record(location.hash.slice(1), '');
+    var timer = null;
+    window.addEventListener('scroll', function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        var provs = $$('.provision');
+        for (var i = 0; i < provs.length; i++) {
+          if (provs[i].getBoundingClientRect().bottom > 110) {
+            record(provs[i].id, (provs[i].dataset.no ? layoutEl.dataset.unit + ' ' + provs[i].dataset.no : provs[i].dataset.title) || '');
+            break;
+          }
+        }
+      }, 900);
+    }, { passive: true });
+
+    var pinBtn = $('#pin-act');
+    if (pinBtn) {
+      var sync = function () { var on = isPinned(actId); pinBtn.setAttribute('aria-pressed', on ? 'true' : 'false'); pinBtn.textContent = on ? 'Pinned' : 'Pin'; };
+      sync();
+      pinBtn.addEventListener('click', function () { togglePin(actId, actTitle); sync(); });
+    }
+    // reader tabs follow the section being read
+    var tabs = $$('.reader-tabs a');
+    var targets = tabs.map(function (a) { return $(a.getAttribute('href')); });
+    var setTab = function () {
+      var cur = 0, best = -1e9;
+      targets.forEach(function (t, i) { if (!t) return; var top = t.getBoundingClientRect().top; if (top <= 150 && top > best) { best = top; cur = i; } });
+      tabs.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
+    };
+    window.addEventListener('scroll', setTab, { passive: true });
+  }
+
+  // ---------- home: continue reading ----------
+  var cont = $('#continue-reading');
+  if (cont) {
+    var hist = load(K.hist, []).slice(0, 4);
+    if (hist.length) {
+      cont.hidden = false;
+      cont.innerHTML = '<h2>Continue reading</h2><ul>' + hist.map(function (h) {
+        return '<li><a href="' + actUrl(h.act, h.anchor) + '">' + esc(h.title) + (h.label ? ' · ' + esc(h.label) : '') + '</a> <span class="muted small">' + ago(h.ts) + '</span></li>';
+      }).join('') + '</ul>';
+    }
+  }
+
+  // ---------- command palette ----------
+  var pal = null, palInput, palList, palSel = 0, palItems = [], lastFocus = null;
+  function buildPalette() {
+    pal = document.createElement('div');
+    pal.className = 'pal';
+    pal.innerHTML = '<div class="pal-box" role="dialog" aria-modal="true" aria-label="Search or jump to"><input type="text" id="pal-q" placeholder="Search laws, or jump: s 162 CA 2017" autocomplete="off" aria-label="Search or jump to"><ul class="pal-list" role="listbox"></ul><div class="pal-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div></div>';
+    document.body.appendChild(pal);
+    palInput = $('#pal-q', pal); palList = $('.pal-list', pal);
+    pal.addEventListener('mousedown', function (e) { if (e.target === pal) closePalette(); });
+    palInput.addEventListener('input', renderPalette);
+    palInput.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown') { palSel = Math.min(palItems.length - 1, palSel + 1); markSel(); e.preventDefault(); }
+      else if (e.key === 'ArrowUp') { palSel = Math.max(0, palSel - 1); markSel(); e.preventDefault(); }
+      else if (e.key === 'Enter') { if (palItems[palSel]) location.href = palItems[palSel].href; e.preventDefault(); }
+      else if (e.key === 'Escape') { closePalette(); }
+    });
+  }
+  function markSel() {
+    $$('li', palList).forEach(function (li) { li.classList.toggle('sel', +li.dataset.i === palSel); });
+    var s = $('li.sel', palList); if (s && s.scrollIntoView) s.scrollIntoView({ block: 'nearest' });
+  }
+  function renderPalette() {
+    var q = palInput.value.trim();
+    loadActs().then(function (acts) {
+      var out = [], words = q.toLowerCase().split(/\s+/).filter(Boolean);
+      if (!q) {
+        load(K.hist, []).slice(0, 5).forEach(function (h) { out.push({ head: 'Recent', t: h.title, s: h.label || '', href: actUrl(h.act, h.anchor) }); });
+        pins().slice(0, 5).forEach(function (p) { out.push({ head: 'Pinned', t: p.title, s: '', href: actUrl(p.id) }); });
+        [['Workspace', 'workspace.html'], ['Compare two laws', 'compare.html'], ['Notices', 'notices.html'], ['Index by subject', 'contents.html'], ['Search', 'search.html']].forEach(function (g) { out.push({ head: 'Go to', t: g[0], s: '', href: BASE + g[1] }); });
+      } else {
+        var hits = acts.filter(function (a) { var hay = (a.t + ' ' + a.n + ' ' + a.k).toLowerCase(); return words.every(function (w) { return hay.indexOf(w) >= 0; }); });
+        hits.sort(function (a, b) { return (b.t.toLowerCase().indexOf(words[0]) === 0) - (a.t.toLowerCase().indexOf(words[0]) === 0) || (a.st === 'repealed') - (b.st === 'repealed'); });
+        hits.slice(0, 7).forEach(function (a) { out.push({ head: 'Laws and rules', t: a.t, s: (a.st === 'repealed' ? 'Repealed' : a.n) || '', href: actUrl(a.id) }); });
+        var jump = /^(s|sec|section|r|rule|reg|regulation)\.?\s*\d/i.test(q) ? 'Jump to ' : 'Search the text for ';
+        out.push({ head: 'Search', t: jump + '“' + q + '”', s: '', href: BASE + 'search.html?q=' + encodeURIComponent(q) });
+        out.push({ head: 'Search', t: 'Search by meaning: “' + q + '”', s: '', href: BASE + 'search.html?q=' + encodeURIComponent(q) + '&meaning=1' });
+      }
+      palItems = out; palSel = 0;
+      var last = '';
+      palList.innerHTML = out.map(function (o, i) {
+        var h = o.head !== last ? '<li class="pal-head" role="presentation">' + esc(o.head) + '</li>' : '';
+        last = o.head;
+        return h + '<li role="option" data-i="' + i + '"><a href="' + esc(o.href) + '"><span>' + esc(o.t) + '</span><small>' + esc(o.s) + '</small></a></li>';
+      }).join('');
+      markSel();
+    });
+  }
+  function openPalette() {
+    if (!pal) buildPalette();
+    lastFocus = document.activeElement;
+    pal.classList.add('open'); palInput.value = ''; renderPalette(); palInput.focus();
+  }
+  function closePalette() { if (pal) { pal.classList.remove('open'); if (lastFocus && lastFocus.focus) lastFocus.focus(); } }
+  var openBtn = $('#palette-open');
+  if (openBtn) openBtn.addEventListener('click', function (e) { e.preventDefault(); openPalette(); });
+  document.addEventListener('keydown', function (e) {
+    if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); if (pal && pal.classList.contains('open')) closePalette(); else openPalette(); }
+  });
+
+  // ---------- workspace ----------
+  if (PAGE === 'workspace') initWorkspace();
+  function initWorkspace() {
+    var cols = load(K.cols, []);
+    function saveCols() { save(K.cols, cols); }
+    function renderContinue() {
+      var h = load(K.hist, []).slice(0, 8), el = $('#ws-continue');
+      el.innerHTML = h.length ? h.map(function (x) { return '<li><a href="' + actUrl(x.act, x.anchor) + '">' + esc(x.title) + (x.label ? ' · ' + esc(x.label) : '') + '</a><span class="muted small">' + ago(x.ts) + '</span></li>'; }).join('') : '<li class="ws-empty">Nothing yet. Laws you open appear here, at the place you stopped reading.</li>';
+    }
+    function renderPins() {
+      var p = pins(), el = $('#ws-pinned');
+      el.innerHTML = p.length ? p.map(function (x) { return '<div class="pin"><a href="' + actUrl(x.id) + '">' + esc(x.title) + '</a><button type="button" data-unpin="' + esc(x.id) + '" aria-label="Unpin ' + esc(x.title) + '">×</button></div>'; }).join('') : '<p class="ws-empty">No pinned laws. Press <em>Pin</em> at the top of any law to keep it here.</p>';
+      $$('[data-unpin]', el).forEach(function (b) { b.addEventListener('click', function () { save(K.pins, pins().filter(function (x) { return x.id !== b.dataset.unpin; })); renderPins(); renderCols(); }); });
+    }
+    function itemHtml(c, it, i) {
+      var link = it.t === 'prov' ? actUrl(it.act, it.anchor) : actUrl(it.id);
+      var label = it.t === 'prov' ? esc(it.unit + ' ' + it.no + ' — ' + it.title) + ' <span class="muted small">' + esc(it.actTitle) + '</span>' : esc(it.title);
+      return '<div class="col-item"><a href="' + link + '">' + label + '</a><button type="button" data-rm="' + c + ':' + i + '" aria-label="Remove from collection">×</button></div>';
+    }
+    function renderCols() {
+      var el = $('#ws-collections');
+      if (!cols.length) { el.innerHTML = '<p class="ws-empty">Collections group laws and provisions for a matter, with a private note. Create one to start.</p>'; return; }
+      var shelf = load(K.shelf, []);
+      loadActs().then(function (acts) {
+        el.innerHTML = cols.map(function (c, ci) {
+          var opts = '<option value="">Add a law…</option>' + acts.map(function (a) { return '<option value="a:' + esc(a.id) + '">' + esc(a.t) + '</option>'; }).join('');
+          var sopts = shelf.length ? '<select data-addprov="' + ci + '" aria-label="Add a saved provision"><option value="">Add a saved provision…</option>' + shelf.map(function (s, si) { return '<option value="' + si + '">' + esc(s.unit + ' ' + s.no + ' — ' + s.title + ' (' + s.actTitle + ')') + '</option>'; }).join('') + '</select>' : '';
+          return '<details class="col" open data-ci="' + ci + '"><summary>' + esc(c.name) + ' <span class="muted small">' + c.items.length + ' item' + (c.items.length === 1 ? '' : 's') + '</span></summary><div class="col-body">' +
+            (c.items.length ? c.items.map(function (it, i) { return itemHtml(ci, it, i); }).join('') : '<p class="ws-empty">Empty.</p>') +
+            '<div class="col-tools"><select data-addact="' + ci + '" aria-label="Add a law">' + opts + '</select>' + sopts + '</div>' +
+            '<label class="sr-only" for="note-' + ci + '">Private note</label><textarea id="note-' + ci + '" data-note="' + ci + '" placeholder="Private note for this collection">' + esc(c.note || '') + '</textarea>' +
+            '<div class="col-tools"><input type="text" value="' + esc(c.name) + '" data-name="' + ci + '" aria-label="Collection name"><button type="button" class="btn-sm" data-rename="' + ci + '">Rename</button><button type="button" class="btn-sm" data-cmp="' + ci + '">Compare first two laws</button><button type="button" class="btn-sm" data-del="' + ci + '">Delete collection</button></div></div></details>';
+        }).join('');
+        $$('[data-rm]', el).forEach(function (b) { b.addEventListener('click', function () { var p = b.dataset.rm.split(':'); cols[+p[0]].items.splice(+p[1], 1); saveCols(); renderCols(); }); });
+        $$('[data-addact]', el).forEach(function (s) { s.addEventListener('change', function () { if (!s.value) return; var id = s.value.slice(2), a = acts.filter(function (x) { return x.id === id; })[0]; cols[+s.dataset.addact].items.push({ t: 'act', id: id, title: a.t }); saveCols(); renderCols(); }); });
+        $$('[data-addprov]', el).forEach(function (s) { s.addEventListener('change', function () { if (s.value === '') return; var sh = shelf[+s.value]; cols[+s.dataset.addprov].items.push({ t: 'prov', act: sh.act, anchor: sh.anchor, no: sh.no, unit: sh.unit, title: sh.title, actTitle: sh.actTitle }); saveCols(); renderCols(); }); });
+        $$('[data-note]', el).forEach(function (t) { t.addEventListener('input', function () { cols[+t.dataset.note].note = t.value; saveCols(); }); });
+        $$('[data-rename]', el).forEach(function (b) { b.addEventListener('click', function () { var v = $('[data-name="' + b.dataset.rename + '"]', el).value.trim(); if (v) { cols[+b.dataset.rename].name = v; saveCols(); renderCols(); } }); });
+        $$('[data-del]', el).forEach(function (b) { b.addEventListener('click', function () { if (b.dataset.sure) { cols.splice(+b.dataset.del, 1); saveCols(); renderCols(); } else { b.dataset.sure = '1'; b.textContent = 'Click again to delete'; } }); });
+        $$('[data-cmp]', el).forEach(function (b) { b.addEventListener('click', function () { var ids = cols[+b.dataset.cmp].items.filter(function (i) { return i.t === 'act'; }).map(function (i) { return i.id; }); if (ids.length < 2) { b.textContent = 'Add two laws first'; return; } location.href = BASE + 'compare.html?a=' + ids[0] + '&b=' + ids[1]; }); });
+      });
+    }
+    $('#col-new').addEventListener('click', function () {
+      if ($('#col-form')) return;
+      var f = document.createElement('form'); f.id = 'col-form'; f.className = 'col-tools';
+      f.innerHTML = '<label class="sr-only" for="col-name">Collection name</label><input id="col-name" type="text" placeholder="Name, e.g. Company incorporation" required><button class="btn-sm" type="submit">Create</button>';
+      $('#ws-collections').insertAdjacentElement('beforebegin', f); $('#col-name').focus();
+      f.addEventListener('submit', function (e) { e.preventDefault(); var v = $('#col-name').value.trim(); if (!v) return; cols.unshift({ name: v, note: '', items: [], ts: Date.now() }); saveCols(); f.remove(); renderCols(); });
+    });
+    $('#ws-export').addEventListener('click', function () {
+      var data = { v: 1, exported: new Date().toISOString(), pins: pins(), collections: cols, history: load(K.hist, []), shelf: load(K.shelf, []) };
+      var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' })); a.download = 'legal-databank-workspace.json'; a.click();
+    });
+    $('#ws-import').addEventListener('change', function (e) {
+      var f = e.target.files[0]; if (!f) return;
+      f.text().then(function (t) {
+        var d = JSON.parse(t); if (!d || d.v !== 1) throw new Error('not a workspace file');
+        var merge = function (cur, inc, key) { var seen = {}; return (cur || []).concat(inc || []).filter(function (x) { var k = key(x); if (seen[k]) return false; seen[k] = 1; return true; }); };
+        save(K.pins, merge(pins(), d.pins, function (x) { return x.id; }));
+        cols = merge(cols, d.collections, function (x) { return x.name + x.ts; }); saveCols();
+        save(K.shelf, merge(load(K.shelf, []), d.shelf, function (x) { return x.act + '#' + x.no; }));
+        renderContinue(); renderPins(); renderCols(); location.reload();
+      }).catch(function () { alert('That file is not a Legal Databank workspace export.'); });
+    });
+    renderContinue(); renderPins(); renderCols();
+  }
+
+  // ---------- compare ----------
+  if (PAGE === 'compare') initCompare();
+  function initCompare() {
+    var selA = $('#cmp-a'), selB = $('#cmp-b'), note = $('#cmp-note'), sync = $('#cmp-sync'), diffBox = $('#cmp-diff');
+    var panes = { a: $('#pane-a'), b: $('#pane-b') };
+    var state = { a: null, b: null, pairs: [], map: { a: {}, b: {} }, lock: 0 };
+    var params = new URLSearchParams(location.search);
+    Promise.all([loadActs(), fetch(BASE + 'comparison/pairs.json').then(function (r) { return r.json(); })]).then(function (r) {
+      var acts = r[0].filter(function (a) { return !a.pdf; }); state.pairs = r[1];
+      var opts = acts.map(function (a) { return '<option value="' + esc(a.id) + '">' + esc(a.t) + '</option>'; }).join('');
+      selA.innerHTML = opts; selB.innerHTML = opts;
+      selA.value = params.get('a') || 'companies-act-2017'; selB.value = params.get('b') || (selA.value === 'companies-act-2017' ? 'companies-ordinance-1984' : acts[1].id);
+      if (!selA.value) selA.selectedIndex = 0; if (!selB.value) selB.selectedIndex = 1;
+      selA.addEventListener('change', go); selB.addEventListener('change', go);
+      $('#cmp-swap').addEventListener('click', function () { var t = selA.value; selA.value = selB.value; selB.value = t; go(); });
+      diffBox.addEventListener('change', function () { renderAll(); });
+      go();
+    });
+    function fetchText(id) { return fetch(BASE + 'text/' + id + '.json').then(function (r) { return r.json(); }); }
+    function go() {
+      history.replaceState(null, '', '?a=' + selA.value + '&b=' + selB.value);
+      note.textContent = 'Loading…';
+      Promise.all([fetchText(selA.value), fetchText(selB.value)]).then(function (r) {
+        state.a = r[0]; state.b = r[1]; buildMap(); renderAll();
+        var mapped = Object.keys(state.map.a).length;
+        diffBox.disabled = !mapped; if (!mapped) diffBox.checked = false;
+        note.textContent = mapped ? 'Matched sections: choose or scroll to a section on either side and the other follows. Matches are found automatically; confirm before relying on them.' : 'These two laws have no section matches, so each side scrolls on its own (or in proportion, with “Scroll together”).';
+      });
+    }
+    function buildMap() {
+      state.map = { a: {}, b: {} };
+      state.pairs.forEach(function (p) {
+        if (p.a === selA.value && p.b === selB.value) p.pairs.forEach(function (x) { if (x[1].length) { state.map.a[x[0]] = { to: x[1], src: x[2] }; x[1].forEach(function (k) { if (!state.map.b[k]) state.map.b[k] = { to: [x[0]], src: x[2] }; }); } });
+        if (p.b === selA.value && p.a === selB.value) p.pairs.forEach(function (x) { if (x[1].length) { state.map.b[x[0]] = { to: x[1], src: x[2] }; x[1].forEach(function (k) { if (!state.map.a[k]) state.map.a[k] = { to: [x[0]], src: x[2] }; }); } });
+      });
+    }
+    function words(t) { return t.split(/\s+/).filter(Boolean); }
+    function diffHtml(a, b) {
+      // word diff by longest common subsequence; very long pairs are shown plain
+      var x = words(a), y = words(b);
+      if (x.length * y.length > 400000) return [esc(a), esc(b)];
+      var n = x.length, m = y.length, L = [], i, j;
+      for (i = 0; i <= n; i++) { L.push(new Uint16Array(m + 1)); }
+      for (i = n - 1; i >= 0; i--) for (j = m - 1; j >= 0; j--) L[i][j] = x[i] === y[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+      var ra = [], rb = []; i = 0; j = 0;
+      var push = function (arr, tag, w) { var last = arr[arr.length - 1]; if (last && last.tag === tag) last.w.push(w); else arr.push({ tag: tag, w: [w] }); };
+      var out = function (arr) { return arr.map(function (r) { var t = r.w.map(esc).join(' '); return r.tag ? '<' + r.tag + '>' + t + '</' + r.tag + '>' : t; }).join(' '); };
+      while (i < n && j < m) {
+        if (x[i] === y[j]) { push(ra, '', x[i]); push(rb, '', y[j]); i++; j++; }
+        else if (L[i + 1][j] >= L[i][j + 1]) { push(ra, 'del', x[i++]); }
+        else { push(rb, 'ins', y[j++]); }
+      }
+      while (i < n) push(ra, 'del', x[i++]);
+      while (j < m) push(rb, 'ins', y[j++]);
+      return [out(ra), out(rb)];
+    }
+    function renderAll() {
+      var other = { a: 'b', b: 'a' }, diff = diffBox.checked;
+      ['a', 'b'].forEach(function (side) {
+        var data = state[side], oside = other[side], odata = state[oside];
+        var byKey = {}; odata.p.forEach(function (s) { byKey[s.key] = s; });
+        $('.cmp-count', panes[side]).textContent = data.p.length + ' ' + data.unit.toLowerCase() + 's · ' + (data.status === 'repealed' ? 'repealed' : 'in force') + (data.verified ? ' · checked' : '');
+        $('.cmp-body', panes[side]).innerHTML = data.p.map(function (s) {
+          var m = state.map[side][s.key], html;
+          if (diff && m && m.to.length) {
+            var otherText = m.to.map(function (k) { return byKey[k] ? byKey[k].text : ''; }).join('\n');
+            // left: words only on this side in red; right: words only on this side in green
+            html = '<p>' + (side === 'a' ? diffHtml(s.text, otherText)[0] : diffHtml(otherText, s.text)[1]) + '</p>';
+          } else html = s.text.split('\n').map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+          var tag = m && m.src === 'probable' ? ' <span class="src">probable match</span>' : '';
+          return '<article class="cmp-sec" data-key="' + esc(s.key) + '"><h3><span class="no">' + esc(s.no) + '</span><a href="' + actUrl(data.id, s.anchor) + '">' + esc(s.title) + '</a>' + tag + '</h3>' + html + '</article>';
+        }).join('');
+      });
+      ['a', 'b'].forEach(function (side) { bindPane(side); });
+    }
+    function topKey(side) {
+      var body = $('.cmp-body', panes[side]), top = body.getBoundingClientRect().top + 8, secs = $$('.cmp-sec', body);
+      for (var i = 0; i < secs.length; i++) if (secs[i].getBoundingClientRect().bottom > top) return secs[i];
+      return null;
+    }
+    function scrollTo(side, el) { var body = $('.cmp-body', panes[side]); body.scrollTop += el.getBoundingClientRect().top - body.getBoundingClientRect().top - 4; }
+    function mark(side, el) { $$('.cmp-sec.cur', panes[side]).forEach(function (x) { x.classList.remove('cur'); }); if (el) el.classList.add('cur'); }
+    function bindPane(side) {
+      var body = $('.cmp-body', panes[side]), oside = side === 'a' ? 'b' : 'a';
+      body.onscroll = function () {
+        if (!sync.checked || state.lock) return;
+        var el = topKey(side); if (!el) return;
+        var m = state.map[side][el.dataset.key], ob = $('.cmp-body', panes[oside]);
+        state.lock = 1; setTimeout(function () { state.lock = 0; }, 120);
+        if (m && m.to.length) {
+          var t = $('.cmp-sec[data-key="' + m.to[0].replace(/"/g, '\\"') + '"]', panes[oside]);
+          if (t) { scrollTo(oside, t); mark(side, el); mark(oside, t); return; }
+        }
+        if (!Object.keys(state.map.a).length) ob.scrollTop = (body.scrollTop / Math.max(1, body.scrollHeight - body.clientHeight)) * (ob.scrollHeight - ob.clientHeight);
+      };
+      var jump = $('.cmp-jump', panes[side]);
+      jump.onkeydown = function (e) {
+        if (e.key !== 'Enter') return;
+        var q = jump.value.trim().toLowerCase(); if (!q) return;
+        var secs = $$('.cmp-sec', body), hit = secs.filter(function (el) { return el.querySelector('.no').textContent.toLowerCase() === q; })[0] ||
+          secs.filter(function (el) { return el.querySelector('a').textContent.toLowerCase().indexOf(q) >= 0; })[0] ||
+          secs.filter(function (el) { return el.textContent.toLowerCase().indexOf(q) >= 0; })[0];
+        if (hit) { state.lock = 0; scrollTo(side, hit); } else { $('.cmp-count', panes[side]).textContent = 'No match'; }
+      };
+    }
+  }
+})();
