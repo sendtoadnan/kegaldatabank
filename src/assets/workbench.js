@@ -77,7 +77,7 @@
     }
     // reader tabs follow the section being read
     var tabs = $$('.reader-tabs a');
-    var targets = tabs.map(function (a) { return $(a.getAttribute('href')); });
+    var targets = tabs.map(function (a) { return a.getAttribute('href') === '#related' ? null : $(a.getAttribute('href')); }); // the Related panel is always beside the text
     var setTab = function () {
       var cur = 0, best = -1e9;
       targets.forEach(function (t, i) { if (!t) return; var top = t.getBoundingClientRect().top; if (top <= 150 && top > best) { best = top; cur = i; } });
@@ -443,5 +443,65 @@
       if (b.dataset.lang) { setLang(b.dataset.lang); mark(); }
     });
     if (load(K.lang, 'en') === 'ur') { document.documentElement.lang = 'ur'; document.documentElement.dir = 'rtl'; startUrdu(); }
+  })();
+
+  // ---------- long pages: fold into sections, one open at a time, with a sticky "you are here" ----------
+  (function folds() {
+    var all = $$('details.fold');
+    var actPage = !!$('.act-layout[data-act]'), nProv = $$('.provision').length, long = actPage && all.length > 1 && nProv > 60;
+    var tocFolds = $$('.toc-fold');
+    function openFor(el) { for (var d = el && el.closest && el.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true; }
+    function targetEl() { var id = decodeURIComponent(location.hash.slice(1)); return id ? document.getElementById(id) : null; }
+    function initial() {
+      all.forEach(function (d, i) {
+        var mode = d.dataset.fold || (long ? 'first' : 'open');
+        d.open = mode === 'closed' ? false : mode === 'first' ? i === 0 : true;
+      });
+      tocFolds.forEach(function (d, i) { d.open = long ? i === 0 : true; });
+      var t = targetEl(); if (t) { openFor(t); syncToc(t); }
+    }
+    function syncToc(t) { // open the contents group of the section being read
+      var prov = t && t.closest && t.closest('.provision'); if (!prov) return;
+      var a = $('.toc-list a[href="#' + prov.id + '"]'); if (a) { openFor(a); }
+    }
+    initial();
+    var t0 = targetEl(); if (t0) setTimeout(function () { t0.scrollIntoView(); }, 50);
+    window.addEventListener('hashchange', function () { var t = targetEl(); if (t) { openFor(t); syncToc(t); t.scrollIntoView(); } });
+    $$('[data-fold-all]').forEach(function (b) { b.addEventListener('click', function () { var on = b.dataset.foldAll === 'expand'; all.forEach(function (d) { d.open = on; }); }); });
+    ['idx-filter', 'guide-filter', 'toc-filter'].forEach(function (id) {
+      var box = document.getElementById(id); if (!box) return;
+      box.addEventListener('input', function () { if (box.value.trim()) { all.forEach(function (d) { d.open = true; }); tocFolds.forEach(function (d) { d.open = true; }); } else initial(); });
+    });
+    window.addEventListener('beforeprint', function () { all.forEach(function (d) { d.open = true; }); });
+
+    if (!actPage) return;
+    // position chip and contents highlight
+    var provs = $$('.provision'), chip = $('#pos-chip'), links = {}, cur = null, unit = layoutEl ? layoutEl.dataset.unit : '';
+    $$('.toc-list a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+    var visible = [];
+    var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+      es.forEach(function (e) { var i = visible.indexOf(e.target); if (e.isIntersecting && i < 0) visible.push(e.target); if (!e.isIntersecting && i >= 0) visible.splice(i, 1); });
+      if (!visible.length) return;
+      visible.sort(function (a, b) { return a.compareDocumentPosition(b) & 4 ? -1 : 1; });
+      var p = visible[0]; if (p === cur) return; cur = p;
+      var part = p.closest('.part'), ph = part ? $('.part-heading', part).textContent : '';
+      if (chip) chip.textContent = (ph ? ph.replace(/^PART\s+/i, 'Part ').slice(0, 42) + ' · ' : '') + (p.dataset.no ? unit + ' ' + p.dataset.no : p.dataset.title || '');
+      Object.keys(links).forEach(function (k) { links[k].removeAttribute('aria-current'); });
+      var a = links[p.id];
+      if (a) { a.setAttribute('aria-current', 'location'); var fold = a.closest('details.toc-fold'); if (fold && long && !fold.open && !($('#toc-filter') || {}).value) fold.open = true;
+        var box = $('#toc'); if (box && box.scrollHeight > box.clientHeight && getComputedStyle(box).position !== 'fixed') { var off = a.getBoundingClientRect().top - box.getBoundingClientRect().top; if (off < 60 || off > box.clientHeight - 60) box.scrollTop += off - box.clientHeight / 2; } }
+    }, { rootMargin: '-130px 0px -65% 0px' }) : null;
+    if (io) provs.forEach(function (p) { io.observe(p); });
+
+    // contents as a bottom sheet on narrow screens
+    var tocBtn = $('#toc-open'), toc = $('#toc');
+    if (tocBtn && toc) {
+      var bd = document.createElement('div'); bd.className = 'toc-backdrop'; document.body.appendChild(bd);
+      var sheet = function (open) { document.body.classList.toggle('toc-sheet-open', open); tocBtn.setAttribute('aria-expanded', open ? 'true' : 'false'); var d = $('details', toc); if (open && d) d.open = true; if (open) { var f = $('#toc-filter', toc) || $('a', toc); if (f) f.focus(); } else tocBtn.focus(); };
+      tocBtn.addEventListener('click', function () { sheet(!document.body.classList.contains('toc-sheet-open')); });
+      bd.addEventListener('click', function () { sheet(false); });
+      toc.addEventListener('click', function (e) { if (e.target.closest('a') && document.body.classList.contains('toc-sheet-open')) sheet(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && document.body.classList.contains('toc-sheet-open')) sheet(false); });
+    }
   })();
 })();

@@ -265,11 +265,11 @@ ${body}
           inner = `<ul class="act-list">${principal.map((a) => rowFor(a, list)).join('')}</ul>`;
         }
         return `
-    <section class="category" id="cat-${c.id}">
-      <h2>${e(c.name)} <span class="count">${list.length}</span> <a class="to-top" href="#top">Top ↑</a></h2>
+    <details class="category fold" id="cat-${c.id}" data-fold="closed" open>
+      <summary class="cat-sum"><h2>${e(c.name)} <span class="count">${list.length}</span></h2><a class="to-top" href="#top">Top ↑</a></summary>
       <p class="muted">${e(c.description)}</p>
       ${inner}
-    </section>`;
+    </details>`;
       })
       .join('');
 
@@ -318,6 +318,7 @@ ${body}
   <div id="shelf-preview"></div>
   <h2 class="section-label">Browse by practice area</h2>
   <div class="area-grid">${cards}</div>
+  <p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all areas</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button></p>
   <nav class="chips sticky-chips" aria-label="Practice areas">
     ${catalog.categories.map((c) => `<a class="chip" href="#cat-${c.id}">${e(c.name)}</a>`).join('')}
   </nav>
@@ -362,18 +363,18 @@ ${body}
     const pdfScheds = (act.schedules || []).filter((x) => !x.text);
     const toc = act.parts
       .map(
-        (p) => `
-        <li><span class="toc-part">${e(p.heading)}</span>
+        (p, pi) => `
+        <li class="toc-group"><details class="toc-fold" open data-part="fold-part-${pi + 1}"><summary class="toc-part">${e(p.heading)} <span class="toc-n">${p.sections.length}</span></summary>
           <ol>${p.sections.map((s) => `<li><a href="#${provisionAnchor(s.no)}"><span class="toc-no">${e(displayNo(s.no))}</span> ${e(s.title || '—')}</a></li>`).join('')}</ol>
-        </li>`
+        </details></li>`
       )
       .join('') + (inlineScheds.length ? `<li><span class="toc-part"><a href="#schedules">Schedules, annexures and forms</a></span><ol>${inlineScheds.map(([x, k]) => `<li><a href="#${schedAnchor(k)}">${e(x.title)}</a></li>`).join('')}</ol></li>` : '');
 
     const parts = act.parts
       .map(
         (p, pi) => `
-      <section class="part">
-        <h2 class="part-heading">${e(p.heading)}</h2>
+      <details class="part fold" id="fold-part-${pi + 1}" open>
+        <summary class="part-sum"><h2 class="part-heading">${e(p.heading)}</h2><span class="part-count">${p.sections.length} ${act.unit.toLowerCase()}${p.sections.length === 1 ? '' : 's'}</span></summary>
         ${noteList(p.fn, 'Amendment notes on this heading', `part-${pi + 1}`)}
         ${p.sections
           .map((s) => {
@@ -405,7 +406,7 @@ ${body}
         </article>`;
           })
           .join('')}
-      </section>`
+      </details>`
       )
       .join('');
 
@@ -479,7 +480,7 @@ ${body}
     </aside>`;
     const body = `
   <div class="act-layout${act.pdfOnly || !act.parts.length ? ' no-toc' : ''} has-rel" data-act="${act.id}" data-act-title="${e(act.title)}" data-unit="${e(act.unit)}">
-    ${act.parts.length ? `<aside class="toc" aria-label="Contents">
+    ${act.parts.length ? `<aside class="toc" id="toc" aria-label="Contents">
       <details open>
         <summary>Contents</summary>
         <label class="sr-only" for="toc-filter">Search the text of this instrument</label>
@@ -500,7 +501,8 @@ ${body}
           <a class="btn-sm" href="${base}compare.html?a=${act.id}${cmp ? `&amp;b=${cmp.otherId}` : ''}">Compare</a>
         </span>
       </div>
-      <nav class="reader-tabs" aria-label="This instrument"><a href="#top-text" class="on">Text</a>${act.schedules?.length ? '<a href="#schedules">Schedules and forms</a>' : ''}${kids.length || register || cmp ? '<a href="#related">Related</a>' : ''}<a href="#about">About this edition</a></nav>
+      <nav class="reader-tabs" aria-label="This instrument">${act.parts.length ? '<button type="button" class="tabs-contents" id="toc-open" aria-controls="toc" aria-expanded="false">Contents</button>' : ''}<a href="#top-text" class="on">Text</a>${act.schedules?.length ? '<a href="#schedules">Schedules and forms</a>' : ''}${kids.length || register || cmp ? '<a href="#related">Related</a>' : ''}<a href="#about">About this edition</a>${act.parts.length > 1 ? '<span class="pos-chip" id="pos-chip" aria-hidden="true"></span>' : ''}</nav>
+      ${act.parts.length > 1 ? '<p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all parts</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all parts</button></p>' : ''}
       <span id="top-text"></span>
       ${act.preamble ? `<p class="preamble">${e(stripMarkers(act.preamble))}</p>` : ''}
       ${noteList(act.frontNotes, 'Amendment notes on the title and enacting text', 'front')}
@@ -1008,6 +1010,7 @@ ${body}
     </nav>
     <p class="muted small"><label>Year <select id="notice-year"><option value="">All</option>${years.map((y) => `<option>${y}</option>`).join('')}</select></label> · <span id="notice-count">${all.length} shown</span></p>
     <ul class="notice-list">${all.map(row).join('')}</ul>
+    <p><button type="button" class="btn-sm" id="notice-more" hidden>Show more</button></p>
   </section>`,
         })
       );
@@ -1033,7 +1036,7 @@ ${body}
         ${a.id === 'companies-act-2017' ? '<span class="idx-meta"><a href="acts/companies-act-2017/related.html">Rules, regulations and notifications by section</a></span>' : ''}
       </li>`;
     const body = groups
-      .map((g) => `<section class="idx-group" id="${g.id}"><h2>${e(g.name)} <span class="muted small">${g.items.length}</span></h2><p class="muted small">${e(g.intro)}</p><ol class="idx-list">${g.items.map((id) => row(byId.get(id))).join('')}</ol></section>`)
+      .map((g) => `<details class="idx-group fold" id="${g.id}" data-fold="closed" open><summary class="cat-sum"><h2>${e(g.name)} <span class="muted small">${g.items.length}</span></h2></summary><p class="muted small">${e(g.intro)}</p><ol class="idx-list">${g.items.map((id) => row(byId.get(id))).join('')}</ol></details>`)
       .join('');
     write(
       'contents.html',
@@ -1046,6 +1049,7 @@ ${body}
   <section class="prose contents-page wide">
     <h1>Index of laws, rules and regulations</h1>
     <p>All ${acts.length} instruments in the library, by subject: the Act first, then the rules and regulations made under it. Each title opens the instrument. For laws SECP administers that are not here yet, see <a href="laws.html">SECP laws</a>.</p>
+    <p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all subjects</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button></p>
     <input class="idx-filter" id="idx-filter" type="search" placeholder="Filter by title, number or short name" aria-label="Filter the index" autocomplete="off">
     <nav class="chips" aria-label="Subjects">${groups.map((g) => `<a class="chip" href="#${g.id}">${e(g.name)}</a>`).join('')}</nav>
     <p class="muted small" id="idx-empty" hidden>Nothing matches.</p>
@@ -1088,9 +1092,9 @@ ${body}
   const guideAz = `<section id="az"><h2>A–Z of terms <span class="count">${azMap.size}</span></h2><p class="muted small">Every name and topic, with the laws it finds. Select a term to search for it.</p><nav class="chips az-nav" aria-label="Letters">${[...azLetters.keys()].map((l) => `<a class="chip" href="#az-${l === '#' ? 'num' : l}">${l}</a>`).join('')}</nav>${[...azLetters.entries()]
     .map(
       ([l, list]) =>
-        `<section class="guide-cat az-letter"><h3 id="az-${l === '#' ? 'num' : l}">${l}</h3><ul class="az-list">${list
+        `<details class="guide-cat az-letter fold" data-fold="closed" open><summary><h3 id="az-${l === '#' ? 'num' : l}">${l} <span class="muted small">${list.length}</span></h3></summary><ul class="az-list">${list
           .map((t) => `<li data-q="${e((t.label + ' ' + t.laws.map((a) => a.title).join(' ')).toLowerCase())}"><a class="az-term" href="search.html?q=${encodeURIComponent(t.label)}">${e(t.label)}</a> <span class="muted small">${t.laws.map(actLink).join(' · ')}</span></li>`)
-          .join('')}</ul></section>`
+          .join('')}</ul></details>`
     )
     .join('')}</section>`;
 
