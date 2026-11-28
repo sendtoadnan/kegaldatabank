@@ -3,7 +3,7 @@
 
 usage: <venv with pdf2docx + pymupdf>/bin/python tools/forms_export.py [--pdf-only] [--limit N] [id ...]
 For each schedule in data/acts/<id>.json that has a PDF page (`page`, and no inline `text`): its pages run from its first page to
-the page before the next schedule starts (at most 30 pages; schedules that start on the same page share them). Output goes to
+the page before the next schedule starts (at most 160 pages, --maxpages; schedules that start on the same page share them). Output goes to
 sources/forms/<id>/<nn>-<title>.pdf and .docx, and sources/forms/index.json maps instrument -> schedule number -> files, which the
 build uses to add "PDF" and "Word" links beside each form. The Word files are made from the PDF by pdf2docx: layout is close but not
 exact, so the official PDF stays the reference. Existing files are kept (delete them to redo).
@@ -14,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "sources" / "forms"
 PDF_ONLY = "--pdf-only" in sys.argv
+MAXP = int(sys.argv[sys.argv.index("--maxpages") + 1]) if "--maxpages" in sys.argv else 160   # longer runs mean the next schedule's start is not known: cut and say so
 LIMIT = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else 0
 ids = [a for a in sys.argv[1:] if not a.startswith("--") and not a.isdigit()]
 slug = lambda t: re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", t.lower())).strip("-")[:60] or "form"
@@ -52,7 +53,7 @@ def main():
             a = int(s["page"]); n = len(doc)
             starts = sorted({int(q["page"]) for q in sch if str(q.get("page", "")).isdigit() and (q.get("pdf") or x.get("file")) == src})
             later = [q for q in starts if q > a]
-            b = max(a, min((later[0] - 1) if later else n, n, a + 29))
+            b = max(a, min((later[0] - 1) if later else n, n, a + MAXP - 1))
             name = f"{k + 1:02d}-{slug(s['title'])}"; d = OUT / x["id"]; d.mkdir(parents=True, exist_ok=True)
             pdf_out = d / f"{name}.pdf"; docx_out = d / f"{name}.docx"
             if not pdf_out.exists():
