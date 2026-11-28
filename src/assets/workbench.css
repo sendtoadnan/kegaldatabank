@@ -215,3 +215,8 @@ html[dir='rtl'] .reader-bar .muted, html[dir='rtl'] .changes time { direction: l
 @media (forced-colors: active) { .disp-row button[aria-pressed='true'], .btn-sm[aria-pressed='true'], .reader-tabs a.on { outline: 2px solid Highlight; } .cmp-body ins, .cmp-body del { text-decoration: underline; } }
 mark { color: var(--text); }
 @media (pointer: coarse) { .prov-tools button, .prov-tools .tool-link, select { min-height: 44px; } }
+
+/* links in lists need a 24 px target (WCAG 2.2) */
+.prov-related li a, .prov-notes li a, .rel-panel li a, .ws-list li a, .changes li a { display: inline-block; min-height: 24px; padding-block: 3px; }
+.prov-related li a, .prov-notes li a { min-width: 24px; text-align: center; }
+

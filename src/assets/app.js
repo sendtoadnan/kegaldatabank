@@ -181,6 +181,7 @@
       var no = prov.dataset.no;
       var pin = prov.querySelector('[data-action="pin"]');
       function syncPin() {
+        if (!pin) return; // schedules have no Save button
         var on = isSaved(actId, no);
         pin.setAttribute('aria-pressed', on ? 'true' : 'false');
         pin.textContent = on ? 'Saved' : 'Save';

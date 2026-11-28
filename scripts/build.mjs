@@ -134,7 +134,7 @@ export function build({ outDir = path.join(ROOT, 'dist'), dataDir } = {}) {
 <body data-page="${page}" data-base="${base}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar">
-  <a class="brand" href="${base}index.html">
+  <a class="brand" href="${base}index.html" aria-label="${e(site.name)}, home">
     <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 3 6v2h18V6l-9-4Zm-7 8v8h2v-8H5Zm4 0v8h2v-8H9Zm4 0v8h2v-8h-2Zm4 0v8h2v-8h-2ZM3 20v2h18v-2H3Z"/></svg>
     <span>${e(site.name)}</span>
   </a>
@@ -158,12 +158,12 @@ ${body}
 <footer class="footer">
   <p><strong>Disclaimer.</strong> Reference text is provided for convenience. Always confirm against the official Gazette or the issuing authority before relying on it in advice, pleadings or filings. Each instrument shows its verification status.</p>
   <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a></p>
+  <div class="read-progress" aria-hidden="true"></div>
+  <a class="fab-top" href="#" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">↑</a>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="${base}assets/app.js" defer></script>
 <script src="${base}assets/workbench.js" defer></script>
-<div class="read-progress" aria-hidden="true"></div>
-<a class="fab-top" href="#" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">↑</a>
 </body>
 </html>
 `;
@@ -353,7 +353,7 @@ ${body}
         const tag = i.status === 'repealed' ? '<span class="badge bad">Repealed</span>' : i.library ? '' : '<span class="badge warn">Not in library yet</span>';
         out.push(`<li>${name} ${tag}${otherLaw(i)}</li>`);
       }
-      return out.length ? `<aside class="prov-related"><h4>Rules, regulations and notifications</h4><ul>${out.join('')}</ul></aside>` : '';
+      return out.length ? `<div class="prov-related"><h4>Rules, regulations and notifications</h4><ul>${out.join('')}</ul></div>` : '';
     };
     const hand = handCheck(act, extras.checks);
 
@@ -399,7 +399,7 @@ ${body}
           </header>
           <div class="prov-body" lang="en" dir="ltr">${paras}</div>
           ${fns ? `<details class="prov-fns"><summary>Amendment notes (${(s.fn || []).length})</summary><ol>${fns}</ol></details>` : ''}
-          ${notes ? `<aside class="prov-notes"><h4>Notes</h4><ul>${notes}</ul></aside>` : ''}
+          ${notes ? `<div class="prov-notes"><h4>Notes</h4><ul>${notes}</ul></div>` : ''}
           ${ordLine(s.no)}
           ${register ? relatedTo(s.no) : ''}
         </article>`;
