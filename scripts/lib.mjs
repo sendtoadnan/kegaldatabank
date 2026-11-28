@@ -17,6 +17,7 @@ const TYPE_LABELS = {
   regulations: 'Regulations',
   order: 'Order',
   notification: 'Notification',
+  notice: 'Notices (PDFs)',
   schedule: 'Schedule',
 };
 
