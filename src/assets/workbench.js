@@ -28,7 +28,12 @@
     paletteData = fetch(BASE + 'palette-index.json').then(function (r) { return r.json(); });
     return paletteData;
   }
-  function actUrl(id, anchor) { return BASE + 'acts/' + id + '/index.html' + (anchor ? '#' + anchor : ''); }
+  function actUrl(id, anchor) { return BASE + 'acts/' + encodeURIComponent(id) + '/index.html' + (anchor ? '#' + encodeURIComponent(anchor) : ''); }
+  var ID_OK = /^[a-z0-9][a-z0-9-]{0,120}$/;
+
+  // header height for sticky offsets (it grows with text size, wrapping and Urdu)
+  function setBar() { var t = $('.topbar'); if (t) document.documentElement.style.setProperty('--topbar-h', t.offsetHeight + 'px'); }
+  setBar(); window.addEventListener('resize', setBar); window.addEventListener('load', setBar);
 
   // ---------- pins ----------
   function pins() { return load(K.pins, []); }
@@ -76,7 +81,7 @@
     var setTab = function () {
       var cur = 0, best = -1e9;
       targets.forEach(function (t, i) { if (!t) return; var top = t.getBoundingClientRect().top; if (top <= 150 && top > best) { best = top; cur = i; } });
-      tabs.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
+      tabs.forEach(function (a, i) { a.classList.toggle('on', i === cur); if (i === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
     };
     window.addEventListener('scroll', setTab, { passive: true });
   }
@@ -98,7 +103,7 @@
   function buildPalette() {
     pal = document.createElement('div');
     pal.className = 'pal';
-    pal.innerHTML = '<div class="pal-box" role="dialog" aria-modal="true" aria-label="Search or jump to"><input type="text" id="pal-q" placeholder="Search laws, or jump: s 162 CA 2017" autocomplete="off" aria-label="Search or jump to"><ul class="pal-list" role="listbox"></ul><div class="pal-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div></div>';
+    pal.innerHTML = '<div class="pal-box" role="dialog" aria-modal="true" aria-label="Search or jump to"><input type="text" id="pal-q" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list" placeholder="Search laws, or jump: s 162 CA 2017" autocomplete="off" aria-label="Search or jump to"><ul class="pal-list" id="pal-list" role="listbox" aria-label="Results"></ul><div class="pal-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div></div>';
     document.body.appendChild(pal);
     palInput = $('#pal-q', pal); palList = $('.pal-list', pal);
     pal.addEventListener('mousedown', function (e) { if (e.target === pal) closePalette(); });
@@ -108,10 +113,11 @@
       else if (e.key === 'ArrowUp') { palSel = Math.max(0, palSel - 1); markSel(); e.preventDefault(); }
       else if (e.key === 'Enter') { if (palItems[palSel]) location.href = palItems[palSel].href; e.preventDefault(); }
       else if (e.key === 'Escape') { closePalette(); }
+      else if (e.key === 'Tab') { e.preventDefault(); palSel = Math.max(0, Math.min(palItems.length - 1, palSel + (e.shiftKey ? -1 : 1))); markSel(); }
     });
   }
   function markSel() {
-    $$('li', palList).forEach(function (li) { li.classList.toggle('sel', +li.dataset.i === palSel); });
+    $$('li[role=option]', palList).forEach(function (li) { var on = +li.dataset.i === palSel; li.classList.toggle('sel', on); li.setAttribute('aria-selected', on ? 'true' : 'false'); li.id = 'pal-o' + li.dataset.i; if (on) palInput.setAttribute('aria-activedescendant', li.id); });
     var s = $('li.sel', palList); if (s && s.scrollIntoView) s.scrollIntoView({ block: 'nearest' });
   }
   function renderPalette() {
@@ -210,6 +216,13 @@
       var f = e.target.files[0]; if (!f) return;
       f.text().then(function (t) {
         var d = JSON.parse(t); if (!d || d.v !== 1) throw new Error('not a workspace file');
+        var str = function (v, n) { return typeof v === 'string' ? v.slice(0, n || 300) : ''; };
+        d.pins = (Array.isArray(d.pins) ? d.pins : []).filter(function (x) { return x && ID_OK.test(x.id); }).map(function (x) { return { id: x.id, title: str(x.title), ts: +x.ts || Date.now() }; });
+        d.collections = (Array.isArray(d.collections) ? d.collections : []).slice(0, 100).map(function (c) {
+          return { name: str(c && c.name, 120) || 'Collection', note: str(c && c.note, 20000), ts: +(c && c.ts) || Date.now(), items: (Array.isArray(c && c.items) ? c.items : []).slice(0, 500).filter(function (it) { return it && (it.t === 'prov' ? ID_OK.test(it.act) : ID_OK.test(it.id)); }).map(function (it) { return it.t === 'prov' ? { t: 'prov', act: it.act, anchor: str(it.anchor, 120), no: str(it.no, 40), unit: str(it.unit, 40), title: str(it.title), actTitle: str(it.actTitle) } : { t: 'act', id: it.id, title: str(it.title) }; }) };
+        });
+        d.shelf = (Array.isArray(d.shelf) ? d.shelf : []).filter(function (x) { return x && ID_OK.test(x.act); }).map(function (x) { return { act: x.act, anchor: str(x.anchor, 120), no: str(x.no, 40), unit: str(x.unit, 40), title: str(x.title), actTitle: str(x.actTitle), cite: str(x.cite, 600) }; });
+        d.searches = (Array.isArray(d.searches) ? d.searches : []).filter(function (x) { return x && typeof x.qs === 'string' && /^\?[A-Za-z0-9_=&%+.~*'()!,:;@$-]*$/.test(x.qs); }).map(function (x) { return { name: str(x.name, 200), qs: x.qs.slice(0, 600), ts: +x.ts || Date.now() }; });
         var merge = function (cur, inc, key) { var seen = {}; return (cur || []).concat(inc || []).filter(function (x) { var k = key(x); if (seen[k]) return false; seen[k] = 1; return true; }); };
         save(K.pins, merge(pins(), d.pins, function (x) { return x.id; }));
         cols = merge(cols, d.collections, function (x) { return x.name + x.ts; }); saveCols();
@@ -268,7 +281,7 @@
     function diffHtml(a, b) {
       // word diff by longest common subsequence; very long pairs are shown plain
       var x = words(a), y = words(b);
-      if (x.length * y.length > 400000) return [esc(a), esc(b)];
+      if (x.length * y.length > 250000) return [esc(a), esc(b)];
       var n = x.length, m = y.length, L = [], i, j;
       for (i = 0; i <= n; i++) { L.push(new Uint16Array(m + 1)); }
       for (i = n - 1; i >= 0; i--) for (j = m - 1; j >= 0; j--) L[i][j] = x[i] === y[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
@@ -290,7 +303,8 @@
         var data = state[side], oside = other[side], odata = state[oside];
         var byKey = {}; odata.p.forEach(function (s) { byKey[s.key] = s; });
         $('.cmp-count', panes[side]).textContent = data.p.length + ' ' + data.unit.toLowerCase() + 's · ' + (data.status === 'repealed' ? 'repealed' : 'in force') + (data.verified ? ' · checked' : '');
-        $('.cmp-body', panes[side]).innerHTML = data.p.map(function (s) {
+        var bodyEl = $('.cmp-body', panes[side]); bodyEl.setAttribute('role', 'region'); bodyEl.setAttribute('aria-label', data.title + ' (text)'); bodyEl.setAttribute('lang', 'en'); bodyEl.setAttribute('dir', 'ltr');
+        bodyEl.innerHTML = data.p.map(function (s) {
           var m = state.map[side][s.key], html;
           if (diff && m && m.to.length) {
             var otherText = m.to.map(function (k) { return byKey[k] ? byKey[k].text : ''; }).join('\n');
@@ -298,7 +312,7 @@
             html = '<p>' + (side === 'a' ? diffHtml(s.text, otherText)[0] : diffHtml(otherText, s.text)[1]) + '</p>';
           } else html = s.text.split('\n').map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
           var tag = m && m.src === 'probable' ? ' <span class="src">probable match</span>' : '';
-          return '<article class="cmp-sec" data-key="' + esc(s.key) + '"><h3><span class="no">' + esc(s.no) + '</span><a href="' + actUrl(data.id, s.anchor) + '">' + esc(s.title) + '</a>' + tag + '</h3>' + html + '</article>';
+          return '<article class="cmp-sec" data-key="' + esc(s.key) + '"><h2><span class="no">' + esc(s.no) + '</span><a href="' + actUrl(data.id, s.anchor) + '">' + esc(s.title || 'Open ' + data.unit.toLowerCase() + ' ' + s.no) + '</a>' + tag + '</h2>' + html + '</article>';
         }).join('');
       });
       ['a', 'b'].forEach(function (side) { bindPane(side); });
@@ -420,12 +434,12 @@
     }
     mark();
     function place() { var r = btn.getBoundingClientRect(); m.style.top = (r.bottom + window.scrollY + 6) + 'px'; m.style.insetInlineEnd = 'auto'; m.style.left = Math.max(8, Math.min(window.innerWidth - m.offsetWidth - 8, r.right - m.offsetWidth)) + 'px'; }
-    btn.addEventListener('click', function () { m.hidden = !m.hidden; btn.setAttribute('aria-expanded', m.hidden ? 'false' : 'true'); if (!m.hidden) place(); });
+    btn.addEventListener('click', function () { m.hidden = !m.hidden; btn.setAttribute('aria-expanded', m.hidden ? 'false' : 'true'); if (!m.hidden) { place(); var first = $('button[aria-pressed=true]', m) || $('button', m); if (first) first.focus(); } else setBar(); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) { m.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.focus(); } });
     document.addEventListener('click', function (e) { if (!m.hidden && !m.contains(e.target) && e.target !== btn) { m.hidden = true; btn.setAttribute('aria-expanded', 'false'); } });
     m.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
-      if ('size' in b.dataset) { setSize(b.dataset.size); mark(); }
+      if ('size' in b.dataset) { setSize(b.dataset.size); mark(); setBar(); }
       if (b.dataset.lang) { setLang(b.dataset.lang); mark(); }
     });
     if (load(K.lang, 'en') === 'ur') { document.documentElement.lang = 'ur'; document.documentElement.dir = 'rtl'; startUrdu(); }

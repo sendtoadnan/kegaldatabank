@@ -62,11 +62,11 @@ kbd { font: 500 0.72rem/1 ui-monospace, 'IBM Plex Mono', Menlo, monospace; paddi
 /* ---------- reader ---------- */
 .reader-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 4px 0 12px; }
 .reader-actions { margin-inline-start: auto; display: flex; flex-wrap: wrap; gap: 8px; }
-.reader-tabs { position: sticky; top: 57px; z-index: 4; display: flex; flex-wrap: wrap; gap: 2px; margin: 0 0 16px; background: var(--bg); border-bottom: 1px solid var(--border); }
+.reader-tabs { position: sticky; top: var(--topbar-h, 57px); z-index: 4; display: flex; flex-wrap: wrap; gap: 2px; margin: 0 0 16px; background: var(--bg); border-bottom: 1px solid var(--border); }
 .reader-tabs a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; color: var(--muted); text-decoration: none; border-bottom: 3px solid transparent; font-size: 0.93rem; }
 .reader-tabs a:hover { color: var(--text); }
 .reader-tabs a.on { color: var(--text); border-bottom-color: var(--accent-2); font-weight: 600; }
-html:has(.reader-tabs) { scroll-padding-top: 128px; }
+html:has(.reader-tabs) { scroll-padding-top: calc(var(--topbar-h, 57px) + 72px); }
 .act-layout.has-rel { grid-template-columns: 280px minmax(0, 1fr) 280px; }
 .act-layout.no-toc.has-rel { grid-template-columns: minmax(0, 1fr) 280px; }
 .rel-panel { position: sticky; top: 72px; max-height: calc(100vh - 88px); overflow: auto; display: flex; flex-direction: column; gap: 12px; font-size: 0.9rem; }
@@ -142,8 +142,8 @@ html:has(.reader-tabs) { scroll-padding-top: 128px; }
 .cmp-body { height: calc(100vh - 290px); min-height: 360px; overflow: auto; padding: 6px 18px 40px; }
 .cmp-sec { padding: 14px 0; border-bottom: 1px solid var(--border); }
 .cmp-sec.cur { background: color-mix(in srgb, var(--mark) 22%, transparent); margin: 0 -18px; padding-left: 18px; padding-right: 18px; }
-.cmp-sec h3 { margin: 0 0 6px; font-size: 1rem; font-family: var(--serif); }
-.cmp-sec h3 a { color: inherit; text-decoration: none; }
+.cmp-sec h2 { margin: 0 0 6px; font-size: 1rem; font-family: var(--serif); }
+.cmp-sec h2 a { color: inherit; text-decoration: none; }
 .cmp-sec .no { color: var(--muted); font-variant-numeric: tabular-nums; margin-right: 6px; }
 .cmp-sec p { margin: 0 0 8px; font-family: var(--serif); line-height: 1.6; }
 .cmp-sec .none { color: var(--muted); font-style: italic; font-family: var(--sans); }
@@ -191,7 +191,7 @@ html[dir='rtl'] .rel-panel li a, html[dir='rtl'] .pin a, html[dir='rtl'] .col-it
 html[dir='rtl'] .changes a, html[dir='rtl'] .area-name, html[dir='rtl'] .area-eg, html[dir='rtl'] h1 .badge + *, html[dir='rtl'] .act > h1 {
   direction: ltr; text-align: left; unicode-bidi: plaintext;
 }
-html[dir='rtl'] .act > h1, html[dir='rtl'] .cmp-sec h3 { text-align: left; }
+html[dir='rtl'] .act > h1, html[dir='rtl'] .cmp-sec h2 { text-align: left; }
 html[dir='rtl'] .pal-box input, html[dir='rtl'] .cmp-jump { text-align: right; }
 /* off-screen skip link must not make the page scroll sideways in right-to-left */
 .skip { left: auto; inset-inline-start: -9999px; }
@@ -201,3 +201,17 @@ html[dir='rtl'] .skip:focus { right: 8px; }
 html[dir='rtl'] body { overflow-x: hidden; }
 html[dir='rtl'] { overflow-x: hidden; }
 html[dir='rtl'] .reader-bar .muted, html[dir='rtl'] .changes time { direction: ltr; unicode-bidi: plaintext; }
+
+/* ---------- accessibility ---------- */
+.btn-sm:focus-visible, .chip:focus-visible, .palette-btn:focus-visible, .disp-row button:focus-visible, .reader-tabs a:focus-visible, .tool-list a:focus-visible,
+.pin a:focus-visible, .pal-list li a:focus-visible, .cmp-body:focus-visible, .rel-panel a:focus-visible, .col > summary:focus-visible, .ws-card a:focus-visible,
+.pin button:focus-visible, .col-item button:focus-visible, .cmp-jump:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.pal-box input:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+@media (pointer: coarse) {
+  .btn-sm, .pin button, .col-item button, .linkish { min-height: 44px; min-width: 44px; }
+  .col-tools select, .col-tools input { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } * { transition: none !important; animation: none !important; } }
+@media (forced-colors: active) { .disp-row button[aria-pressed='true'], .btn-sm[aria-pressed='true'], .reader-tabs a.on { outline: 2px solid Highlight; } .cmp-body ins, .cmp-body del { text-decoration: underline; } }
+mark { color: var(--text); }
+@media (pointer: coarse) { .prov-tools button, .prov-tools .tool-link, select { min-height: 44px; } }
