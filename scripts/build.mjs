@@ -779,14 +779,16 @@ ${body}
 
   // ---------- catalogue of what a regulator administers, and what the library covers ----------
   for (const cat of extras.catalogues) {
-    const all = cat.categories.flatMap((g) => g.items);
+    const all = cat.categories.flatMap((g) => g.items).filter((x) => !x.notices);
     const state = (x) =>
-      x.library ? '<span class="badge ok">In library</span>'
+      x.notices ? '<span class="badge ok">In Notices</span>'
+      : x.library ? '<span class="badge ok">In library</span>'
       : x.register ? '<span class="badge other">In register</span>'
       : x.status === 'repealed' ? '<span class="badge bad">Repealed</span>'
       : '<span class="badge warn">Not in library yet</span>';
     const name = (x) =>
-      x.library ? `<a href="acts/${x.library}/index.html">${e(x.title)}</a>`
+      x.notices ? `<a href="notices.html">${e(x.title)}</a>`
+      : x.library ? `<a href="acts/${x.library}/index.html">${e(x.title)}</a>`
       : x.register ? `<a href="acts/${x.register}/related.html">${e(x.title)}</a>`
       : x.url ? `<a href="${e(x.url)}" target="_blank" rel="noopener">${e(x.title)}</a>` : e(x.title);
     const sections = cat.categories

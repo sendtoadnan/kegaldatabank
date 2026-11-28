@@ -21,6 +21,8 @@ REFRESH = "--refresh" in sys.argv
 TEXTONLY = "--text" in sys.argv        # also convert schedules without tables (plain text), when no page has lines side by side
 arg = lambda k, d: float(sys.argv[sys.argv.index(k) + 1]) if k in sys.argv else d
 MIN, SPAN, ERR = arg("--min", 0.6), int(arg("--span", 12)), arg("--err", 0.01)
+WHY = "--why" in sys.argv                # count why schedules are not converted
+REASONS = Counter()
 ids = [a for a in sys.argv[1:] if not a.startswith("--") and not re.fullmatch(r"[\d.]+", a)]
 
 
@@ -29,11 +31,11 @@ NORM = lambda t: re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", t.lower())).stri
 
 def heading_y(pg, title):
     """y of the line where this schedule starts on its first page (title or its first words), or None."""
-    want = {NORM(title), NORM(re.sub(r"^form\s+", "", title, flags=re.I)), NORM(title.split("—")[0])} - {""}
+    want = {re.sub(r"^the ", "", w) for w in (NORM(title), NORM(re.sub(r"^form\s+", "", title, flags=re.I)), NORM(title.split("—")[0]))} - {""}
     for b in pg.get_text("dict")["blocks"]:
         if b.get("type") != 0: continue
         for ln in b["lines"]:
-            t = NORM("".join(s["text"] for s in ln["spans"])); t2 = re.sub(r"^\d+ ", "", t)
+            t = re.sub(r"^the ", "", NORM("".join(s["text"] for s in ln["spans"]))); t2 = re.sub(r"^\d+ ", "", t)
             if any(t.startswith(w) or t2.startswith(w) for w in want): return ln["bbox"][1] - 1
     return None
 
@@ -113,16 +115,16 @@ def convert(doc, start, end, title=""):
         pg = doc[n - 1]; ymin = 0
         if n == start and title:
             ymin = heading_y(pg, title)
-            if ymin is None: return paras, 0, 1                       # cannot tell where the schedule starts on its page
+            if ymin is None: REASONS["heading not found"] += 1; print("   heading?", title[:60], "p", start); return paras, 0, 1                       # cannot tell where the schedule starts on its page
         items, tabs = page_items(pg, ymin); want += page_words(pg, ymin)
-        if TEXTONLY and side_by_side(pg, ymin, tabs) > 2: return paras, 0, 1
+        if TEXTONLY and side_by_side(pg, ymin, tabs) > 2: REASONS["side-by-side text"] += 1; return paras, 0, 1
         for _, kind, rows in items:
             if kind == "t":                       # a row with a cell over 50 words is a layout box holding text, not table cells: keep it as a paragraph
                 rows = [(re.sub(r"\s+", " ", " ".join(c for c in r.lstrip("|!").split("|") if c))
                          if any(len(W(c)) > 50 for c in r.lstrip("|!").split("|")) else r) for r in rows]
             if kind == "t":                       # tables with multi-level headers or ragged rows would put figures under the wrong heading
                 lens = [len(r.lstrip("|!").split("|")) for r in rows if r.startswith("|")]; lens = [n for n in lens if n > 1]
-                if lens and Counter(lens).most_common(1)[0][1] < 0.8 * len(lens): return paras, 0, 1
+                if lens and Counter(lens).most_common(1)[0][1] < 0.8 * len(lens): REASONS["ragged table"] += 1; return paras, 0, 1
             for r in rows: got.update(W(r))
             if kind == "t": tw += sum(len(W(r)) for r in rows if r.startswith("|"))
             paras += rows
@@ -147,17 +149,24 @@ def main():
             if REFRESH and s.get("text") and s.get("page"): s.pop("text"); changed = True      # redo what this tool made earlier (only it writes text together with a page)
             if s.get("text") or not str(s.get("page", "")).isdigit(): continue
             a = int(s["page"]); later = [p for p in starts if p > a]; b = min((later[0] - 1) if later else n, n); b = max(a, b)
-            if re.match(r"(?i)(form|annex)\b", s["title"]): continue                   # returns and statements to fill in: keep the PDF
-            if b - a + 1 > SPAN or sum(1 for q in sch if str(q.get("page", "")) == str(a)) > 1: continue
+            if re.match(r"(?i)(form|annex)\b", s["title"]):
+                if WHY: REASONS["form/annex title"] += 1
+                continue                   # returns and statements to fill in: keep the PDF
+            if b - a + 1 > SPAN or sum(1 for q in sch if str(q.get("page", "")) == str(a)) > 1:
+                if WHY: REASONS["too long" if b - a + 1 > SPAN else "shares start page"] += 1
+                continue
             try: paras, share, err = convert(doc, a, b, s["title"])
             except Exception as e: continue
             blanks = sum(1 for p in paras if re.search(r"_{4,}|\.{6,}|…{3,}", p))
-            if blanks >= 6 or (blanks and len(paras) <= 12): continue                                         # a form to be filled in: keep the PDF
+            if blanks >= 6 or (blanks and len(paras) <= 12):
+                if WHY: REASONS["fill-in form"] += 1
+                continue                                         # a form to be filled in: keep the PDF
             if err <= ERR and ((share >= MIN and any(p.startswith("|") for p in paras)) or (TEXTONLY and not any(p.startswith("|") for p in paras) and len(paras) >= 3 and re.search(r"(?i)schedule", s["title"]) and max(len(p.split()) for p in paras) <= 160)):
                 s["text"] = paras; done += 1; print("   +", s["title"][:40], f"p{a}-{b}", len(paras), "paras")
         if done or changed:
             tot += done; print(f"{x['id']}: {done} of {len(sch)} schedules converted")
             if APPLY: f.write_text(json.dumps(act, ensure_ascii=False, indent=1 if raw.startswith('{\n "') else 2) + ("\n" if raw.endswith("\n") else ""))
+    if WHY: print(dict(REASONS))
     print(tot, "schedules converted" + ("" if APPLY else " (dry run)"))
 
 main()

@@ -6118,5 +6118,33 @@
   "caution": "Exchange rules made by the Pakistan Stock Exchange, not a statute. Shown as the PDF on PSX's website dated 27 August 2025 (its layout does not allow reliable conversion into rules); later amendments may not be shown.",
   "amendedUpTo": "2025-08-27",
   "pdfOnly": true
+ },
+ {
+  "id": "cdc-regulations",
+  "file": "cdc-regulations.pdf",
+  "title": "Central Depository Company of Pakistan Regulations (CDC Regulations)",
+  "number": "CDC Regulations (master copy)",
+  "type": "regulations",
+  "unit": "Regulation",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "CDC Regulations",
+   "CDS Regulations",
+   "Central Depository System",
+   "CDC rules"
+  ],
+  "amendedUpToLabel": "CDC master copy, updated October 2025 (as saved by the editor)",
+  "source": {
+   "name": "Central Depository Company of Pakistan Limited (master copy saved by the editor)",
+   "url": "https://www.cdcpakistan.com"
+  },
+  "watch": {
+   "page": "https://www.cdcpakistan.com",
+   "manual": true
+  },
+  "caution": "The Central Depository Company's own regulations (approved by SECP under the Central Depositories Act, 1997), shown as the company's master-copy PDF as saved by the editor (252 pages; chapters numbered 1 to 21 with clauses such as 6.7.4): read it in the PDF. Not converted to text and not checked by a person. A draft amendment of 2018 (S.R.O. 489(I)/2018) is in Notices, not in this copy.",
+  "pdfOnly": true
  }
 ]

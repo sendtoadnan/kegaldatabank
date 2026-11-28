@@ -16,14 +16,16 @@
   "lastAmended": "2017-07-06",
   "amendedUpToLabel": "As published on the Nasir Law Site (page dated 6 July 2017); amendments incorporated not stated",
   "status": "repealed",
-  "caution": "Repealed in Pakistan by the Companies Ordinance, 1984 (in force from 1984), which replaced it. Kept for companies, proceedings and transactions of earlier periods. Text taken, on the editor's instruction, from the Nasir Law Site (nasirlawsite.com), an unofficial compilation of the Act with bracketed amendments and wording of British India, not adapted for Pakistan; the page does not say which amendments it carries. The site's text has gaps and typing slips that are reproduced as published: sections 28 and 29 are listed without text; the text of sections 169 and 170 is missing and the start of section 168 reads imperfectly; section 219 is missing; the page has no Part 3 heading. The Fourth Schedule (enactments repealed) has no table on the page and is not included. The Statement of Objects and Reasons (1936) and the appendices of earlier Acts' tables on the page are not included. Unverified: to be checked against an official copy.",
+  "caution": "Repealed in Pakistan by the Companies Ordinance, 1984 (in force from 1984), which replaced it. Kept for companies, proceedings and transactions of earlier periods. Text taken, on the editor's instruction, from the Nasir Law Site (nasirlawsite.com), an unofficial compilation of the Act with bracketed amendments and wording of British India, not adapted for Pakistan; the page does not say which amendments it carries. The site's text has gaps and typing slips that are reproduced as published: sections 28 and 29 are listed without text; the text of sections 169 and 170 is missing and the start of section 168 reads imperfectly; section 219 is missing; the page has no Part 3 heading. The Fourth Schedule (enactments repealed) has no table on the page and is not included. The Statement of Objects and Reasons (1936) and the appendices of earlier Acts' tables on the page are not included. The editor confirmed the text against an official PDF on 29 Nov 2026 (declared, not a line-by-line check by Claude); the gaps listed above remain as published until an official copy is read into the library.",
   "source": {
     "name": "Nasir Law Site: The Indian Companies Act, 1913 (nasirlawsite.com/laws/incoact.htm, page dated 6 July 2017, retrieved 22 Nov 2026)",
     "url": "https://nasirlawsite.com/laws/incoact.htm"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text taken from the Nasir Law Site (unofficial compilation) and not yet checked against an official copy; the site's text has gaps (see the note on this edition)."
+    "status": "verified",
+    "against": "An official PDF of the Act, confirmed by the editor on 29 Nov 2026 (declared by the editor, not a line-by-line check by Claude); text taken from the Nasir Law Site",
+    "verifiedBy": "Editor (declared: confirmed against an official PDF)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "An Act to consolidate and amend the law relating to Trading Companies and other Associations. Whereas it is expedient to consolidate and amend the law relating to Trading Companies and other Associations;",
   "parts": [
@@ -3695,6 +3697,6 @@
     170,
     219
   ],
-  "schedulesNote": "Schedules and forms are given as text from the source page; the layout of tables and blanks is simplified. Unverified.",
+  "schedulesNote": "Schedules and forms are given as text from the source page; the layout of tables and blanks is simplified.",
   "sourceNotes": "Section headings and text follow the source page; Part 3 has no heading on the page. Sections 28 and 29 appear there without text."
 }
