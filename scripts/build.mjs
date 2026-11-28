@@ -759,32 +759,45 @@ ${body}
         base: '',
         page: 'workspace',
         body: `
-  <section class="ws" id="ws">
+  <div class="ws-shell" id="ws">
+    <nav class="ws-side" aria-label="Workspace">
+      <a href="workspace.html" aria-current="page">Dashboard</a>
+      <a href="compare.html">Split reader and compare</a>
+      <a href="contents.html">All laws</a>
+      <a href="notices.html">Notices</a>
+      <a href="search.html?q=form">Find a form</a>
+      <a href="#changes">What changed</a>
+      <h2 class="ws-side-h">My collections</h2>
+      <ul class="ws-side-list" id="side-cols"></ul>
+      <button type="button" class="btn-sm" id="col-new">New collection</button>
+    </nav>
+    <section class="ws ws-main" aria-label="Dashboard">
     <header class="ws-head">
-      <div><h1>Workspace</h1><p class="muted">Your pinned laws, collections, notes and reading history. Everything here is kept in this browser only: nothing is sent anywhere. Export a file to back it up or move to another device.</p></div>
+      <div><p class="muted small" id="ws-greet">Welcome back</p><h1>Workspace</h1><p class="muted">Your pinned laws, collections, notes and reading history. Everything here is kept in this browser only: nothing is sent anywhere. Export a file to back it up or move to another device.</p></div>
       <div class="ws-actions"><button type="button" class="btn-sm" id="ws-export">Export</button><label class="btn-sm" for="ws-import">Import</label><input type="file" id="ws-import" accept="application/json" hidden></div>
     </header>
     <form class="searchbar searchbar-lg" action="search.html" method="get" role="search"><label class="sr-only" for="wq">Search or jump to</label><input id="wq" name="q" type="search" placeholder="Search laws, sections, forms and notices, or jump: s 162 CA 2017" autocomplete="off"><button type="submit">Search</button></form>
     <p class="muted small ws-hint">Press <kbd>Ctrl K</kbd> (<kbd>⌘ K</kbd> on a Mac) on any page to search or jump to a law.</p>
+    <ul class="stat-tiles stat-tiles-sm ws-kpis"><li><strong>${acts.length}</strong><span>instruments</span></li><li><strong>${total.toLocaleString('en')}</strong><span>provisions</span></li><li><strong>${nNotices.toLocaleString('en')}</strong><span>notices</span></li><li><strong>${nForms.toLocaleString('en')}</strong><span>forms to download</span></li><li><strong>${verifiedCount}</strong><span>checked (editor-declared)</span></li></ul>
     <div class="ws-grid">
       <section class="ws-card" aria-labelledby="h-cont"><h2 id="h-cont">Continue reading</h2><ul class="ws-list" id="ws-continue"></ul></section>
       <section class="ws-card" id="changes" aria-labelledby="h-chg"><h2 id="h-chg">What changed in the library</h2><ul class="changes">${changelog.map((c) => `<li><span class="chg-kind chg-${c.kind.toLowerCase()}">${e(c.kind)}</span> ${c.act && byId.has(c.act) ? `<a href="acts/${c.act}/index.html">${e(c.text)}</a>` : e(c.text)} <time class="muted small" datetime="${c.date}">${dateLabel(c.date)}</time></li>`).join('')}</ul></section>
       <section class="ws-card ws-wide" aria-labelledby="h-pin"><h2 id="h-pin">Pinned laws</h2><div id="ws-pinned" class="pin-grid"></div></section>
-      <section class="ws-card ws-wide" aria-labelledby="h-col"><div class="ws-row"><h2 id="h-col">Collections</h2><button type="button" class="btn-sm" id="col-new">New collection</button></div><div id="ws-collections"></div></section>
+      <section class="ws-card" aria-labelledby="h-spl"><h2 id="h-spl">Recent split readers</h2><ul class="ws-list" id="ws-splits"></ul><p class="small"><a href="compare.html">Open the split reader</a></p></section>
       <section class="ws-card" aria-labelledby="h-ss"><h2 id="h-ss">Saved searches</h2><ul class="ws-list" id="ws-searches"></ul></section>
-      <section class="ws-card" aria-labelledby="h-off"><h2 id="h-off">Offline</h2><p class="muted small">Pinned laws and the laws in your collections can be kept on this device, with the text the Compare page needs, so they open without a connection.</p><p><button type="button" class="btn-sm" id="ws-offline">Keep pinned laws offline</button> <span class="muted small" id="ws-offline-status" aria-live="polite"></span></p></section>
+      <section class="ws-card ws-wide" aria-labelledby="h-col"><div class="ws-row"><h2 id="h-col">Collections</h2></div><div id="ws-collections"></div></section>
       <section class="ws-card ws-wide" aria-labelledby="h-sh"><h2 id="h-sh">Saved provisions</h2><div id="shelf"></div></section>
       <section class="ws-card ws-wide" aria-labelledby="h-tools"><h2 id="h-tools">Tools</h2>
         <ul class="tool-list">
-          <li><a href="compare.html"><strong>Compare</strong><span>Two laws side by side, with synchronised scrolling and highlighted differences</span></a></li>
+          <li><a href="compare.html"><strong>Split reader and compare</strong><span>Two laws side by side with synchronised scrolling, an inspector and highlighted differences</span></a></li>
           <li><a href="compare.html?a=companies-act-2017&amp;b=companies-ordinance-1984"><strong>Act 2017 against Ordinance 1984</strong><span>Each section beside the section it replaced</span></a></li>
           <li><a href="search.html"><strong>Search by meaning</strong><span>Describe it in your own words; runs on your device</span></a></li>
           <li><a href="notices.html"><strong>Notices</strong><span>${nNotices.toLocaleString('en')} SECP notifications, circulars, directives and guidelines (PDF)</span></a></li>
         </ul></section>
-      <section class="ws-card ws-wide" aria-labelledby="h-snap"><h2 id="h-snap">The library at a glance</h2>
-        <ul class="stat-tiles stat-tiles-sm"><li><strong>${acts.length}</strong><span>instruments</span></li><li><strong>${total.toLocaleString('en')}</strong><span>provisions</span></li><li><strong>${nNotices.toLocaleString('en')}</strong><span>notices</span></li><li><strong>${nForms.toLocaleString('en')}</strong><span>forms to download</span></li><li><strong>${verifiedCount}</strong><span>checked (editor-declared)</span></li></ul></section>
+      <section class="ws-card ws-wide" aria-labelledby="h-off"><h2 id="h-off">Offline</h2><p class="muted small">Pinned laws and the laws in your collections can be kept on this device, with the text the split reader needs, so they open without a connection.</p><p><button type="button" class="btn-sm" id="ws-offline">Keep pinned laws offline</button> <span class="muted small" id="ws-offline-status" aria-live="polite"></span></p></section>
     </div>
-  </section>`,
+    </section>
+  </div>`,
       })
     );
     // small list of instruments for the command palette, the workspace and the compare page
@@ -808,7 +821,9 @@ ${body}
         body: `
   <section class="cmp" id="cmp">
     <header class="cmp-head">
-      <h1>Compare</h1>
+      <p class="muted small"><a href="workspace.html">← Workspace</a></p>
+      <h1>Split reader and compare</h1>
+      <div class="cmp-tabs" id="cmp-tabs" role="group" aria-label="Recent pairs"></div>
       <div class="cmp-controls">
         <label>Left <select id="cmp-a" aria-label="Left instrument"></select></label>
         <button type="button" class="btn-sm" id="cmp-swap" aria-label="Swap left and right">⇄</button>
@@ -820,10 +835,11 @@ ${body}
       <p class="muted small" id="cmp-note" aria-live="polite"></p>
       <p class="muted small" id="cmp-offline-status" aria-live="polite"></p>
     </header>
-    <div class="cmp-panes">
+    <div class="cmp-wrap"><div class="cmp-panes">
       <section class="cmp-pane" id="pane-a" aria-label="Left instrument"><div class="cmp-bar"><input class="cmp-jump" type="search" placeholder="Jump to a section or word" aria-label="Jump in the left instrument"><span class="cmp-count muted small"></span></div><div class="cmp-body" tabindex="0"></div></section>
       <section class="cmp-pane" id="pane-b" aria-label="Right instrument"><div class="cmp-bar"><input class="cmp-jump" type="search" placeholder="Jump to a section or word" aria-label="Jump in the right instrument"><span class="cmp-count muted small"></span></div><div class="cmp-body" tabindex="0"></div></section>
     </div>
+    <aside class="cmp-insp" id="cmp-insp" aria-label="Inspector"><h2>Inspector</h2><div id="insp-body"><p class="muted small">Click a section on either side to inspect it.</p></div></aside></div>
     <p class="muted small">Where a law replaced another, choosing a section on the left shows the matching section on the right. Those matches were found automatically (by heading and wording, or from a printed comparison) and are leads to confirm, not a published table. Highlighting marks words that are in only one of the two texts.</p>
   </section>`,
       })

@@ -4,7 +4,7 @@
   'use strict';
   var BASE = document.body.dataset.base || '';
   var PAGE = document.body.dataset.page || '';
-  var K = { pins: 'ldb-pins', cols: 'ldb-collections', hist: 'ldb-history', shelf: 'ldb-shelf', searches: 'ldb-searches', size: 'ldb-size', lang: 'ldb-lang' };
+  var K = { pins: 'ldb-pins', cols: 'ldb-collections', hist: 'ldb-history', shelf: 'ldb-shelf', searches: 'ldb-searches', splits: 'ldb-splits', notes: 'ldb-notes', size: 'ldb-size', lang: 'ldb-lang' };
 
   function load(key, dflt) {
     try { var v = JSON.parse(localStorage.getItem(key) || 'null'); return v == null ? dflt : v; } catch (_) { return dflt; }
@@ -179,14 +179,14 @@
       return '<div class="col-item"><a href="' + link + '">' + label + '</a><button type="button" data-rm="' + c + ':' + i + '" aria-label="Remove from collection">×</button></div>';
     }
     function renderCols() {
-      var el = $('#ws-collections');
+      var el = $('#ws-collections'); renderSide();
       if (!cols.length) { el.innerHTML = '<p class="ws-empty">Collections group laws and provisions for a matter, with a private note. Create one to start.</p>'; return; }
       var shelf = load(K.shelf, []);
       loadActs().then(function (acts) {
         el.innerHTML = cols.map(function (c, ci) {
           var opts = '<option value="">Add a law…</option>' + acts.map(function (a) { return '<option value="a:' + esc(a.id) + '">' + esc(a.t) + '</option>'; }).join('');
           var sopts = shelf.length ? '<select data-addprov="' + ci + '" aria-label="Add a saved provision"><option value="">Add a saved provision…</option>' + shelf.map(function (s, si) { return '<option value="' + si + '">' + esc(s.unit + ' ' + s.no + ' — ' + s.title + ' (' + s.actTitle + ')') + '</option>'; }).join('') + '</select>' : '';
-          return '<details class="col" open data-ci="' + ci + '"><summary>' + esc(c.name) + ' <span class="muted small">' + c.items.length + ' item' + (c.items.length === 1 ? '' : 's') + '</span></summary><div class="col-body">' +
+          return '<details class="col" open id="col-' + ci + '" data-ci="' + ci + '"><summary>' + esc(c.name) + ' <span class="muted small">' + c.items.length + ' item' + (c.items.length === 1 ? '' : 's') + '</span></summary><div class="col-body">' +
             (c.items.length ? c.items.map(function (it, i) { return itemHtml(ci, it, i); }).join('') : '<p class="ws-empty">Empty.</p>') +
             '<div class="col-tools"><select data-addact="' + ci + '" aria-label="Add a law">' + opts + '</select>' + sopts + '</div>' +
             '<label class="sr-only" for="note-' + ci + '">Private note</label><textarea id="note-' + ci + '" data-note="' + ci + '" placeholder="Private note for this collection">' + esc(c.note || '') + '</textarea>' +
@@ -231,7 +231,19 @@
         renderContinue(); renderPins(); renderCols(); location.reload();
       }).catch(function () { alert('That file is not a Legal Databank workspace export.'); });
     });
-    renderContinue(); renderPins(); renderCols(); renderSearches($('#ws-searches'));
+    var hr = new Date().getHours(), gr = $('#ws-greet'); if (gr) gr.textContent = hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening';
+    function renderSide() {
+      var el = $('#side-cols'); if (!el) return;
+      el.innerHTML = cols.length ? cols.map(function (c, i) { return '<li><a href="#col-' + i + '">' + esc(c.name) + ' <span class="muted small">' + c.items.length + '</span></a></li>'; }).join('') : '<li class="muted small">None yet</li>';
+    }
+    function renderSplits() {
+      var el = $('#ws-splits'); if (!el) return; var list = load(K.splits, []).slice(0, 5);
+      loadActs().then(function (acts) {
+        var t = function (id) { var a = acts.filter(function (x) { return x.id === id; })[0]; return a ? a.t : id; };
+        el.innerHTML = list.length ? list.map(function (x) { return '<li><a href="' + BASE + 'compare.html?a=' + encodeURIComponent(x.a) + '&b=' + encodeURIComponent(x.b) + '">' + esc(t(x.a)) + ' ⇄ ' + esc(t(x.b)) + '</a><span class="muted small">' + ago(x.ts) + '</span></li>'; }).join('') : '<li class="ws-empty">No split readers yet. Open two laws side by side to see them here.</li>';
+      });
+    }
+    renderContinue(); renderPins(); renderCols(); renderSearches($('#ws-searches')); renderSide(); renderSplits();
     var offBtn = $('#ws-offline');
     if (offBtn) offBtn.addEventListener('click', function () {
       var urls = []; pins().forEach(function (p) { urls.push('acts/' + p.id + '/index.html', 'text/' + p.id + '.json'); });
@@ -248,7 +260,7 @@
     var state = { a: null, b: null, pairs: [], map: { a: {}, b: {} }, lock: 0 };
     var params = new URLSearchParams(location.search);
     Promise.all([loadActs(), fetch(BASE + 'comparison/pairs.json').then(function (r) { return r.json(); })]).then(function (r) {
-      var acts = r[0].filter(function (a) { return !a.pdf; }); state.pairs = r[1];
+      actList = r[0]; var acts = r[0].filter(function (a) { return !a.pdf; }); state.pairs = r[1];
       var opts = acts.map(function (a) { return '<option value="' + esc(a.id) + '">' + esc(a.t) + '</option>'; }).join('');
       selA.innerHTML = opts; selB.innerHTML = opts;
       selA.value = params.get('a') || 'companies-act-2017'; selB.value = params.get('b') || (selA.value === 'companies-act-2017' ? 'companies-ordinance-1984' : acts[1].id);
@@ -259,6 +271,37 @@
       $('#cmp-offline').addEventListener('click', function () { keepOffline(['compare.html', 'palette-index.json', 'comparison/pairs.json', 'text/' + selA.value + '.json', 'text/' + selB.value + '.json', 'acts/' + selA.value + '/index.html', 'acts/' + selB.value + '/index.html'], $('#cmp-offline-status')); });
       go();
     });
+
+    var actList = [];
+    function recordSplit() {
+      var l = load(K.splits, []).filter(function (x) { return !(x.a === selA.value && x.b === selB.value); });
+      l.unshift({ a: selA.value, b: selB.value, ts: Date.now() }); save(K.splits, l.slice(0, 8));
+    }
+    function renderTabs() {
+      var el = $('#cmp-tabs'); if (!el) return;
+      var t = function (id) { var a = actList.filter(function (x) { return x.id === id; })[0]; return a ? a.t.replace(/,?\s*\d{4}$/, '') : id; };
+      el.innerHTML = load(K.splits, []).slice(0, 6).map(function (x) { var on = x.a === selA.value && x.b === selB.value; return '<button type="button" class="cmp-tab" data-a="' + esc(x.a) + '" data-b="' + esc(x.b) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(t(x.a)) + ' ⇄ ' + esc(t(x.b)) + '</button>'; }).join('');
+      $$('.cmp-tab', el).forEach(function (b) { b.addEventListener('click', function () { selA.value = b.dataset.a; selB.value = b.dataset.b; go(); }); });
+    }
+    function citeOf(side, s) { return state[side].title + ', ' + state[side].unit + ' ' + s.no; }
+    function inspect(side, key) {
+      var data = state[side], other = side === 'a' ? 'b' : 'a', s = data.p.filter(function (x) { return x.key === key; })[0], box = $('#insp-body'); if (!s || !box) return;
+      mark(side, $('.cmp-sec[data-key="' + String(key).replace(/"/g, '\\"') + '"]', panes[side]));
+      var m = state.map[side][key], oData = state[other];
+      var matched = m && m.to.length ? m.to.map(function (k) { var o = oData.p.filter(function (x) { return x.key === k; })[0]; return o ? '<li><a href="#" data-jump="' + esc(k) + '">' + esc(oData.unit + ' ' + o.no + ' ' + o.title) + '</a></li>' : ''; }).join('') : '';
+      var nk = data.id + '#' + key, notes = load(K.notes, {});
+      box.innerHTML = '<h3>' + esc(data.unit + ' ' + s.no) + '</h3><p>' + esc(s.title || '') + '</p><p class="muted small">' + esc(data.title) + '<br>' + (data.status === 'repealed' ? 'Repealed' : 'In force') + (data.verified ? ' · checked' : ' · not yet checked by a person') + '</p>' +
+        '<h4>Matching in ' + esc(oData.title) + '</h4>' + (matched ? '<ul>' + matched + '</ul><p class="muted small">' + (m.src === 'probable' ? 'Probable match, found by subject: confirm.' : 'Found automatically: a lead to confirm.') + '</p>' : '<p class="muted small">No matching ' + esc(oData.unit.toLowerCase()) + ' found.</p>') +
+        '<div class="col-tools"><a class="btn-sm" href="' + actUrl(data.id, s.anchor) + '">Open in the law</a><button type="button" class="btn-sm" data-cite>Copy citation</button><button type="button" class="btn-sm" data-shelf>Save to shelf</button></div><p class="muted small" id="insp-msg" aria-live="polite"></p>' +
+        '<label for="insp-note" class="muted small">Private note on this ' + esc(data.unit.toLowerCase()) + '</label><textarea id="insp-note" placeholder="Your note">' + esc(notes[nk] || '') + '</textarea>';
+      $('#insp-note', box).addEventListener('input', function (e) { var n = load(K.notes, {}); n[nk] = e.target.value.slice(0, 5000); save(K.notes, n); });
+      $('[data-cite]', box).addEventListener('click', function () { if (navigator.clipboard) navigator.clipboard.writeText(citeOf(side, s)); $('#insp-msg').textContent = 'Citation copied.'; });
+      $('[data-shelf]', box).addEventListener('click', function () {
+        var shelf = load(K.shelf, []); if (!shelf.some(function (x) { return x.act === data.id && x.no === s.no; })) shelf.unshift({ act: data.id, anchor: s.anchor, no: s.no, unit: data.unit, title: s.title, actTitle: data.title, cite: citeOf(side, s) });
+        save(K.shelf, shelf); $('#insp-msg').textContent = 'Saved to your shelf.';
+      });
+      $$('[data-jump]', box).forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var t = $('.cmp-sec[data-key="' + a.dataset.jump.replace(/"/g, '\\"') + '"]', panes[other]); if (t) { state.lock = 0; scrollTo(other, t); mark(other, t); } }); });
+    }
     function fetchText(id) { return fetch(BASE + 'text/' + id + '.json').then(function (r) { return r.json(); }); }
     function go() {
       history.replaceState(null, '', '?a=' + selA.value + '&b=' + selB.value);
@@ -267,6 +310,7 @@
         state.a = r[0]; state.b = r[1]; buildMap(); renderAll();
         var mapped = Object.keys(state.map.a).length;
         diffBox.disabled = !mapped; if (!mapped) diffBox.checked = false;
+        recordSplit(); renderTabs();
         note.textContent = mapped ? 'Matched sections: choose or scroll to a section on either side and the other follows. Matches are found automatically; confirm before relying on them.' : 'These two laws have no section matches, so each side scrolls on its own (or in proportion, with “Scroll together”).';
       });
     }
@@ -337,6 +381,7 @@
         }
         if (!Object.keys(state.map.a).length) ob.scrollTop = (body.scrollTop / Math.max(1, body.scrollHeight - body.clientHeight)) * (ob.scrollHeight - ob.clientHeight);
       };
+      body.onclick = function (e) { var el = e.target.closest('.cmp-sec'); if (el && !e.target.closest('a')) inspect(side, el.dataset.key); };
       var jump = $('.cmp-jump', panes[side]);
       jump.onkeydown = function (e) {
         if (e.key !== 'Enter') return;

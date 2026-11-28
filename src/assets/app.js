@@ -822,8 +822,8 @@
   var kindBtns = document.querySelectorAll('[data-notice-kind]');
   var yearSel = document.getElementById('notice-year');
   var count = document.getElementById('notice-count');
-  var kind = '', texts = null, loading = false, limit = 100, more = document.getElementById('notice-more');
-  if (more) more.addEventListener('click', function () { limit += 100; run(); });
+  var kind = '', texts = null, loading = false, limit = 50, more = document.getElementById('notice-more');
+  if (more) more.addEventListener('click', function () { limit += 50; run(); });
   function norm(s) { return (s || '').toLowerCase(); }
   function run() {
     var q = norm(box.value.trim()), y = yearSel.value, n = 0, shown = 0;
@@ -837,7 +837,7 @@
       if (ok && n <= limit) shown++;
     });
     count.textContent = n + ' match' + (n > shown ? ', showing the first ' + shown : '');
-    if (more) { more.hidden = n <= limit; more.textContent = 'Show ' + Math.min(100, n - limit) + ' more'; }
+    if (more) { more.hidden = n <= limit; more.textContent = 'Show ' + Math.min(50, n - limit) + ' more'; }
   }
   function loadTexts() {
     if (texts || loading) return;
@@ -847,13 +847,13 @@
       return fetch('notices-text/secp-' + k + '.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
     })).then(function (all) { texts = Object.assign.apply(null, [{}].concat(all)); run(); });
   }
-  box.addEventListener('input', function () { limit = 100; loadTexts(); run(); });
-  yearSel.addEventListener('change', function () { limit = 100; run(); });
-  run(); // show the first 100 at once
+  box.addEventListener('input', function () { limit = 50; loadTexts(); run(); });
+  yearSel.addEventListener('change', function () { limit = 50; run(); });
+  run(); // show the first 50 at once
   kindBtns.forEach(function (b) {
     b.addEventListener('click', function () {
       kind = b.getAttribute('data-notice-kind');
-      limit = 100;
+      limit = 50;
       kindBtns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
       run();
     });
