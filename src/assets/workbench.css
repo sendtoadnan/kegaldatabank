@@ -389,3 +389,6 @@ details.toc-fold > summary.toc-part { display: flex; align-items: center; gap: 6
 .ff-res { padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); display: grid; gap: 4px; }
 .ff-res .ff-t { color: var(--text); }
 .btn-sm[hidden] { display: none; }
+
+.rel-nf-list { list-style: none; margin: 8px 0 0; padding: 0; } .rel-nf { margin: 6px 0; } .rel-more { margin: 6px 0; } .rel-more > summary { cursor: pointer; min-height: 32px; color: var(--accent-2); }
+.rel-subject h2 { font-size: 0.95rem; }
