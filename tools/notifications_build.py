@@ -181,8 +181,28 @@ def analyse(text, title, default_law, extra_laws=()):
     tags = [t for t, rx in TAGS if re.search(rx, title + " " + text[:700], re.I)]
     return dict(laws=laws, origin=origin[:12], affects=aff[:30], refs=refs, tags=tags)
 
+# ---------- official links ----------
+SECP_LIST = json.loads((ROOT / "data/notifications-sources/secp-listing.json").read_text())["lists"]
+SECP_BY_SLUG = {}
+for kind, rows in SECP_LIST.items():
+    for r in rows: SECP_BY_SLUG.setdefault(r["s"], r)
+SITES = {"psx": "https://www.psx.com.pk", "cdc": "https://www.cdcpakistan.com", "fmu": "https://www.fmu.gov.pk", "ccp": "https://www.cc.gov.pk", "ipo": "https://www.ipo.gov.pk"}
+
+def norm_no(n):
+    m = re.search(r"(\d{1,4})\s*\(\s*[Il1]\s*\)\s*/?\s*(\d{2,4})", n or "")
+    if not m: return ""
+    y = m.group(2); y = y if len(y) == 4 else ("20" + y if int(y) < 50 else "19" + y)
+    return "%s/%s" % (int(m.group(1)), y)
+
 # ---------- collection ----------
 def rec(**k): return k
+
+def url_ok(u):
+    import urllib.request
+    try:
+        return urllib.request.urlopen(urllib.request.Request(u, method="HEAD", headers={"User-Agent": "Mozilla/5.0"}), timeout=25).status == 200
+    except Exception:
+        return False
 
 def collect_fbr():
     fb = SWEEP / "Federal Board of Revenue"
@@ -194,7 +214,7 @@ def collect_fbr():
     for x in json.loads((fb / "SROs/fbr_sro_index.json").read_text()):
         p = files.get(x["file"]); dept = x["dept"]
         out.append(rec(id="fbr-sro-" + re.sub(r"[^a-z0-9]+", "-", Path(x["file"]).stem.lower()).strip("-")[:70], reg="fbr", kind="sro", no=x["sro"], date=parse_date(x["date"]), title=x["title"].strip(), dept={"default": "Income Tax"}.get(dept, dept),
-                       url="https://download1.fbr.gov.pk/SROs/" + x["file"], pdf=str(p) if p else "", default=DEPT_LAW.get(dept), text=True))
+                       url="https://download1.fbr.gov.pk/SROs/" + x["file"], pdf=str(p) if p else "", default=DEPT_LAW.get(dept), text=True, src="", srcl="FBR website"))
     ofiles = {}
     for d, _, fs in os.walk(fb / "Orders"):
         for n in fs:
@@ -205,7 +225,7 @@ def collect_fbr():
         law = next((v for k, v in SECTION_LAW.items() if sec.startswith(k)), None)
         dept = "Income Tax" if sec.startswith("IncomeTax") or sec.startswith("JurisdictionIncome") else "Sales Tax" if sec.startswith("SalesTax") else "Customs" if sec.startswith("Customs") else "Federal Excise" if "Excise" in sec else "Wealth Tax / CVT"
         out.append(rec(id="fbr-ord-" + re.sub(r"[^a-z0-9]+", "-", Path(name).stem.lower()).strip("-")[:70], reg="fbr", kind=kind, no=x.get("no", "") or "", date=parse_date(x["date"]), title=x["title"].strip(), dept=dept,
-                       url="https://download1.fbr.gov.pk" + x["path"], pdf=str(p) if p else "", default=law, text=kind != "jurisdiction order"))
+                       url="https://download1.fbr.gov.pk" + x["path"], pdf=str(p) if p else "", default=law, text=kind != "jurisdiction order", src="", srcl="FBR website"))
     return out
 
 def collect_secp():
@@ -215,7 +235,7 @@ def collect_secp():
         tf = ROOT / f"data/notices-text/secp-{kind}.json"
         texts = json.loads(tf.read_text()) if tf.exists() else {}
         for it in items:
-            out.append(rec(id="secp-" + it["id"][:80], reg="secp", kind=kind[:-1] if kind != "notifications" else "notification", no=it.get("number", ""), date=it.get("date", ""), title=it["title"], dept="SECP", url="sources/" + it["file"], pdf="", default=None, text=False, _text=texts.get(it["id"], "")))
+            out.append(rec(id="secp-" + it["id"][:80], reg="secp", kind=kind[:-1] if kind != "notifications" else "notification", no=it.get("number", ""), date=it.get("date", ""), title=it["title"], dept="SECP", url="sources/" + it["file"], pdf="", default=None, text=False, _text=texts.get(it["id"], ""), tid=it["id"], src=("https://www.secp.gov.pk/document/%s/" % SECP_BY_SLUG[Path(it["file"]).stem]['s']) if Path(it["file"]).stem in SECP_BY_SLUG else "", srcl="SECP website"))
     return out
 
 def classify(name):
@@ -244,7 +264,7 @@ def collect_other(reg, folder):
         if dm:
             try: date = datetime(int(dm.group(1)), int(dm.group(2)), int(dm.group(3))).strftime("%Y-%m-%d")
             except Exception: pass
-        out.append(rec(id=f"{reg}-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:60] + "-" + hashlib.md5(n.encode()).hexdigest()[:5], reg=reg, kind=kind, no="", date=date, title=title, dept=NAMES[reg], pdf=str(p), default=None, text=True, size=p.stat().st_size))
+        out.append(rec(id=f"{reg}-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:60] + "-" + hashlib.md5(n.encode()).hexdigest()[:5], reg=reg, kind=kind, no="", date=date, title=title, dept=NAMES[reg], pdf=str(p), default=None, text=True, size=p.stat().st_size, src=SITES[reg], srcl=NAMES[reg] + " website"))
     return out
 
 def main():
@@ -278,6 +298,14 @@ def main():
                 text = read_text(r["pdf"], r["id"])
             a = analyse(text, r["title"], r.get("default"))
             r.update(a)
+            pct = []
+            for c in re.findall(r"\b\d{4}\.\d{4}\b", text):
+                if c not in pct: pct.append(c)
+            if pct:
+                r["pct"] = pct[:15]
+                if "Tariff" not in r["tags"]: r["tags"].append("Tariff")
+            if r["reg"] == "fbr" and r.get("url", "").startswith("http") and not r.get("pdf"):
+                r["gone"] = not url_ok(r["url"])
             if not r.get("date"):
                 r["date"] = parse_date(re.sub(r".*?(\b\d{1,2}(?:st|nd|rd|th)?[\s,.-]+[A-Za-z]{3,9}[\s,.-]+\d{4}).*", r"\1", text[:600])) if re.search(r"\d{4}", text[:600]) else ""
             if not r.get("no"):
@@ -290,6 +318,16 @@ def main():
             return r
         with ThreadPoolExecutor(5) as ex:
             res = list(ex.map(work, recs))
+        # status read from the notifications we hold: a later one that withdraws or amends this one
+        byno = collections.defaultdict(list)
+        for r in res:
+            k = norm_no(r.get("no", ""))
+            if k: byno[k].append(r)
+        for r in res:
+            for n, rel in r["refs"]:
+                if rel not in ("amends", "withdraws"): continue
+                for t in byno.get(norm_no(n), []):
+                    if t is not r and len(t.setdefault("by", [])) < 6: t["by"].append([r["id"], r["no"], rel])
         (OUT / f"{reg}.json").write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")) + "\n")
         linked = sum(1 for r in res if r["origin"] or r["affects"])
         print(reg, len(res), "records;", linked, "linked to sections;", sum(1 for r in res if r["origin"]), "with an enabling section")

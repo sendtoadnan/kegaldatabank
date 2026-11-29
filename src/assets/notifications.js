@@ -22,13 +22,24 @@
     if (!out.length) (r.l || []).slice(0, 3).forEach(function (l) { out.push('<a class="nf-chip" href="' + esc(actHref(l)) + '">' + esc(shortLaw(m, l)) + '</a>'); });
     return out.join('');
   }
+  function statusChips(r) {
+    var w = (r.x || []).filter(function (x) { return x[2] === 'withdraws'; }), a = (r.x || []).filter(function (x) { return x[2] === 'amends'; }), out = '';
+    function link(x) { return '<a href="' + BASE + 'notifications.html?q=' + encodeURIComponent(x[1]) + '">S.R.O. ' + esc(x[1]) + '</a>'; }
+    if (w.length) out += '<span class="tag nf-st-w">Withdrawn by ' + link(w[0]) + (w.length > 1 ? ' +' + (w.length - 1) : '') + '</span>';
+    if (a.length) out += '<span class="tag nf-st-a">Amended by ' + link(a[0]) + (a.length > 1 ? ' +' + (a.length - 1) : '') + '</span>';
+    return out;
+  }
   function card(m, r, only) {
-    var meta = '<span class="tag nf-reg nf-reg-' + esc(r.r) + '">' + esc((m.regs && m.regs[r.r]) || r.r) + '</span><span class="tag">' + esc(KIND[r.k] || r.k) + '</span><span class="muted small">' + esc([r.n, fmtDate(r.d)].filter(Boolean).join(' · ')) + '</span>';
+    var meta = '<span class="tag nf-reg nf-reg-' + esc(r.r) + '">' + esc((m.regs && m.regs[r.r]) || r.r) + '</span><span class="tag">' + esc(KIND[r.k] || r.k) + '</span><span class="muted small">' + esc([r.n, fmtDate(r.d)].filter(Boolean).join(' · ')) + '</span>' + statusChips(r);
     var tags = (r.g || []).map(function (t) { return '<span class="tag nf-tag">' + esc(t) + '</span>'; }).join('');
+    var pct = (r.h || []).slice(0, 4).map(function (c) { return '<span class="tag nf-pct" title="Tariff heading mentioned in the text">PCT ' + esc(c) + '</span>'; }).join('') + ((r.h || []).length > 4 ? '<span class="muted small">+' + ((r.h || []).length - 4) + ' codes</span>' : '');
     var refs = (r.f || []).filter(function (x) { return x[1] !== 'mentions'; }).slice(0, 3).map(function (x) { return '<span class="tag">' + (x[1] === 'amends' ? 'Amends ' : 'Withdraws ') + 'S.R.O. ' + esc(x[0]) + '</span>'; }).join('');
-    var host = /^https?:/.test(r.u) ? ' <span class="muted small">(opens on the regulator\'s site)</span>' : '';
-    return '<article class="nf-card" id="nf-' + esc(r.i) + '"><div class="nf-meta">' + meta + '</div><h3><a href="' + esc(href(r.u)) + '" target="_blank" rel="noopener">' + esc(r.t) + '</a></h3>' +
-      '<div class="nf-links">' + chips(m, r, only) + tags + refs + '</div><div class="nf-actions"><a href="' + esc(href(r.u)) + '" target="_blank" rel="noopener">Open PDF</a>' + host + ' <button type="button" class="linkish" data-cite="' + esc(r.i) + '">Cite</button></div></article>';
+    var remote = /^https?:/.test(r.u), pdf;
+    if (r.z) pdf = '<span class="muted">The regulator\'s file is not available right now.</span>';
+    else pdf = '<a href="' + esc(href(r.u)) + '" target="_blank" rel="noopener">' + (remote ? 'Open on ' + esc(r.sl || 'the regulator\'s site') : 'Open PDF (our copy)') + '</a>';
+    var official = r.s && r.s !== r.u ? ' <a href="' + esc(r.s) + '" target="_blank" rel="noopener">' + (r.r === 'secp' ? 'Official page on secp.gov.pk' : esc(r.sl || 'Official site')) + '</a>' : '';
+    return '<article class="nf-card" id="nf-' + esc(r.i) + '"><div class="nf-meta">' + meta + '</div><h3>' + (r.z ? esc(r.t) : '<a href="' + esc(href(r.u)) + '" target="_blank" rel="noopener">' + esc(r.t) + '</a>') + '</h3>' +
+      '<div class="nf-links">' + chips(m, r, only) + tags + pct + refs + '</div><div class="nf-actions">' + pdf + official + ' <button type="button" class="linkish" data-cite="' + esc(r.i) + '">Cite</button></div></article>';
   }
   function cite(m, r) { return (KIND[r.k] || r.k) + (r.n ? ' ' + r.n : '') + (r.d ? ', dated ' + fmtDate(r.d) : '') + ', ' + ((m.regsFull && m.regsFull[r.r]) || (m.regs && m.regs[r.r]) || r.r) + ': ' + r.t; }
   function wireCite(root, m, rows) {
@@ -42,18 +53,19 @@
   // ---------- hub ----------
   var hub = $('#nf-hub');
   if (hub) {
-    var state = { reg: '', kind: '', law: '', q: '', from: '', to: '', linked: false, origin: false, shown: 50 };
+    var state = { reg: '', kind: '', law: '', q: '', from: '', to: '', status: '', linked: false, origin: false, shown: 50 };
     var sp = new URLSearchParams(location.search);
-    ['reg', 'kind', 'law', 'q', 'from', 'to'].forEach(function (k) { if (sp.get(k)) state[k] = sp.get(k); });
+    ['reg', 'kind', 'law', 'q', 'from', 'to', 'status'].forEach(function (k) { if (sp.get(k)) state[k] = sp.get(k); });
     state.linked = sp.get('linked') === '1'; state.origin = sp.get('origin') === '1';
-    var list = $('#nf-list'), count = $('#nf-count'), more = $('#nf-more');
+    var list = $('#nf-list'), count = $('#nf-count'), more = $('#nf-more'), texts = null, loadingTexts = false;
+    function loadTexts(run) { if (texts || loadingTexts) return; loadingTexts = true; Promise.all(['notifications', 'circulars', 'directives', 'guidelines'].map(function (k) { return fetch(BASE + 'notices-text/secp-' + k + '.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); })).then(function (all) { texts = Object.assign.apply(null, [{}].concat(all)); run(); }); }
     getJSON('notifications/index.json').then(function (m) {
       var rows = m.rows;
-      var els = { kind: $('#nf-kind'), law: $('#nf-law'), q: $('#nf-q'), from: $('#nf-from'), to: $('#nf-to'), linked: $('#nf-linked'), origin: $('#nf-origin') };
-      ['kind', 'law', 'q', 'from', 'to'].forEach(function (k) { els[k].value = state[k]; });
+      var els = { kind: $('#nf-kind'), law: $('#nf-law'), q: $('#nf-q'), from: $('#nf-from'), to: $('#nf-to'), status: $('#nf-status'), linked: $('#nf-linked'), origin: $('#nf-origin') };
+      ['kind', 'law', 'q', 'from', 'to', 'status'].forEach(function (k) { els[k].value = state[k]; });
       els.linked.checked = state.linked; els.origin.checked = state.origin;
       function sync() {
-        var u = new URL(location.href); ['reg', 'kind', 'law', 'q', 'from', 'to'].forEach(function (k) { if (state[k]) u.searchParams.set(k, state[k]); else u.searchParams.delete(k); });
+        var u = new URL(location.href); ['reg', 'kind', 'law', 'q', 'from', 'to', 'status'].forEach(function (k) { if (state[k]) u.searchParams.set(k, state[k]); else u.searchParams.delete(k); });
         state.linked ? u.searchParams.set('linked', '1') : u.searchParams.delete('linked'); state.origin ? u.searchParams.set('origin', '1') : u.searchParams.delete('origin');
         history.replaceState(null, '', u);
       }
@@ -64,9 +76,10 @@
           if (state.kind && r.k !== state.kind) return false;
           if (state.law && r.l.indexOf(state.law) < 0 && !r.o.some(function (x) { return x[0] === state.law; }) && !r.a.some(function (x) { return x[0] === state.law; })) return false;
           var y = r.d ? +r.d.slice(0, 4) : 0; if ((from || to < 9999) && (!y || y < from || y > to)) return false;
+          if (state.status) { var ws = (r.x || []).some(function (x) { return x[2] === 'withdraws'; }), am = (r.x || []).some(function (x) { return x[2] === 'amends'; }); if (state.status === 'withdrawn' && !ws) return false; if (state.status === 'amended' && !am) return false; if (state.status === 'current' && (ws || am)) return false; }
           if (state.linked && !r.o.length && !r.a.length) return false;
           if (state.origin && !r.o.length) return false;
-          if (words.length) { var hay = (r.t + ' ' + r.n + ' ' + r.d + ' ' + r.o.concat(r.a).map(function (x) { return x[2]; }).join(' ') + ' ' + r.l.join(' ')).toLowerCase(); if (!words.every(function (w) { return hay.indexOf(w) > -1; })) return false; }
+          if (words.length) { var hay = (r.t + ' ' + r.n + ' ' + r.d + ' ' + r.o.concat(r.a).map(function (x) { return x[2]; }).join(' ') + ' ' + r.l.join(' ') + ' ' + (r.h || []).join(' ') + (texts && r.ti && texts[r.ti] ? ' ' + texts[r.ti] : '')).toLowerCase(); if (!words.every(function (w) { return hay.indexOf(w) > -1; })) return false; }
           return true;
         });
         count.textContent = hits.length.toLocaleString('en') + ' notification' + (hits.length === 1 ? '' : 's') + (hits.length > state.shown ? ', showing the newest ' + state.shown : '');
@@ -77,12 +90,14 @@
       }
       $$('[data-reg]', hub).forEach(function (b) { b.addEventListener('click', function () { state.reg = b.dataset.reg; state.shown = 50; run(); }); });
       ['kind', 'law', 'from', 'to'].forEach(function (k) { els[k].addEventListener('change', function () { state[k] = els[k].value; state.shown = 50; run(); }); });
-      els.q.addEventListener('input', function () { state.q = els.q.value.trim(); state.shown = 50; run(); });
+      els.q.addEventListener('input', function () { state.q = els.q.value.trim(); state.shown = 50; if (state.q.length >= 3 && (!state.reg || state.reg === 'secp')) loadTexts(run); run(); });
+      els.status.addEventListener('change', function () { state.status = els.status.value; state.shown = 50; run(); });
       $('#nf-form').addEventListener('submit', function (e) { e.preventDefault(); state.q = els.q.value.trim(); run(); });
       els.linked.addEventListener('change', function () { state.linked = els.linked.checked; state.shown = 50; run(); });
       els.origin.addEventListener('change', function () { state.origin = els.origin.checked; state.shown = 50; run(); });
       more.addEventListener('click', function () { state.shown += 50; run(); });
       wireCite(list, m, rows);
+      if (state.q.length >= 3 && (!state.reg || state.reg === 'secp')) loadTexts(run);
       run();
     }).catch(function () { count.textContent = 'The list could not be loaded.'; });
   }

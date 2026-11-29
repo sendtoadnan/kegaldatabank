@@ -341,3 +341,8 @@ details.toc-fold > summary.toc-part { display: flex; align-items: center; gap: 6
 @media print { .nf-sheet, .nf-badge { display: none !important; } }
 .tag { display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
 .reader-tabs .tag { margin-inline-start: 4px; }
+.nf-st-w { background: var(--bad-bg); color: var(--bad-fg); }
+.nf-st-a { background: var(--warn-bg); color: var(--warn-fg); }
+.nf-pct { font-family: ui-monospace, Menlo, monospace; font-weight: 500; }
+.nf-meta .tag a { color: inherit; text-decoration: underline; }
+.nf-regs .chip .count { background: transparent; padding: 0; margin-inline-start: 4px; }

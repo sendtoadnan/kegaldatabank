@@ -889,7 +889,7 @@ ${body}
 
   // ---------- notifications: one hub for every regulator, a Notifications tab on each law, and a panel on each section ----------
   if (notifRows.length) {
-    const slimRow = (r) => ({ i: r.id, r: r.reg, k: r.kind, n: r.no || '', d: r.date || '', t: r.title, u: r.url, l: r.laws, g: r.tags, o: r.origin.map((x) => [x.law, x.a, x.l]), a: r.affects.map((x) => [x.law, x.a, x.l]), f: r.refs });
+    const slimRow = (r) => ({ i: r.id, r: r.reg, k: r.kind, n: r.no || '', d: r.date || '', t: r.title, u: r.url, s: r.src || '', sl: r.srcl || '', l: r.laws, g: r.tags, o: r.origin.map((x) => [x.law, x.a, x.l]), a: r.affects.map((x) => [x.law, x.a, x.l]), f: r.refs, x: r.by || [], h: r.pct || [], z: r.gone ? 1 : 0, ti: r.tid || '' });
     write('notifications/index.json', JSON.stringify({ regs: notifRegs, regsFull: notifRegFull, laws: lawsUsed, rows: notifRows.map(slimRow) }));
     for (const [l, rows] of byLaw) {
       const sections = {};
@@ -912,7 +912,7 @@ ${body}
         body: `
   <section class="nf" id="nf-hub" data-total="${notifRows.length}">
     <h1>Notifications</h1>
-    <p class="muted nf-lede">Every S.R.O., circular, general order and notice we hold from the regulators' own sites (${notifRows.length.toLocaleString('en')} so far), each tied to the law and the section it acts under or affects. The links are read from each notification's own wording: they are leads, so read the notification itself. FBR documents open on FBR's own site.</p>
+    <p class="muted nf-lede">Every S.R.O., circular, general order and notice we hold from the regulators' own sites (${notifRows.length.toLocaleString('en')} so far), each tied to the law and the section it acts under or affects. The links are read from each notification's own wording: they are leads, so read the notification itself. FBR documents open on FBR's own site, SECP documents have a link to their page on secp.gov.pk, and any copy we host is the file as downloaded from the regulator in November 2026.</p>
     <div class="nf-regs" role="group" aria-label="Regulator"><button type="button" class="chip" data-reg="" aria-pressed="true">All regulators <span class="count">${notifRows.length.toLocaleString('en')}</span></button>${Object.entries(notifRegs).filter(([k]) => regCount[k]).map(([k, n]) => `<button type="button" class="chip" data-reg="${k}" aria-pressed="false">${e(n)} <span class="count">${regCount[k].toLocaleString('en')}</span></button>`).join('')}</div>
     <form class="searchbar searchbar-lg" id="nf-form" role="search"><label class="sr-only" for="nf-q">Search notifications</label><input id="nf-q" type="search" placeholder="Search by number, subject, law or section: “501(I)/2023”, “steel”, “section 8”" autocomplete="off"><button type="submit">Search</button></form>
     <div class="nf-layout">
@@ -921,6 +921,7 @@ ${body}
         <label>Kind<select id="nf-kind"><option value="">All kinds</option>${kinds.map((k) => `<option value="${e(k)}">${e(k)}</option>`).join('')}</select></label>
         <label>Law it affects<select id="nf-law"><option value="">All laws</option>${[...byLaw].sort((x, y) => y[1].length - x[1].length).map(([l, rows]) => `<option value="${l}">${e(byId.get(l).title)} (${rows.length})</option>`).join('')}</select></label>
         <div class="nf-years"><label>From year<input id="nf-from" type="number" min="1900" max="2100" placeholder="any"></label><label>To year<input id="nf-to" type="number" min="1900" max="2100" placeholder="any"></label></div>
+        <label>Status among those we hold<select id="nf-status"><option value="">Any</option><option value="withdrawn">Withdrawn by a later one</option><option value="amended">Amended by a later one</option><option value="current">Neither withdrawn nor amended</option></select></label>
         <label class="toggle"><input type="checkbox" id="nf-linked"> Only those linked to a section</label>
         <label class="toggle"><input type="checkbox" id="nf-origin"> Only those with an enabling section</label>
         <p class="muted small">SECP's notices also have their own page with a search of opening words: <a href="notices.html">SECP notices archive</a>.</p>
@@ -1137,6 +1138,19 @@ ${body}
         })
       );
     }
+  }
+
+  if (notifRows.length) {
+    write(
+      'notices.html',
+      layout({
+        title: `Notices — ${site.name}`,
+        description: 'SECP notices now live in the Notifications hub.',
+        base: '',
+        page: 'notices',
+        body: `<section class="prose"><h1>Notices</h1><p>SECP's notifications, circulars, directives and guidelines are now part of the <a href="notifications.html?reg=secp">Notifications hub</a>, with the other regulators, each linked to the section it acts under. The search of opening words works there too.</p><script>location.replace('notifications.html?reg=secp'+location.hash);</script><noscript><p><a href="notifications.html?reg=secp">Open the SECP notices</a></p></noscript></section>`,
+      })
+    );
   }
 
   // ---------- index of the whole library, by subject, with a link to each instrument ----------
