@@ -128,7 +128,7 @@
         load(K.hist, []).slice(0, 5).forEach(function (h) { out.push({ head: 'Recent', t: h.title, s: h.label || '', href: actUrl(h.act, h.anchor) }); });
         pins().slice(0, 5).forEach(function (p) { out.push({ head: 'Pinned', t: p.title, s: '', href: actUrl(p.id) }); });
         load(K.searches, []).slice(0, 3).forEach(function (x) { out.push({ head: 'Saved searches', t: x.name, s: '', href: BASE + 'search.html' + x.qs }); });
-        [['Workspace', 'workspace.html'], ['Compare two laws', 'compare.html'], ['Notifications', 'notifications.html'], ['Index by subject', 'contents.html'], ['Search', 'search.html']].forEach(function (g) { out.push({ head: 'Go to', t: g[0], s: '', href: BASE + g[1] }); });
+        [['Workspace', 'workspace.html'], ['Compare two laws', 'compare.html'], ['Find a form', 'forms.html'], ['Notifications', 'notifications.html'], ['Index by subject', 'contents.html'], ['Search', 'search.html']].forEach(function (g) { out.push({ head: 'Go to', t: g[0], s: '', href: BASE + g[1] }); });
       } else {
         var hits = acts.filter(function (a) { var hay = (a.t + ' ' + a.n + ' ' + a.k).toLowerCase(); return words.every(function (w) { return hay.indexOf(w) >= 0; }); });
         hits.sort(function (a, b) { return (b.t.toLowerCase().indexOf(words[0]) === 0) - (a.t.toLowerCase().indexOf(words[0]) === 0) || (a.st === 'repealed') - (b.st === 'repealed'); });

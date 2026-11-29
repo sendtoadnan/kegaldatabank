@@ -188,4 +188,5 @@ Updated whenever Claude asks for something or you report back. Status: Done / Pe
 | 111 | Claude | EPZA added (laws, notifications); six 'can do' items done: self-hosted search, Compare speed, Ctrl+F, gap fill (2 of 61 recovered: the rest are omitted provisions or text not in the scan), build:local, ITR Part II page index | Done 29 Nov 2026 |
 | 113 | Claude | Missing forms: Easy Exit EE-II to EE-IV and 40 other instruments filled from the official PDFs; remaining audit items (docs/FORMS_AUDIT.md) to check by hand | Done 29 Nov 2026 (partly) |
 | 114 | You | Spot-check a few filled forms (scan-based ones may have reading slips) against their PDF pages | Waiting |
+| 115 | Claude | Find a form page built (1,053 forms, annexures, schedules and appendices; search by number, code or words) | Done 29 Nov 2026 |
 

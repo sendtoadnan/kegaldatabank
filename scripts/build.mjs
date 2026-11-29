@@ -850,7 +850,7 @@ ${body}
       <a href="compare.html">Split reader and compare</a>
       <a href="contents.html">All laws</a>
       <a href="notices.html">Notices</a>
-      <a href="search.html?q=form">Find a form</a>
+      <a href="forms.html">Find a form</a>
       <a href="#changes">What changed</a>
       <h2 class="ws-side-h">My collections</h2>
       <ul class="ws-side-list" id="side-cols"></ul>
@@ -868,6 +868,7 @@ ${body}
       <ul class="tool-list">
         <li><a href="compare.html"><strong>Split reader and compare</strong><span>Two laws side by side, synchronised scrolling, inspector and highlighted differences</span></a></li>
         <li><a href="compare.html?a=companies-act-2017&amp;b=companies-ordinance-1984"><strong>Act 2017 against Ordinance 1984</strong><span>Each section beside the section it replaced</span></a></li>
+        <li><a href="forms.html"><strong>Find a form</strong><span>Every form, annexure, schedule and appendix of every law: type "Form 9" and choose</span></a></li>
         <li><a href="search.html"><strong>Search by meaning</strong><span>Describe it in your own words; runs on your device</span></a></li>
         <li><a href="notifications.html"><strong>Notifications</strong><span>${(notifRows.length || nNotices).toLocaleString('en')} S.R.O.s, circulars and notices, linked to the sections they act under</span></a></li>
       </ul></section>
@@ -893,6 +894,89 @@ ${body}
       JSON.stringify(
         acts.map((a) => ({ id: a.id, t: a.title, n: a.number || '', ty: a.type, st: a.status || 'in-force', v: a.verification.status === 'verified' ? 1 : 0, pdf: a.pdfOnly ? 1 : 0, k: [...(a.aliases || []), ...(extras.searchTerms[a.id] || [])].join(' | ') }))
       )
+    );
+  }
+
+  // ---------- forms: every form, annexure, schedule and appendix of every instrument, found from one box ----------
+  {
+    const ROMAN = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8, IX: 9, X: 10, XI: 11, XII: 12, XIII: 13, XIV: 14, XV: 15, XVI: 16, XVII: 17, XVIII: 18, XIX: 19, XX: 20 };
+    const ORD = { FIRST: 1, SECOND: 2, THIRD: 3, FOURTH: 4, FIFTH: 5, SIXTH: 6, SEVENTH: 7, EIGHTH: 8, NINTH: 9, TENTH: 10 };
+    const SCH = /^\s*\[?\s*(?:THE\s+)?(?:(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH)\s+SCHEDULE|(FORM|ANNEXURE|ANNEX|APPENDIX|SCHEDULE)[\s\-–:.]*(?:NO\.?\s*)?([A-Z]{1,3}\s?[-–]\s?[0-9IVXl]{1,4}|[0-9]{1,3}[A-Z]?(?:[-–.][0-9]+)?|[IVXl]{1,5}|[A-Z]))(?![A-Za-z0-9])/i;
+    const KIND = { FORM: 'Form', ANNEXURE: 'Annexure', ANNEX: 'Annexure', APPENDIX: 'Appendix', SCHEDULE: 'Schedule' };
+    // "IX", "9", "EE-II", "EE-2" all become one comparable key
+    const nkey = (x) => {
+      const u = String(x).replace(/l/g, 'I').toUpperCase().replace(/[\s\-–.]/g, '');
+      const m = /^([A-Z]*?)(XVIII|XVII|XVI|XIV|XIII|XII|XIX|XV|XI|XX|X|IX|VIII|VII|VI|IV|V|III|II|I)$/.exec(u);
+      return (m && ROMAN[m[2]] ? m[1] + ROMAN[m[2]] : u).toLowerCase();
+    };
+    const rows = [];
+    const lawBase = (a) => `acts/${a.id}/index.html`;
+    // the Act a rule or regulation belongs to: its parent, or the first instrument of its subject group on the Index
+    const familyOf = new Map();
+    for (const g of JSON.parse(fs.readFileSync(path.join(dataDir || path.join(ROOT, 'data'), 'contents-groups.json'), 'utf8')).groups) for (const id of g.items) familyOf.set(id, byId.get(g.items[0]));
+    for (const a of acts) {
+      const parent = (a.parent ? byId.get(a.parent) : null) || (familyOf.get(a.id) && familyOf.get(a.id).id !== a.id ? familyOf.get(a.id) : null);
+      const common = { i: a.id, lt: a.title, pt: parent ? parent.title : '', al: (a.aliases || []).slice(0, 4).join(' ') };
+      (a.schedules || []).forEach((x, k) => {
+        const m = SCH.exec(x.title || '');
+        const ty = m ? (m[1] ? 'Schedule' : KIND[m[2].toUpperCase()]) : 'Schedule';
+        const no = m ? (m[1] ? String(ORD[m[1].toUpperCase()]) : m[3].replace(/\s+/g, '').replace(/^([A-Za-z]+)[-–]/, '$1-')) : '';
+        const f = formsIndex[a.id]?.[String(k + 1)];
+        // a short title ("Form 9") gets what the form is for, from the first lines of its text
+        const desc = (() => {
+          const ls = (x.text || []).filter((t) => !/^\s*THE\s.*(ACT|REGULATIONS|RULES|ORDINANCE)\b.*[A-Z]{4}/.test(t) || t.length < 60).filter((t) => !/^(\[|\()?\s*(See|Page)\b/i.test(t));
+          let d = ls.slice(0, 2).join(' ').replace(/Page \d+ of \d+/g, '').replace(/PART-?\s*I\b.*$/i, '').replace(/\s+/g, ' ').trim();
+          if (d && d === d.toUpperCase()) d = d.charAt(0) + d.slice(1).toLowerCase();
+          return d.slice(0, 150);
+        })();
+        const pdfUrl = a.sourcePdfUrl ? a.sourcePdfUrl : `sources/${a.id}.pdf`;
+        rows.push({ ...common, ty, no: m && m[1] ? ORD[m[1].toUpperCase()] + ' (' + m[1].toLowerCase() + ')' : no, nk: m ? (m[1] ? String(ORD[m[1].toUpperCase()]) : nkey(m[3])) : '', t: (String(x.title || '').replace(/\s+/g, ' ') + ((x.title || '').length <= 16 && desc ? ' — ' + desc : '')).slice(0, 240),
+          h: x.text ? `${lawBase(a)}#sched-${k + 1}` : `${lawBase(a)}#schedules`, pg: x.page || 0, o: x.page ? `${pdfUrl}#page=${x.page}` : '', ...(f ? { dp: `forms/${f.pdf}`, dd: f.docx ? `forms/${f.docx}` : '' } : {}) });
+      });
+    }
+    // forms of older rules matched to a current Act
+    for (const m of extras.formMaps) {
+      const act = byId.get(m.act);
+      for (const f of m.forms) {
+        rows.push({ i: m.id, lt: m.instrument, pt: act ? act.title : '', al: '', ty: 'Form', no: String(f.form), nk: nkey(String(f.form)), t: `${f.title}${f.rule ? ` (rule ${f.rule})` : ''}${f.act2017.length ? ` — ${act ? act.title : 'Act'}, ${f.act2017.map((n) => 'section ' + displayNo(n)).join(', ')}` : ''}`.slice(0, 260), h: `acts/${m.act}/forms-${m.id}.html`, pg: 0, o: '' });
+      }
+    }
+    write('forms-index.json', JSON.stringify({ n: rows.length, rows }));
+    write(
+      'forms.html',
+      layout({
+        title: `Find a form — ${site.name}`,
+        description: 'Every form, annexure, schedule and appendix of every law in the library: type a number such as Form 9 and choose from the list.',
+        base: '',
+        page: 'forms',
+        body: `
+  <div class="ws-shell" id="ws">
+    <nav class="ws-side" aria-label="Workspace">
+      <a href="workspace.html">Dashboard</a>
+      <a href="compare.html">Split reader and compare</a>
+      <a href="contents.html">All laws</a>
+      <a href="notices.html">Notices</a>
+      <a href="forms.html" aria-current="page">Find a form</a>
+      <a href="workspace.html#changes">What changed</a>
+    </nav>
+    <section class="ws ws-main forms-page" aria-label="Find a form">
+      <header class="ws-head"><div><h1>Find a form</h1><p class="muted">${rows.length.toLocaleString('en')} forms, annexures, schedules and appendices in ${acts.length} laws and rules. Type a number or a few words, for example <em>Form 9</em>, <em>annexure B</em>, <em>EE-2</em> or <em>change of registered office</em>, and choose from the list.</p></div></header>
+      <div class="form-find">
+        <label for="ff-q" class="ff-label">Form, annexure or schedule</label>
+        <div class="ff-box">
+          <input id="ff-q" type="text" role="combobox" aria-expanded="false" aria-controls="ff-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Form 9, annexure B, EE-2, change of registered office…">
+          <ul id="ff-list" class="ff-list" role="listbox" aria-label="Matching forms" hidden></ul>
+        </div>
+        <div class="ff-types" role="group" aria-label="Kind"><button type="button" class="chip" data-ty="" aria-pressed="true">All</button><button type="button" class="chip" data-ty="Form" aria-pressed="false">Forms</button><button type="button" class="chip" data-ty="Annexure" aria-pressed="false">Annexures</button><button type="button" class="chip" data-ty="Schedule" aria-pressed="false">Schedules</button><button type="button" class="chip" data-ty="Appendix" aria-pressed="false">Appendices</button></div>
+        <p class="muted small" id="ff-count" aria-live="polite">Loading the list…</p>
+      </div>
+      <section id="ff-pick" class="ff-pick" aria-live="polite" hidden></section>
+      <ol id="ff-results" class="ff-results"></ol>
+      <p class="small"><button type="button" class="btn-sm" id="ff-more" hidden>Show more</button></p>
+    </section>
+  </div>
+  <script src="assets/forms.js" defer></script>`,
+      })
     );
   }
 

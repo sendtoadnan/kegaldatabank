@@ -1,0 +1,146 @@
+// Find a form: one box that lists every form, annexure, schedule and appendix of every law in the library.
+// A combobox (arrow keys, Enter, Escape) shows the best matches under the box; choosing one opens a card with where to read it.
+(function () {
+  'use strict';
+  var input = document.getElementById('ff-q');
+  if (!input) return;
+  var BASE = document.body.dataset.base || '';
+  var list = document.getElementById('ff-list'), count = document.getElementById('ff-count'), pick = document.getElementById('ff-pick');
+  var results = document.getElementById('ff-results'), more = document.getElementById('ff-more');
+  var rows = [], shown = 40, kind = '', active = -1, options = [];
+  var ROMAN = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10, xi: 11, xii: 12, xiii: 13, xiv: 14, xv: 15, xvi: 16, xvii: 17, xviii: 18, xix: 19, xx: 20 };
+  var TYPEWORDS = { form: 'Form', forms: 'Form', annexure: 'Annexure', annex: 'Annexure', annexes: 'Annexure', annexures: 'Annexure', schedule: 'Schedule', schedules: 'Schedule', appendix: 'Appendix', appendices: 'Appendix' };
+  var STOP = { of: 1, the: 1, in: 1, to: 1, a: 1, an: 1, and: 1, for: 1, no: 1, number: 1 };
+
+  function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  // "IX", "9" and "ix" are the same number; "EE-II", "EE 2", "ee2" are the same code
+  function key(x) {
+    var u = String(x).replace(/l/g, 'i').toLowerCase().replace(/[\s\-–.]/g, '');
+    var m = /^([a-z]*?)(xviii|xvii|xvi|xiv|xiii|xii|xix|xv|xi|xx|x|ix|viii|vii|vi|iv|v|iii|ii|i)$/.exec(u);
+    return m && ROMAN[m[2]] ? m[1] + ROMAN[m[2]] : u;
+  }
+  function parse(q) {
+    var toks = q.toLowerCase().replace(/[^a-z0-9؀-ۿ]+/g, ' ').trim().split(' ').filter(Boolean);
+    var ty = '', words = [], codes = [];
+    toks.forEach(function (t, i) {
+      if (TYPEWORDS[t]) { ty = ty || TYPEWORDS[t]; return; }
+      if (STOP[t]) return;
+      // a number, a Roman numeral or a single letter standing next to "form"/"annexure", or a code such as p28 or ee2, is the form's own number
+      if (/^[0-9]{1,3}[a-z]?$/.test(t) || /^[a-z]{1,3}[0-9]{1,3}$/.test(t) || ((ROMAN[t] || /^[a-z]$/.test(t)) && (ty || toks.length <= 2))) codes.push(key(t));
+      words.push(t);
+    });
+    // adjacent letters and numbers make one code: "ee ii" and "ee 2" are EE-2
+    var joined = [];
+    for (var i = 0; i < words.length - 1; i++) if (/^[a-z]{1,3}$/.test(words[i]) && (/^[0-9]{1,2}$/.test(words[i + 1]) || ROMAN[words[i + 1]])) joined.push(key(words[i] + words[i + 1]));
+    return { ty: ty, words: words, codes: codes, joined: joined };
+  }
+  function score(r, p) {
+    if (kind && r.ty !== kind) return -1;
+    if (p.ty && !kind && r.ty !== p.ty) return -1;
+    var hay = r._h, s = 0, i;
+    for (i = 0; i < p.words.length; i++) {
+      var w = p.words[i];
+      if (new RegExp('(^|[^a-z0-9])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(hay)) s += 1; else if (!(codes_has(p, w))) return -1; else s += 0;
+    }
+    if (p.joined.length && p.joined.indexOf(r.nk) >= 0) s += 60;
+    else if (p.codes.length) {
+      var hit = p.codes.some(function (c) { return r.nk === c; });
+      var prefix = p.codes.some(function (c) { return c && r.nk.indexOf(c) === 0 && r.nk.length === c.length + 1 && /[a-z]/.test(r.nk.charAt(c.length)); });
+      if (hit) s += 50; else if (prefix) s += 15; else return -1;
+    }
+    if (p.ty && r.ty === p.ty) s += 10;
+    if (r.h.indexOf('#sched') >= 0) s += 1;      // a form printed on its law's page ahead of a table of forms
+    if (!p.words.length && !p.ty) s += 1;
+    return s;
+  }
+  function codes_has(p, w) { return p.codes.indexOf(key(w)) >= 0; }
+  function find(q) {
+    var p = parse(q), out = [];
+    rows.forEach(function (r) { var sc = score(r, p); if (sc >= 0) out.push([sc, r]); });
+    out.sort(function (a, b) { return b[0] - a[0] || a[1].lt.localeCompare(b[1].lt) || (parseInt(a[1].nk, 10) || 0) - (parseInt(b[1].nk, 10) || 0); });
+    return out.map(function (x) { return x[1]; });
+  }
+  function label(r) { return (r.ty === 'Schedule' && !r.no ? 'Schedule' : r.ty + (r.no ? ' ' + r.no : '')); }
+  function lawLine(r) { return r.lt + (r.pt && r.pt !== r.lt ? ' · under ' + r.pt : ''); }
+  function link(href) { return /^https?:/.test(href) ? href : BASE + href; }
+
+  function renderOptions(found) {
+    options = found.slice(0, 8);
+    active = -1;
+    if (!options.length || !input.value.trim()) { list.innerHTML = ''; list.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); return; }
+    list.innerHTML = options.map(function (r, i) {
+      return '<li role="option" id="ff-o' + i + '" data-i="' + i + '" aria-selected="false"><strong>' + esc(label(r)) + '</strong> <span class="ff-t">' + esc(r.t.replace(/^(form|annexure|annex|appendix|schedule)[\s\-–:.]*(no\.?\s*)?[A-Za-z0-9\-]*\s*/i, '').slice(0, 90)) + '</span><span class="ff-l">' + esc(lawLine(r)) + '</span></li>';
+    }).join('');
+    list.hidden = false; input.setAttribute('aria-expanded', 'true');
+  }
+  function setActive(n) {
+    var items = list.querySelectorAll('[role=option]');
+    if (!items.length) return;
+    active = (n + items.length) % items.length;
+    items.forEach(function (li, i) { li.setAttribute('aria-selected', i === active ? 'true' : 'false'); li.classList.toggle('on', i === active); });
+    input.setAttribute('aria-activedescendant', 'ff-o' + active);
+    items[active].scrollIntoView({ block: 'nearest' });
+  }
+  function actions(r) {
+    var a = ['<a class="btn-sm primary" href="' + esc(link(r.h)) + '">' + (r.h.indexOf('#sched') >= 0 ? 'Read it on the law page' : r.h.indexOf('forms-') >= 0 ? 'Open the form table' : 'Open the law’s schedules') + '</a>'];
+    if (r.dp) a.push('<a class="btn-sm" href="' + esc(link(r.dp)) + '" download>PDF of this form</a>');
+    if (r.dd) a.push('<a class="btn-sm" href="' + esc(link(r.dd)) + '" download>Word</a>');
+    if (r.o) a.push('<a class="btn-sm" href="' + esc(link(r.o)) + '" target="_blank" rel="noopener">Official PDF' + (r.pg ? ', page ' + r.pg : '') + '</a>');
+    a.push('<button type="button" class="btn-sm" data-cite="' + esc(label(r) + ', ' + r.lt) + '">Copy reference</button>');
+    return a.join(' ');
+  }
+  function choose(r) {
+    pick.hidden = false;
+    pick.innerHTML = '<h2>' + esc(label(r)) + '</h2><p class="ff-pt">' + esc(r.t) + '</p><p class="muted small">' + esc(lawLine(r)) + '</p><p class="ff-actions">' + actions(r) + '</p>';
+    var c = pick.querySelector('[data-cite]');
+    if (c) c.addEventListener('click', function () { if (navigator.clipboard) navigator.clipboard.writeText(c.dataset.cite); c.textContent = 'Copied'; setTimeout(function () { c.textContent = 'Copy reference'; }, 1500); });
+    list.hidden = true; input.setAttribute('aria-expanded', 'false');
+    pick.scrollIntoView({ block: 'nearest' });
+    pick.tabIndex = -1; pick.focus({ preventScroll: true });
+  }
+  function renderResults(found, q) {
+    var n = found.length;
+    count.textContent = q.trim() || kind ? n.toLocaleString('en') + ' match' + (n === 1 ? '' : 'es') + (n > shown ? ', showing the first ' + shown : '') : rows.length.toLocaleString('en') + ' forms, annexures, schedules and appendices: start typing to narrow them down.';
+    results.innerHTML = found.slice(0, shown).map(function (r, i) {
+      return '<li class="ff-res"><div><strong>' + esc(label(r)) + '</strong> <span class="ff-t">' + esc(r.t.slice(0, 200)) + '</span><br><span class="muted small">' + esc(lawLine(r)) + '</span></div><div class="ff-actions">' + actions(r) + '</div></li>';
+    }).join('');
+    Array.prototype.forEach.call(results.querySelectorAll('[data-cite]'), function (b) { b.addEventListener('click', function () { if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.cite); b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy reference'; }, 1500); }); });
+    more.hidden = n <= shown;
+  }
+  var last = [];
+  function run(fromTyping) {
+    var q = input.value;
+    last = (q.trim() || kind) ? find(q) : [];
+    if (!q.trim() && !kind) { results.innerHTML = ''; count.textContent = rows.length.toLocaleString('en') + ' forms, annexures, schedules and appendices: start typing to narrow them down.'; more.hidden = true; }
+    else renderResults(last, q);
+    if (fromTyping) renderOptions(last); else { list.hidden = true; input.setAttribute('aria-expanded', 'false'); }
+    try { var u = new URL(location.href); if (q.trim()) u.searchParams.set('q', q.trim()); else u.searchParams.delete('q'); history.replaceState(null, '', u); } catch (e) {}
+  }
+
+  input.addEventListener('input', function () { shown = 40; run(true); });
+  input.addEventListener('focus', function () { if (input.value.trim()) run(true); });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowDown') { e.preventDefault(); if (list.hidden) run(true); setActive(active + 1); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(active - 1); }
+    else if (e.key === 'Enter') { e.preventDefault(); var r = options[active >= 0 ? active : 0]; if (r) choose(r); }
+    else if (e.key === 'Escape') { list.hidden = true; input.setAttribute('aria-expanded', 'false'); }
+  });
+  list.addEventListener('mousedown', function (e) { e.preventDefault(); });
+  list.addEventListener('click', function (e) { var li = e.target.closest('[role=option]'); if (li) choose(options[+li.dataset.i]); });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.ff-box')) { list.hidden = true; input.setAttribute('aria-expanded', 'false'); } });
+  Array.prototype.forEach.call(document.querySelectorAll('.ff-types [data-ty]'), function (b) {
+    b.addEventListener('click', function () {
+      kind = b.dataset.ty;
+      Array.prototype.forEach.call(document.querySelectorAll('.ff-types [data-ty]'), function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      shown = 40; run(false);
+    });
+  });
+  more.addEventListener('click', function () { shown += 80; renderResults(last, input.value); });
+
+  fetch(BASE + 'forms-index.json').then(function (r) { return r.json(); }).then(function (d) {
+    rows = d.rows;
+    rows.forEach(function (r) { r._h = (r.ty + ' ' + r.no + ' ' + r.t + ' ' + r.lt + ' ' + r.pt + ' ' + r.al).toLowerCase(); });
+    var q0 = new URL(location.href).searchParams.get('q');
+    if (q0) { input.value = q0; run(false); } else run(false);
+  }).catch(function () { count.textContent = 'The list of forms could not be loaded. Try again, or use the search page.'; });
+})();
