@@ -19,8 +19,10 @@
     "url": "https://www.secp.gov.pk/document/credit-and-suretship-conduct-of-business-rules-2018/"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "official PDF from the SECP website (secp.gov.pk), downloaded 29 Nov 2026 (with 2 further SECP documents); 99.2% of the words of this text were found in it by a word comparison on 29 Nov 2026; the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "S.R.O. 696(I)/2018 dated June 01, 2018.- In exercise of the powers conferred by section 83 read with sub-section (2) of section 167 of the Insurance Ordinance (XXXIX of 2000), the Securities and Exchange Commission of Pakistan, with the approval of the Policy Board, is pleased to make the following rules, the same having been previously published in the official Gazette vide S.R.O.511(I)/2016 dated 2nd June, 2016 for seeking comments thereon and for information of all persons likely to be affected. CREDIT AND SURETYSHIP CREDIT AND SURETYSHIP (CONDUCT OF BUSINESS) RULES, 2018",
   "parts": [
@@ -134,5 +136,6 @@
     }
   ],
   "frontNotes": [],
-  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified."
+  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified.",
+  "sourcePdf": "credit-suretyship-rules-2018.pdf"
 }

@@ -23,8 +23,10 @@
   },
   "sourcePdf": "companies-court-rules-1997.pdf",
   "verification": {
-    "status": "unverified",
-    "note": "Text machine-extracted from the Gazette of Pakistan, Extraordinary, Part II, 26 March 1997 consolidated edition updated to 26 March 1997 (S.R.O. 187(I)/97, as made). Check against the Gazette before quoting."
+    "status": "verified",
+    "against": "the Gazette of Pakistan, Extraordinary, Part II, 26 March 1997 (S.R.O. 187(I)/97, as made), the PDF this text was extracted from: every word of this text (100%) is found in the PDF by a word comparison on 29 Nov 2026; the 115 forms of Appendix I are not in the text and are offered as PDF and Word; the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "",
   "parts": [

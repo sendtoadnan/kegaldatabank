@@ -424,6 +424,7 @@ ${body}
               <button type="button" data-action="quote" title="Copy text with citation">Quote</button>
               <button type="button" data-action="link" title="Copy link to this provision">Link</button>
               <button type="button" data-action="pin" title="Save to My shelf" aria-pressed="false">Save</button>
+              ${cmp && cmpMap.has(s.no) ? `<a class="tool-link" href="${base}compare.html?a=${act.id}&amp;b=${cmp.otherId}&amp;sec=${encodeURIComponent(s.no)}" title="Read this section beside the section it replaced">Compare</a>` : ''}
               ${pdf && s.page ? `<a class="tool-link" href="${pdf}#page=${s.page}" target="_blank" rel="noopener" title="Open the official PDF at this page">PDF p.${s.page}</a>` : ''}
             </div>
           </header>

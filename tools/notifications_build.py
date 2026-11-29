@@ -188,6 +188,17 @@ for kind, rows in SECP_LIST.items():
     for r in rows: SECP_BY_SLUG.setdefault(r["s"], r)
 SITES = {"psx": "https://www.psx.com.pk", "cdc": "https://www.cdcpakistan.com", "fmu": "https://www.fmu.gov.pk", "ccp": "https://www.cc.gov.pk", "ipo": "https://www.ipo.gov.pk"}
 
+CCP_LINKS = json.loads((ROOT / "data/notifications-sources/ccp-links.json").read_text())["links"] if (ROOT / "data/notifications-sources/ccp-links.json").exists() else []
+
+def ccp_file(url):
+    """the Competition Commission's own file for a hosted copy, matched by file name (letters and digits only)"""
+    import urllib.parse
+    n = os.path.basename(url or ""); n = re.sub(r"^.*?__", "", n); n = re.sub(r"(-\d+-|\s*\(\d+\))?\.pdf$", "", n, flags=re.I)
+    k = lambda x: re.sub(r"[^a-z0-9]", "", urllib.parse.unquote(x).lower().replace(".pdf", ""))
+    for l in CCP_LINKS:
+        if k(os.path.basename(l)) == k(n): return "https://cc.gov.pk" + l
+    return ""
+
 def norm_no(n):
     m = re.search(r"(\d{1,4})\s*\(\s*[Il1]\s*\)\s*/?\s*(\d{2,4})", n or "")
     if not m: return ""
@@ -298,6 +309,8 @@ def main():
                 text = read_text(r["pdf"], r["id"])
             a = analyse(text, r["title"], r.get("default"))
             r.update(a)
+            if r["reg"] == "ccp":
+                r["src"] = ccp_file(r.get("url", "")) or r["src"]
             pct = []
             for c in re.findall(r"\b\d{4}\.\d{4}\b", text):
                 if c not in pct: pct.append(c)

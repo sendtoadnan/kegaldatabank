@@ -20,8 +20,10 @@
     "url": "https://www.secp.gov.pk/document/the-companies-appointment-of-legal-advisers-rules-1975/"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "official PDF from the SECP website (secp.gov.pk), downloaded 29 Nov 2026 (with 1 further SECP document); 99.5% of the words of this text were found in it by a word comparison on 29 Nov 2026; the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "Notification No. SRO 373(I)/75, Islamabad, the April 02, 1975.- In exercise of the powers conferred by section 8 of the Companies (Appointment of Legal Advisers) Act, 1974 (Act No. X of 1974), the Federal Government is pleased to make the following rules, namely:",
   "parts": [
@@ -85,5 +87,6 @@
     }
   ],
   "frontNotes": [],
-  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified."
+  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified.",
+  "sourcePdf": "companies-legal-adviser-rules-1975.pdf"
 }

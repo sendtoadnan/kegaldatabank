@@ -311,6 +311,7 @@
         var mapped = Object.keys(state.map.a).length;
         diffBox.disabled = !mapped; if (!mapped) diffBox.checked = false;
         recordSplit(); renderTabs();
+        var wantSec = params.get('sec'); if (wantSec && !state.jumped) { state.jumped = 1; var el = $('.cmp-sec[data-key="' + wantSec.replace(/"/g, '\\"') + '"]', panes.a); if (el) { setTimeout(function () { state.lock = 0; scrollTo('a', el); inspect('a', wantSec); }, 200); } }
         note.textContent = mapped ? 'Matched sections: choose or scroll to a section on either side and the other follows. Matches are found automatically; confirm before relying on them.' : 'These two laws have no section matches, so each side scrolls on its own (or in proportion, with “Scroll together”).';
       });
     }

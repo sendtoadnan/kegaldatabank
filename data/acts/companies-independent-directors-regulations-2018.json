@@ -21,8 +21,10 @@
     "url": "https://www.secp.gov.pk/document/the-companies-manner-selection-of-independent-directors-regulations-2018/"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "official PDF from the SECP website (secp.gov.pk), downloaded 29 Nov 2026 (with 1 further SECP document); 98.8% of the words of this text were found in it by a word comparison on 29 Nov 2026 (the PDF is a scan, read by text recognition); the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "S.R.O. 556(I)/2018 dated April 26, 2018.- In exercise of powers conferred by sub-section (1) of section 512 read with section 166 of the Companies Act 2017 (XIX of 2017), and having been previously published in the official Gazette vide Notification No. S.R.O. 359(I) 2018 dated March 15, 2018, the Securities and Exchange Commission is pleased to notify the following Regulations, namely:- The Companies (Manner and Selection of Independent Directors) Regulations, 2018",
   "parts": [
@@ -110,5 +112,6 @@
     }
   ],
   "schedules": [],
-  "frontNotes": []
+  "frontNotes": [],
+  "sourcePdf": "companies-independent-directors-regulations-2018.pdf"
 }

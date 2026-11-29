@@ -41,3 +41,9 @@ Where each can be downloaded, what was downloaded, and the result of comparing i
 
 The two other unverified instruments are the Companies (Court) Rules 1997 (from the Gazette PDF) and the CDC Regulations (PDF only): they need the editor's declaration.
 
+## Update, later on 29 Nov 2026
+
+Downloaded 12 more SECP documents (the Companies (Buy-back of Shares) Rules 1999, which are on SECP's Rules page, and amendment notifications for the instruments whose first file differed). With them, four more reached the 97.5% mark and were marked Verified: Companies (Appointment of Legal Advisers) Rules 1975 (99.5%), Credit and Suretyship Rules 2018 (99.2%), Reporting and Disclosure Regulations 2015 (98.4%), Independent Directors Regulations 2018 (98.8%). Two more were marked Verified **for their regulations only**, because the Schedules printed in our text are not in SECP's file: Oversight Regulations 2020 (sections 99.8%; Schedules about 1,860 words unchecked) and CDC Establishment Rules 1996 (sections 99.6%; Schedules 22% not in the SECP file). The Companies (Court) Rules 1997 (100% of our words are in the Gazette PDF; the 115 forms are separate downloads) and the CDC Regulations (the PDF itself) were declared Verified by the editor.
+
+Still Unverified (8): Collateral Management Companies Regulations 2017 (our text is the 2017 text, SECP lists the 2019 regulations that replaced it: 7.4% of words differ), Companies (Buy-back of Shares) Rules 1999 (3.0%: later amendments such as the debt-equity ratio are in our text but not in SECP's file), Public Sector Companies (Corporate Governance) Rules 2013 (3.2%), Competition Commission (Appeal) Rules 2007 (3.4%) and (Expenditure and Investment) Regulations 2007 (5.8%), the Securities and Exchange Rules 1971 and the two SECP Prudential Regulations (no official file found).
+
