@@ -346,3 +346,6 @@ details.toc-fold > summary.toc-part { display: flex; align-items: center; gap: 6
 .nf-pct { font-family: ui-monospace, Menlo, monospace; font-weight: 500; }
 .nf-meta .tag a { color: inherit; text-decoration: underline; }
 .nf-regs .chip .count { background: transparent; padding: 0; margin-inline-start: 4px; }
+.part.lazy > .lazy-note { margin: 4px 0 10px; }
+.part[aria-busy='true'] > .lazy-note::after { content: ' Loading…'; }
+.part-nav { margin: 0 0 12px; font-size: 0.9rem; }

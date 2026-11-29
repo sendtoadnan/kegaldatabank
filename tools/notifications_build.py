@@ -189,7 +189,7 @@ for kind, rows in SECP_LIST.items():
 SITES = {"psx": "https://www.psx.com.pk", "cdc": "https://www.cdcpakistan.com", "fmu": "https://www.fmu.gov.pk", "ccp": "https://www.cc.gov.pk", "ipo": "https://www.ipo.gov.pk"}
 
 OFFICIAL_LINKS = {}
-for _reg in ("fmu", "cdc", "ipo"):
+for _reg in ("fmu", "cdc", "ipo", "psx"):
     _p = ROOT / f"data/notifications-sources/{_reg}-links.json"
     if _p.exists(): OFFICIAL_LINKS[_reg] = json.loads(_p.read_text())["urls"]
 

@@ -451,7 +451,7 @@
   }
   function applyLang(root) { if (UR) trNode(root || document.body); }
   function startUrdu() {
-    var f = document.createElement('link'); f.rel = 'stylesheet'; f.href = 'https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600&display=swap'; document.head.appendChild(f);
+    // the Urdu font is part of assets/fonts.css (served from this site; fetched only when Arabic-script text is shown)
     var sc = document.createElement('script'); sc.src = BASE + 'assets/i18n-ur.js';
     sc.onload = function () {
       UR = window.LDB_UR; trNode(document.body);
@@ -494,7 +494,7 @@
   // ---------- long pages: fold into sections, one open at a time, with a sticky "you are here" ----------
   (function folds() {
     var all = $$('details.fold');
-    var actPage = !!$('.act-layout[data-act]'), nProv = $$('.provision').length, long = actPage && all.length > 1 && nProv > 60;
+    var actPage = !!$('.act-layout[data-act]'), nProv = $$('.provision').length, long = actPage && all.length > 1 && (nProv > 60 || document.querySelectorAll('details.part.lazy').length > 0);
     var tocFolds = $$('.toc-fold');
     function openFor(el) { for (var d = el && el.closest && el.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true; }
     function targetEl() { var id = decodeURIComponent(location.hash.slice(1)); return id ? document.getElementById(id) : null; }
@@ -508,7 +508,7 @@
     }
     function syncToc(t) { // open the contents group of the section being read
       var prov = t && t.closest && t.closest('.provision'); if (!prov) return;
-      var a = $('.toc-list a[href="#' + prov.id + '"]'); if (a) { openFor(a); }
+      var a = $('.toc-list a[href$="#' + prov.id + '"]'); if (a) { openFor(a); }
     }
     initial();
     var t0 = targetEl(); if (t0) setTimeout(function () { t0.scrollIntoView(); }, 50);
@@ -523,7 +523,7 @@
     if (!actPage) return;
     // position chip and contents highlight
     var provs = $$('.provision'), chip = $('#pos-chip'), links = {}, cur = null, unit = layoutEl ? layoutEl.dataset.unit : '';
-    $$('.toc-list a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+    $$('.toc-list a[href*="#"]').forEach(function (a) { links[a.getAttribute('href').split('#').pop()] = a; });
     var visible = [];
     var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
       es.forEach(function (e) { var i = visible.indexOf(e.target); if (e.isIntersecting && i < 0) visible.push(e.target); if (!e.isIntersecting && i >= 0) visible.splice(i, 1); });
@@ -539,6 +539,7 @@
         var box = $('#toc'); if (box && box.scrollHeight > box.clientHeight && getComputedStyle(box).position !== 'fixed') { var off = a.getBoundingClientRect().top - box.getBoundingClientRect().top; if (off < 60 || off > box.clientHeight - 60) box.scrollTop += off - box.clientHeight / 2; } }
     }, { rootMargin: '-130px 0px -65% 0px' }) : null;
     if (io) provs.forEach(function (p) { io.observe(p); });
+    document.addEventListener('ldb:provisions', function (e) { if (io) $$('.provision', e.detail.root).forEach(function (p) { io.observe(p); }); });
 
     // contents as a bottom sheet on narrow screens
     var tocBtn = $('#toc-open'), toc = $('#toc');

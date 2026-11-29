@@ -173,13 +173,17 @@
     getJSON('notifications/by-law/' + actId + '.json').then(function (m) {
       data = m; m.rows.forEach(function (r) { byId[r.i] = r; });
       // a small "Notifications (n)" button under each section heading that has some
-      $$('.provision').forEach(function (p) {
-        var n = (m.sections[p.id] || []).length; if (!n) return;
+      function addBadges(root) {
+      $$('.provision', root).forEach(function (p) {
+        var n = (m.sections[p.id] || []).length; if (!n || $('.nf-badge', p)) return;
         var head = $('.prov-head', p); if (!head) return;
         var b = document.createElement('button'); b.type = 'button'; b.className = 'nf-badge'; b.textContent = 'Notifications (' + n + ')'; b.setAttribute('aria-label', n + ' notification' + (n === 1 ? '' : 's') + ' on this section');
         b.addEventListener('click', function () { current = p.id; show(p.id); if (window.matchMedia('(max-width: 1280px)').matches) openSheet(true, p.id); else { var pn = $('#nf-panel'); if (pn) pn.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } });
         head.appendChild(b);
       });
+      }
+      addBadges(document);
+      document.addEventListener('ldb:provisions', function (e) { addBadges(e.detail.root); });
       if (current) show(current);
     });
     document.addEventListener('ldb:section', function (e) { current = e.detail.id; show(current); });

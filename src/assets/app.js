@@ -177,7 +177,9 @@
     var actTitle = actEl.dataset.actTitle;
     var unit = actEl.dataset.unit;
 
-    document.querySelectorAll('.provision').forEach(function (prov) {
+    function bindProvision(prov) {
+      if (prov.dataset.bound) return;
+      prov.dataset.bound = '1';
       var no = prov.dataset.no;
       var pin = prov.querySelector('[data-action="pin"]');
       function syncPin() {
@@ -222,6 +224,70 @@
           toast(added ? 'Saved to My shelf' : 'Removed from My shelf');
         }
       });
+    }
+    document.querySelectorAll('.provision').forEach(bindProvision);
+
+    // Large laws: Parts after the first are fetched when opened (each is also a page of its own, part-N.html).
+    var loadingParts = {};
+    function loadPart(d) {
+      if (!d.classList.contains('lazy')) return Promise.resolve(false);
+      if (loadingParts[d.id]) return loadingParts[d.id];
+      d.setAttribute('aria-busy', 'true');
+      loadingParts[d.id] = fetch(d.dataset.src)
+        .then(function (r) { if (!r.ok) throw new Error('part'); return r.text(); })
+        .then(function (html) {
+          var src = new DOMParser().parseFromString(html, 'text/html').getElementById(d.id);
+          if (!src) throw new Error('part');
+          Array.prototype.slice.call(d.children).forEach(function (c) { if (c.tagName !== 'SUMMARY') d.removeChild(c); });
+          Array.prototype.slice.call(src.children).forEach(function (c) { if (c.tagName !== 'SUMMARY') d.appendChild(document.importNode(c, true)); });
+          d.classList.remove('lazy');
+          d.removeAttribute('aria-busy');
+          d.querySelectorAll('.provision').forEach(bindProvision);
+          if (typeof setNotes === 'function' && showNotes && showNotes.checked) setNotes(true);
+          if (typeof tocItems !== 'undefined') tocItems = null;
+          document.dispatchEvent(new CustomEvent('ldb:provisions', { detail: { root: d } }));
+          return true;
+        })
+        .catch(function () {
+          d.removeAttribute('aria-busy');
+          loadingParts[d.id] = null;
+          var n = d.querySelector('.lazy-note');
+          if (n) n.textContent = 'This part could not be loaded. Open it as its own page: ' + d.id.replace('fold-', '') + '.';
+          return false;
+        });
+      return loadingParts[d.id];
+    }
+    function loadAll() {
+      return Promise.all(Array.prototype.map.call(document.querySelectorAll('details.part.lazy'), function (d) { return loadPart(d); }));
+    }
+    document.querySelectorAll('details.part.lazy').forEach(function (d) {
+      d.addEventListener('toggle', function () { if (d.open) loadPart(d); });
+    });
+    // the Part that holds a provision, found through the contents list
+    function ensureHash() {
+      var id = location.hash && decodeURIComponent(location.hash.slice(1));
+      if (!id || document.getElementById(id)) return Promise.resolve(false);
+      var a = document.querySelector('.toc-list a[href$="#' + id + '"]');
+      var fold = a && a.closest('details.toc-fold');
+      var d = fold && document.getElementById(fold.dataset.part);
+      if (!d || !d.classList.contains('lazy')) return Promise.resolve(false);
+      d.open = true;
+      return loadPart(d);
+    }
+    // a contents link to a later Part points at that Part's page (works without scripts); with scripts the Part opens here
+    var tocList = document.querySelector('.toc-list');
+    if (tocList) tocList.addEventListener('click', function (e) {
+      var a = e.target.closest('a');
+      var h = a && a.getAttribute('href');
+      var i = h ? h.indexOf('.html#') : -1;
+      if (i < 0 || h.indexOf('part-') !== 0) return;
+      e.preventDefault();
+      var id = h.slice(i + 6);
+      if (location.hash === '#' + id) ensureHash().then(function () { var el = document.getElementById(id); if (el) el.scrollIntoView(); });
+      else location.hash = '#' + id;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (b) {
+      b.addEventListener('click', function () { loadAll().then(function () { window.print(); }); });
     });
 
     // Contents filter: matches the words of each provision's full text, not only its heading,
@@ -235,7 +301,7 @@
         document.querySelectorAll('.toc-list > li').forEach(function (part) {
           part.querySelectorAll('ol li').forEach(function (li) {
             var a = li.querySelector('a');
-            var id = a && decodeURIComponent((a.getAttribute('href') || '').slice(1));
+            var id = a && decodeURIComponent((a.getAttribute('href') || '').split('#').pop());
             var prov = id && document.getElementById(id);
             var badge = document.createElement('span');
             badge.className = 'toc-hits';
@@ -257,7 +323,7 @@
           .then(function (j) { sched = j ? j.s.map(function (x) { return norm(x.x); }) : []; run(); })
           .catch(function () { sched = []; });
       };
-      filter.addEventListener('input', function () { loadSched(); run(); });
+      filter.addEventListener('input', function () { loadSched(); loadAll().then(function () { run(); }); });
       function run() {
         if (!tocItems) prepare();
         var q = norm(filter.value.trim());
@@ -317,20 +383,23 @@
       if (d) d.open = true;
       return el;
     }
-    window.addEventListener('hashchange', revealHash);
+    window.addEventListener('hashchange', function () { ensureHash().then(function (loaded) { var el = revealHash(); if (loaded && el) el.scrollIntoView(); }); });
 
     // Highlight search terms passed from the search page (?hl=...)
     var hl = new URLSearchParams(location.search).get('hl');
-    var target = revealHash();
-    if (hl && target) {
-      var terms = parseQuery(hl).terms;
-      var blocks = target.matches('li') ? [target] : target.querySelectorAll('.prov-body p');
-      Array.prototype.forEach.call(blocks, function (p) {
-        p.innerHTML = highlight(p.textContent, terms);
-      });
-      target.classList.add('flash');
-      target.scrollIntoView({ block: 'center' });
-    }
+    ensureHash().then(function (loaded) {
+      var target = revealHash();
+      if (loaded && target) target.scrollIntoView();
+      if (hl && target) {
+        var terms = parseQuery(hl).terms;
+        var blocks = target.matches('li') ? [target] : target.querySelectorAll('.prov-body p');
+        Array.prototype.forEach.call(blocks, function (p) {
+          p.innerHTML = highlight(p.textContent, terms);
+        });
+        target.classList.add('flash');
+        target.scrollIntoView({ block: 'center' });
+      }
+    });
   }
 
   // ---------- search ----------

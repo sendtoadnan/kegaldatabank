@@ -70,7 +70,8 @@ function emphasise(html, act) {
 
 const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
-export function build({ outDir = path.join(ROOT, 'dist'), dataDir } = {}) {
+// LDB_DIST: build somewhere else (e.g. outside an iCloud-synced folder, where deleting and rewriting 1.5 GB can stall); Netlify publishes dist/
+export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist'), dataDir } = {}) {
   const library = loadLibrary(dataDir);
   const errors = validateLibrary(library);
   const extras = loadExtras(dataDir);
@@ -152,9 +153,9 @@ ${['workspace', 'compare', 'shelf'].includes(page) ? '<meta name="robots" conten
 <meta name="theme-color" content="#1f3a5f">
 <link rel="manifest" href="${base}manifest.webmanifest">
 <link rel="icon" href="${base}assets/icon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="preload" href="${base}assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${base}assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="${base}assets/fonts.css">
 <link rel="stylesheet" href="${base}assets/styles.css">
 <link rel="stylesheet" href="${base}assets/workbench.css">
 <script>try{var d=document.documentElement,t=localStorage.getItem('ldb-theme');if(t)d.dataset.theme=t;var z=JSON.parse(localStorage.getItem('ldb-size')||'""');if(z)d.dataset.size=z;if(JSON.parse(localStorage.getItem('ldb-lang')||'"en"')==='ur'){d.lang='ur';d.dir='rtl';}}catch(_){}</script>
@@ -391,19 +392,19 @@ ${body}
     const schedAnchor = (k) => `sched-${k + 1}`;
     const inlineScheds = (act.schedules || []).map((x, k) => [x, k]).filter(([x]) => x.text);
     const pdfScheds = (act.schedules || []).filter((x) => !x.text);
+    // Large laws: only the first Part is in the page; the others are loaded when opened (and are pages of their own: part-N.html)
+    const lazyParts = !act.pdfOnly && act.parts.length >= 3 && provisionCount(act) >= 120;
     const toc = act.parts
       .map(
         (p, pi) => `
         <li class="toc-group"><details class="toc-fold"${act.parts.length < 2 || act.parts.reduce((n, q) => n + q.sections.length, 0) <= 60 || pi === 0 ? ' open' : ''} data-part="fold-part-${pi + 1}"><summary class="toc-part">${e(p.heading)} <span class="toc-n">${p.sections.length}</span></summary>
-          <ol>${p.sections.map((s) => `<li><a href="#${provisionAnchor(s.no)}"><span class="toc-no">${e(displayNo(s.no))}</span> ${e(s.title || '—')}</a></li>`).join('')}</ol>
+          <ol>${p.sections.map((s) => `<li><a href="${lazyParts && pi > 0 ? `part-${pi + 1}.html` : ''}#${provisionAnchor(s.no)}"><span class="toc-no">${e(displayNo(s.no))}</span> ${e(s.title || '—')}</a></li>`).join('')}</ol>
         </details></li>`
       )
       .join('') + (inlineScheds.length ? `<li><span class="toc-part"><a href="#schedules">Schedules, annexures and forms</a></span><ol>${inlineScheds.map(([x, k]) => `<li><a href="#${schedAnchor(k)}">${e(x.title)}</a></li>`).join('')}</ol></li>` : '');
 
-    const parts = act.parts
-      .map(
-        (p, pi) => `
-      <details class="part fold" id="fold-part-${pi + 1}"${act.parts.length < 2 || act.parts.reduce((n, q) => n + q.sections.length, 0) <= 60 || pi === 0 ? ' open' : ''}>
+    const partHtml = (p, pi, forceOpen) => `
+      <details class="part fold" id="fold-part-${pi + 1}"${forceOpen || act.parts.length < 2 || act.parts.reduce((n, q) => n + q.sections.length, 0) <= 60 || pi === 0 ? ' open' : ''}>
         <summary class="part-sum"><h2 class="part-heading">${e(p.heading)}</h2><span class="part-count">${p.sections.length} ${act.unit.toLowerCase()}${p.sections.length === 1 ? '' : 's'}</span></summary>
         ${noteList(p.fn, 'Amendment notes on this heading', `part-${pi + 1}`)}
         ${p.sections
@@ -437,7 +438,14 @@ ${body}
         </article>`;
           })
           .join('')}
-      </details>`
+      </details>`;
+    // Large laws: only the first Part is in the page; the others are loaded when opened (and are pages of their own: part-N.html)
+    const parts = act.parts
+      .map((p, pi) =>
+        lazyParts && pi > 0
+          ? `
+      <details class="part fold lazy" id="fold-part-${pi + 1}" data-src="part-${pi + 1}.html"><summary class="part-sum"><h2 class="part-heading">${e(p.heading)}</h2><span class="part-count">${p.sections.length} ${act.unit.toLowerCase()}${p.sections.length === 1 ? '' : 's'}</span></summary><p class="lazy-note muted small">Loaded when opened. <a href="part-${pi + 1}.html">Open this part as its own page</a>.</p></details>`
+          : partHtml(p, pi)
       )
       .join('');
 
@@ -534,7 +542,7 @@ ${body}
         </span>
       </div>
       <nav class="reader-tabs" aria-label="This instrument">${act.parts.length ? '<button type="button" class="tabs-contents" id="toc-open" aria-controls="toc" aria-expanded="false">Contents</button>' : ''}${act.parts.length && byLaw.has(act.id) ? '<button type="button" class="tabs-contents tabs-nf" id="nf-open" aria-expanded="false">On this section</button>' : ''}<a href="#top-text" class="on">Text</a>${act.schedules?.length ? '<a href="#schedules">Schedules and forms</a>' : ''}${kids.length || register || cmp ? '<a href="#related">Related</a>' : ''}${byLaw.has(act.id) ? `<a href="notifications.html">Notifications <span class="tag">${byLaw.get(act.id).length}</span></a>` : ''}<a href="#about">About this edition</a>${act.parts.length > 1 ? '<span class="pos-chip" id="pos-chip" aria-hidden="true"></span>' : ''}</nav>
-      ${act.parts.length > 1 ? '<p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all parts</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all parts</button></p>' : ''}
+      ${act.parts.length > 1 ? `<p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all parts</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all parts</button>${lazyParts ? ' <span class="muted">Parts load as you open them: use Expand all before searching this page with Ctrl+F.</span>' : ''}</p>` : ''}
       <span id="top-text"></span>
       ${act.preamble ? `<p class="preamble">${e(stripMarkers(act.preamble))}</p>` : ''}
       ${noteList(act.frontNotes, 'Amendment notes on the title and enacting text', 'front')}
@@ -543,7 +551,7 @@ ${body}
       ${caution}
       ${sourceNotes}
       ${pdfOnly}
-      ${act.parts.length ? `<div class="act-actions"><button type="button" class="btn" onclick="window.print()">Print</button>${hasNotes(act) ? `
+      ${act.parts.length ? `<div class="act-actions"><button type="button" class="btn" data-print>Print</button>${hasNotes(act) ? `
         <label class="toggle"><input type="checkbox" id="show-notes"> Show amendment notes</label>` : ''}</div>` : ''}
       ${parts}
       ${schedules}
@@ -556,6 +564,32 @@ ${body}
       `acts/${act.id}/index.html`,
       layout({ title: `${act.title} — ${site.name}`, description: `${act.title} (${act.number}): full text with contents, citations and related rules.`, base, body, page: 'act' })
     );
+
+    if (lazyParts) {
+      act.parts.forEach((p, pi) => {
+        if (pi === 0) return;
+        const prev = pi > 1 ? `<a href="part-${pi}.html">← ${e(act.parts[pi - 1].heading)}</a>` : `<a href="index.html">← Start of the law</a>`;
+        const next = pi < act.parts.length - 1 ? `<a href="part-${pi + 2}.html">${e(act.parts[pi + 1].heading)} →</a>` : '';
+        write(
+          `acts/${act.id}/part-${pi + 1}.html`,
+          layout({
+            title: `${act.title}: ${p.heading} (${act.unit.toLowerCase()} ${displayNo(p.sections[0].no)} to ${displayNo(p.sections[p.sections.length - 1].no)}) — ${site.name}`,
+            description: `${p.heading} of ${act.title}: ${p.sections.length} ${act.unit.toLowerCase()}${p.sections.length === 1 ? '' : 's'}.`,
+            base,
+            page: 'act',
+            body: `
+  <div class="act-layout no-toc" data-act="${act.id}" data-act-title="${e(act.title)}" data-unit="${e(act.unit)}"${byLaw.has(act.id) ? ` data-notif="${byLaw.get(act.id).length}"` : ''}>
+    <article class="act">
+      <p class="crumbs"><a href="${base}index.html">Library</a> / <a href="index.html">${e(act.title)}</a></p>
+      <h1>${e(act.title)}</h1>
+      <p class="part-nav">${prev}${next ? ` · ${next}` : ''} · <a href="index.html">Contents of the whole law</a></p>
+      ${partHtml(p, pi, true)}
+    </article>
+  </div>`,
+          })
+        );
+      });
+    }
 
     // ---------- register of rules, regulations and notifications made under the Act ----------
     if (register) {
@@ -1399,7 +1433,14 @@ ${body}
 
   // ---------- static assets ----------
   const assetsDir = path.join(ROOT, 'src', 'assets');
-  for (const f of fs.readdirSync(assetsDir)) write(`assets/${f}`, fs.readFileSync(path.join(assetsDir, f)));
+  const copyAssets = (dir, rel) => {
+    for (const f of fs.readdirSync(dir)) {
+      const full = path.join(dir, f);
+      if (fs.statSync(full).isDirectory()) copyAssets(full, `${rel}${f}/`);
+      else write(`assets/${rel}${f}`, fs.readFileSync(full));
+    }
+  };
+  copyAssets(assetsDir, '');
 
   write(
     'manifest.webmanifest',

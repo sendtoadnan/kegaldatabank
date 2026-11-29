@@ -4,6 +4,11 @@
   {
    "date": "2026-11-29",
    "kind": "Updated",
+   "text": "Large laws open much faster: each later Part is fetched when opened (the Companies Act page is 168 KB instead of 1.8 MB); fonts are now served from this site and a content security policy is in force"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "Updated",
    "text": "FMU, CDC and IPO Pakistan notifications now open on the regulator's own file (found by reading their websites) and are read for the sections they act under, like FBR's"
   },
   {
