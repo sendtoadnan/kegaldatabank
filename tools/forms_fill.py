@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE = Path.home() / "Library/Caches/kegaldatabank-ocr"
 iid = next(a for a in sys.argv[1:] if not a.startswith("--") and not a.isdigit())
 APPLY = "--apply" in sys.argv
+CAP = 700            # lines of a block read from the PDF; a longer block ends with a note that points to the PDF page where it goes on
 path = ROOT / "data/acts" / f"{iid}.json"
 a = json.loads(path.read_text())
 pdf = ROOT / "sources/pdf" / a["sourcePdf"]
@@ -64,7 +65,7 @@ for li, key, t in cands:
 bounds = sorted(set([c[0] for c in cands] + [len(lines)]))
 new = []
 for li, key, t in todo:
-    end = next((b for b in bounds if b > li), len(lines)); end = min(end, li + 160)
+    full = next((b for b in bounds if b > li), len(lines)); end = min(full, li + CAP); cut = full > end
     pg = lines[li][0]; body = [x[1] for x in lines[li + 1:end]]
     paras = []
     for b in body:
@@ -72,6 +73,7 @@ for li, key, t in todo:
         if paras and not re.match(r"^(\(?[0-9]{1,2}[.)]|\([a-z]{1,3}\)|\([ivx]+\)|[A-Z][A-Z ]{6,}$)", b) and not paras[-1].endswith((":", ".", ";", "]")): paras[-1] += " " + b
         else: paras.append(b)
     title = re.sub(r"\s+", " ", t + (" " + lines[li + 1][1] if li + 1 < len(lines) and lines[li + 1][1][:1] in "[(" else "")).strip()
+    if cut: paras.append(f"[This form continues in the official PDF from page {lines[end][0]}: the text shown here stops after {CAP} lines.]")
     new.append({"title": title, "page": pg, "text": paras or ["(See the PDF.)"]})
 print(f"{iid}: {len(cands)} headings in the PDF, {len(todo)} missing from the site:")
 for n in new: print(f"   p{n['page']:<4} {n['title'][:70]}  [{len(n['text'])} paras]")
