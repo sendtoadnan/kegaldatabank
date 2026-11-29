@@ -13,7 +13,9 @@
     "serve": "node scripts/build.mjs && node scripts/serve.mjs",
     "import": "node scripts/import-text.mjs",
     "test": "node --test test/*.test.mjs",
-    "check-updates": "node scripts/check_updates.mjs"
+    "check-updates": "node scripts/check_updates.mjs",
+    "build:local": "LDB_DIST=$HOME/Library/Caches/kegaldatabank/dist node scripts/build.mjs",
+    "serve:local": "LDB_DIST=$HOME/Library/Caches/kegaldatabank/dist node scripts/serve.mjs"
   },
   "license": "UNLICENSED"
 }

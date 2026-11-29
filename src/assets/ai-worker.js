@@ -1,17 +1,18 @@
 // Search by meaning. Runs on the reader's own device, in a background thread: the model and
-// library code download once from public hosts, and nothing the reader types leaves the device.
-import { pipeline, env } from 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js';
+// library code are served from this site (assets/ai/, downloaded once, then cached by the browser), and nothing the reader types leaves the device.
+import { pipeline, env } from './ai/transformers.min.js';
 
 const EMBED_MODEL = 'Xenova/bge-small-en-v1.5';
-const EMBED_REVISION = 'ea104dacec62c0de699686887e3f920caeb4f3e3';
 const QUERY_PREFIX = 'Represent this sentence for searching relevant passages: ';
 const MIN_SCORE = 0.6;
-env.allowLocalModels = false;
+env.allowLocalModels = true;
+env.allowRemoteModels = false;
+env.localModelPath = new URL('./ai/models/', import.meta.url).href;
+env.backends.onnx.wasm.wasmPaths = new URL('./ai/', import.meta.url).href;
 
 let embedder;
 function loadEmbedder() {
   embedder = embedder || pipeline('feature-extraction', EMBED_MODEL, {
-    revision: EMBED_REVISION,
     dtype: 'q8',
     device: 'wasm',
     progress_callback: (p) => {

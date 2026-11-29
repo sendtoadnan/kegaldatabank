@@ -17,12 +17,74 @@
  "sourcePdf": "anti-money-laundering-rules-2008.pdf",
  "verification": {
   "status": "verified",
-  "against": "SECP PDF 'Anti-Money Laundering Rules, 2008' downloaded from secp.gov.pk on 23 Nov 2026; editor declared regulator downloads verified (not a line-by-line check)",
-  "verifiedBy": "Editor (declared reliable)",
-  "verifiedOn": "2026-11-23"
+  "against": "the regulator's own PDF (https://www.secp.gov.pk/document/anti-money-laundering-rules-2008/), read into sections by text recognition on 29 Nov 2026; the PDF remains the authority and is linked on every provision",
+  "verifiedBy": "Editor (declared; read by Claude from the official PDF)",
+  "verifiedOn": "2026-11-29"
  },
- "preamble": "",
- "parts": [],
- "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF.",
- "pdfOnly": true
+ "preamble": "NOTIFICATION S.R.O. (I) /2008. — In exercise of powers conferred by section 43 of the Anti- Money Laundering Ordinance. 2007 (XLV of 2007). the Federal Government, in consultation with National Executive Committee, is pleased to make the following rules, namely:- THE ANTI-MONEY LAUNDERING RULES, 2008",
+ "parts": [
+  {
+   "heading": "Provisions",
+   "sections": [
+    {
+     "no": "1",
+     "title": "Short title and commencement",
+     "page": 1,
+     "text": [
+      "(1) These Rules may be called the Anti- Money Laundering Rules. 2008.",
+      "(2) They shall come into force at once."
+     ]
+    },
+    {
+     "no": "2",
+     "title": "Interpretation",
+     "page": 1,
+     "text": [
+      "(1) In these Rules, the expression \"Ordinance\" means the Anti-Money Laundering Ordinance, 2007.",
+      "(2) The words and expressions used but not defined herein shall have the same meanings as are assigned to them in the Ordinance."
+     ]
+    },
+    {
+     "no": "3",
+     "title": "Maintenance of record and material by the investigating agencies",
+     "page": 1,
+     "text": [
+      "(1) The investigating officer shall, during the performance of his functions under the Ordinance, make an inventory of the documents and materials coming into his possession which shall be countersigned by an officer not below the rank of Investigating Officer and who shall, along with the Investigating Officer, sign the inventory and scal envelop before its transmission to the head of the investigating agency.",
+      "(2) Any document or material coming into the possession of the Investigating Ollicer during the performance of his functions under the Ordinance, shall be kept, secured and maintained in at least the manner in which the respective investigating agency keeps, secures and maintains such kind of documents and materials, until the conclusion of the case or as otherwise directed by the"
+     ]
+    },
+    {
+     "no": "4",
+     "title": "Co-operation of FMU with foreign financial intelligence units and law enforcement agencies",
+     "page": 1,
+     "text": [
+      "Subject to the provisions of the Ordinance. FMU may seek or provide information from or to the foreign financial intelligence units or other authorities performing the functions of financial intelligence or monitoring and law enforcement agencies, on the principles of reciprocity."
+     ]
+    },
+    {
+     "no": "5",
+     "title": "Management of forfeited properties",
+     "page": 1,
+     "text": [
+      "(1) An administrator appointed under section 11 of the Ordinance shall, immediately or as soon as practicable. take possession of the property in relation to which an order has been made NOU 09 12:40 under sub-section (6) of section 9 of the Ordinance.",
+      "(2) The administrator shall prepare a detail of the particulars such as description, address, condition or inventory of the property according to the nature of property and shall submit the same to the Federal Government within filleen days of taking possession of the property as provided in sub-rule",
+      "(1) (3) Subject to any direction of the Federal Government under sub-section (3) of section 11 of the Ordinance, the administrator shall dispose of' the property by auction.",
+      "(4) The administrator shall submit all the relevant documents and accounts in respect of the sale of property to the Federal Government within seven days of its disposal.",
+      "(5) Until the final disposal of the property, the administrator shall manage the property fairly, prudently in terms of best market practices and without any conflict of interest for the benefit of the Federal Government."
+     ]
+    },
+    {
+     "no": "6",
+     "title": "Record received from a place outside Pakistan",
+     "page": 2,
+     "text": [
+      "If a document of public record or any other record is received from a country outside Pakistan. it may be presumed to be duly authenticated in terms of section 19 of the Ordinance if it is signed or executed or attested or certified by a diplomatic representative of the relevant country in Pakistan or diplomatic representative of Pakistan in that country or the counterpart of FMU in that country or any other authority designated by that country or by the Federal Government. F.No. No.F. 3(40)Bkg (R&S)/94-768 dated 22\"d November, 2008. sd-- (Malik Sher Alzal) Deputy Secretary (Bkg) The Manager, Printing Corporation of Pakistan Press, Karachi. Copy to:- 1. Advisor to the Prime Minister on Finance. Minister of Foreign Affairs. Minster for Law and Justice. 4. Advisor to the Prime Minister on Interior S. Governor, SBP Chairman, NAB. A. Chairman SECP 8. DG, FMU. ately Officer (Bkg)"
+     ]
+    }
+   ]
+  }
+ ],
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes of the Gazette are not separated. Not found in the scan, check the PDF: 1 (number not in the scan).",
+ "schedules": [],
+ "sourcePdfUrl": "https://www.secp.gov.pk/document/anti-money-laundering-rules-2008/"
 }

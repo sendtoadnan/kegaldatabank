@@ -180,4 +180,10 @@ Updated whenever Claude asks for something or you report back. Status: Done / Pe
 | 104 | Claude | Re-verify unverified laws: 3 more verified (CCP Appeal Rules, CCP Investment Regulations, PSC CG Rules 2013); 5 remain (Buy-back 1999 amended since, Collateral Management 2017, Securities and Exchange Rules 1971, NBFC Prudential Regulations, Consumer Finance: no official file found) | Done 29 Nov 2026 (partly) |
 | 105 | You | Urdu review: open docs/URDU_REVIEW.html, correct, Export, then `python3 tools/urdu_review.py --merge file.json` | Waiting |
 | 106 | You | Screen reader pass per docs/SCREEN_READER_CHECK.md | Waiting |
+| 107 | Claude | Workspace redesign (dashboard), SECP laws page retired, Sources moved to footer, IPO laws/rules/guidelines hosted in Notifications | Done 29 Nov 2026 |
+| 108 | Claude | Remaining PDF-only laws to convert (see CLAUDE.md for the list): needs a layout-aware parser for each | Pending |
+| 109 | You | Spot-check the converted laws against their PDFs (gaps are listed in each law's caution) | Waiting |
+| 110 | Claude | PSX Rule Book (222 pp) and CDC Regulations (252 pp) are the last PDF-only; replace page-by-page fallbacks by real provisions when a layout-aware parser exists; re-download FE Manual chapters from SBP (changed since 23 Nov) | Pending |
+| 110a | Claude | Task 110 done 29 Nov 2026: PSX Rule Book and CDC Regulations read into chapters and clauses; FE Manual files are identical to SBP's (no re-download needed) | Done |
+| 111 | Claude | EPZA added (laws, notifications); six 'can do' items done: self-hosted search, Compare speed, Ctrl+F, gap fill (2 of 61 recovered: the rest are omitted provisions or text not in the scan), build:local, ITR Part II page index | Done 29 Nov 2026 |
 

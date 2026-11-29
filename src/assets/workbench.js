@@ -258,7 +258,9 @@
     var selA = $('#cmp-a'), selB = $('#cmp-b'), note = $('#cmp-note'), sync = $('#cmp-sync'), diffBox = $('#cmp-diff');
     var panes = { a: $('#pane-a'), b: $('#pane-b') };
     var state = { a: null, b: null, pairs: [], map: { a: {}, b: {} }, lock: 0 };
-    var params = new URLSearchParams(location.search);
+    var params = new URLSearchParams(location.search), textCache = {};
+    // start downloading the two texts at once, in parallel with the law list and the matched-section table
+    (function () { var a0 = params.get('a') || 'companies-act-2017', b0 = params.get('b') || (a0 === 'companies-act-2017' ? 'companies-ordinance-1984' : ''); if (/^[a-z0-9-]+$/.test(a0)) fetchText(a0).catch(function () {}); if (/^[a-z0-9-]+$/.test(b0)) fetchText(b0).catch(function () {}); })();
     Promise.all([loadActs(), fetch(BASE + 'comparison/pairs.json').then(function (r) { return r.json(); })]).then(function (r) {
       actList = r[0]; var acts = r[0].filter(function (a) { return !a.pdf; }); state.pairs = r[1];
       var opts = acts.map(function (a) { return '<option value="' + esc(a.id) + '">' + esc(a.t) + '</option>'; }).join('');
@@ -300,9 +302,9 @@
         var shelf = load(K.shelf, []); if (!shelf.some(function (x) { return x.act === data.id && x.no === s.no; })) shelf.unshift({ act: data.id, anchor: s.anchor, no: s.no, unit: data.unit, title: s.title, actTitle: data.title, cite: citeOf(side, s) });
         save(K.shelf, shelf); $('#insp-msg').textContent = 'Saved to your shelf.';
       });
-      $$('[data-jump]', box).forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var t = $('.cmp-sec[data-key="' + a.dataset.jump.replace(/"/g, '\\"') + '"]', panes[other]); if (t) { state.lock = 0; scrollTo(other, t); mark(other, t); } }); });
+      $$('[data-jump]', box).forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); ensureAll(); var t = $('.cmp-sec[data-key="' + a.dataset.jump.replace(/"/g, '\\"') + '"]', panes[other]); if (t) { state.lock = 0; scrollTo(other, t); mark(other, t); } }); });
     }
-    function fetchText(id) { return fetch(BASE + 'text/' + id + '.json').then(function (r) { return r.json(); }); }
+    function fetchText(id) { return textCache[id] || (textCache[id] = fetch(BASE + 'text/' + id + '.json').then(function (r) { return r.json(); })); }
     function go() {
       history.replaceState(null, '', '?a=' + selA.value + '&b=' + selB.value);
       note.textContent = 'Loading…';
@@ -311,7 +313,7 @@
         var mapped = Object.keys(state.map.a).length;
         diffBox.disabled = !mapped; if (!mapped) diffBox.checked = false;
         recordSplit(); renderTabs();
-        var wantSec = params.get('sec'); if (wantSec && !state.jumped) { state.jumped = 1; var el = $('.cmp-sec[data-key="' + wantSec.replace(/"/g, '\\"') + '"]', panes.a); if (el) { setTimeout(function () { state.lock = 0; scrollTo('a', el); inspect('a', wantSec); }, 200); } }
+        var wantSec = params.get('sec'); if (wantSec && !state.jumped) { state.jumped = 1; ensureAll(); var el = $('.cmp-sec[data-key="' + wantSec.replace(/"/g, '\\"') + '"]', panes.a); if (el) { setTimeout(function () { state.lock = 0; scrollTo('a', el); inspect('a', wantSec); }, 200); } }
         note.textContent = mapped ? 'Matched sections: choose or scroll to a section on either side and the other follows. Matches are found automatically; confirm before relying on them.' : 'These two laws have no section matches, so each side scrolls on its own (or in proportion, with “Scroll together”).';
       });
     }
@@ -342,25 +344,54 @@
       while (j < m) push(rb, 'ins', y[j++]);
       return [out(ra), out(rb)];
     }
+    // The two texts are drawn in pieces: the first screenful at once, the rest in small chunks while the reader starts, so the page is
+    // usable at once. ensureAll() draws what is left (before a jump or when a matching section is not on the page yet).
+    var FIRST = 30, CHUNK = 80, rest = null, restTimer = 0;
     function renderAll() {
-      var other = { a: 'b', b: 'a' }, diff = diffBox.checked;
+      var other = { a: 'b', b: 'a' }, diff = diffBox.checked, pending = {};
+      clearTimeout(restTimer); rest = {};
       ['a', 'b'].forEach(function (side) {
         var data = state[side], oside = other[side], odata = state[oside];
         var byKey = {}; odata.p.forEach(function (s) { byKey[s.key] = s; });
         $('.cmp-count', panes[side]).textContent = data.p.length + ' ' + data.unit.toLowerCase() + 's · ' + (data.status === 'repealed' ? 'repealed' : 'in force') + (data.verified ? ' · checked' : '');
         var bodyEl = $('.cmp-body', panes[side]); bodyEl.setAttribute('role', 'region'); bodyEl.setAttribute('aria-label', data.title + ' (text)'); bodyEl.setAttribute('lang', 'en'); bodyEl.setAttribute('dir', 'ltr');
-        bodyEl.innerHTML = data.p.map(function (s) {
+        function one(s) {
           var m = state.map[side][s.key], html;
-          if (diff && m && m.to.length) {
-            var otherText = m.to.map(function (k) { return byKey[k] ? byKey[k].text : ''; }).join('\n');
-            // left: words only on this side in red; right: words only on this side in green
-            html = '<p>' + (side === 'a' ? diffHtml(s.text, otherText)[0] : diffHtml(otherText, s.text)[1]) + '</p>';
-          } else html = s.text.split('\n').map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+          // the word comparison is the slow part: sections are drawn plain and compared when they come near the screen
+          if (diff && m && m.to.length) pending[side + '\u0001' + s.key] = { s: s, other: m.to.map(function (k) { return byKey[k] ? byKey[k].text : ''; }).join('\n') };
+          html = s.text.split('\n').map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
           var tag = m && m.src === 'probable' ? ' <span class="src">probable match</span>' : '';
           return '<article class="cmp-sec" data-key="' + esc(s.key) + '"><h2><span class="no">' + esc(s.no) + '</span><a href="' + actUrl(data.id, s.anchor) + '">' + esc(s.title || 'Open ' + data.unit.toLowerCase() + ' ' + s.no) + '</a>' + tag + '</h2>' + html + '</article>';
-        }).join('');
+        }
+        bodyEl.innerHTML = data.p.slice(0, FIRST).map(one).join('');
+        rest[side] = { next: FIRST, one: one, body: bodyEl, list: data.p };
       });
-      ['a', 'b'].forEach(function (side) { bindPane(side); });
+      ['a', 'b'].forEach(function (side) { bindPane(side); watchDiffs(side, pending); });
+      restTimer = setTimeout(pump, 60);
+    }
+    function drawMore(side, n) {
+      var r = rest && rest[side]; if (!r || r.next >= r.list.length) return false;
+      var end = Math.min(r.list.length, r.next + n);
+      r.body.insertAdjacentHTML('beforeend', r.list.slice(r.next, end).map(r.one).join('')); r.next = end;
+      if (r.io) $$('.cmp-sec:not([data-obs])', r.body).forEach(function (el) { el.dataset.obs = '1'; if (r.pending[side + '\u0001' + el.dataset.key]) r.io.observe(el); });
+      return r.next < r.list.length;
+    }
+    function pump() {
+      var more = drawMore('a', CHUNK); more = drawMore('b', CHUNK) || more;
+      if (more) restTimer = setTimeout(pump, 30);
+    }
+    function ensureAll() { clearTimeout(restTimer); while (drawMore('a', 100000) || drawMore('b', 100000)); }
+    function watchDiffs(side, pending) {
+      var body = $('.cmp-body', panes[side]), r = rest[side]; r.pending = pending;
+      function fill(el) {
+        var job = pending[side + '\u0001' + el.dataset.key]; if (!job || el.dataset.done) return; el.dataset.done = '1';
+        var h = side === 'a' ? diffHtml(job.s.text, job.other)[0] : diffHtml(job.other, job.s.text)[1];
+        Array.prototype.slice.call(el.querySelectorAll(':scope > p')).forEach(function (q) { q.remove(); });
+        el.insertAdjacentHTML('beforeend', '<p>' + h + '</p>');
+      }
+      if (!('IntersectionObserver' in window)) { r.io = { observe: fill }; $$('.cmp-sec', body).forEach(function (el) { el.dataset.obs = '1'; fill(el); }); return; }
+      r.io = new IntersectionObserver(function (entries) { entries.forEach(function (en) { if (en.isIntersecting) { r.io.unobserve(en.target); fill(en.target); } }); }, { root: body, rootMargin: '600px 0px' });
+      $$('.cmp-sec', body).forEach(function (el) { el.dataset.obs = '1'; if (pending[side + '\u0001' + el.dataset.key]) r.io.observe(el); });
     }
     function topKey(side) {
       var body = $('.cmp-body', panes[side]), top = body.getBoundingClientRect().top + 8, secs = $$('.cmp-sec', body);
@@ -378,6 +409,7 @@
         state.lock = 1; setTimeout(function () { state.lock = 0; }, 120);
         if (m && m.to.length) {
           var t = $('.cmp-sec[data-key="' + m.to[0].replace(/"/g, '\\"') + '"]', panes[oside]);
+          if (!t) { ensureAll(); t = $('.cmp-sec[data-key="' + m.to[0].replace(/"/g, '\\"') + '"]', panes[oside]); }
           if (t) { scrollTo(oside, t); mark(side, el); mark(oside, t); return; }
         }
         if (!Object.keys(state.map.a).length) ob.scrollTop = (body.scrollTop / Math.max(1, body.scrollHeight - body.clientHeight)) * (ob.scrollHeight - ob.clientHeight);
@@ -387,6 +419,7 @@
       jump.onkeydown = function (e) {
         if (e.key !== 'Enter') return;
         var q = jump.value.trim().toLowerCase(); if (!q) return;
+        ensureAll();
         var secs = $$('.cmp-sec', body), hit = secs.filter(function (el) { return el.querySelector('.no').textContent.toLowerCase() === q; })[0] ||
           secs.filter(function (el) { return el.querySelector('a').textContent.toLowerCase().indexOf(q) >= 0; })[0] ||
           secs.filter(function (el) { return el.textContent.toLowerCase().indexOf(q) >= 0; })[0];

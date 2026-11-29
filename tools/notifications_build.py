@@ -26,11 +26,11 @@ OUT = ROOT / "data/notifications"
 HOST_MAX = 3_000_000
 args = sys.argv[1:]
 arg = lambda k, d=None: args[args.index(k) + 1] if k in args else d
-REGS = (arg("--regulators", "fbr,secp,psx,cdc,fmu,ccp,ipo")).split(",")
+REGS = (arg("--regulators", "fbr,secp,psx,cdc,fmu,ccp,ipo,epza")).split(",")
 NO_OCR = "--no-ocr" in args
 LIMIT = int(arg("--limit", 0) or 0)
 W = lambda s: re.findall(r"[^\W_]+", s.lower())
-NAMES = {"fbr": "Federal Board of Revenue", "secp": "SECP", "psx": "Pakistan Stock Exchange", "cdc": "Central Depository Company", "fmu": "Financial Monitoring Unit", "ccp": "Competition Commission of Pakistan", "ipo": "IPO Pakistan"}
+NAMES = {"fbr": "Federal Board of Revenue", "secp": "SECP", "psx": "Pakistan Stock Exchange", "cdc": "Central Depository Company", "fmu": "Financial Monitoring Unit", "ccp": "Competition Commission of Pakistan", "ipo": "IPO Pakistan", "epza": "Export Processing Zones Authority"}
 
 # ---------- laws of the library ----------
 LAWS = {}
@@ -186,10 +186,10 @@ SECP_LIST = json.loads((ROOT / "data/notifications-sources/secp-listing.json").r
 SECP_BY_SLUG = {}
 for kind, rows in SECP_LIST.items():
     for r in rows: SECP_BY_SLUG.setdefault(r["s"], r)
-SITES = {"psx": "https://www.psx.com.pk", "cdc": "https://www.cdcpakistan.com", "fmu": "https://www.fmu.gov.pk", "ccp": "https://www.cc.gov.pk", "ipo": "https://www.ipo.gov.pk"}
+SITES = {"psx": "https://www.psx.com.pk", "cdc": "https://www.cdcpakistan.com", "fmu": "https://www.fmu.gov.pk", "ccp": "https://www.cc.gov.pk", "ipo": "https://www.ipo.gov.pk", "epza": "https://epza.gov.pk"}
 
 OFFICIAL_LINKS = {}
-for _reg in ("fmu", "cdc", "ipo", "psx"):
+for _reg in ("fmu", "cdc", "ipo", "psx", "epza"):
     _p = ROOT / f"data/notifications-sources/{_reg}-links.json"
     if _p.exists(): OFFICIAL_LINKS[_reg] = json.loads(_p.read_text())["urls"]
 
@@ -284,24 +284,27 @@ def collect_other(reg, folder):
         m = re.match(r"^(?:.*?__)(.*)$", n); base = m.group(1) if m else n
         title = re.sub(r"\s*\(\d+\)$", "", re.sub(r"[_]+", " ", re.sub(r"\.pdf$", "", base, flags=re.I))).strip(" -")
         kind = classify(n)
+        epza_fix = {"sro amendment in sro 10761 2024 nscl": ("Amendment in S.R.O. 1076(I)/2024 (NSCL)", "1076(I)/2024", "2024-10-07"), "sro amendment in sro 13881 2023 allowed pkr": ("Amendment in S.R.O. 1388(I)/2023 (allowed in PKR)", "1388(I)/2023", "")}
+        _ef = epza_fix.get(re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()) if reg == "epza" else None
+        if _ef: title = _ef[0]
         dm = re.search(r"(20\d{2})[-_]?(\d{2})[-_]?(\d{2})", n) or None
         date = ""
         if dm:
             try: date = datetime(int(dm.group(1)), int(dm.group(2)), int(dm.group(3))).strftime("%Y-%m-%d")
             except Exception: pass
-        out.append(rec(id=f"{reg}-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:60] + "-" + hashlib.md5(n.encode()).hexdigest()[:5], reg=reg, kind=kind, no="", date=date, title=title, dept=NAMES[reg], pdf=str(p), default=None, text=True, size=p.stat().st_size, src=official_file(reg, n) or SITES[reg], srcl=NAMES[reg] + " website", fname=n))
+        out.append(rec(id=f"{reg}-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:60] + "-" + hashlib.md5(n.encode()).hexdigest()[:5], reg=reg, kind=kind, no=(_ef[1] if _ef else ""), date=(_ef[2] if _ef and _ef[2] else date), title=title, dept=NAMES[reg], pdf=str(p), default=None, text=True, size=p.stat().st_size, src=official_file(reg, n) or SITES[reg], srcl=NAMES[reg] + " website", fname=n))
     return out
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     allrecs = {}
     coll = {"fbr": collect_fbr, "secp": collect_secp, "psx": lambda: collect_other("psx", "Pakistan Stock Exchange"), "cdc": lambda: collect_other("cdc", "Central Depository Company"),
-            "fmu": lambda: collect_other("fmu", "Financial Monitoring Unit"), "ccp": lambda: collect_other("ccp", "Competition Commission of Pakistan"), "ipo": lambda: collect_other("ipo", "IPO Pakistan")}
+            "fmu": lambda: collect_other("fmu", "Financial Monitoring Unit"), "ccp": lambda: collect_other("ccp", "Competition Commission of Pakistan"), "ipo": lambda: collect_other("ipo", "IPO Pakistan"), "epza": lambda: collect_other("epza", "Export Processing Zones Authority")}
     for reg in REGS:
         recs = coll[reg]()
         if LIMIT: recs = recs[:LIMIT]
         # hosting: other regulators' notice-type documents up to 3 MB are copied into the repo
-        if reg in ("psx", "cdc", "fmu", "ccp", "ipo"):
+        if reg in ("psx", "cdc", "fmu", "ccp", "ipo", "epza"):
             keep = []
             hostdir = ROOT / "sources/pdf/notices" / reg; hostdir.mkdir(parents=True, exist_ok=True)
             known = hosted_hashes()

@@ -41,3 +41,21 @@ Home 96, Index 96, Search 95, Notifications hub 99, a law's Notifications tab 98
 
 Also: builds can be made outside an iCloud-synced folder with `LDB_DIST=/tmp/ldb-dist node scripts/build.mjs` (deleting and rewriting the 1.5 GB `dist/` stalled for over 30 minutes while iCloud synced it); `npm test` runs unchanged.
 
+## Audit of 29 Nov 2026 (after the Workspace dashboard and the reading versions)
+
+Tools: Lighthouse (mobile and desktop, 10 pages), axe-core 4.9 (12 pages, light and dark), own link and HTML audit of 697 pages (67,406 internal links), conversion check (`docs/CONVERSION_CHECK.md`), notification link check.
+
+| Page | Mobile perf | Desktop perf | Accessibility | Best practices | SEO |
+|---|---|---|---|---|---|
+| Home | 95 | 100 | 100 / 96 (fixed) | 100 | 100 |
+| Companies Act 2017 | 92 | 100 | 100 | 100 | 100 |
+| PSX Rule Book | 96 | 100 | 100 | 100 | 100 |
+| Trade Marks Rules 2004 | 88 | 100 | 100 | 100 | 100 |
+| Search | 95 -> 97 | 84 -> fixed (layout shift 0.33 -> 0) | 100 | 100 | 100 |
+| Notifications | 100 | 100 | 100 | 100 | 100 |
+| Workspace, Compare | 98, 73 | 100, 91 | 100 | 100 | 63 (not indexable on purpose) |
+
+Fixed: search layout shift (space reserved), the "Top" link inside a summary on the home page (axe: nested interactive), small "Top" link target, sections of the Compare page skip rendering off screen. Compare on a throttled phone is slow (LCP ~11 s) in local tests because the local server does not compress its two 0.8 MB text files; Netlify compresses them (re-measure on the preview). The 36 "broken" links are the root-absolute links of 404.html (correct on the live site).
+
+Notifications and sections (7,900 links checked, 0 broken anchors): FBR 4,225 notifications, 98% linked to a law, 50% to the section they are made under, 17% to sections they affect; SECP 1,321: 90%, 81%, 30%; FMU 101: 58% linked; CCP 77: 40%; IPO 27: 63%; PSX 188: 16% (most PSX notices are about trading and carry no section); CDC 40: 18%. A notification is linked only where its own text names the section, rule or schedule.
+

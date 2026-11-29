@@ -305,6 +305,19 @@
     "ipo-pakistan-service-rules-2022",
     "ipo-pakistan-financial-rules-2022"
    ]
+  },
+  {
+   "id": "export-zones",
+   "name": "Export processing zones",
+   "intro": "The Export Processing Zones Authority Ordinance, 1980, the rules made under it, the customs rules for the zones, the private and public participated zones rules, and the Authority's SROs and by-laws.",
+   "items": [
+    "epza-ordinance-1980",
+    "epza-rules-1981",
+    "customs-epz-rules-1981",
+    "private-public-participated-epz-rules-2023",
+    "epza-sros-standing-orders-public-notices",
+    "epza-building-by-laws"
+   ]
   }
  ]
 }
