@@ -186,4 +186,9 @@ Updated whenever Claude asks for something or you report back. Status: Done / Pe
 | 110 | Claude | PSX Rule Book (222 pp) and CDC Regulations (252 pp) are the last PDF-only; replace page-by-page fallbacks by real provisions when a layout-aware parser exists; re-download FE Manual chapters from SBP (changed since 23 Nov) | Pending |
 | 110a | Claude | Task 110 done 29 Nov 2026: PSX Rule Book and CDC Regulations read into chapters and clauses; FE Manual files are identical to SBP's (no re-download needed) | Done |
 | 111 | Claude | EPZA added (laws, notifications); six 'can do' items done: self-hosted search, Compare speed, Ctrl+F, gap fill (2 of 61 recovered: the rest are omitted provisions or text not in the scan), build:local, ITR Part II page index | Done 29 Nov 2026 |
+| 113 | Claude | Missing forms: Easy Exit EE-II to EE-IV and 40 other instruments filled from the official PDFs; remaining audit items (docs/FORMS_AUDIT.md) to check by hand | Done 29 Nov 2026 (partly) |
+| 114 | You | Spot-check a few filled forms (scan-based ones may have reading slips) against their PDF pages | Waiting |
+| 115 | Claude | Find a form page built (1,053 forms, annexures, schedules and appendices; search by number, code or words) | Done 29 Nov 2026 |
+| 116 | Claude | Forms audit: all 42 remaining items triaged; 7 laws got their missing forms/schedules (Patents Rules 44 forms and others) | Done 30 Nov 2026 |
+| 117 | You | Save the 27 circulars/S.R.O.s listed in docs/REGISTER_MISSING_NOTICES.md from SECP's website (so the Companies Act register can link them) | Waiting |
 

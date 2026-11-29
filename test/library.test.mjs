@@ -247,3 +247,30 @@ test('search by meaning covers every passage', () => {
   assert.equal(fs.statSync(path.join(outDir, 'ai-vectors.bin')).size, meta.prov.length * meta.dims);
   fs.rmSync(outDir, { recursive: true, force: true });
 });
+
+test('Find a form lists the forms of every law, including those that were once missing', () => {
+  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-forms-'));
+  build({ outDir });
+  const idx = JSON.parse(fs.readFileSync(path.join(outDir, 'forms-index.json'), 'utf8'));
+  assert.ok(idx.rows.length > 500, 'forms index is populated');
+  for (const no of ['ee2', 'ee3', 'ee4']) assert.ok(idx.rows.some((r) => r.i === 'companies-easy-exit-regulations-2014' && r.nk === no), `Easy Exit form ${no} is listed`);
+  assert.ok(idx.rows.some((r) => r.ty === 'Form' && r.nk === '9' && /Companies \(General Provisions and Forms\)/.test(r.lt)), 'Form 9 of the Companies Act forms is listed');
+  const page = fs.readFileSync(path.join(outDir, 'forms.html'), 'utf8');
+  assert.match(page, /role="combobox"/);
+  assert.match(page, /assets\/forms\.js/);
+});
+
+test('Companies Act register entries are linked to the library or to Notifications, not reported as missing', () => {
+  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-reg-'));
+  build({ outDir });
+  const rel = fs.readFileSync(path.join(outDir, 'acts/companies-act-2017/related.html'), 'utf8');
+  assert.doesNotMatch(rel, /Not in library yet/, 'the old blunt wording is gone');
+  assert.match(rel, /In Notifications/);
+  const part = pageWithParts(outDir, 'acts/companies-act-2017');
+  const s244 = part.slice(part.indexOf('id="s-244"'), part.indexOf('id="s-245"'));
+  assert.match(s244, /direction-no-16-of-2017\.pdf/, 'section 244 links the direction it is about');
+  assert.match(s244, /made under this section/, 'notices the hub links to the section are listed with how they relate');
+  const sec = fs.readFileSync(path.join(outDir, 'acts/securities-act-2015/index.html'), 'utf8');
+  assert.match(sec, /More in Securities market/, 'a law page lists the other instruments of its subject');
+});
+
