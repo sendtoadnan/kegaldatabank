@@ -10,3 +10,7 @@ verification/
 # duplicate downloads ("name 2.pdf") that macOS makes when a file already exists
 * 2.pdf
 * 2.docx
+
+# iCloud/OneDrive conflict copies ("name 2.ext")
+* 2.*
+* 2/
