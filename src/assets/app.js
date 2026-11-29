@@ -177,10 +177,13 @@
     var actTitle = actEl.dataset.actTitle;
     var unit = actEl.dataset.unit;
 
-    document.querySelectorAll('.provision').forEach(function (prov) {
+    function bindProvision(prov) {
+      if (prov.dataset.bound) return;
+      prov.dataset.bound = '1';
       var no = prov.dataset.no;
       var pin = prov.querySelector('[data-action="pin"]');
       function syncPin() {
+        if (!pin) return; // schedules have no Save button
         var on = isSaved(actId, no);
         pin.setAttribute('aria-pressed', on ? 'true' : 'false');
         pin.textContent = on ? 'Saved' : 'Save';
@@ -221,6 +224,70 @@
           toast(added ? 'Saved to My shelf' : 'Removed from My shelf');
         }
       });
+    }
+    document.querySelectorAll('.provision').forEach(bindProvision);
+
+    // Large laws: Parts after the first are fetched when opened (each is also a page of its own, part-N.html).
+    var loadingParts = {};
+    function loadPart(d) {
+      if (!d.classList.contains('lazy')) return Promise.resolve(false);
+      if (loadingParts[d.id]) return loadingParts[d.id];
+      d.setAttribute('aria-busy', 'true');
+      loadingParts[d.id] = fetch(d.dataset.src)
+        .then(function (r) { if (!r.ok) throw new Error('part'); return r.text(); })
+        .then(function (html) {
+          var src = new DOMParser().parseFromString(html, 'text/html').getElementById(d.id);
+          if (!src) throw new Error('part');
+          Array.prototype.slice.call(d.children).forEach(function (c) { if (c.tagName !== 'SUMMARY') d.removeChild(c); });
+          Array.prototype.slice.call(src.children).forEach(function (c) { if (c.tagName !== 'SUMMARY') d.appendChild(document.importNode(c, true)); });
+          d.classList.remove('lazy');
+          d.removeAttribute('aria-busy');
+          d.querySelectorAll('.provision').forEach(bindProvision);
+          if (typeof setNotes === 'function' && showNotes && showNotes.checked) setNotes(true);
+          if (typeof tocItems !== 'undefined') tocItems = null;
+          document.dispatchEvent(new CustomEvent('ldb:provisions', { detail: { root: d } }));
+          return true;
+        })
+        .catch(function () {
+          d.removeAttribute('aria-busy');
+          loadingParts[d.id] = null;
+          var n = d.querySelector('.lazy-note');
+          if (n) n.textContent = 'This part could not be loaded. Open it as its own page: ' + d.id.replace('fold-', '') + '.';
+          return false;
+        });
+      return loadingParts[d.id];
+    }
+    function loadAll() {
+      return Promise.all(Array.prototype.map.call(document.querySelectorAll('details.part.lazy'), function (d) { return loadPart(d); }));
+    }
+    document.querySelectorAll('details.part.lazy').forEach(function (d) {
+      d.addEventListener('toggle', function () { if (d.open) loadPart(d); });
+    });
+    // the Part that holds a provision, found through the contents list
+    function ensureHash() {
+      var id = location.hash && decodeURIComponent(location.hash.slice(1));
+      if (!id || document.getElementById(id)) return Promise.resolve(false);
+      var a = document.querySelector('.toc-list a[href$="#' + id + '"]');
+      var fold = a && a.closest('details.toc-fold');
+      var d = fold && document.getElementById(fold.dataset.part);
+      if (!d || !d.classList.contains('lazy')) return Promise.resolve(false);
+      d.open = true;
+      return loadPart(d);
+    }
+    // a contents link to a later Part points at that Part's page (works without scripts); with scripts the Part opens here
+    var tocList = document.querySelector('.toc-list');
+    if (tocList) tocList.addEventListener('click', function (e) {
+      var a = e.target.closest('a');
+      var h = a && a.getAttribute('href');
+      var i = h ? h.indexOf('.html#') : -1;
+      if (i < 0 || h.indexOf('part-') !== 0) return;
+      e.preventDefault();
+      var id = h.slice(i + 6);
+      if (location.hash === '#' + id) ensureHash().then(function () { var el = document.getElementById(id); if (el) el.scrollIntoView(); });
+      else location.hash = '#' + id;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (b) {
+      b.addEventListener('click', function () { loadAll().then(function () { window.print(); }); });
     });
 
     // Contents filter: matches the words of each provision's full text, not only its heading,
@@ -234,7 +301,7 @@
         document.querySelectorAll('.toc-list > li').forEach(function (part) {
           part.querySelectorAll('ol li').forEach(function (li) {
             var a = li.querySelector('a');
-            var id = a && decodeURIComponent((a.getAttribute('href') || '').slice(1));
+            var id = a && decodeURIComponent((a.getAttribute('href') || '').split('#').pop());
             var prov = id && document.getElementById(id);
             var badge = document.createElement('span');
             badge.className = 'toc-hits';
@@ -256,7 +323,7 @@
           .then(function (j) { sched = j ? j.s.map(function (x) { return norm(x.x); }) : []; run(); })
           .catch(function () { sched = []; });
       };
-      filter.addEventListener('input', function () { loadSched(); run(); });
+      filter.addEventListener('input', function () { loadSched(); loadAll().then(function () { run(); }); });
       function run() {
         if (!tocItems) prepare();
         var q = norm(filter.value.trim());
@@ -316,20 +383,23 @@
       if (d) d.open = true;
       return el;
     }
-    window.addEventListener('hashchange', revealHash);
+    window.addEventListener('hashchange', function () { ensureHash().then(function (loaded) { var el = revealHash(); if (loaded && el) el.scrollIntoView(); }); });
 
     // Highlight search terms passed from the search page (?hl=...)
     var hl = new URLSearchParams(location.search).get('hl');
-    var target = revealHash();
-    if (hl && target) {
-      var terms = parseQuery(hl).terms;
-      var blocks = target.matches('li') ? [target] : target.querySelectorAll('.prov-body p');
-      Array.prototype.forEach.call(blocks, function (p) {
-        p.innerHTML = highlight(p.textContent, terms);
-      });
-      target.classList.add('flash');
-      target.scrollIntoView({ block: 'center' });
-    }
+    ensureHash().then(function (loaded) {
+      var target = revealHash();
+      if (loaded && target) target.scrollIntoView();
+      if (hl && target) {
+        var terms = parseQuery(hl).terms;
+        var blocks = target.matches('li') ? [target] : target.querySelectorAll('.prov-body p');
+        Array.prototype.forEach.call(blocks, function (p) {
+          p.innerHTML = highlight(p.textContent, terms);
+        });
+        target.classList.add('flash');
+        target.scrollIntoView({ block: 'center' });
+      }
+    });
   }
 
   // ---------- search ----------
@@ -396,6 +466,8 @@
       var a = acts[p.act];
       if (cat && a.categories.indexOf(cat) === -1) return;
       if (type && a.type !== type) return;
+      var st = (document.getElementById('f-status') || {}).value;
+      if ((st === 'repealed' && a.status !== 'repealed') || (st === 'in-force' && a.status === 'repealed') || (st === 'verified' && !a.verified)) return;
       var title = p.title.toLowerCase();
       var text = p.text.toLowerCase();
       var actHay = (a.title + ' ' + a.aliases.join(' ')).toLowerCase();
@@ -574,6 +646,7 @@
     var input = document.getElementById('q');
     var fCat = document.getElementById('f-cat');
     var fType = document.getElementById('f-type');
+    var fStatus = document.getElementById('f-status');
     var inText = document.getElementById('in-text');
     var inNotes = document.getElementById('in-notes');
     var inMeaning = document.getElementById('in-meaning');
@@ -583,9 +656,10 @@
     input.value = params.get('q') || '';
     fCat.value = params.get('cat') || '';
     fType.value = params.get('type') || '';
+    fStatus.value = params.get('status') || '';
     inText.checked = params.get('text') !== '0';
     inNotes.checked = params.get('notes') === '1';
-    inMeaning.checked = params.has('ai') ? params.get('ai') === '1' : store('ldb-ai-search') === true;
+    inMeaning.checked = params.has('ai') ? params.get('ai') === '1' : params.get('meaning') === '1' || store('ldb-ai-search') === true;
     var meaningBox = document.createElement('div');
     meaningBox.id = 'meaning-results';
     var meaningTimer;
@@ -612,10 +686,11 @@
     var render = function () {
       var q = input.value.trim();
       var url = new URL(location.href);
-      ['q', 'cat', 'type', 'text', 'notes', 'ai'].forEach(function (k) { url.searchParams.delete(k); });
+      ['q', 'cat', 'type', 'status', 'text', 'notes', 'ai', 'meaning'].forEach(function (k) { url.searchParams.delete(k); });
       if (q) url.searchParams.set('q', q);
       if (fCat.value) url.searchParams.set('cat', fCat.value);
       if (fType.value) url.searchParams.set('type', fType.value);
+      if (fStatus.value) url.searchParams.set('status', fStatus.value);
       if (!inText.checked) url.searchParams.set('text', '0');
       if (inNotes.checked) url.searchParams.set('notes', '1');
       if (inMeaning.checked) url.searchParams.set('ai', '1');
@@ -684,6 +759,7 @@
     });
     fCat.addEventListener('change', render);
     fType.addEventListener('change', render);
+    fStatus.addEventListener('change', render);
     inText.addEventListener('change', render);
     inNotes.addEventListener('change', render);
     inMeaning.addEventListener('change', function () {
@@ -717,7 +793,7 @@
     if (preview) renderShelf(preview, 5);
   }
 
-  if (PAGE === 'shelf') renderShelf(document.getElementById('shelf'));
+  if ((PAGE === 'shelf' || PAGE === 'workspace') && document.getElementById('shelf')) renderShelf(document.getElementById('shelf'));
 
   // Keyboard: "/" focuses search.
   document.addEventListener('keydown', function (ev) {
@@ -815,19 +891,22 @@
   var kindBtns = document.querySelectorAll('[data-notice-kind]');
   var yearSel = document.getElementById('notice-year');
   var count = document.getElementById('notice-count');
-  var kind = '', texts = null, loading = false;
+  var kind = '', texts = null, loading = false, limit = 50, more = document.getElementById('notice-more');
+  if (more) more.addEventListener('click', function () { limit += 50; run(); });
   function norm(s) { return (s || '').toLowerCase(); }
   function run() {
-    var q = norm(box.value.trim()), y = yearSel.value, n = 0;
+    var q = norm(box.value.trim()), y = yearSel.value, n = 0, shown = 0;
     var words = q.split(/\s+/).filter(Boolean);
     rows.forEach(function (r) {
       var hay = r.getAttribute('data-q') + (texts && texts[r.getAttribute('data-id')] ? ' ' + norm(texts[r.getAttribute('data-id')]) : '');
       var ok = (!kind || r.getAttribute('data-kind') === kind) && (!y || r.getAttribute('data-year') === y) &&
         words.every(function (w) { return hay.indexOf(w) > -1; });
-      r.hidden = !ok;
       if (ok) n++;
+      r.hidden = !ok || n > limit;
+      if (ok && n <= limit) shown++;
     });
-    count.textContent = n + ' shown';
+    count.textContent = n + ' match' + (n > shown ? ', showing the first ' + shown : '');
+    if (more) { more.hidden = n <= limit; more.textContent = 'Show ' + Math.min(50, n - limit) + ' more'; }
   }
   function loadTexts() {
     if (texts || loading) return;
@@ -837,11 +916,13 @@
       return fetch('notices-text/secp-' + k + '.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
     })).then(function (all) { texts = Object.assign.apply(null, [{}].concat(all)); run(); });
   }
-  box.addEventListener('input', function () { loadTexts(); run(); });
-  yearSel.addEventListener('change', run);
+  box.addEventListener('input', function () { limit = 50; loadTexts(); run(); });
+  yearSel.addEventListener('change', function () { limit = 50; run(); });
+  run(); // show the first 50 at once
   kindBtns.forEach(function (b) {
     b.addEventListener('click', function () {
       kind = b.getAttribute('data-notice-kind');
+      limit = 50;
       kindBtns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
       run();
     });

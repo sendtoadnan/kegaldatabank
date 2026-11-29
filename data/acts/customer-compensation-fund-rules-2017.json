@@ -16,11 +16,13 @@
   "status": "in-force",
   "source": {
     "name": "Gazette of Pakistan, S.R.O. 299(I)/2017",
-    "url": "https://www.secp.gov.pk"
+    "url": "https://www.secp.gov.pk/document/customer-compensation-fund-establishment-and-operation-rules-2017/"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "official PDF from the SECP website (secp.gov.pk), downloaded 29 Nov 2026; 98.2% of the words of this text were found in it by a word comparison on 29 Nov 2026 (the PDF is a scan, read by text recognition); the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "S.R.O. 299(I)/2017 dated April 28, 2017.- In exercise of the powers conferred under sub-section (3) of section 175 of the Securities Act, 2015 (III of 2015), read with clause (c) of sub-section (2) of section 175 thereof and clause (b) of section 43 of the Securities and Exchange Commission of Pakistan Act, 1997 (XLII of 1997), the Federal Government is pleased to make the following rules, the same having been previously published vide notification No. S.R.O. 469(1)/2016 dated 1st June, 2016 as required by sub-section (3) of section 175 of the said Act, namely:-",
   "parts": [
@@ -130,5 +132,6 @@
     }
   ],
   "schedules": [],
-  "frontNotes": []
+  "frontNotes": [],
+  "sourcePdf": "customer-compensation-fund-rules-2017.pdf"
 }

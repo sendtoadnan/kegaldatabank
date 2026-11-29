@@ -10,7 +10,7 @@ import { passages, AI_MODEL, AI_DIMS } from '../../scripts/ai_chunks.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const dir = path.join(ROOT, 'data', 'ai');
 fs.mkdirSync(dir, { recursive: true });
-const index = JSON.parse(fs.readFileSync(path.join(ROOT, 'dist', 'search-index.json'), 'utf8'));
+const index = JSON.parse(fs.readFileSync(path.join(process.env.LDB_DIST || path.join(ROOT, 'dist'), 'search-index.json'), 'utf8'));
 const items = passages(index);
 
 const old = new Map();

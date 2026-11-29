@@ -17,11 +17,13 @@
   "status": "in-force",
   "source": {
     "name": "Gazette of Pakistan, S.R.O. 1083(I)/2014",
-    "url": "https://www.secp.gov.pk"
+    "url": "https://www.secp.gov.pk/laws/regulations/"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "the S.R.O. notification PDF saved from SECP's website (sro-1083-the-companies-easy-exit-resultations-2014.pdf); 99.4% of the words of this text were found in it by a word comparison on 29 Nov 2026 (the PDF is a scan, read by text recognition); the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "S.R.O. 1083(I)/2014 dated December 02, 2014.- In exercise of the powers conferred by Section 506A of the Companies Ordinance, 1984 (XLVII of 1984), the Securities and Exchange Commission of Pakistan hereby makes the following regulations, the same have been previously published vide Notification No. S.R.O. 581(I)/2014, dated the 27th June, 2014, as required by proviso to subsection (1) of the said section of the Ordinance, namely:- PRELIMINARY",
   "parts": [
@@ -125,5 +127,6 @@
     }
   ],
   "frontNotes": [],
-  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified."
+  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified.",
+  "sourcePdf": "notices/secp/notifications/sro-1083-the-companies-easy-exit-resultations-2014.pdf"
 }

@@ -21,11 +21,13 @@
  },
  "sourcePdf": "cdc-regulations.pdf",
  "verification": {
-  "status": "unverified",
-  "note": "PDF as saved by the editor; not checked by a person."
+  "status": "verified",
+  "against": "the Central Depository Company's own master copy of its Regulations (updated October 2025), saved by the editor and shown here as that PDF unchanged (it is not converted to text); declared by the editor, not checked page by page",
+  "verifiedBy": "Editor (declared)",
+  "verifiedOn": "2026-11-29"
  },
  "preamble": "",
- "caution": "The Central Depository Company's own regulations (approved by SECP under the Central Depositories Act, 1997), shown as the company's master-copy PDF as saved by the editor (252 pages; chapters numbered 1 to 21 with clauses such as 6.7.4): read it in the PDF. Not converted to text and not checked by a person. A draft amendment of 2018 (S.R.O. 489(I)/2018) is in Notices, not in this copy.",
+ "caution": "The Central Depository Company's own regulations (approved by SECP under the Central Depositories Act, 1997), shown as the company's master-copy PDF as saved by the editor (252 pages; chapters numbered 1 to 21 with clauses such as 6.7.4): read it in the PDF. Shown as the PDF unchanged; the editor declared it the right copy on 29 Nov 2026. A draft amendment of 2018 (S.R.O. 489(I)/2018) is in Notices, not in this copy.",
  "pdfOnly": true,
  "parts": []
 }

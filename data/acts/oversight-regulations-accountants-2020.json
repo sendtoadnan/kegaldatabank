@@ -16,11 +16,13 @@
   "status": "in-force",
   "source": {
     "name": "Gazette of Pakistan, S.R.O. 919(I)/2020",
-    "url": "https://www.secp.gov.pk"
+    "url": "https://www.secp.gov.pk/document/oversight-regulations-for-self-regulatory-bodies-of-accountants-2020/"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "official PDF of S.R.O. 919(I)/2020 from the SECP website (secp.gov.pk), downloaded 29 Nov 2026: the regulations (sections) match it (99.8% of their words found in it, word comparison on 29 Nov 2026); the Schedules (about 1,860 words) are not in the SECP file and are not checked; the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "S.R.O. 919(I)/2020 dated September 28, 2020.- In exercise of the powers conferredby section 6Cof the Anti-Money Laundering Act 2010(VII of 2010) (\"the AML Act\"), the Securities and Exchange Commission of Pakistan is pleased to make the following Regulations: Chapter I Preliminary",
   "parts": [
@@ -190,5 +192,7 @@
     }
   ],
   "frontNotes": [],
-  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified."
+  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified.",
+  "sourcePdf": "oversight-regulations-accountants-2020.pdf",
+  "caution": "Verified for the regulations themselves; the Schedules shown here come from the printed edition and are not in SECP's 4-page file, so they are unchecked."
 }

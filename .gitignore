@@ -6,3 +6,7 @@ sources/txt/
 sources/pdf/20269211394336470IncomeTaxRules2002.pdf
 scripts/__pycache__/
 verification/
+
+# duplicate downloads ("name 2.pdf") that macOS makes when a file already exists
+* 2.pdf
+* 2.docx

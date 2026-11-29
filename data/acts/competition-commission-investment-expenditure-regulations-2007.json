@@ -13,11 +13,13 @@
   "status": "in-force",
   "source": {
     "name": "Gazette of Pakistan, S.R.O. 1193(I)/2007",
-    "url": "https://www.secp.gov.pk"
+    "url": "https://cc.gov.pk/home/regulations"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "the Competition Commission's own gazette PDF (cc.gov.pk), downloaded 29 Nov 2026: 99.5% of the words of this text are found in it by a word comparison on 29 Nov 2026 (the PDF is a scan, read by Apple Vision text recognition); the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "S.R.O. 1193(I)/2007, November 20, 2007.- In exercise of the powers conferred by section 56 of the Competition Ordinance, 2007 (the Ordinance) read with sub-section (3) of section 20 thereof, the Competition Commission of Pakistan (the Commission), is pleased to make the Competition (Expenditure and Investment) Regulations, 2007, namely:-",
   "parts": [
@@ -135,5 +137,6 @@
   "schedules": [],
   "frontNotes": [],
   "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules and forms are not included. The text as printed refers to the Competition Ordinance, 2007.",
-  "enacted": "2007-11-20"
+  "enacted": "2007-11-20",
+  "sourcePdf": "competition-commission-investment-expenditure-regulations-2007.pdf"
 }

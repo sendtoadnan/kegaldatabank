@@ -16,11 +16,13 @@
   "status": "in-force",
   "source": {
     "name": "Gazette of Pakistan, S.R.O. 281(I)/2021",
-    "url": "https://www.secp.gov.pk"
+    "url": "https://www.secp.gov.pk/laws/regulations/"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "the S.R.O. notification PDF saved from SECP's website (sec-reinsurance-brokers-regulations-2021.pdf); 99.2% of the words of this text were found in it by a word comparison on 29 Nov 2026; the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "S.R.O. 281(I)/2021 dated March 04, 2021.- In exercise of powers conferred by sub-section 3 of Section 167 of the Insurance Ordinance, 2000 (XXXIX of 2000) and Section 40 read with clause (d) and (s) of sub-section (4) of Section 20 of the Securities and Exchange Commission of Pakistan Act, 1997. (XLII of 1997), the Securities and Exchange Commission of Pakistan, with the approval of the Policy Board, is pleased to make the following regulations, the same having been previously published in the official Gazette vide S.R.O. 569(I)/2020 dated 26 June 2020, namely:- Chapter I Preliminary",
   "parts": [
@@ -528,5 +530,6 @@
     }
   ],
   "frontNotes": [],
-  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified."
+  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified.",
+  "sourcePdf": "notices/secp/notifications/sec-reinsurance-brokers-regulations-2021.pdf"
 }

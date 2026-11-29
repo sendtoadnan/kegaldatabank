@@ -16,11 +16,13 @@
   "status": "in-force",
   "source": {
     "name": "Gazette of Pakistan, S.R.O. 297(I)/2017",
-    "url": "https://www.secp.gov.pk"
+    "url": "https://www.secp.gov.pk/document/sro-297-i2017-private-placement-of-securities-rules-2017/"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "official PDF from the SECP website (secp.gov.pk), downloaded 29 Nov 2026; 98.8% of the words of this text were found in it by a word comparison on 29 Nov 2026 (the PDF is a scan, read by text recognition); the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "S.R.O. 297(I)/2017 dated April 28, 2017.- In exercise of the powers conferred by clause (d) of subsection (2) of section 175 of the Securities Act, 2015 (III of 2015) read with clause (xl) of section 2 thereof and sections 86 and 120 of the Companies Ordinance, 1984 (XLVII of 1984), the Securities and Exchange Commission of Pakistan, with the approval of the Federal Government, is pleased to make the following rules, the same have been previously published in the official Gazette vide • Notification No.S.R.0.274(1)/2016 dated 31st March, 2016, as required by sub-section (3) of section 175 of the said Act, namely:-",
   "parts": [
@@ -99,5 +101,6 @@
     }
   ],
   "schedules": [],
-  "frontNotes": []
+  "frontNotes": [],
+  "sourcePdf": "private-placement-rules-2017.pdf"
 }

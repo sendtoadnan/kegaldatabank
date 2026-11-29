@@ -15,14 +15,16 @@
   "lastAmended": "2026-06-20",
   "amendedUpToLabel": "20 June 2026",
   "status": "in-force",
-  "caution": "Made by the Federal Government under section 33 of the Securities and Exchange Ordinance, 1969. Confirm whether these rules are still in force; central depositories are now governed by the Central Depositories Act, 1997. The forms are not reproduced here.",
+  "caution": "Made by the Federal Government under section 33 of the Securities and Exchange Ordinance, 1969. Confirm whether these rules are still in force; central depositories are now governed by the Central Depositories Act, 1997. The forms are not reproduced here. Verified for the rules themselves against SECP's 1996 file; the Schedules shown here come from the printed edition, which has amendments the SECP file does not, so they are unchecked.",
   "source": {
     "name": "Gazette of Pakistan, S.R.O. 107(K.E.)/96",
-    "url": "https://www.secp.gov.pk"
+    "url": "https://www.secp.gov.pk/document/central-depository-companies-establishment-and-regulation-rules-1996/"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "official PDF of the Central Depository Companies (Establishment and Regulation) Rules, 1996 from the SECP website (secp.gov.pk), downloaded 29 Nov 2026: the rules (sections) match it (99.6% of their words found in it, word comparison on 29 Nov 2026); the Schedules (about 960 words, 22% of them not in the SECP file) are not confirmed; the declaration is the editor's, not a line-by-line check",
+    "verifiedBy": "Editor (declared; word comparison by Claude)",
+    "verifiedOn": "2026-11-29"
   },
   "preamble": "SRO 107(KE)/96, dated October 7, 1996.-In exercise of the powers conferred by section 33 of the Securities and Exchange Ordinance, 1969 (XVII of 1969), the Federal Government is pleased to make the following rules, namely:-",
   "parts": [
@@ -209,5 +211,6 @@
     }
   ],
   "frontNotes": [],
-  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified."
+  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified.",
+  "sourcePdf": "cdc-establishment-regulation-rules-1996.pdf"
 }

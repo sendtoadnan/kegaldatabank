@@ -36,6 +36,14 @@ test('citation and anchors', () => {
   assert.deepEqual(parseParagraph('(1) text'), { level: 0, text: '(1) text' });
 });
 
+// a large law's later Parts are separate files (part-N.html), fetched when opened: read the page together with them
+function pageWithParts(outDir, rel) {
+  const dir = path.join(outDir, rel);
+  let html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+  for (const f of fs.readdirSync(dir).filter((n) => /^part-\d+\.html$/.test(n))) html += fs.readFileSync(path.join(dir, f), 'utf8');
+  return html;
+}
+
 test('build writes pages, search index and offline cache', () => {
   const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-'));
   const { files, index } = build({ outDir });
@@ -45,41 +53,41 @@ test('build writes pages, search index and offline cache', () => {
   const { acts } = loadLibrary();
   for (const a of acts) assert.ok(files.includes(`acts/${a.id}/index.html`));
 
-  const ca = fs.readFileSync(path.join(outDir, 'acts/companies-act-2017/index.html'), 'utf8');
+  const ca = pageWithParts(outDir, 'acts/companies-act-2017');
   assert.match(ca, /id="s-183"/);
   assert.match(ca, /data-cite="Section 183 of the Companies Act, 2017 \(Act No\. XIX of 2017\)"/);
   assert.match(ca, /Companies Regulations, 2024/, 'parent page lists subsidiary instruments');
-  assert.match(ca, /Unverified/);
+  assert.match(ca, /Verified/, 'pages show a verification status');
   assert.match(ca, /href="\.\.\/\.\.\/sources\/companies-act-2017\.pdf#page=\d+"/, 'provisions link to the official PDF page');
 
-  const sta = fs.readFileSync(path.join(outDir, 'acts/sales-tax-act-1990/index.html'), 'utf8');
+  const sta = pageWithParts(outDir, 'acts/sales-tax-act-1990');
   assert.match(sta, /<sup class="fnref"><a href="#s-3-fn-/, 'amendment markers link to their notes');
   assert.match(sta, /id="s-3-fn-[^"]+"><span class="fn-no">142<\/span> Substituted for seventeen/, 'note text is attached to its section');
   assert.doesNotMatch(sta, /\{fn:/, 'no raw markers leak into pages');
   assert.ok(fs.existsSync(path.join(outDir, 'sources/sales-tax-act-1990.pdf')), 'source PDF is published');
 
-  const ito = fs.readFileSync(path.join(outDir, 'acts/income-tax-ordinance-2001/index.html'), 'utf8');
+  const ito = pageWithParts(outDir, 'acts/income-tax-ordinance-2001');
   assert.doesNotMatch(ito, /Placeholder, not official text/, 'the ITO is loaded from the FBR edition');
   assert.match(ito, /id="s-111"/);
   assert.match(ito, /data-cite="Section 111 of the Income Tax Ordinance, 2001 \(Ordinance No\. XLIX of 2001\)"/);
   assert.match(ito, /Income Tax Rules, 2002/, 'the ITO page lists the Rules made under it');
   assert.ok(fs.existsSync(path.join(outDir, 'sources/income-tax-ordinance-2001.pdf')), 'ITO source PDF is published');
-  const itr = fs.readFileSync(path.join(outDir, 'acts/income-tax-rules-2002/index.html'), 'utf8');
+  const itr = pageWithParts(outDir, 'acts/income-tax-rules-2002');
   assert.match(itr, /id="s-231fa"/);
   assert.match(itr, /First Schedule, Part I/, 'schedules link to the official PDF');
-  const aml = fs.readFileSync(path.join(outDir, 'acts/aml-act-2010/index.html'), 'utf8');
+  const aml = pageWithParts(outDir, 'acts/aml-act-2010');
   assert.doesNotMatch(aml, /Placeholder, not official text/, 'the AML Act is loaded from the FMU edition');
   assert.match(aml, /id="s-7a"/);
   assert.match(aml, /Schedule I — Predicate offences/, 'AML schedules link to the official PDF');
-  const fer = fs.readFileSync(path.join(outDir, 'acts/federal-excise-rules-2005/index.html'), 'utf8');
+  const fer = pageWithParts(outDir, 'acts/federal-excise-rules-2005');
   assert.match(fer, /id="s-93"/);
   assert.match(fer, /printed as a scanned image in the source edition/, 'image-only rules point to the PDF');
-  const fea = fs.readFileSync(path.join(outDir, 'acts/federal-excise-act-2005/index.html'), 'utf8');
+  const fea = pageWithParts(outDir, 'acts/federal-excise-act-2005');
   assert.match(fea, /Federal Excise Rules, 2005/, 'the FED Act page lists its Rules');
-  const benami = fs.readFileSync(path.join(outDir, 'acts/benami-transactions-act-2017/index.html'), 'utf8');
+  const benami = pageWithParts(outDir, 'acts/benami-transactions-act-2017');
   assert.match(benami, /data-cite="Section 24 of the Benami Transactions \(Prohibition\) Act, 2017 \(Act No\. V of 2017\)"/);
   assert.match(benami, /Adjudication of Benami property/, 'words in separate font runs keep their spaces');
-  const third = fs.readFileSync(path.join(outDir, 'acts/companies-act-2017-third-schedule/index.html'), 'utf8');
+  const third = pageWithParts(outDir, 'acts/companies-act-2017-third-schedule');
   assert.match(third, /<iframe src="\.\.\/\.\.\/sources\/companies-act-2017-third-schedule\.pdf"/, 'PDF-only instruments embed the official PDF');
   assert.ok(acts.every((a) => !a.placeholder), 'no placeholder pages remain');
 
@@ -101,7 +109,7 @@ test('build writes pages, search index and offline cache', () => {
   const related = fs.readFileSync(path.join(outDir, 'acts', 'companies-act-2017', 'related.html'), 'utf8');
   assert.match(related, /Companies \(Investment in Associated Companies or Associated Undertakings\) Regulations, 2017/);
   assert.match(related, /still to identify/);
-  const caPage = fs.readFileSync(path.join(outDir, 'acts', 'companies-act-2017', 'index.html'), 'utf8');
+  const caPage = pageWithParts(outDir, 'acts/companies-act-2017');
   assert.match(caPage, /Checked on regulator website/);
   const s199 = caPage.slice(caPage.indexOf('id="s-199"'), caPage.indexOf('id="s-200"'));
   assert.match(s199, /prov-related[\s\S]*Investment in Associated Companies/, 'section 199 lists its regulations');
