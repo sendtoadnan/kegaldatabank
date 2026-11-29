@@ -39,6 +39,8 @@ def best(title):
     return cand[0] if cand else None
 
 CCP = {"competition-act-2010": "https://cc.gov.pk/home/func_comp_act", "competition-appellate-tribunal-rules-2015": "https://cc.gov.pk/home/rules_new", "competition-commission-appeal-rules-2007": "https://cc.gov.pk/home/rules_new", "competition-commission-investment-expenditure-regulations-2007": "https://cc.gov.pk/home/regulations"}
+_m = json.loads((ROOT / "sources/manifest.json").read_text()); _m = _m if isinstance(_m, list) else _m.get("instruments", [])
+WATCH = {i["id"]: (i.get("watch") or {}).get("page", "") for i in _m}
 changed = 0; unmatched = []
 for f in sorted((ROOT / "data/acts").glob("*.json")):
     raw = f.read_text(); a = json.loads(raw); src = a.get("source") or {}
@@ -50,6 +52,10 @@ for f in sorted((ROOT / "data/acts").glob("*.json")):
         r = best(a["title"])
         if r: new = f"https://www.secp.gov.pk/document/{r['s']}/"
         else: unmatched.append(a["title"])
+    wp = WATCH.get(a["id"], "")
+    if not new and wp and re.match(r"https?://[^/]+/?$", url) and wp.rstrip("/") != url.rstrip("/"):
+        from urllib.parse import urlparse
+        if urlparse(wp).netloc.replace("www.", "") == urlparse(url).netloc.replace("www.", ""): new = wp   # the regulator's own page that lists the law (better than its home page)
     if new and new != url:
         changed += 1
         print(("set " if APPLY else "would set "), a["id"][:48].ljust(48), new[:90])

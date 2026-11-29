@@ -148,6 +148,7 @@ export function build({ outDir = path.join(ROOT, 'dist'), dataDir } = {}) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${e(title)}</title>
 <meta name="description" content="${e(description || site.tagline)}">
+${['workspace', 'compare', 'shelf'].includes(page) ? '<meta name="robots" content="noindex">' : ''}
 <meta name="theme-color" content="#1f3a5f">
 <link rel="manifest" href="${base}manifest.webmanifest">
 <link rel="icon" href="${base}assets/icon.svg" type="image/svg+xml">
@@ -293,7 +294,7 @@ ${body}
           inner = `<ul class="act-list">${principal.map((a) => rowFor(a, list)).join('')}</ul>`;
         }
         return `
-    <details class="category fold" id="cat-${c.id}" data-fold="closed" open>
+    <details class="category fold" id="cat-${c.id}" data-fold="closed">
       <summary class="cat-sum"><h2>${e(c.name)} <span class="count">${list.length}</span></h2><a class="to-top" href="#top">Top ↑</a></summary>
       <p class="muted">${e(c.description)}</p>
       ${inner}
@@ -393,7 +394,7 @@ ${body}
     const toc = act.parts
       .map(
         (p, pi) => `
-        <li class="toc-group"><details class="toc-fold" open data-part="fold-part-${pi + 1}"><summary class="toc-part">${e(p.heading)} <span class="toc-n">${p.sections.length}</span></summary>
+        <li class="toc-group"><details class="toc-fold"${act.parts.length < 2 || act.parts.reduce((n, q) => n + q.sections.length, 0) <= 60 || pi === 0 ? ' open' : ''} data-part="fold-part-${pi + 1}"><summary class="toc-part">${e(p.heading)} <span class="toc-n">${p.sections.length}</span></summary>
           <ol>${p.sections.map((s) => `<li><a href="#${provisionAnchor(s.no)}"><span class="toc-no">${e(displayNo(s.no))}</span> ${e(s.title || '—')}</a></li>`).join('')}</ol>
         </details></li>`
       )
@@ -402,7 +403,7 @@ ${body}
     const parts = act.parts
       .map(
         (p, pi) => `
-      <details class="part fold" id="fold-part-${pi + 1}" open>
+      <details class="part fold" id="fold-part-${pi + 1}"${act.parts.length < 2 || act.parts.reduce((n, q) => n + q.sections.length, 0) <= 60 || pi === 0 ? ' open' : ''}>
         <summary class="part-sum"><h2 class="part-heading">${e(p.heading)}</h2><span class="part-count">${p.sections.length} ${act.unit.toLowerCase()}${p.sections.length === 1 ? '' : 's'}</span></summary>
         ${noteList(p.fn, 'Amendment notes on this heading', `part-${pi + 1}`)}
         ${p.sections
@@ -920,7 +921,7 @@ ${body}
       <aside class="nf-facets" aria-label="Narrow down">
         <h2>Narrow down</h2>
         <label>Kind<select id="nf-kind"><option value="">All kinds</option>${kinds.map((k) => `<option value="${e(k)}">${e(k)}</option>`).join('')}</select></label>
-        <label>Law it affects<select id="nf-law"><option value="">All laws</option>${[...byLaw].sort((x, y) => y[1].length - x[1].length).map(([l, rows]) => `<option value="${l}">${e(byId.get(l).title)} (${rows.length})</option>`).join('')}</select></label>
+        <label>Law it affects<select id="nf-lawsel"><option value="">All laws</option>${[...byLaw].sort((x, y) => y[1].length - x[1].length).map(([l, rows]) => `<option value="${l}">${e(byId.get(l).title)} (${rows.length})</option>`).join('')}</select></label>
         <div class="nf-years"><label>From year<input id="nf-from" type="number" min="1900" max="2100" placeholder="any"></label><label>To year<input id="nf-to" type="number" min="1900" max="2100" placeholder="any"></label></div>
         <label>Status among those we hold<select id="nf-status"><option value="">Any</option><option value="withdrawn">Withdrawn by a later one</option><option value="amended">Amended by a later one</option><option value="current">Neither withdrawn nor amended</option></select></label>
         <label class="toggle"><input type="checkbox" id="nf-linked"> Only those linked to a section</label>
@@ -1173,7 +1174,7 @@ ${body}
         ${a.id === 'companies-act-2017' ? '<span class="idx-meta"><a href="acts/companies-act-2017/related.html">Rules, regulations and notifications by section</a></span>' : ''}
       </li>`;
     const body = groups
-      .map((g) => `<details class="idx-group fold" id="${g.id}" data-fold="closed" open><summary class="cat-sum"><h2>${e(g.name)} <span class="muted small">${g.items.length}</span></h2></summary><p class="muted small">${e(g.intro)}</p><ol class="idx-list">${g.items.map((id) => row(byId.get(id))).join('')}</ol></details>`)
+      .map((g) => `<details class="idx-group fold" id="${g.id}" data-fold="closed"><summary class="cat-sum"><h2>${e(g.name)} <span class="muted small">${g.items.length}</span></h2></summary><p class="muted small">${e(g.intro)}</p><ol class="idx-list">${g.items.map((id) => row(byId.get(id))).join('')}</ol></details>`)
       .join('');
     write(
       'contents.html',
@@ -1229,7 +1230,7 @@ ${body}
   const guideAz = `<section id="az"><h2>A–Z of terms <span class="count">${azMap.size}</span></h2><p class="muted small">Every name and topic, with the laws it finds. Select a term to search for it.</p><nav class="chips az-nav" aria-label="Letters">${[...azLetters.keys()].map((l) => `<a class="chip" href="#az-${l === '#' ? 'num' : l}">${l}</a>`).join('')}</nav>${[...azLetters.entries()]
     .map(
       ([l, list]) =>
-        `<details class="guide-cat az-letter fold" data-fold="closed" open><summary><h3 id="az-${l === '#' ? 'num' : l}">${l} <span class="muted small">${list.length}</span></h3></summary><ul class="az-list">${list
+        `<details class="guide-cat az-letter fold" data-fold="closed"><summary><h3 id="az-${l === '#' ? 'num' : l}">${l} <span class="muted small">${list.length}</span></h3></summary><ul class="az-list">${list
           .map((t) => `<li data-q="${e((t.label + ' ' + t.laws.map((a) => a.title).join(' ')).toLowerCase())}"><a class="az-term" href="search.html?q=${encodeURIComponent(t.label)}">${e(t.label)}</a> <span class="muted small">${t.laws.map(actLink).join(' · ')}</span></li>`)
           .join('')}</ul></details>`
     )
@@ -1394,7 +1395,7 @@ ${body}
   }
 
   // ---------- screenshots of hand checks (served as /evidence/<file>) ----------
-  for (const c of extras.checks) write(`evidence/${c.screenshot}`, fs.readFileSync(path.join(EVIDENCE_DIR, c.screenshot)));
+  for (const f of fs.readdirSync(EVIDENCE_DIR)) if (/\.(png|jpe?g)$/i.test(f)) write(`evidence/${f}`, fs.readFileSync(path.join(EVIDENCE_DIR, f)));
 
   // ---------- static assets ----------
   const assetsDir = path.join(ROOT, 'src', 'assets');
@@ -1412,16 +1413,36 @@ ${body}
         display: 'standalone',
         background_color: '#f7f5f0',
         theme_color: '#1f3a5f',
-        icons: [{ src: 'assets/icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }],
+        icons: [
+          { src: 'assets/icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
+          { src: 'assets/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+          { src: 'assets/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+        ],
       },
       null,
       2
     )
   );
 
+  // ---------- 404, robots.txt, sitemap.xml ----------
+  write(
+    '404.html',
+    layout({
+      title: `Page not found — ${site.name}`,
+      description: 'This page does not exist.',
+      base: '/',
+      page: '404',
+      body: `<section class="prose"><h1>Page not found</h1><p>That address is not part of the library. Try the <a href="/index.html">Library</a>, the <a href="/contents.html">Index by subject</a>, <a href="/notifications.html">Notifications</a> or <a href="/search.html">Search</a>.</p></section>`,
+    })
+  );
+  const siteUrl = (process.env.URL || 'https://legal-databank-pk.netlify.app').replace(/\/$/, '');
+  const mapped = written.filter((f) => f.endsWith('.html') && !['404.html', 'notices.html', 'workspace.html', 'compare.html', 'shelf.html'].includes(f));
+  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${mapped.map((f) => `<url><loc>${siteUrl}/${f}</loc></url>`).join('\n')}\n</urlset>\n`);
+  write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /workspace.html\nDisallow: /compare.html\nSitemap: ${siteUrl}/sitemap.xml\n`);
+
   // The service worker precaches the app shell and search index; instrument pages and PDFs
   // are cached as they are opened, so everything a reader has used stays available offline.
-  const precache = written.filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
+  const precache = written.filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && !f.startsWith('notifications/') && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
   const version = crypto.createHash('sha256').update(precache.map((f) => f + fs.statSync(path.join(outDir, f)).size).join('|')).update(JSON.stringify(index)).digest('hex').slice(0, 12);
   const sw = fs.readFileSync(path.join(ROOT, 'src', 'sw.template.js'), 'utf8').replace('__VERSION__', version).replace('__PRECACHE__', JSON.stringify(precache.map((f) => `./${f}`)));
   write('sw.js', sw);

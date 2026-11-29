@@ -61,7 +61,7 @@
     function loadTexts(run) { if (texts || loadingTexts) return; loadingTexts = true; Promise.all(['notifications', 'circulars', 'directives', 'guidelines'].map(function (k) { return fetch(BASE + 'notices-text/secp-' + k + '.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); })).then(function (all) { texts = Object.assign.apply(null, [{}].concat(all)); run(); }); }
     getJSON('notifications/index.json').then(function (m) {
       var rows = m.rows;
-      var els = { kind: $('#nf-kind'), law: $('#nf-law'), q: $('#nf-q'), from: $('#nf-from'), to: $('#nf-to'), status: $('#nf-status'), linked: $('#nf-linked'), origin: $('#nf-origin') };
+      var els = { kind: $('#nf-kind'), law: $('#nf-lawsel'), q: $('#nf-q'), from: $('#nf-from'), to: $('#nf-to'), status: $('#nf-status'), linked: $('#nf-linked'), origin: $('#nf-origin') };
       ['kind', 'law', 'q', 'from', 'to', 'status'].forEach(function (k) { els[k].value = state[k]; });
       els.linked.checked = state.linked; els.origin.checked = state.origin;
       function sync() {
