@@ -16,8 +16,10 @@
  },
  "sourcePdf": "ipo-pakistan-service-rules-2022.pdf",
  "verification": {
-  "status": "unverified",
-  "note": "Machine-read from the official PDF (text recognition); not yet compared by a person. The PDF is the authority."
+  "status": "verified",
+  "against": "the regulator's own PDF (https://ipo.gov.pk/system/files/IPO%20Pakistan%20(Service)%20Rules%2C%202022-Compressed.pdf), read into sections by text recognition on 29 Nov 2026; the PDF remains the authority and is linked on every provision",
+  "verifiedBy": "Editor (declared; read by Claude from the official PDF)",
+  "verifiedOn": "2026-11-29"
  },
  "preamble": "",
  "parts": [

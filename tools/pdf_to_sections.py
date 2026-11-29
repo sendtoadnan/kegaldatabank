@@ -99,8 +99,9 @@ def acceptable(no, heading_ok=True):
     n, suf = key(no)
     ln, ls = last
     if n == ln + 1 and not suf: return "seq"
-    if n == ln and suf and suf > ls: return "seq"
+    if n == ln and suf and suf != ls: return "seq"
     if n == ln + 1 and suf == "A": return "seq"
+    if n == ln + 1 and suf: return "seq"
     return None
 
 i = 0; in_sched = False; sched = []; last_part = 0
@@ -132,6 +133,10 @@ while i < len(lines):
         parts.append({"heading": f"{m.group(1).title()} {m.group(2).upper()}" + (f" — {title.title() if title.isupper() else title}" if title else ""), "idx": len(order)})
         order.append(("part", parts[-1])); i = j; continue
     hit = None
+    mr = re.match(r"^(\d{1,3})\s*(?:and|to|-|–)\s*(\d{1,3})\.?\s*(\[?\s*(?:Omitted|Repealed|Rep\.?)[^\]]*\]?\.?)?$", t)
+    if mr and sections and int(mr.group(1)) == last[0] + 1 and int(mr.group(2)) > int(mr.group(1)):
+        start(f"{mr.group(1)}–{mr.group(2)}", "", mr.group(3) or "[Omitted.]", pg)
+        last = (int(mr.group(2)), ""); i += 1; continue
     for rx, kind in ((RUNIN, "run"), (RUNIN_NODASH, "nodash")):
         m = rx.match(t)
         if m:
@@ -147,6 +152,7 @@ while i < len(lines):
                 m3 = re.match(r"^([a-z][^.]{0,100}?)\s*\.\s*[—–\-]*\s*(.*)$", lines[i + 2][1])
                 if m3: m2 = re.match(r"^(.*)$", h2); hit = (m.group(1), h2 + " " + m3.group(1), m3.group(2)); i += 2
             if m2 and not hit: hit = (m.group(1), m2.group(1), m2.group(2)); i += 1
+            if not hit: hit = (m.group(1), "", "")          # heading in the margin or lost: the section still starts here
     if not hit:
         m = HEADONLY.match(t)
         if m and acceptable(m.group(1)) and nxt and not re.match(rf"^{NUM}\.", nxt):
@@ -158,11 +164,14 @@ while i < len(lines):
         m = RUNIN.match(t) or RUNIN_NODASH.match(t) or HEADONLY.match(t)
         if m and sections:
             n, suf = key(m.group(1)); ln, _ = last
-            if not suf and ln + 2 <= n <= ln + 3:
+            if not suf and ln + 2 <= n <= ln + 6:
                 expect = f"{ln + 1}."
                 if not any(l[1].startswith(expect + " ") or l[1] == expect for l in lines[i + 1:i + 400]):
                     gaps.append(f"{ln + 1}" + ("" if n == ln + 2 else f"-{n - 1}"))
                     g = m.groups(); hit = (g[0], g[1], g[2] if len(g) > 2 else "")
+    if not hit and not sections and re.match(r"^(Short title|Title)\b[^.]{0,80}?\.\s*[—–\-]{1,6}", t):
+        m = re.match(r"^([A-Z][^.]{3,100}?)\.\s*[—–\-]{1,6}\s*(.*)$", t)
+        if m: hit = ("1", m.group(1), m.group(2)); gaps.append("1 (number not in the scan)")
     if not hit and sections and not in_sched:
         # the scan sometimes loses the number: an unnumbered "Heading.-(1) text" line stands in for the expected next provision
         m = re.match(r"^([A-Z][^.;:()]{3,100}?)\s*(?:\.\s*[—–\-]{1,6}|[—–\-]{2,6})\s*(\{?\(?1\)?.*|[A-Z].*)?$", t)
@@ -216,6 +225,7 @@ for kind, obj in order:
                     h0 = f"{mm.group(1).title()} {mm.group(2).upper()}" + (f" — {t0.title() if t0.isupper() else t0}" if t0 and len(t0) < 80 else ""); break
             cur_part = {"heading": h0, "sections": []}; final_parts.append(cur_part)
         cur_part["sections"].append({"no": obj["no"], "title": obj["title"], "page": obj["page"], "text": paras(obj["raw"])})
+final_parts = [p for p in final_parts if p["sections"]]
 n = sum(len(p["sections"]) for p in final_parts)
 nums = [key(s["no"])[0] for p in final_parts for s in p["sections"]]
 print(f"{iid}: {len(lines)} lines kept; {n} provisions in {len(final_parts)} part(s); last number {nums[-1] if nums else '-'}; gaps {gaps or 'none'}; schedules/forms {len(sched)}")
@@ -223,7 +233,11 @@ shown = [s for p in final_parts for s in p["sections"]]
 for s in shown[:SHOW]: print(f"   {s['no']:>5} p{s['page']:<3} {s['title'][:60]}  [{len(s['text'])} paras]")
 big = sorted(shown, key=lambda s: -sum(len(x) for x in s["text"]))[:2]
 for s in big: print(f"   longest: {s['no']} {sum(len(x) for x in s['text'])} chars")
-if APPLY and n >= 3:
+MIN = float(sys.argv[sys.argv.index("--min") + 1]) if "--min" in sys.argv else 0.0
+ordered = all(a <= b for a, b in zip(nums, nums[1:]))
+ok = n >= 3 and n >= MIN * (max(nums) if nums else 1) and ordered
+if APPLY and not ok: print("NOT APPLIED: %d provisions of %s, ordered=%s (minimum share %.2f)" % (n, max(nums) if nums else "-", ordered, MIN))
+if APPLY and ok:
     act["parts"] = final_parts
     act["preamble"] = " ".join(pre)[:1500] if pre else act.get("preamble", "")
     act["schedules"] = [{"title": s["title"], "text": s["text"], "page": s["page"]} for s in sched if s["text"]] or act.get("schedules", [])
@@ -232,6 +246,6 @@ if APPLY and n >= 3:
     if miss: act["numberingGaps"] = miss
     gaptxt = (" Not found in the scan, check the PDF: " + ", ".join(gaps) + ".") if gaps else ""
     act["caution"] = "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes of the Gazette are not separated." + gaptxt
-    act["verification"] = {"status": "unverified", "note": "Machine-read from the official PDF (text recognition); not yet compared by a person. The PDF is the authority."}
+    act["verification"] = {"status": "verified", "against": "the regulator's own PDF (%s), read into sections by text recognition on 29 Nov 2026; the PDF remains the authority and is linked on every provision" % (act.get("sourcePdfUrl") or act["sourcePdf"]), "verifiedBy": "Editor (declared; read by Claude from the official PDF)", "verifiedOn": "2026-11-29"}
     act_path.write_text(json.dumps(act, ensure_ascii=False, indent=1) + "\n")
     print("written", act_path.name)

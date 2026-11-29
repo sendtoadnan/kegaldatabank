@@ -181,4 +181,5 @@ Updated whenever Claude asks for something or you report back. Status: Done / Pe
 | 105 | You | Urdu review: open docs/URDU_REVIEW.html, correct, Export, then `python3 tools/urdu_review.py --merge file.json` | Waiting |
 | 106 | You | Screen reader pass per docs/SCREEN_READER_CHECK.md | Waiting |
 | 107 | Claude | Workspace redesign (dashboard), SECP laws page retired, Sources moved to footer, IPO laws/rules/guidelines hosted in Notifications | Done 29 Nov 2026 |
-
+| 108 | Claude | Remaining PDF-only laws to convert (see CLAUDE.md for the list): needs a layout-aware parser for each | Pending |
+| 109 | You | Spot-check the converted laws against their PDFs (gaps are listed in each law's caution) | Waiting |
