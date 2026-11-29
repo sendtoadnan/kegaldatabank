@@ -28,3 +28,13 @@
   for = "/forms/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+[[redirects]]
+  from = "/laws.html"
+  to = "/contents.html"
+  status = 301
+
+[[redirects]]
+  from = "/laws-*.html"
+  to = "/contents.html"
+  status = 301

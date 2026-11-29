@@ -102,6 +102,7 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
     return [...(a.aliases || []), ...(extras.searchTerms[a.id] || [])].filter((t) => !seen.has(t.toLowerCase()) && seen.add(t.toLowerCase()));
   };
   const dateLabel = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const chgItem = (c) => `<li><span class="chg-kind chg-${c.kind.toLowerCase()}">${e(c.kind)}</span> ${c.act && byId.has(c.act) ? `<a href="acts/${c.act}/index.html">${e(c.text)}</a>` : e(c.text)} <time class="muted small" datetime="${c.date}">${dateLabel(c.date)}</time></li>`;
   const evidenceLink = (base, file, text = 'Screenshot') => `<a href="${base}evidence/${e(file)}" target="_blank" rel="noopener">${text}</a>`;
   const written = [];
 
@@ -191,8 +192,6 @@ ${['workspace', 'compare', 'shelf'].includes(page) ? '<meta name="robots" conten
     <a href="${base}contents.html"${page === 'contents' ? ' aria-current="page"' : ''}>Index</a>
     <a href="${base}workspace.html"${page === 'workspace' || page === 'shelf' || page === 'compare' ? ' aria-current="page"' : ''}>Workspace</a>
     <a href="${base}notifications.html"${page === 'notifications' || page === 'notices' ? ' aria-current="page"' : ''}>Notifications</a>
-    <a href="${base}laws.html"${page === 'laws' ? ' aria-current="page"' : ''}>SECP laws</a>
-    <a href="${base}sources.html"${page === 'sources' ? ' aria-current="page"' : ''}>Sources</a>
     <a href="${base}about.html"${page === 'about' ? ' aria-current="page"' : ''}>About</a>
   </nav>
   <a class="palette-btn" href="${base}search.html" id="palette-open" aria-label="Search or jump to a law (Ctrl or Command K)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg><span>Search or jump to…</span><kbd>Ctrl K</kbd></a>
@@ -205,7 +204,7 @@ ${body}
 </main>
 <footer class="footer">
   <p><strong>Disclaimer.</strong> Reference text is provided for convenience. Always confirm against the official Gazette or the issuing authority before relying on it in advice, pleadings or filings. Each instrument shows its verification status.</p>
-  <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a></p>
+  <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a> · <a href="${base}sources.html">Sources and checks</a></p>
   <div class="read-progress" aria-hidden="true"></div>
   <a class="fab-top" href="#" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">↑</a>
 </footer>
@@ -361,7 +360,6 @@ ${body}
         <li><a href="compare.html"><strong>Compare</strong><span>Two laws side by side, or the Companies Act 2017 against the 1984 Ordinance, section by section</span></a></li>
         <li><a href="workspace.html"><strong>Workspace</strong><span>Pinned laws, collections, notes and where you left off: kept in this browser</span></a></li>
         <li><a href="notifications.html"><strong>Notifications</strong><span>FBR, SECP and other regulators, each linked to the section it acts under or affects</span></a></li>
-        <li><a href="laws.html"><strong>What SECP administers</strong><span>And how much of it the library covers</span></a></li>
       </ul>
     </div>
   </section>
@@ -864,22 +862,24 @@ ${body}
     <form class="searchbar searchbar-lg" action="search.html" method="get" role="search"><label class="sr-only" for="wq">Search or jump to</label><input id="wq" name="q" type="search" placeholder="Search laws, sections, forms and notices, or jump: s 162 CA 2017" autocomplete="off"><button type="submit">Search</button></form>
     <p class="muted small ws-hint">Press <kbd>Ctrl K</kbd> (<kbd>⌘ K</kbd> on a Mac) on any page to search or jump to a law.</p>
     <ul class="stat-tiles stat-tiles-sm ws-kpis"><li><strong>${acts.length}</strong><span>instruments</span></li><li><strong>${total.toLocaleString('en')}</strong><span>provisions</span></li><li><strong>${nNotices.toLocaleString('en')}</strong><span>notices</span></li><li><strong>${nForms.toLocaleString('en')}</strong><span>forms to download</span></li><li><strong>${verifiedCount}</strong><span>checked (editor-declared)</span></li></ul>
+    <section class="ws-launch" aria-labelledby="h-tools"><h2 id="h-tools" class="sr-only">Tools</h2>
+      <ul class="tool-list">
+        <li><a href="compare.html"><strong>Split reader and compare</strong><span>Two laws side by side, synchronised scrolling, inspector and highlighted differences</span></a></li>
+        <li><a href="compare.html?a=companies-act-2017&amp;b=companies-ordinance-1984"><strong>Act 2017 against Ordinance 1984</strong><span>Each section beside the section it replaced</span></a></li>
+        <li><a href="search.html"><strong>Search by meaning</strong><span>Describe it in your own words; runs on your device</span></a></li>
+        <li><a href="notifications.html"><strong>Notifications</strong><span>${(notifRows.length || nNotices).toLocaleString('en')} S.R.O.s, circulars and notices, linked to the sections they act under</span></a></li>
+      </ul></section>
     <div class="ws-grid">
-      <section class="ws-card" aria-labelledby="h-cont"><h2 id="h-cont">Continue reading</h2><ul class="ws-list" id="ws-continue"></ul></section>
-      <section class="ws-card" id="changes" aria-labelledby="h-chg"><h2 id="h-chg">What changed in the library</h2><ul class="changes">${changelog.map((c) => `<li><span class="chg-kind chg-${c.kind.toLowerCase()}">${e(c.kind)}</span> ${c.act && byId.has(c.act) ? `<a href="acts/${c.act}/index.html">${e(c.text)}</a>` : e(c.text)} <time class="muted small" datetime="${c.date}">${dateLabel(c.date)}</time></li>`).join('')}</ul></section>
+      <section class="ws-card ws-s5" aria-labelledby="h-cont"><h2 id="h-cont">Continue reading</h2><ul class="ws-list" id="ws-continue"></ul></section>
+      <section class="ws-card ws-s7" id="changes" aria-labelledby="h-chg"><h2 id="h-chg">What changed in the library</h2>
+        <ul class="changes">${changelog.slice(0, 5).map(chgItem).join('')}</ul>
+        ${changelog.length > 5 ? `<details class="chg-more"><summary>Earlier changes (${changelog.length - 5})</summary><ul class="changes">${changelog.slice(5).map(chgItem).join('')}</ul></details>` : ''}</section>
       <section class="ws-card ws-wide" aria-labelledby="h-pin"><h2 id="h-pin">Pinned laws</h2><div id="ws-pinned" class="pin-grid"></div></section>
-      <section class="ws-card" aria-labelledby="h-spl"><h2 id="h-spl">Recent split readers</h2><ul class="ws-list" id="ws-splits"></ul><p class="small"><a href="compare.html">Open the split reader</a></p></section>
-      <section class="ws-card" aria-labelledby="h-ss"><h2 id="h-ss">Saved searches</h2><ul class="ws-list" id="ws-searches"></ul></section>
+      <section class="ws-card ws-s4" aria-labelledby="h-spl"><h2 id="h-spl">Recent split readers</h2><ul class="ws-list" id="ws-splits"></ul><p class="small"><a href="compare.html">Open the split reader</a></p></section>
+      <section class="ws-card ws-s4" aria-labelledby="h-ss"><h2 id="h-ss">Saved searches</h2><ul class="ws-list" id="ws-searches"></ul></section>
+      <section class="ws-card ws-s4" aria-labelledby="h-off"><h2 id="h-off">Offline</h2><p class="muted small">Pinned laws and the laws in your collections can be kept on this device, with the text the split reader needs, so they open without a connection.</p><p><button type="button" class="btn-sm" id="ws-offline">Keep pinned laws offline</button> <span class="muted small" id="ws-offline-status" aria-live="polite"></span></p></section>
       <section class="ws-card ws-wide" aria-labelledby="h-col"><div class="ws-row"><h2 id="h-col">Collections</h2></div><div id="ws-collections"></div></section>
       <section class="ws-card ws-wide" aria-labelledby="h-sh"><h2 id="h-sh">Saved provisions</h2><div id="shelf"></div></section>
-      <section class="ws-card ws-wide" aria-labelledby="h-tools"><h2 id="h-tools">Tools</h2>
-        <ul class="tool-list">
-          <li><a href="compare.html"><strong>Split reader and compare</strong><span>Two laws side by side with synchronised scrolling, an inspector and highlighted differences</span></a></li>
-          <li><a href="compare.html?a=companies-act-2017&amp;b=companies-ordinance-1984"><strong>Act 2017 against Ordinance 1984</strong><span>Each section beside the section it replaced</span></a></li>
-          <li><a href="search.html"><strong>Search by meaning</strong><span>Describe it in your own words; runs on your device</span></a></li>
-          <li><a href="notifications.html"><strong>Notifications</strong><span>${(notifRows.length || nNotices).toLocaleString('en')} S.R.O.s, circulars and notices of FBR, SECP and others, linked to the sections they act under</span></a></li>
-        </ul></section>
-      <section class="ws-card ws-wide" aria-labelledby="h-off"><h2 id="h-off">Offline</h2><p class="muted small">Pinned laws and the laws in your collections can be kept on this device, with the text the split reader needs, so they open without a connection.</p><p><button type="button" class="btn-sm" id="ws-offline">Keep pinned laws offline</button> <span class="muted small" id="ws-offline-status" aria-live="polite"></span></p></section>
     </div>
     </section>
   </div>`,
@@ -1104,14 +1104,14 @@ ${body}
         <tbody>${rows}</tbody>
       </table>
     </div>
-    ${gallery ? `<h2>Screenshots of the regulator's listings</h2><p>Each screenshot shows the regulator's own list of editions on the day it was checked, so you can see that the edition in the library is the latest one published.</p><div class="evidence-grid">${gallery}</div>` : ''}
+    ${gallery ? `<details class="src-gallery"><summary><strong>Screenshots of the regulator's listings</strong></summary><p>Each screenshot shows the regulator's own list of editions on the day it was checked, so you can see that the edition in the library is the latest one published.</p><div class="evidence-grid">${gallery}</div></details>` : ''}
   </section>`,
       })
     );
   }
 
   // ---------- catalogue of what a regulator administers, and what the library covers ----------
-  for (const cat of extras.catalogues) {
+  for (const cat of []) { // the SECP catalogue pages (laws.html) were retired: the Index covers every instrument
     const all = cat.categories.flatMap((g) => g.items).filter((x) => !x.notices);
     const state = (x) =>
       x.notices ? '<span class="badge ok">In Notices</span>'
@@ -1239,7 +1239,7 @@ ${body}
         body: `
   <section class="prose contents-page wide">
     <h1>Index of laws, rules and regulations</h1>
-    <p>All ${acts.length} instruments in the library, by subject: the Act first, then the rules and regulations made under it. Each title opens the instrument. For laws SECP administers that are not here yet, see <a href="laws.html">SECP laws</a>.</p>
+    <p>All ${acts.length} instruments in the library, by subject: the Act first, then the rules and regulations made under it. Each title opens the instrument.</p>
     <p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all subjects</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button></p>
     <input class="idx-filter" id="idx-filter" type="search" placeholder="Filter by title, number or short name" aria-label="Filter the index" autocomplete="off">
     <nav class="chips" aria-label="Subjects">${groups.map((g) => `<a class="chip" href="#${g.id}">${e(g.name)}</a>`).join('')}</nav>

@@ -180,4 +180,5 @@ Updated whenever Claude asks for something or you report back. Status: Done / Pe
 | 104 | Claude | Re-verify unverified laws: 3 more verified (CCP Appeal Rules, CCP Investment Regulations, PSC CG Rules 2013); 5 remain (Buy-back 1999 amended since, Collateral Management 2017, Securities and Exchange Rules 1971, NBFC Prudential Regulations, Consumer Finance: no official file found) | Done 29 Nov 2026 (partly) |
 | 105 | You | Urdu review: open docs/URDU_REVIEW.html, correct, Export, then `python3 tools/urdu_review.py --merge file.json` | Waiting |
 | 106 | You | Screen reader pass per docs/SCREEN_READER_CHECK.md | Waiting |
+| 107 | Claude | Workspace redesign (dashboard), SECP laws page retired, Sources moved to footer, IPO laws/rules/guidelines hosted in Notifications | Done 29 Nov 2026 |
 

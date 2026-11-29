@@ -156,6 +156,9 @@ window.LDB_UR = {
   'Collapse all parts': 'تمام حصے بند کریں',
   'Contents': 'فہرست',
   'On this section': 'اس دفعہ پر',
+  'Earlier changes': 'پچھلی تبدیلیاں',
+  'Sources and checks': 'ماخذ اور جانچ',
+  'Open PDF (our copy)': 'پی ڈی ایف کھولیں (ہماری کاپی)',
   // display menu and dynamic strings
   'Display': 'ڈسپلے',
   'Text size': 'متن کا سائز',
