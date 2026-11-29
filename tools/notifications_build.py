@@ -188,6 +188,20 @@ for kind, rows in SECP_LIST.items():
     for r in rows: SECP_BY_SLUG.setdefault(r["s"], r)
 SITES = {"psx": "https://www.psx.com.pk", "cdc": "https://www.cdcpakistan.com", "fmu": "https://www.fmu.gov.pk", "ccp": "https://www.cc.gov.pk", "ipo": "https://www.ipo.gov.pk"}
 
+OFFICIAL_LINKS = {}
+for _reg in ("fmu", "cdc", "ipo"):
+    _p = ROOT / f"data/notifications-sources/{_reg}-links.json"
+    if _p.exists(): OFFICIAL_LINKS[_reg] = json.loads(_p.read_text())["urls"]
+
+def official_file(reg, name):
+    """the regulator's own address of a file we hold, matched by file name (letters and digits only)"""
+    import urllib.parse
+    k = lambda x: re.sub(r"[^a-z0-9]", "", urllib.parse.unquote(x).lower().replace(".pdf", ""))
+    n = re.sub(r"^.*?__+", "", name); n = re.sub(r"\s*\(\d+\)$", "", re.sub(r"\.pdf$", "", n, flags=re.I))
+    for u in OFFICIAL_LINKS.get(reg, []):
+        if k(os.path.basename(urllib.parse.urlparse(u).path)) == k(n): return u
+    return ""
+
 CCP_LINKS = json.loads((ROOT / "data/notifications-sources/ccp-links.json").read_text())["links"] if (ROOT / "data/notifications-sources/ccp-links.json").exists() else []
 
 def ccp_file(url):
@@ -275,7 +289,7 @@ def collect_other(reg, folder):
         if dm:
             try: date = datetime(int(dm.group(1)), int(dm.group(2)), int(dm.group(3))).strftime("%Y-%m-%d")
             except Exception: pass
-        out.append(rec(id=f"{reg}-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:60] + "-" + hashlib.md5(n.encode()).hexdigest()[:5], reg=reg, kind=kind, no="", date=date, title=title, dept=NAMES[reg], pdf=str(p), default=None, text=True, size=p.stat().st_size, src=SITES[reg], srcl=NAMES[reg] + " website"))
+        out.append(rec(id=f"{reg}-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:60] + "-" + hashlib.md5(n.encode()).hexdigest()[:5], reg=reg, kind=kind, no="", date=date, title=title, dept=NAMES[reg], pdf=str(p), default=None, text=True, size=p.stat().st_size, src=official_file(reg, n) or SITES[reg], srcl=NAMES[reg] + " website", fname=n))
     return out
 
 def main():
@@ -292,6 +306,8 @@ def main():
             hostdir = ROOT / "sources/pdf/notices" / reg; hostdir.mkdir(parents=True, exist_ok=True)
             known = hosted_hashes()
             for r in recs:
+                official = r.get("src", "") if r.get("src", "") != SITES[reg] else ""
+                if reg == "psx" and r["kind"] == "document" and "psx_regulations_legal_framework" in r.get("fname", ""): r["kind"] = "rules"
                 if r["kind"] in ("notification", "circular", "notice", "order", "guideline") and r.get("size", 0) <= HOST_MAX:
                     dig = hashlib.sha256(Path(r["pdf"]).read_bytes()).hexdigest()
                     if dig in known:
@@ -301,8 +317,11 @@ def main():
                         if not dst.exists(): shutil.copy(r["pdf"], dst)
                         r["url"] = "sources/pdf/notices/%s/%s" % (reg, dst.name)
                     keep.append(r)
-                # other kinds (forms, annual reports, rule books, newsletters) are not part of the notifications list
-            print(reg, "documents", len(recs), "kept (notice-type, <=3 MB):", len(keep)); recs = keep
+                elif r["kind"] in ("notification", "circular", "notice", "order", "guideline", "rules") and official:
+                    r["url"] = official          # larger documents and regulations: linked to the regulator's own file, not hosted
+                    keep.append(r)
+                # forms, reports, newsletters and the like are not part of the notifications list
+            print(reg, "documents", len(recs), "kept (notice-type hosted, or linked to the regulator's own file):", len(keep)); recs = keep
         def work(r):
             text = r.pop("_text", "") if "_text" in r else ""
             if not text and r.get("text") and r.get("pdf") and os.path.exists(r["pdf"]):
