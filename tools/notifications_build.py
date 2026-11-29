@@ -308,12 +308,8 @@ def main():
             for r in recs:
                 official = r.get("src", "") if r.get("src", "") != SITES[reg] else ""
                 if reg == "psx" and r["kind"] == "document" and "psx_regulations_legal_framework" in r.get("fname", ""): r["kind"] = "rules"
-                dig = hashlib.sha256(Path(r["pdf"]).read_bytes()).hexdigest() if r.get("pdf") and os.path.exists(r["pdf"]) else ""
-                # a law's or rules' own file is hosted when we already host it as an instrument's PDF; IPO Pakistan's laws, rules and guidelines are hosted whatever their size
-                ipo_all = reg == "ipo" and r["kind"] in ("rules", "guideline") and dig and r.get("size", 0) <= 15_000_000
-                if dig and (dig in known) and r["kind"] == "rules":
-                    r["url"] = known[dig]; keep.append(r)
-                elif (r["kind"] in ("notification", "circular", "notice", "order", "guideline") and r.get("size", 0) <= HOST_MAX) or ipo_all:
+                if r["kind"] in ("notification", "circular", "notice", "order", "guideline") and r.get("size", 0) <= HOST_MAX:
+                    dig = hashlib.sha256(Path(r["pdf"]).read_bytes()).hexdigest()
                     if dig in known:
                         r["url"] = known[dig]
                     else:

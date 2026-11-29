@@ -522,8 +522,8 @@ ${body}
 
     const pdfOnly = act.pdfOnly
       ? `${act.summary ? `<p class="lede">${e(act.summary)}</p>` : ''}
-      <div class="pdf-frame"><iframe src="${pdf}" title="${e(act.title)} (official PDF)" loading="lazy"></iframe></div>
-      <p><a class="btn" href="${pdf}" target="_blank" rel="noopener">Open the PDF in a new tab</a></p>`
+      ${act.sourcePdfUrl ? `<p class="lede">The regulator's own PDF opens on its website; a section-by-section reading version of this instrument is not on this site yet.</p>` : `<div class="pdf-frame"><iframe src="${pdf}" title="${e(act.title)} (official PDF)" loading="lazy"></iframe></div>`}
+      <p><a class="btn" href="${pdf}" target="_blank" rel="noopener">${act.sourcePdfUrl ? "Open the PDF on the regulator's website" : 'Open the PDF in a new tab'}</a></p>`
       : '';
 
     const nForms = Object.keys(formsIndex[act.id] || {}).length;
