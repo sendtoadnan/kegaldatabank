@@ -343,7 +343,7 @@
       return [out(ra), out(rb)];
     }
     function renderAll() {
-      var other = { a: 'b', b: 'a' }, diff = diffBox.checked;
+      var other = { a: 'b', b: 'a' }, diff = diffBox.checked, pending = {};
       ['a', 'b'].forEach(function (side) {
         var data = state[side], oside = other[side], odata = state[oside];
         var byKey = {}; odata.p.forEach(function (s) { byKey[s.key] = s; });
@@ -351,16 +351,26 @@
         var bodyEl = $('.cmp-body', panes[side]); bodyEl.setAttribute('role', 'region'); bodyEl.setAttribute('aria-label', data.title + ' (text)'); bodyEl.setAttribute('lang', 'en'); bodyEl.setAttribute('dir', 'ltr');
         bodyEl.innerHTML = data.p.map(function (s) {
           var m = state.map[side][s.key], html;
-          if (diff && m && m.to.length) {
-            var otherText = m.to.map(function (k) { return byKey[k] ? byKey[k].text : ''; }).join('\n');
-            // left: words only on this side in red; right: words only on this side in green
-            html = '<p>' + (side === 'a' ? diffHtml(s.text, otherText)[0] : diffHtml(otherText, s.text)[1]) + '</p>';
-          } else html = s.text.split('\n').map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+          // the word comparison is the slow part: sections are drawn plain and compared when they come near the screen
+          if (diff && m && m.to.length) pending[side + '\u0001' + s.key] = { s: s, other: m.to.map(function (k) { return byKey[k] ? byKey[k].text : ''; }).join('\n') };
+          html = s.text.split('\n').map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
           var tag = m && m.src === 'probable' ? ' <span class="src">probable match</span>' : '';
           return '<article class="cmp-sec" data-key="' + esc(s.key) + '"><h2><span class="no">' + esc(s.no) + '</span><a href="' + actUrl(data.id, s.anchor) + '">' + esc(s.title || 'Open ' + data.unit.toLowerCase() + ' ' + s.no) + '</a>' + tag + '</h2>' + html + '</article>';
         }).join('');
       });
-      ['a', 'b'].forEach(function (side) { bindPane(side); });
+      ['a', 'b'].forEach(function (side) { bindPane(side); watchDiffs(side, pending); });
+    }
+    function watchDiffs(side, pending) {
+      var body = $('.cmp-body', panes[side]), secs = $$('.cmp-sec', body);
+      function fill(el) {
+        var job = pending[side + '\u0001' + el.dataset.key]; if (!job || el.dataset.done) return; el.dataset.done = '1';
+        var h = side === 'a' ? diffHtml(job.s.text, job.other)[0] : diffHtml(job.other, job.s.text)[1];
+        Array.prototype.slice.call(el.querySelectorAll(':scope > p')).forEach(function (q) { q.remove(); });
+        el.insertAdjacentHTML('beforeend', '<p>' + h + '</p>');
+      }
+      if (!('IntersectionObserver' in window)) { secs.forEach(fill); return; }
+      var io = new IntersectionObserver(function (entries) { entries.forEach(function (en) { if (en.isIntersecting) { io.unobserve(en.target); fill(en.target); } }); }, { root: body, rootMargin: '600px 0px' });
+      secs.forEach(function (el) { if (pending[side + '\u0001' + el.dataset.key]) io.observe(el); });
     }
     function topKey(side) {
       var body = $('.cmp-body', panes[side]), top = body.getBoundingClientRect().top + 8, secs = $$('.cmp-sec', body);

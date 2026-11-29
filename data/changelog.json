@@ -3,6 +3,11 @@
  "entries": [
   {
    "date": "2026-11-29",
+   "kind": "Updated",
+   "text": "PSX Rule Book and CDC Regulations read into chapters and clauses; site audit: Lighthouse, axe and link checks, search layout shift fixed, Top link no longer inside a summary"
+  },
+  {
+   "date": "2026-11-29",
    "kind": "New",
    "text": "Every PDF-only law now has a reading version: the Prudential Regulations, SBP AML/CFT Regulations, Credit Bureau Regulations, SBP and PSX frameworks and short notifications are read page by page; Banking Companies Ordinance links to SBP's current file"
   },

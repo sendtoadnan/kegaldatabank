@@ -314,9 +314,10 @@ ${body}
         }
         return `
     <details class="category fold" id="cat-${c.id}" data-fold="closed">
-      <summary class="cat-sum"><h2>${e(c.name)} <span class="count">${list.length}</span></h2><a class="to-top" href="#top">Top ↑</a></summary>
+      <summary class="cat-sum"><h2>${e(c.name)} <span class="count">${list.length}</span></h2></summary>
       <p class="muted">${e(c.description)}</p>
       ${inner}
+      <p class="top-row"><a class="to-top" href="#top">Top ↑</a></p>
     </details>`;
       })
       .join('');
