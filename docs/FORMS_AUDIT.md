@@ -1,0 +1,259 @@
+# Forms and schedules in the official PDF but not on the site
+
+Made by `tools/forms_audit.py`. A heading is listed when the PDF prints it on its own line and the instrument's text on the site never mentions it. Check each against the PDF page.
+
+- **Anti-Terrorism Act, 1997** (`anti-terrorism-act-1997`)
+  - p.3: THE FIRST SCHEDULE —  THE SECOND SCHEDULE
+  - p.3: THE FIFTH SCHEDULE —  
+- **Asset Backed Securitization Regulations, 2022** (`asset-backed-securitization-regulations-2022`)
+  - p.8: Schedule-II —  
+  - p.45: Forms —  
+  - p.60: SCHEDULE - IV —  Contents of Information Memorandum
+- **Auditors (Reporting Obligations) Regulations, 2018** (`auditors-reporting-obligations-regulations-2018`)
+  - p.4: Forms) Rules, 1985 are hereby repealed. —  
+- **Bond Pricing Agency Rules, 2017** (`bond-pricing-agency-rules-2017`)
+  - p.11: Annexure C and affidavit in Annexure D. —  (2)
+- **Brokers and Agents Registration Rules, 2001** (`brokers-agents-registration-rules-2001`)
+  - p.1: Schedules — *This IArrange~ent of Rules is not part of the Notification or Gazette containin
+  - p.7: THE FIRST SCHEDULE — FORM A I
+- **Seventh Schedule to the Companies Act, 2017 (Table of Fees)** (`companies-act-2017-seventh-schedule`)
+  - p.11: fourth schedule or fifth schedule, a fee of …. —  2,500
+- **Companies (Maintenance and Audit of Cost Accounts) Regulations, 2020** (`companies-cost-accounts-regulations-2020`)
+  - p.19: Schedule IV — 5. Every company engaged in milling of Wheat
+- **Companies (Court) Rules, 1997** (`companies-court-rules-1997`)
+  - p.65: FORM NO. 2 —  (See rule 20).
+  - p.66: FORM. NO. 3 —  (See rule 22)
+  - p.67: FORM NO. 4 —  (See rule 25)
+  - p.68: FORM NO. 5 —  (See rule 25)
+  - p.69: FORM NO. 6 —  (See rule 29)
+  - p.69: FORM NO. 7 —  (See rule 30)
+  - p.70: FORM NO. 8 —  (See rule 37)
+  - p.72: FORM NO. 9 —  (See rule 39)
+  - p.73: FORM NO. 10 —  (See rule 40)
+  - p.74: FORM NO. 11 —  (See rule 41)
+  - p.75: FORM NO. 12 —  (See rule 43)
+  - p.76: FORM NO. 13 —  (See rule 44)
+  - p.77: FORM NO.14 —  (See rule 45)
+  - p.80: FORM NO. 15 —  (See rule 45)
+  - p.81: FORM NO. 16 —  (See rule 46)
+  - p.82: FORM NO. 17 —  (See rule 49)
+  - p.82: FORM NO. 18 —  (See rule 52)
+  - p.84: FORM NO. 19 —  (See rule 60)
+  - p.86: FORM NO. 20 —  (See rule 62)
+  - p.87: FORM NO. 21 —  (See rule 65)
+  - p.89: FORM NO. 22 —  (See rule 69)
+  - p.91: FORM NO. 23 —  (See rule 69)
+  - p.92: FORM NO. 24 —  (See rule 75)
+  - p.94: FORM NO. 25 —  (See rule 75)
+  - p.95: FORM NO. 26 —  (See rule 75)
+  - p.96: FORM NO. 27 —  (See rule 78)
+  - p.96: FORM NO. 28 —  (See rule 85)
+  - p.97: FORM NO. 29 —  (See rule 88)
+  - p.98: FORM NO. 30 —  (See rule 88)
+  - p.99: FORM NO. 32 —  (See rule 98)
+  - p.100: FORM NO. 33 —  (See rule 103).
+  - p.101: FORM NO. 34 —  (See rule 104)
+  - p.102: FORM NO. 35 —  (See rule 106)
+  - p.107: SCHEDULE III — LOANS AND ADVANCES Statement of Affairs : Schedule III to List ‘A’
+  - p.108: SCHEDULE IV — UNPAID CALLS 
+  - p.115: FORM NO. 36 —  (See rule 106)
+  - p.115: FORM NO. 37 —  (See rule 113)
+  - p.117: FORM NO. 38 —  
+  - p.119: FORM NO. 39 —  (See rule 119)
+  - p.120: FORM NO. 40 —  (See rule 126)
+  - p.121: FORM NO. 42 —  (See rule 129)
+  - p.123: FORM NO. 43 —  (See rule 130)
+  - p.124: FORM NO. 44 —  (See rule 141)
+  - p.125: FORM NO. 45 —  (See rule 141)
+  - p.126: FORM NO. 46 —  (See rule 145)
+  - p.127: FORM NO. 47 —  (See rule 152)
+  - p.128: FORM NO. 48 —  (See rule 153)
+  - p.130: FORM NO. 49 —  (See rule 155)
+  - p.131: THE FIRST SCHEDULE ABOVE REFERRED TO — FIRST PART 
+  - p.132: THE SECOND SCHEDULE ABOVE REFERRED TO —  
+  - p.132: FORM NO. 50 —  (See rule 156)
+  - p.133: FORM NO. 51 —  (See rule 160)
+  - p.134: FORM NO. 52 —  (See rule 160)
+  - p.135: FORM NO. 53 —  (See rule 166)
+  - p.136: FORM NO. 54 —  
+  - p.138: FORM NO. 55 —  (See rule 166)
+  - p.139: FORM NO. 56 —  (See rule 166)
+  - p.140: FORM NO. 57 —  (See rule 166)
+  - p.140: FORM NO. 58 —  (See rule 168)
+  - p.141: FORM NO. 59 —  (See rule 171)
+  - p.142: FORM NO. 61 —  (See rule 186)
+  - p.144: FORM NO. 62 —  (See rule 188)
+  - p.145: FORM NO. 63 —  (See rule 199)
+  - p.146: FORM NO. 64 —  (See rule 202)
+  - p.147: FORM NO. 70 —  (See rule 206)
+  - p.148: FORM NO. 71 —  (See rule 206)
+  - p.149: FORM NO. 72 —  (See rule 206)
+  - p.150: FORM NO. 73 —  (See rule 208)
+  - p.151: FORM NO. 74 —  (See rule 209)
+  - p.152: FORM NO. 75 —  (See rule 214)
+  - p.153: FORM NO. 76 —  (See rule 215)
+  - p.153: FORM NO. 77 —  (See rule 215)
+  - p.154: FORM NO. 78 —  
+  - p.155: FORM NO. 79 —  (See rule 220)
+  - p.156: FORM NO. 80 —  (See rule 221)
+  - p.157: FORM NO. 81 —  (See rule 221)
+  - p.158: FORM NO. 82 —  (See rule 224)
+  - p.160: FORM NO. 83 —  (See rule 224)
+  - p.161: FORM NO. 84 —  (See rule 225)
+  - p.163: FORM NO. 85 —  (See rule 225)
+  - p.164: FORM NO. 86 —  (See rule 227)
+  - p.165: FORM NO. 87 —  (See rule 227)
+  - p.166: FORM NO. 88 —  (See rule 227)
+  - p.166: FORM NO. 89 —  (See rule 227)
+  - p.167: FORM NO. 90 —  (See rule 227)
+  - p.168: FORM NO. 91 —  (See rule 227)
+  - p.168: FORM NO. 92 —  (See rule 227)
+  - p.170: FORM NO. 93 —  (See rule 230)
+  - p.171: FORM NO. 94 —  (See rule 231)
+  - p.172: FORM NO. 95 —  (See rule 232)
+  - p.173: FORM. NO. 96 —  (See rule 232)
+  - p.173: FORM NO. 97 —  (See rule 240)
+  - p.175: FORM NO. 98 —  (See rule 240)
+  - p.176: FORM NO. 99 —  (See rule .243)
+  - p.176: FORM NO. 100 —  (See rule 243)
+  - p.178: FORM NO. 101 —  (See rule 260)
+  - p.182: FORM NO. 102 —  (See-rule 260)
+  - p.183: FORM NO. 103 —  (See rule 260)
+  - p.186: FORM NO. 104 —  (See rule 267)
+  - p.189: FORM NO. 105 —  (See rule 267)
+  - p.193: ANNEXURE-II. —  Liquidator's Trading Account
+  - p.194: ANNEXURE-III —  List of dividends or composition
+  - p.195: FORM NO. 106 —  (See rule 267)
+  - p.196: FORM NO. 107 —  (See rule 269)
+  - p.199: FORM NO. 108 —  (See rule 270)
+  - p.202: FORM NO. 109 —  (See rule 271)
+  - p.202: FORM NO. 110 —  (See rule 271)
+  - p.203: FORM NO. 111 —  (See rule 279)
+  - p.206: FORM NO. 113 —  
+  - p.207: FORM NO. 114 —  
+  - p.209: FORM NO. 115 —  (See rule 285)
+- **Companies (Incorporation) Regulations, 2017** (`companies-incorporation-regulations-2017`)
+  - p.9: Form -II]. —  9.
+- **Companies Ordinance, 1984** (`companies-ordinance-1984`)
+  - p.389: FORM B- ANNUAL RETURN OF COMPANY NOT HAVING SHARE CAPITAL —  1
+- **Companies Registration Offices (Establishment, Powers and Functions) Regulations, 2018** (`companies-registration-offices-regulations-2018`)
+  - p.7: the Seventh Schedule. —  (2)
+- **Companies Regulations, 2024** (`companies-regulations-2024`)
+  - p.25: Form-17 — Declaration by
+- **Competition Commission (Appeal) Rules, 2007** (`competition-commission-appeal-rules-2007`)
+  - p.27: FORMS. — UNIVERSITY ROAD.
+- **Competition Commission (Expenditure and Investment) Regulations, 2007** (`competition-commission-investment-expenditure-regulations-2007`)
+  - p.5: FORMS. UNIVERSITY — ROAD. KARACHI
+- **Copyright Rules, 1967** (`copyright-rules-1967`)
+  - p.3: FIRST SCHEDULE — 8 8
+- **Corporate Restructuring Companies Rules, 2019** (`corporate-restructuring-companies-rules-2019`)
+  - p.2: Form-II, subject to such general or special conditions as it — subsequently imposed. 
+- **Credit Rating Companies Regulations, 2016** (`credit-rating-companies-regulations-2016`)
+  - p.49: Annexure E —  Undertaking to be filed by director/CEO (On
+- **Federal Excise Act, 2005** (`federal-excise-act-2005`)
+  - p.70: forms — including syrup form 
+- **Federal Excise Rules, 2005** (`federal-excise-rules-2005`)
+  - p.23: the First Schedule to the Act.] —  43[24C. ***]
+  - p.94: ANNEX-I — [See rule 82] 
+- **Foreign Companies Regulations, 2018** (`foreign-companies-regulations-2018`)
+  - p.5: Forms) Rules, 1985 are hereby repealed to the extent as prov —  (i)
+- **Geographical Indications of Goods (Registration and Protection) Rules, 2020** (`geographical-indications-rules-2020`)
+  - p.30: First Schedule — t$zs Rule 3(1)l (Ilee Stnucture)
+- **Income Tax Ordinance, 2001** (`income-tax-ordinance-2001`)
+  - p.239: Schedules. —  
+  - p.427: annexures, —  statements or
+- **Insurance Rules, 2017** (`insurance-rules-2017`)
+  - p.55: FORMS OF REGULATORY RETURNS FOR LIFE INSURERS —  
+  - p.167: Form LB-1; — (ii) Form LB-2;
+  - p.167: Form LB-2; — (iii) Form LB-3;
+  - p.167: Form LB-3; — (iv) Form DD;
+  - p.167: Form NLB-1; — (ii) Form DD;
+  - p.168: Form ULB-1; — (ii) Form DD;
+  - p.168: Form H; — (ii) Form I; and
+  - p.168: Form I; and — (iii) Statement of Composition and Distribution of surplus in respect of policyh
+- **Intermediaries (Registration) Regulations, 2017** (`intermediaries-registration-regulations-2017`)
+  - p.18: SCHEDULE-I — Fees (both for online and offline mode)
+- **Listed Companies (Buy-back of Shares) Regulations, 2019** (`listed-companies-buy-back-regulations-2019`)
+  - p.12: [SCHEDULE I]26 —  SCHEDULE II
+  - p.13: [SCHEDULE III]29 —  SCHEDULE IV
+- **Modaraba Companies and Modaraba (Floatation and Control) Ordinance, 1980** (`modaraba-ordinance-1980`)
+  - p.12: First Schedule to the Code of Civil Procedure, 1908 (Act V o —  27.
+- **Non-Banking Finance Companies (Establishment and Regulation) Rules, 2003** (`nbfc-rules-2003`)
+  - p.31: forms — of business. iii) Any
+- **Patents Rules, 2003** (`patents-rules-2003`)
+  - p.11: the Fourth Schedule to these rules by registered post. —  18.
+  - p.25: Form P-28. —  
+  - p.27: Form P-4 —  63.
+  - p.34: Form P-1 — Fee: Rs. 
+  - p.35: Form P-1A — Fee: Rs. 
+  - p.40: Form P-2 — Fee: Rs. 
+  - p.46: Form P-3 — Fee: Rs. 
+  - p.49: Form P-5 — Fee: Rs. 
+  - p.50: Form P-6 — Fee: Rs. 
+  - p.51: Form P-7 — Fee: Rs. 
+  - p.52: Form P-8 — Fee: Rs. 
+  - p.53: Form P-9 — Fee: Rs. 
+  - p.55: Form P-10 — Fee: Rs. 
+  - p.56: Form P-11 — Fee: Rs. 
+  - p.57: Form P-12 — Fee: Rs. 
+  - p.58: Form P-13 — Fee: Rs. 
+  - p.59: Form P-14 — Fee: Rs. 
+  - p.60: Form P-15 — Fee: Rs. 
+  - p.61: Form P-16 — Fee: Rs. 
+  - p.63: Form P-18 — Fee: Rs. 
+  - p.65: Form P-20 — Fee: Rs. 
+  - p.66: Form P-21 — Fee: Rs. 
+  - p.67: Form P-22 — Fee: Rs. 
+  - p.70: Form P-23 — Fee: Rs. 
+  - p.71: Form P-24 — Fee: Rs. 
+  - p.72: Form P-25 — Fee: Rs. 
+  - p.73: Form P-26 — Fee: Rs. 
+  - p.74: Form P-27 — Fee: Rs. 
+  - p.76: Form P-29 — Fee: Rs. 
+  - p.77: Form P-30 — Fee: Rs. 
+  - p.78: Form PTA-1 — Fee: Rs. 
+  - p.79: Form PTA-2 — Fee: Rs. 
+  - p.80: Form PTA-3 — Fee: Rs. 
+  - p.86: The Third Schedule — See Rule 9(5) 
+  - p.99: Schedule X — See Rule 39 
+- **Private Placement of Securities Rules, 2017** (`private-placement-rules-2017`)
+  - p.3: sixth schedule to the Ordinance. — Page 3 of 5 Schedule l
+- **Private and Public Participated Export Processing Zones Rules, 2023** (`private-public-participated-epz-rules-2023`)
+  - p.2: Appendix-VI or as may be prescribed by Authority; —  (xi)
+- **Prudential Regulations for Agriculture Financing** (`prudential-regulations-agriculture-financing`)
+  - p.4: Annexure II: Guidelines in the Matter of Classification & Pr —  
+- **Prudential Regulations for Consumer Financing** (`prudential-regulations-consumer-financing`)
+  - p.28: ANNEXURE – CF-I 1 —  
+- **Prudential Regulations for Corporate / Commercial Banking (Risk Management and Operations)** (`prudential-regulations-corporate-commercial-banking`)
+  - p.2: Annexures — 19-28 
+- **Prudential Regulations for Infrastructure Project Financing (IPF)** (`prudential-regulations-infrastructure-project-financing`)
+  - p.3: ANNEXURES — 14-19 Annex A
+- **Regulatory Framework for Exchange Companies** (`regulatory-framework-exchange-companies`)
+  - p.3: Annexures —  
+  - p.36: Annexure–I — 4 Statement C
+  - p.36: Annexure–J — 5 Outward Remittances
+  - p.36: Annexure–K — 6 Details of Company’s
+  - p.52: Annexure – D —  Name of the Company
+  - p.53: Annexure - E —  A:
+- **Real Estate Investment Trust Regulations, 2022** (`reit-regulations-2022`)
+  - p.5: Schedules — annexed to
+  - p.33: [Schedule-I — Important Note: It is advised that the RMC shall practice due diligence in prepa
+  - p.60: Schedule-III —  FEES
+- **Sales Tax Act, 1990** (`sales-tax-act-1990`)
+  - p.185: Annex-C — [See condition 146(b)] 
+- **Sales Tax Rules, 2006** (`sales-tax-rules-2006`)
+  - p.196: Form STR-8 omitted by Notification No. S.R.O. 470(I)/2007, d — 2007, reported as PTCL 2007 St. 1726. 400
+  - p.214: Sixth Schedule to the Sales Tax Act, — 1990) i.
+  - p.215: Form STR-23, 24, 25 & 26 added by Notification No. S.R.O. 27 — reported as PTCL 2019 St. 3219. ..
+- **Securities Brokers (Licensing and Operations) Regulations, 2016** (`securities-brokers-licensing-operations-regulations-2016`)
+  - p.4: Annexure B; —  5
+- **Share Registrars and Balloters Regulations, 2017** (`share-registrars-balloters-regulations-2017`)
+  - p.18: FORM C — . - [Regulation 7(1)]
+- **Stock Exchanges (Corporatisation, Demutualization and Integration) Regulations, 2012** (`stock-exchanges-demutualization-regulations-2012`)
+  - p.69: FORM II — Form of unconditional undertaking on non-judicial stamp paper of Rs.20/- 
+- **Structuring of Debt Securities Regulations, 2020** (`structuring-debt-securities-regulations-2020`)
+  - p.11: Schedule II; —  (iii)
+- **Unclaimed Shares, Modaraba Certificates, Dividend, Other Instruments and Undistributed Assets Regulations, 2017** (`unclaimed-shares-regulations-2017`)
+  - p.7: FORM D —  Claim for Refund
+
+Not checked (image-only PDFs without a recognition run; use --ocr): securities-act-2015

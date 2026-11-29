@@ -1,216 +1,317 @@
 {
-  "id": "cdc-establishment-regulation-rules-1996",
-  "title": "Central Depository Companies (Establishment and Regulation) Rules, 1996",
-  "number": "S.R.O. 107(K.E.)/96",
-  "type": "rules",
-  "unit": "Rule",
-  "parent": "central-depositories-act-1997",
-  "categories": [
-    "corporate"
-  ],
-  "aliases": [
-    "CDC Rules 1996"
-  ],
-  "enacted": "1996-10-07",
-  "lastAmended": "2026-06-20",
-  "amendedUpToLabel": "20 June 2026",
-  "status": "in-force",
-  "caution": "Made by the Federal Government under section 33 of the Securities and Exchange Ordinance, 1969. Confirm whether these rules are still in force; central depositories are now governed by the Central Depositories Act, 1997. The forms are not reproduced here. Verified for the rules themselves against SECP's 1996 file; the Schedules shown here come from the printed edition, which has amendments the SECP file does not, so they are unchecked.",
-  "source": {
-    "name": "Gazette of Pakistan, S.R.O. 107(K.E.)/96",
-    "url": "https://www.secp.gov.pk/document/central-depository-companies-establishment-and-regulation-rules-1996/"
-  },
-  "verification": {
-    "status": "verified",
-    "against": "official PDF of the Central Depository Companies (Establishment and Regulation) Rules, 1996 from the SECP website (secp.gov.pk), downloaded 29 Nov 2026: the rules (sections) match it (99.6% of their words found in it, word comparison on 29 Nov 2026); the Schedules (about 960 words, 22% of them not in the SECP file) are not confirmed; the declaration is the editor's, not a line-by-line check",
-    "verifiedBy": "Editor (declared; word comparison by Claude)",
-    "verifiedOn": "2026-11-29"
-  },
-  "preamble": "SRO 107(KE)/96, dated October 7, 1996.-In exercise of the powers conferred by section 33 of the Securities and Exchange Ordinance, 1969 (XVII of 1969), the Federal Government is pleased to make the following rules, namely:-",
-  "parts": [
+ "id": "cdc-establishment-regulation-rules-1996",
+ "title": "Central Depository Companies (Establishment and Regulation) Rules, 1996",
+ "number": "S.R.O. 107(K.E.)/96",
+ "type": "rules",
+ "unit": "Rule",
+ "parent": "central-depositories-act-1997",
+ "categories": [
+  "corporate"
+ ],
+ "aliases": [
+  "CDC Rules 1996"
+ ],
+ "enacted": "1996-10-07",
+ "lastAmended": "2026-06-20",
+ "amendedUpToLabel": "20 June 2026",
+ "status": "in-force",
+ "caution": "Made by the Federal Government under section 33 of the Securities and Exchange Ordinance, 1969. Confirm whether these rules are still in force; central depositories are now governed by the Central Depositories Act, 1997. The forms are not reproduced here. Verified for the rules themselves against SECP's 1996 file; the Schedules shown here come from the printed edition, which has amendments the SECP file does not, so they are unchecked. Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form.",
+ "source": {
+  "name": "Gazette of Pakistan, S.R.O. 107(K.E.)/96",
+  "url": "https://www.secp.gov.pk/document/central-depository-companies-establishment-and-regulation-rules-1996/"
+ },
+ "verification": {
+  "status": "verified",
+  "against": "official PDF of the Central Depository Companies (Establishment and Regulation) Rules, 1996 from the SECP website (secp.gov.pk), downloaded 29 Nov 2026: the rules (sections) match it (99.6% of their words found in it, word comparison on 29 Nov 2026); the Schedules (about 960 words, 22% of them not in the SECP file) are not confirmed; the declaration is the editor's, not a line-by-line check",
+  "verifiedBy": "Editor (declared; word comparison by Claude)",
+  "verifiedOn": "2026-11-29"
+ },
+ "preamble": "SRO 107(KE)/96, dated October 7, 1996.-In exercise of the powers conferred by section 33 of the Securities and Exchange Ordinance, 1969 (XVII of 1969), the Federal Government is pleased to make the following rules, namely:-",
+ "parts": [
+  {
+   "heading": "Rules",
+   "sections": [
     {
-      "heading": "Rules",
-      "sections": [
-        {
-          "no": "1",
-          "title": "Short title and commencement",
-          "text": [
-            "(1) These rules may be called the Central Depository Companies (Establishment and Regulation) Rules, 1996.",
-            "(2) They shall come into force at once."
-          ]
-        },
-        {
-          "no": "2",
-          "title": "Interpretation",
-          "text": [
-            "In these rules the words and expressions used but not defined herein shall have the same meanings as are assigned to them in the Securities and Exchange Ordinance, 1969 (XVII of 1969), and the Companies Ordinance, 1984 (XLVII of 1984), as the case may be."
-          ]
-        },
-        {
-          "no": "3",
-          "title": "Eligibility for registration",
-          "text": [
-            "A company desirous of commencing business as a central depository company shall be eligible for registration under these rules if it fulfils the following conditions, namely:-",
-            ">(i) that such company is incorporated as a public limited company under the Companies Ordinance, 1984 (XLVII of 1984);",
-            ">(ii) that such company has entered into equity participation or technical collaboration arrangement with an internationally recognized institution or agency;",
-            ">(iii) that at least one stock exchange in Pakistan is a shareholder of such a company;",
-            ">(iv) that no promoter, director, officer or employee of such a company-",
-            ">(a) has been convicted of fraud, breach of trust or an offence involving moral turpitude or removed from service for misconduct or has been adjudicated as insolvent;",
-            ">(b) has been associated with any illegal banking business, associated deposit taking or financial dealings;",
-            ">(c) has been a sponsor, director, chief executive or a senior management officer of a defaulting co-operative finance society or finance company; and",
-            ">(d) has been a defaulter of any commercial bank or financial institution including non-banking financial institution or has suspended payment or has compounded with his creditors; and",
-            ">(v) that the promoters of such company are persons of means and integrity and have special knowledge of matters which the company may have to deal with as a central depository company."
-          ]
-        },
-        {
-          "no": "4",
-          "title": "Registration",
-          "text": [
-            "(1) A company, eligible for registration under rule 3 as a central depository company, may make an application to the Authority in form I providing information as given in the Annex thereto.",
-            "(2) An application under sub-rule (1) shall be accompanied by a fee of five hundred thousand rupees as registration fee.",
-            "(3) The Authority, if it is satisfied, after such inquiry and after obtaining such further information as it may consider necessary, that-",
-            ">(i) the applicant is eligible for registration; and",
-            ">(ii) it would be in the interest of the capital market so to do, may grant a certificate of registration to such company in form II on such conditions as it may deem appropriate."
-          ]
-        },
-        {
-          "no": "5",
-          "title": "Renewal of registration",
-          "text": [
-            "(1) The certificate of registration of a company shall be renewable on payment of a fee of one hundred renewable thousand rupees through an application made in form III.",
-            "(2) The Authority shall, after making such inquiries and after obtaining such further information as it may consider necessary, within thirty days of the receipt of the application, renew the registration of such company for one year in form IV."
-          ]
-        },
-        {
-          "no": "6",
-          "title": "Submission of annual report, etc",
-          "text": [
-            "(1) The central depository company shall file its annual report and account within six months of the close of the accounting period alongwith the following information and documents, namely:-",
-            ">(i) Names of the issuers who are members of the company;",
-            ">(ii) names of the participants who are members of the company;",
-            ">(iii) number of account holders as well as sub-account holders;",
-            ">(iv) list of shareholders of the company indicating change in the shareholdings, if any; and",
-            ">(v) names of senior management staff of the company with qualifications and experience.",
-            "(2) Without prejudice to the provisions of sub-rule (1), a central depository company shall furnish to the Authority such other documents, information or explanation relating to its affairs as the Authority may, from time to time, by order in writing, require."
-          ]
-        },
-        {
-          "no": "7",
-          "title": "Power of the Authority to give directions",
-          "text": [
-            "The Authority may, if it is satisfied that it is necessary or expedient so to do in the public interest or in the interest of capital market, by order in writing, give directions to a central depository company."
-          ]
-        },
-        {
-          "no": "8",
-          "title": "Establishment of Advisory Committee",
-          "text": [
-            "The Authority may establish an Advisory Committee in respect of a central depository company whose functions shall be-",
-            ">(i) to advise the central depository company on matters relating to the services provided by such depository company; and",
-            ">(ii) to make recommendations for improving the efficiency of the central depository company."
-          ]
-        }
-      ]
-    }
-  ],
-  "schedules": [
-    {
-      "title": "FORM OF APPLICATION FOR REGISTRATION AS A CENTRAL DEPOSITORY COMPANY",
-      "text": [
-        "To The Corporate Law Authority,",
-        "Government of Pakistan,",
-        "Islamabad.",
-        "Dear Sir,",
-        "We hereby apply for registration of (Name of Central Depository Company) under rule 4 of the Central Depository Companies (Establishment and",
-        "Regulation) Rules, 1996.",
-        "A copy of the Memorandum and the Articles of Association is enclosed.",
-        "Necessary information required in the annex to this form is furnished. We undertake to keep the information up to date at all times.",
-        "Registration fee of five hundred thousand rupees (Rs. 500,000/-) has been deposited in the State Bank of Pakistan/ the National Bank of",
-        "Pakistan on _ _and original copy of the treasury challan is enclosed.",
-        "Yours faithfully, (Signature of the authorised officer)",
-        "Annex to Form I",
-        "1. Name, address and telephone number(s) of the company.",
-        "2. Date and place of incorporation. .....",
-        "3. Names and addresses of promoters and directors.",
-        "4. Documentary evidence indicating that a stock exchange is a share holder of the company. ..",
-        "5. Details of equity participation or technical collaboration arrangements with any internationally recognized institution or agency.",
-        "6. Whether any promoter, director has been convicted of fraud or breach of trust..",
-        "7. Whether any promoter or director has been a defaulter of any commercial bank or financial institution or non-banking financial institution or has suspended payment or has compounded with his creditors..",
-        "8. Whether any director has been adjudicated as insolvent.",
-        "9. Names and addresses of senior management officers.",
-        "10. Whether any officer or employee has been convicted of fraud or breach of trust. ...",
-        "11. Whether any senior management officer has been adjudicated as insolvent or has suspended payment or has compounded with his creditors.",
-        "12. Whether any director, officer or employee of the company has been a sponsor, director, chief executive or a senior management officer of a defaulting co- operative finance society or finance company.",
-        "13. Whether any officer or employee of the company has been a defaulter of any commercial bank or financial institution including non-banking financial institution or has suspended payment or has compounded with his creditors.",
-        "14. Previous experience of the promoters and directors in the field related with central depository.",
-        "15. Previous experience of senior management officers.",
-        "Central Depositories Companies Form II",
-        "Note:",
-        ">(i) An affidavit from each promoter, director and officer in respect of statement at serial Nos. 6, 7 and 8, shall be submitted.",
-        ">(ii) Certification by the proposed chief executive of the company in respect of statement at serial Nos. 10, 11, 12 and 13 shall be.",
-        "submitted."
-      ]
+     "no": "1",
+     "title": "Short title and commencement",
+     "text": [
+      "(1) These rules may be called the Central Depository Companies (Establishment and Regulation) Rules, 1996.",
+      "(2) They shall come into force at once."
+     ]
     },
     {
-      "title": "Form II [See rule 4(3)] GOVERNMENT OF PAKISTAN CORPORATE LAW AUTHORITY",
-      "text": [
-        "No...",
-        "Islamabad, the. ..199...",
-        "CERTIFICATE OF REGISTRATION AS",
-        "CENTRAL DEPOSITORY COMPANY",
-        "No.",
-        "The Corporate Law Authority having considered the application for renewal of registration under rule 5 of the Central Depository Companies (Establishment and Regulation) Rules, 1996, by ..",
-        "(Name of the central depository company) and being satisfied that it would be in public interest and in the interest of the capital market to renew the registration of ...",
-        "(Name of the central depository company) hereby grants, in exercise of the powers conferred by rule 5 of the said",
-        "Rules, certificate of renewal of registration to the said company subject to the conditions stated herein below or as may be prescribed or imposed hereafter.",
-        "This certificate of renewal is valid upto .....",
-        "Signature of the Officer",
-        "Central Depositories Companies Prohibition on use of Group Account",
-        "Directive on Prohibition on use of Group Account by CDs.",
-        "Participants",
-        "No.1(6)CDC/POL/1997 6 January 2005",
-        "Mr. Muhammad Hanif Jakhura",
-        "Chief Executive Officer",
-        "Central Depository Company of Pakistan Limited",
-        "Karachi Stock Exchange Building",
-        "Stock Exchange Road,",
-        "Karachi",
-        "Subject: Prohibition on Use of Group Account By CDs",
-        "Participants",
-        "Dear Sir,",
-        "I am directed to state that in order to prohibit unfair trade practices, to prevent misuse in the handling of book entry securities owned beneficially by the investors and maintained by the participants in the",
-        "Group Account of central depository system, to inculcate good governance in the business conduct, to promote transparency and for investor protection in securities market and in the public interest, the Securities and Exchange Commission of Pakistan pursuant to Section 20 of the",
-        "Securities and Exchange Ordinance, 1969 read with Rule 12 of the",
-        "Brokers and Agents Registration Rules, 2001 and clause (g) of sub Section",
-        "(6) of Section 20 of the Securities and Exchange Commission of Pakistan",
-        "Act, 1997 is pleased to direct the following:",
-        "i. No book entry securities shall be permitted to be entered by any person in the Group Account from the date of issuance of this directive.",
-        "ii. Existing book-entry securities in the Group Accounts shall be transferred out of the group accounts by the participants only with due authorization in accordance with the requirements of law, no later than March 31, 2005.",
-        "iii. The Central Depository Company will disable Group Account functionality after 31st March, 2005",
-        "Yours truly, (Aly Osman)",
-        "Joint Director (SE)",
-        "Prohibition on use of Group Account Part IV, CDC Rules",
-        "No.1(6)CDC/POL/1997 7 January 2005",
-        "Mr. Muhammad Hanif Jakhura",
-        "Chief Executive Officer",
-        "Central Depository Company of Pakistan Limited",
-        "Karachi Stock Exchange Building",
-        "Stock Exchange Road,",
-        "Karachi",
-        "Subject: Prohibition on Use of Group Account By CDS By",
-        "Participants",
-        "Dear Sir,",
-        "Please refer to Commission's directive of even number dated 6 January",
-        "2005 on the subject noted above, which inter alia states that:",
-        "i) \"No book entry securities shall be permitted to be entered by any person in the Group Account from the date of issuance of this directive\".",
-        "In this regard, I am directed to inform you that the above clause shall be applicable from 31 March 2005.",
-        "Yours truly, (Sarwat Aftab)",
-        "Joint Director (SE)",
-        "(Pages 35 to 126 deleted due to updating)"
-      ]
+     "no": "2",
+     "title": "Interpretation",
+     "text": [
+      "In these rules the words and expressions used but not defined herein shall have the same meanings as are assigned to them in the Securities and Exchange Ordinance, 1969 (XVII of 1969), and the Companies Ordinance, 1984 (XLVII of 1984), as the case may be."
+     ]
+    },
+    {
+     "no": "3",
+     "title": "Eligibility for registration",
+     "text": [
+      "A company desirous of commencing business as a central depository company shall be eligible for registration under these rules if it fulfils the following conditions, namely:-",
+      ">(i) that such company is incorporated as a public limited company under the Companies Ordinance, 1984 (XLVII of 1984);",
+      ">(ii) that such company has entered into equity participation or technical collaboration arrangement with an internationally recognized institution or agency;",
+      ">(iii) that at least one stock exchange in Pakistan is a shareholder of such a company;",
+      ">(iv) that no promoter, director, officer or employee of such a company-",
+      ">(a) has been convicted of fraud, breach of trust or an offence involving moral turpitude or removed from service for misconduct or has been adjudicated as insolvent;",
+      ">(b) has been associated with any illegal banking business, associated deposit taking or financial dealings;",
+      ">(c) has been a sponsor, director, chief executive or a senior management officer of a defaulting co-operative finance society or finance company; and",
+      ">(d) has been a defaulter of any commercial bank or financial institution including non-banking financial institution or has suspended payment or has compounded with his creditors; and",
+      ">(v) that the promoters of such company are persons of means and integrity and have special knowledge of matters which the company may have to deal with as a central depository company."
+     ]
+    },
+    {
+     "no": "4",
+     "title": "Registration",
+     "text": [
+      "(1) A company, eligible for registration under rule 3 as a central depository company, may make an application to the Authority in form I providing information as given in the Annex thereto.",
+      "(2) An application under sub-rule (1) shall be accompanied by a fee of five hundred thousand rupees as registration fee.",
+      "(3) The Authority, if it is satisfied, after such inquiry and after obtaining such further information as it may consider necessary, that-",
+      ">(i) the applicant is eligible for registration; and",
+      ">(ii) it would be in the interest of the capital market so to do, may grant a certificate of registration to such company in form II on such conditions as it may deem appropriate."
+     ]
+    },
+    {
+     "no": "5",
+     "title": "Renewal of registration",
+     "text": [
+      "(1) The certificate of registration of a company shall be renewable on payment of a fee of one hundred renewable thousand rupees through an application made in form III.",
+      "(2) The Authority shall, after making such inquiries and after obtaining such further information as it may consider necessary, within thirty days of the receipt of the application, renew the registration of such company for one year in form IV."
+     ]
+    },
+    {
+     "no": "6",
+     "title": "Submission of annual report, etc",
+     "text": [
+      "(1) The central depository company shall file its annual report and account within six months of the close of the accounting period alongwith the following information and documents, namely:-",
+      ">(i) Names of the issuers who are members of the company;",
+      ">(ii) names of the participants who are members of the company;",
+      ">(iii) number of account holders as well as sub-account holders;",
+      ">(iv) list of shareholders of the company indicating change in the shareholdings, if any; and",
+      ">(v) names of senior management staff of the company with qualifications and experience.",
+      "(2) Without prejudice to the provisions of sub-rule (1), a central depository company shall furnish to the Authority such other documents, information or explanation relating to its affairs as the Authority may, from time to time, by order in writing, require."
+     ]
+    },
+    {
+     "no": "7",
+     "title": "Power of the Authority to give directions",
+     "text": [
+      "The Authority may, if it is satisfied that it is necessary or expedient so to do in the public interest or in the interest of capital market, by order in writing, give directions to a central depository company."
+     ]
+    },
+    {
+     "no": "8",
+     "title": "Establishment of Advisory Committee",
+     "text": [
+      "The Authority may establish an Advisory Committee in respect of a central depository company whose functions shall be-",
+      ">(i) to advise the central depository company on matters relating to the services provided by such depository company; and",
+      ">(ii) to make recommendations for improving the efficiency of the central depository company."
+     ]
     }
-  ],
-  "frontNotes": [],
-  "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified.",
-  "sourcePdf": "cdc-establishment-regulation-rules-1996.pdf"
+   ]
+  }
+ ],
+ "schedules": [
+  {
+   "title": "FORM OF APPLICATION FOR REGISTRATION AS A CENTRAL DEPOSITORY COMPANY",
+   "text": [
+    "To The Corporate Law Authority,",
+    "Government of Pakistan,",
+    "Islamabad.",
+    "Dear Sir,",
+    "We hereby apply for registration of (Name of Central Depository Company) under rule 4 of the Central Depository Companies (Establishment and",
+    "Regulation) Rules, 1996.",
+    "A copy of the Memorandum and the Articles of Association is enclosed.",
+    "Necessary information required in the annex to this form is furnished. We undertake to keep the information up to date at all times.",
+    "Registration fee of five hundred thousand rupees (Rs. 500,000/-) has been deposited in the State Bank of Pakistan/ the National Bank of",
+    "Pakistan on _ _and original copy of the treasury challan is enclosed.",
+    "Yours faithfully, (Signature of the authorised officer)",
+    "Annex to Form I",
+    "1. Name, address and telephone number(s) of the company.",
+    "2. Date and place of incorporation. .....",
+    "3. Names and addresses of promoters and directors.",
+    "4. Documentary evidence indicating that a stock exchange is a share holder of the company. ..",
+    "5. Details of equity participation or technical collaboration arrangements with any internationally recognized institution or agency.",
+    "6. Whether any promoter, director has been convicted of fraud or breach of trust..",
+    "7. Whether any promoter or director has been a defaulter of any commercial bank or financial institution or non-banking financial institution or has suspended payment or has compounded with his creditors..",
+    "8. Whether any director has been adjudicated as insolvent.",
+    "9. Names and addresses of senior management officers.",
+    "10. Whether any officer or employee has been convicted of fraud or breach of trust. ...",
+    "11. Whether any senior management officer has been adjudicated as insolvent or has suspended payment or has compounded with his creditors.",
+    "12. Whether any director, officer or employee of the company has been a sponsor, director, chief executive or a senior management officer of a defaulting co- operative finance society or finance company.",
+    "13. Whether any officer or employee of the company has been a defaulter of any commercial bank or financial institution including non-banking financial institution or has suspended payment or has compounded with his creditors.",
+    "14. Previous experience of the promoters and directors in the field related with central depository.",
+    "15. Previous experience of senior management officers.",
+    "Central Depositories Companies Form II",
+    "Note:",
+    ">(i) An affidavit from each promoter, director and officer in respect of statement at serial Nos. 6, 7 and 8, shall be submitted.",
+    ">(ii) Certification by the proposed chief executive of the company in respect of statement at serial Nos. 10, 11, 12 and 13 shall be.",
+    "submitted."
+   ]
+  },
+  {
+   "title": "Form II [See rule 4(3)] GOVERNMENT OF PAKISTAN CORPORATE LAW AUTHORITY",
+   "text": [
+    "No...",
+    "Islamabad, the. ..199...",
+    "CERTIFICATE OF REGISTRATION AS",
+    "CENTRAL DEPOSITORY COMPANY",
+    "No.",
+    "The Corporate Law Authority having considered the application for renewal of registration under rule 5 of the Central Depository Companies (Establishment and Regulation) Rules, 1996, by ..",
+    "(Name of the central depository company) and being satisfied that it would be in public interest and in the interest of the capital market to renew the registration of ...",
+    "(Name of the central depository company) hereby grants, in exercise of the powers conferred by rule 5 of the said",
+    "Rules, certificate of renewal of registration to the said company subject to the conditions stated herein below or as may be prescribed or imposed hereafter.",
+    "This certificate of renewal is valid upto .....",
+    "Signature of the Officer",
+    "Central Depositories Companies Prohibition on use of Group Account",
+    "Directive on Prohibition on use of Group Account by CDs.",
+    "Participants",
+    "No.1(6)CDC/POL/1997 6 January 2005",
+    "Mr. Muhammad Hanif Jakhura",
+    "Chief Executive Officer",
+    "Central Depository Company of Pakistan Limited",
+    "Karachi Stock Exchange Building",
+    "Stock Exchange Road,",
+    "Karachi",
+    "Subject: Prohibition on Use of Group Account By CDs",
+    "Participants",
+    "Dear Sir,",
+    "I am directed to state that in order to prohibit unfair trade practices, to prevent misuse in the handling of book entry securities owned beneficially by the investors and maintained by the participants in the",
+    "Group Account of central depository system, to inculcate good governance in the business conduct, to promote transparency and for investor protection in securities market and in the public interest, the Securities and Exchange Commission of Pakistan pursuant to Section 20 of the",
+    "Securities and Exchange Ordinance, 1969 read with Rule 12 of the",
+    "Brokers and Agents Registration Rules, 2001 and clause (g) of sub Section",
+    "(6) of Section 20 of the Securities and Exchange Commission of Pakistan",
+    "Act, 1997 is pleased to direct the following:",
+    "i. No book entry securities shall be permitted to be entered by any person in the Group Account from the date of issuance of this directive.",
+    "ii. Existing book-entry securities in the Group Accounts shall be transferred out of the group accounts by the participants only with due authorization in accordance with the requirements of law, no later than March 31, 2005.",
+    "iii. The Central Depository Company will disable Group Account functionality after 31st March, 2005",
+    "Yours truly, (Aly Osman)",
+    "Joint Director (SE)",
+    "Prohibition on use of Group Account Part IV, CDC Rules",
+    "No.1(6)CDC/POL/1997 7 January 2005",
+    "Mr. Muhammad Hanif Jakhura",
+    "Chief Executive Officer",
+    "Central Depository Company of Pakistan Limited",
+    "Karachi Stock Exchange Building",
+    "Stock Exchange Road,",
+    "Karachi",
+    "Subject: Prohibition on Use of Group Account By CDS By",
+    "Participants",
+    "Dear Sir,",
+    "Please refer to Commission's directive of even number dated 6 January",
+    "2005 on the subject noted above, which inter alia states that:",
+    "i) \"No book entry securities shall be permitted to be entered by any person in the Group Account from the date of issuance of this directive\".",
+    "In this regard, I am directed to inform you that the above clause shall be applicable from 31 March 2005.",
+    "Yours truly, (Sarwat Aftab)",
+    "Joint Director (SE)",
+    "(Pages 35 to 126 deleted due to updating)"
+   ]
+  },
+  {
+   "title": "FORM I [See rule 4 (1)]",
+   "page": 5,
+   "text": [
+    "[See rule 4 (1)]",
+    "FORM OF APPLICATION FOR REGISTRATION",
+    "AS A CENTRAL DEPOSITORY COMPANY To The Corporate Law Authority, Government of Pakistan, Islamabad.",
+    "Dear Sir, We hereby apply for registration of ...............................................",
+    ".......................................................................................................",
+    "...........",
+    ".................................................(Name of Central Depository Company) under rule 4 of the Central Depository Companies (Establishment and Regulation) Rules, 1996.",
+    "2.",
+    "A copy of the Memorandum and the Articles of Association is enclosed.",
+    "3.",
+    "Necessary information required in the annex to this Form is furnished. We undertake to keep the information up to date at all times.",
+    "4.",
+    "Registration fee of five hundred thousand rupees (Rs.500,000/)  has been deposited in the State Bank of Pakistan/ the National Bank of Pakistan on ______________ and original copy of the treasury challan is enclosed.",
+    "Yours faithfully, (Signature of the authorised officer)",
+    "IMPORTANT CIRCULARS ISSUED FROM TIME TO TIME",
+    "ANNEX TO FORM  I",
+    "1.",
+    "Name, address and telephone number(s) of the company.",
+    ".......................................",
+    "2.",
+    "Date and place of incorporation.",
+    "......................................",
+    "3.",
+    "Names and addresses of promoters and directors.",
+    ".......................................",
+    "4.",
+    "Documentary evidence indicating that a stock exchange is a share holder of the company.",
+    ".......................................",
+    "5.",
+    "Details of equity participation or technical collaboration arrangements with any internationally recognized institution or agency.",
+    ".......................................",
+    "6.",
+    "Whether any promoter, director has been convicted of fraud or breach of trust.",
+    ".......................................",
+    "7.",
+    "Whether any promoter or director has been a defaulter of any commercial bank or financial institution or non-banking financial institution or has suspended payment or has compounded with his creditors.",
+    ".......................................",
+    "8.",
+    "Whether any director has been adjudicated as insolvent.",
+    "......................................",
+    "9. Names and addresses of senior management officers.",
+    ".......................................",
+    "10. Whether any officer or employee has been convicted of fraud or breach of trust.",
+    ".......................................",
+    "11. Whether any senior management officer has been adjudicated as insolvent or has suspended payment or has compounded with his creditors.",
+    ".......................................",
+    "12. Whether any director, officer or employee of the company has been a sponsor, director, chief executive or a senior management officer of a defaulting co-operative",
+    "IMPORTANT CIRCULARS ISSUED FROM TIME TO TIME finance society or finance company.",
+    ".......................................",
+    "13. Whether any officer or employee of the company has been a defaulter of any commercial bank or financial institution including non-banking financial institution or has suspended payment or has compounded with his creditors.",
+    ".......................................",
+    "14. Previous experience of the promoters and directors in the field related with central depository.",
+    ".......................................",
+    "15. Previous experience of senior management officers.",
+    ".......................................",
+    "Note :-(i) An affidavit from each promoter, director and officer in"
+   ]
+  },
+  {
+   "title": "FORM III [(See rule 5(1)]",
+   "page": 9,
+   "text": [
+    "[(See rule 5(1)]",
+    "FORM OF APPLICATION FOR RENEWAL OF REGISTRATION",
+    "AS A CENTRAL DEPOSITORY COMPANY To Corporate Law Authority Government of Pakistan Islamabad.",
+    "Dear Sir, We hereby apply for the renewal of the registration of ................",
+    ".......................................................................................................",
+    "...........",
+    "............................................(Name of the central depository company).",
+    "under rule 5 of the Central Depository Companies (Establishment and Regulation) Rules, 1996.",
+    "2.",
+    "The certificate of registration or, as the case may be, certificate of renewal is due to expire on  ....................................",
+    "3.",
+    "Renewal fee of one hundred thousand rupees (Rs.100,000/-) has been deposited in the State Bank of Pakistan/ the  National Bank of Pakistan on _____________ and original copy of the treasury challan is enclosed.",
+    "4.",
+    "It is requested that the registration may be renewed for the year ending on the ............................",
+    "Yours faithfully, (Signature of the authorised officer)",
+    "IMPORTANT CIRCULARS ISSUED FROM TIME TO TIME"
+   ]
+  },
+  {
+   "title": "FORM IV [(See rule 5(2)]",
+   "page": 10,
+   "text": [
+    "[(See rule  5(2)]",
+    "GOVERNMENT OF PAKISTAN",
+    "CORPORATE LAW AUTHORITY Islamabad, the  ............199....",
+    "CERTIFICATE OF RENEWAL OF REGISTRATION",
+    "AS A CENTRAL DEPOSITORY COMPANY NO.",
+    "The Corporate Law Authority having considered the application for renewal of registration under rule 5 of the Central Depository Companies (Establishment and Regulation) Rules, 1996, by .......................................................................................................",
+    "...... .............................................(Name of the central depository company) and being satisfied that it would be in public interest and in the interest of the capital market to renew the registration of .......................................................................................................",
+    ".......................................................(Name of the central depository company) hereby grants, in exercise of the powers conferred by rule 5 of the said Rules, certificate of renewal of registration to the said company subject to the conditions stated herein below or as may be prescribed or imposed hereafter.",
+    "2.",
+    "This certificate of renewal is valid up  to ......................",
+    "Signature of the Officer"
+   ]
+  }
+ ],
+ "frontNotes": [],
+ "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified.",
+ "sourcePdf": "cdc-establishment-regulation-rules-1996.pdf"
 }
