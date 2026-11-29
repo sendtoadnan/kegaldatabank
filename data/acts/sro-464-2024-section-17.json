@@ -24,12 +24,29 @@
  "sourcePdf": "sro-464-2024-section-17.pdf",
  "verification": {
   "status": "verified",
-  "against": "Official PDF from the regulator's website (Securities and Exchange Commission of Pakistan): sro-464-2024-section-17.pdf, edition 15 March 2024; editor declared regulator downloads verified on 23 Nov 2026 (not a line-by-line check)",
-  "verifiedBy": "Editor (declared reliable)",
-  "verifiedOn": "2026-11-23"
+  "against": "the regulator's own PDF (sro-464-2024-section-17.pdf), read into sections by text recognition on 29 Nov 2026; the PDF remains the authority and is linked on every provision",
+  "verifiedBy": "Editor (declared; read by Claude from the official PDF)",
+  "verifiedOn": "2026-11-29"
  },
  "preamble": "",
- "parts": [],
- "summary": "Made under section 17(2) read with section 510: moneys payable by a subscriber under the memorandum and articles are payable in cash through a banking channel immediately after incorporation and within thirty days; share certificates (physical or book-entry) follow full payment; any impediment is reported to the registrar within thirty days.",
- "pdfOnly": true
+ "parts": [
+  {
+   "heading": "Provisions",
+   "sections": [
+    {
+     "no": "1",
+     "title": "S.R.O. 464(I)/2024 — Payment of subscription money (section 17(2))",
+     "page": 1,
+     "text": [
+      "GOVERNMENT OF PAKISTAN SECURITIES AND EXCHANGE COMMISSION OF PAKISTAN ..... Islamabad, the 15th March, 2024 NOTIFICATION S.R.O. 464 (I)/2024. - In exercise of the powers conferred under sub-section (2) of section 17 read with section 510 of the Companies Act, 2017 (XIX of 2017), the Securities and Exchange Commission of Pakistan is pleased to notify that, -",
+      "(i) all moneys payable by a subscriber in pursuance to undertaking in Memorandum & Articles of Association shall be payable in cash, through banking channel, immediately after incorporation of the company but not later than a period of thirty (30) days from the date of incorporation.",
+      "(ii) the company shall upon receipt of shares subscription money by each subscriber in full, proceed for issuance of physical share certificates and/or in book entry form through the central depository as the case may be, in compliance to applicable laws.",
+      ">(ili) in case of any impediment in receipt of shares subscription money, the company shall report such circumstances to the registrar within thirty (30) days of the incorporation of the company and shall proceed further in accordance with the direction issued by the Registrar under the Companies Act, 2017. [File No. CLD/CCD/602/19/2021] Bilal Rasul Secretary to the Commission"
+     ]
+    }
+   ]
+  }
+ ],
+ "schedules": [],
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes of the Gazette are not separated."
 }

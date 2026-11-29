@@ -54,8 +54,12 @@ for i in range(1, len(pages), 2):
         if t and not furniture(t): lines.append((pg, t))
 
 # a contents list in front of the text (rules and regulations often have one): start at the real "1. Short title" (followed by its text)
+BODYRE = sys.argv[sys.argv.index("--bodyre") + 1] if "--bodyre" in sys.argv else ""
 def body_start():
     best = 0
+    if BODYRE:
+        hits = [k for k, (pg, t) in enumerate(lines) if re.match(BODYRE, t, re.I)]
+        if hits: return hits[-1]
     for k, (pg, t) in enumerate(lines):
         if re.match(r"^1[.:]?\s*(Short title|Title|Short Title)", t, re.I) or (re.fullmatch(r"1[.:]", t) and k + 1 < len(lines) and re.match(r"(Short title|Title)", lines[k + 1][1], re.I)):
             ahead = " ".join(x[1] for x in lines[k:k + 6])
@@ -203,6 +207,8 @@ def ltype(lab, prev):
 def paras(raw):
     out = []; stack = []; prev = ""
     for t in raw:
+        if "--pages" in sys.argv and re.match(r"^\d{1,2}[.)]\s+\S", t) and not LAB.match(t):
+            out.append(t); continue
         m = LAB.match(t)
         if m:
             lab = m.group(1); ty = ltype(lab, prev); prev = lab
@@ -216,6 +222,21 @@ def paras(raw):
             if not stack: pass
     return out
 
+if "--single" in sys.argv:
+    order = [("sec", {"no": "1", "title": act["title"], "page": lines[0][0] if lines else 1, "raw": [t for _, t in lines]})]
+    pre = []; sched = []; gaps = []
+if "--pages" in sys.argv:       # fallback for documents whose layout cannot be split into provisions: one reading unit per PDF page
+    order = []; cur_chunk = None
+    bypage = {}
+    for pg, t in lines:
+        if re.fullmatch(r"(Page\s+\d+\s+of\s+\d+|\d+\s*\|\s*Page|Page\s*\|?\s*\d+)", t, re.I): continue
+        bypage.setdefault(pg, []).append(t)
+    for pg in sorted(bypage):
+        if (pg - 1) % 10 == 0:
+            cur_chunk = {"heading": f"Pages {pg}–{min(pg + 9, max(bypage))}"}; order.append(("part", cur_chunk))
+        first = bypage[pg][0] if bypage[pg] else ""
+        order.append(("sec", {"no": str(pg), "title": first[:80].rstrip(" .:-—") if 3 <= len(first) <= 80 and not re.match(r"^\(?\d", first) else "", "page": pg, "raw": bypage[pg]}))
+    pre = []; sched = []; gaps = []
 # assemble parts
 final_parts = []; pre = []; cur_part = None
 for kind, obj in order:
@@ -263,17 +284,19 @@ if MAXN:      # the editor says how many provisions the instrument has: later nu
         n = sum(len(p["sections"]) for p in final_parts); nums = [key(x["no"])[0] for p in final_parts for x in p["sections"]]
 MIN = float(sys.argv[sys.argv.index("--min") + 1]) if "--min" in sys.argv else 0.0
 ordered = all(a <= b for a, b in zip(nums, nums[1:]))
-ok = n >= 3 and n >= MIN * (max(nums) if nums else 1) and ordered
+ok = (n >= 3 or "--single" in sys.argv) and n >= MIN * (max(nums) if nums else 1) and ordered
 if APPLY and not ok: print("NOT APPLIED: %d provisions of %s, ordered=%s (minimum share %.2f)" % (n, max(nums) if nums else "-", ordered, MIN))
 if APPLY and ok:
     act["parts"] = final_parts
     act["preamble"] = " ".join(pre)[:1500] if pre else act.get("preamble", "")
     act["schedules"] = [{"title": s["title"], "text": s["text"], "page": s["page"]} for s in sched if s["text"]] or act.get("schedules", [])
     act.pop("pdfOnly", None); act.pop("summary", None)
+    if "--pages" in sys.argv: act["unit"] = "Page"
     miss = sorted(set(range(1, max(nums) + 1)) - set(nums)) if nums else []
     if miss: act["numberingGaps"] = miss
     gaptxt = (" Not found in the scan, check the PDF: " + ", ".join(gaps) + ".") if gaps else ""
-    act["caution"] = "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes of the Gazette are not separated." + gaptxt
+    pagesnote = " Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables." if "--pages" in sys.argv else ""
+    act["caution"] = pagesnote + "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes of the Gazette are not separated." + gaptxt
     act["verification"] = {"status": "verified", "against": "the regulator's own PDF (%s), read into sections by text recognition on 29 Nov 2026; the PDF remains the authority and is linked on every provision" % (act.get("sourcePdfUrl") or act["sourcePdf"]), "verifiedBy": "Editor (declared; read by Claude from the official PDF)", "verifiedOn": "2026-11-29"}
     act_path.write_text(json.dumps(act, ensure_ascii=False, indent=1) + "\n")
     print("written", act_path.name)

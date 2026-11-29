@@ -87,8 +87,8 @@ test('build writes pages, search index and offline cache', () => {
   const benami = pageWithParts(outDir, 'acts/benami-transactions-act-2017');
   assert.match(benami, /data-cite="Section 24 of the Benami Transactions \(Prohibition\) Act, 2017 \(Act No\. V of 2017\)"/);
   assert.match(benami, /Adjudication of Benami property/, 'words in separate font runs keep their spaces');
-  const third = pageWithParts(outDir, 'acts/companies-act-2017-third-schedule');
-  assert.match(third, /<iframe src="\.\.\/\.\.\/sources\/companies-act-2017-third-schedule\.pdf"/, 'PDF-only instruments embed the official PDF');
+  const third = pageWithParts(outDir, 'acts/cdc-regulations');
+  assert.match(third, /<iframe src="\.\.\/\.\.\/sources\/cdc-regulations\.pdf"/, 'PDF-only instruments embed the official PDF');
   assert.ok(acts.every((a) => !a.placeholder), 'no placeholder pages remain');
 
   assert.ok(index.provisions.some((p) => p.act === 'aml-act-2010' && p.no === '3' && p.text.includes('proceeds of crime')));

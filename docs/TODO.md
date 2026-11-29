@@ -183,3 +183,5 @@ Updated whenever Claude asks for something or you report back. Status: Done / Pe
 | 107 | Claude | Workspace redesign (dashboard), SECP laws page retired, Sources moved to footer, IPO laws/rules/guidelines hosted in Notifications | Done 29 Nov 2026 |
 | 108 | Claude | Remaining PDF-only laws to convert (see CLAUDE.md for the list): needs a layout-aware parser for each | Pending |
 | 109 | You | Spot-check the converted laws against their PDFs (gaps are listed in each law's caution) | Waiting |
+| 110 | Claude | PSX Rule Book (222 pp) and CDC Regulations (252 pp) are the last PDF-only; replace page-by-page fallbacks by real provisions when a layout-aware parser exists; re-download FE Manual chapters from SBP (changed since 23 Nov) | Pending |
+

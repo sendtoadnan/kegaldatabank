@@ -23,12 +23,30 @@
  "sourcePdf": "sro-1300-2018-section-66.pdf",
  "verification": {
   "status": "verified",
-  "against": "Official PDF from the regulator's website (Securities and Exchange Commission of Pakistan): sro-1300-2018-section-66.pdf, edition 25 October 2018; editor declared regulator downloads verified on 23 Nov 2026 (not a line-by-line check)",
-  "verifiedBy": "Editor (declared reliable)",
-  "verifiedOn": "2026-11-23"
+  "against": "the regulator's own PDF (sro-1300-2018-section-66.pdf), read into sections by text recognition on 29 Nov 2026; the PDF remains the authority and is linked on every provision",
+  "verifiedBy": "Editor (declared; read by Claude from the official PDF)",
+  "verifiedOn": "2026-11-29"
  },
  "preamble": "",
- "parts": [],
- "summary": "Made under section 510 read with section 66: notifies the persons to whom an instrument in the nature of redeemable capital may be issued (securities brokers; funds and trusts as defined in the Employees Contributory Funds Regulations, 2018; companies and bodies corporate), with a proviso for Government debt securities.",
- "pdfOnly": true
+ "parts": [
+  {
+   "heading": "Provisions",
+   "sections": [
+    {
+     "no": "1",
+     "title": "S.R.O. 1300(I)/2018 — Persons to whom redeemable capital may be issued (section 66)",
+     "page": 1,
+     "text": [
+      "GOVERNMENT OF PAKISTAN SECURITIES AND EXCHANGE COMMISSION OF PAKISTAN .... NOTIFICATION Islamabad, the 25th October 2018 S.R.O. 1300 (I)/2018.— In exercise of the powers conferred under section 510 read with section 66 of the Companies Act, 2017 (Act No. XIX of 2017) (the Act), the Securities and Exchange Commission of Pakistan is pleased to notify the following persons to whom any instrument in the nature of \"redeemable capital\" may be issued by a company subject to the terms and conditions as provided in section 66 of the Act, namely:-",
+      "(i) A Securities Broker;",
+      "(ii) A Fund and Trust as defined in the Employees Contributory Funds (Investment in Listed Securities) Regulations, 2018; and",
+      "(iii) A Company and Body Corporate as defined in the Companies Act, 2017.",
+      "Provided that any instrument of redeemable capital of the Government including Government Debt Securities can be issued to an individual investor in addition to the persons mentioned to above. \"Government Debt Security\" means a debt security such as Treasury Bill (T-Bill), Pakistan Investment Bond (PIB), Government of Pakistan (GoP) Ijara Sukuk and any other debt instrument issued by the Federal Government, Provincial Government, Local Government / Authority and any other statutory body. [No. SMD/CIW/Misc./16/2007] Bushia Bushra Aslam Executive Director"
+     ]
+    }
+   ]
+  }
+ ],
+ "schedules": [],
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes of the Gazette are not separated."
 }
