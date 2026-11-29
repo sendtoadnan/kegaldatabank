@@ -77,7 +77,7 @@
     }
     // reader tabs follow the section being read
     var tabs = $$('.reader-tabs a');
-    var targets = tabs.map(function (a) { return a.getAttribute('href') === '#related' ? null : $(a.getAttribute('href')); }); // the Related panel is always beside the text
+    var targets = tabs.map(function (a) { return (a.getAttribute('href') === '#related' || a.getAttribute('href') === '#about') ? null : $(a.getAttribute('href')); }); // the Related panel is always beside the text
     var setTab = function () {
       var cur = 0, best = -1e9;
       targets.forEach(function (t, i) { if (!t) return; var top = t.getBoundingClientRect().top; if (top <= 150 && top > best) { best = top; cur = i; } });
@@ -128,7 +128,7 @@
         load(K.hist, []).slice(0, 5).forEach(function (h) { out.push({ head: 'Recent', t: h.title, s: h.label || '', href: actUrl(h.act, h.anchor) }); });
         pins().slice(0, 5).forEach(function (p) { out.push({ head: 'Pinned', t: p.title, s: '', href: actUrl(p.id) }); });
         load(K.searches, []).slice(0, 3).forEach(function (x) { out.push({ head: 'Saved searches', t: x.name, s: '', href: BASE + 'search.html' + x.qs }); });
-        [['Workspace', 'workspace.html'], ['Compare two laws', 'compare.html'], ['Notices', 'notices.html'], ['Index by subject', 'contents.html'], ['Search', 'search.html']].forEach(function (g) { out.push({ head: 'Go to', t: g[0], s: '', href: BASE + g[1] }); });
+        [['Workspace', 'workspace.html'], ['Compare two laws', 'compare.html'], ['Notifications', 'notifications.html'], ['Index by subject', 'contents.html'], ['Search', 'search.html']].forEach(function (g) { out.push({ head: 'Go to', t: g[0], s: '', href: BASE + g[1] }); });
       } else {
         var hits = acts.filter(function (a) { var hay = (a.t + ' ' + a.n + ' ' + a.k).toLowerCase(); return words.every(function (w) { return hay.indexOf(w) >= 0; }); });
         hits.sort(function (a, b) { return (b.t.toLowerCase().indexOf(words[0]) === 0) - (a.t.toLowerCase().indexOf(words[0]) === 0) || (a.st === 'repealed') - (b.st === 'repealed'); });
@@ -529,6 +529,7 @@
       if (!visible.length) return;
       visible.sort(function (a, b) { return a.compareDocumentPosition(b) & 4 ? -1 : 1; });
       var p = visible[0]; if (p === cur) return; cur = p;
+      document.dispatchEvent(new CustomEvent('ldb:section', { detail: { id: p.id } }));
       var part = p.closest('.part'), ph = part ? $('.part-heading', part).textContent : '';
       if (chip) chip.textContent = (ph ? ph.replace(/^PART\s+/i, 'Part ').slice(0, 42) + ' · ' : '') + (p.dataset.no ? unit + ' ' + p.dataset.no : p.dataset.title || '');
       Object.keys(links).forEach(function (k) { links[k].removeAttribute('aria-current'); });

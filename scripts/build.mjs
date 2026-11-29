@@ -20,6 +20,7 @@ import {
 } from './lib.mjs';
 import { loadExtras, validateExtras, citedSections, delegation, handCheck, EVIDENCE_DIR } from './related.mjs';
 
+let tblSeq = 0; // each table region gets its own number so its label is unique on the page
 // Paragraph strings to HTML: ordinary paragraphs with their indent level, and runs of table rows ("|a|b|c") as one
 // accessible, horizontally scrollable table. fmt(text, isParagraph) escapes and decorates a piece of text.
 function renderParas(list, fmt) {
@@ -38,7 +39,7 @@ function renderParas(list, fmt) {
       else if (filled.length === 1 && cols > 1) body += `<tr class="tbl-title"><th colspan="${cols}" scope="colgroup">${fmt(filled[0], false)}</th></tr>`;
       else body += `<tr>${Array.from({ length: cols }, (_, i) => cell(r.row[i] || '', 'td')).join('')}</tr>`;
     }
-    const tbl = `<div class="tbl-wrap${cols > 6 ? ' tbl-wide' : ''}" role="region" aria-label="Table" tabindex="0"><table>${head ? `<thead>${head}</thead>` : ''}<tbody>${body}</tbody></table></div>`;
+    const tbl = `<div class="tbl-wrap${cols > 6 ? ' tbl-wide' : ''}" role="region" aria-label="Table ${++tblSeq}" tabindex="0"><table>${head ? `<thead>${head}</thead>` : ''}<tbody>${body}</tbody></table></div>`;
     // Forms and returns printed as very wide tables are kept (and searchable) but folded away so the paragraphs read cleanly.
     out += cols > 9 ? `<details class="tbl-form"><summary>Form or statement layout (${cols} columns): show</summary>${tbl}</details>` : tbl;
     rows = [];
@@ -113,6 +114,32 @@ export function build({ outDir = path.join(ROOT, 'dist'), dataDir } = {}) {
 
   const changelog = JSON.parse(fs.readFileSync(path.join(dataDir || path.join(ROOT, 'data'), 'changelog.json'), 'utf8')).entries;
 
+  const notifDir = path.join(dataDir || path.join(ROOT, 'data'), 'notifications');
+  const notifRows = [];
+  if (fs.existsSync(notifDir)) {
+    for (const f of fs.readdirSync(notifDir).filter((x) => x.endsWith('.json')).sort()) {
+      for (const r of JSON.parse(fs.readFileSync(path.join(notifDir, f), 'utf8'))) notifRows.push(r);
+    }
+  }
+  const notifRegs = { fbr: 'FBR', secp: 'SECP', psx: 'PSX', cdc: 'CDC', fmu: 'FMU', ccp: 'Competition Commission', ipo: 'IPO Pakistan' };
+  const notifRegFull = { fbr: 'Federal Board of Revenue', secp: 'Securities and Exchange Commission of Pakistan', psx: 'Pakistan Stock Exchange', cdc: 'Central Depository Company', fmu: 'Financial Monitoring Unit', ccp: 'Competition Commission of Pakistan', ipo: 'IPO Pakistan' };
+  const byLaw = new Map();
+  const lawsUsed = {};
+  const hostedNotif = new Set();
+  notifRows.sort((x, y) => (y.date || '').localeCompare(x.date || '') || (x.title || '').localeCompare(y.title || ''));
+  // notice-type documents of PSX, CDC, FMU, CCP and IPO are hosted from sources/pdf/notices/<regulator>/
+  for (const r of notifRows) {
+    if (r.url && r.url.startsWith('sources/pdf/')) {
+      const src = path.join(ROOT, r.url);
+      r.url = r.url.replace('sources/pdf/', 'sources/');
+      if (fs.existsSync(src) && !hostedNotif.has(r.url)) { hostedNotif.add(r.url); write(r.url, fs.readFileSync(src)); }
+    }
+  }
+  for (const r of notifRows) {
+    const ids = new Set([...(r.laws || []), ...r.origin.map((x) => x.law), ...r.affects.map((x) => x.law)]);
+    for (const l of ids) { if (!byId.has(l)) continue; lawsUsed[l] = byId.get(l).title; if (!byLaw.has(l)) byLaw.set(l, []); byLaw.get(l).push(r); }
+  }
+
   // ---------- shared chrome ----------
   const layout = ({ title, description, base, body, page }) => `<!doctype html>
 <html lang="en">
@@ -142,7 +169,7 @@ export function build({ outDir = path.join(ROOT, 'dist'), dataDir } = {}) {
     <a href="${base}index.html"${page === 'home' ? ' aria-current="page"' : ''}>Library</a>
     <a href="${base}contents.html"${page === 'contents' ? ' aria-current="page"' : ''}>Index</a>
     <a href="${base}workspace.html"${page === 'workspace' || page === 'shelf' || page === 'compare' ? ' aria-current="page"' : ''}>Workspace</a>
-    <a href="${base}notices.html"${page === 'notices' ? ' aria-current="page"' : ''}>Notices</a>
+    <a href="${base}notifications.html"${page === 'notifications' || page === 'notices' ? ' aria-current="page"' : ''}>Notifications</a>
     <a href="${base}laws.html"${page === 'laws' ? ' aria-current="page"' : ''}>SECP laws</a>
     <a href="${base}sources.html"${page === 'sources' ? ' aria-current="page"' : ''}>Sources</a>
     <a href="${base}about.html"${page === 'about' ? ' aria-current="page"' : ''}>About</a>
@@ -164,6 +191,7 @@ ${body}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="${base}assets/app.js" defer></script>
 <script src="${base}assets/workbench.js" defer></script>
+<script src="${base}assets/notifications.js" defer></script>
 </body>
 </html>
 `;
@@ -311,6 +339,7 @@ ${body}
       <ul class="tool-list">
         <li><a href="compare.html"><strong>Compare</strong><span>Two laws side by side, or the Companies Act 2017 against the 1984 Ordinance, section by section</span></a></li>
         <li><a href="workspace.html"><strong>Workspace</strong><span>Pinned laws, collections, notes and where you left off: kept in this browser</span></a></li>
+        <li><a href="notifications.html"><strong>Notifications</strong><span>FBR, SECP and other regulators, each linked to the section it acts under or affects</span></a></li>
         <li><a href="laws.html"><strong>What SECP administers</strong><span>And how much of it the library covers</span></a></li>
       </ul>
     </div>
@@ -472,6 +501,7 @@ ${body}
 
     const nForms = Object.keys(formsIndex[act.id] || {}).length;
     const relPanel = `<aside class="rel-panel" id="related" aria-label="Related material">
+      ${byLaw.has(act.id) ? '<section id="nf-panel"><h2>Notifications on this section</h2><p class="muted small" id="nf-panel-sec">Scroll to a section to see the notifications that act under or affect it.</p><div id="nf-panel-list"></div><p class="small"><a href="notifications.html">All notifications on this law</a></p></section>' : ''}
       ${parent || kids.length ? `<section><h2>Related instruments</h2><ul>${parent ? `<li><span class="muted small">Made under</span><br><a href="../${parent.id}/index.html">${e(parent.title)}</a></li>` : ''}${kids.slice(0, 8).map((k) => `<li><a href="../${k.id}/index.html">${e(k.title)}</a></li>`).join('')}${kids.length > 8 ? `<li class="muted small">and ${kids.length - 8} more below</li>` : ''}</ul></section>` : ''}
       ${register ? '<section><h2>Rules by section</h2><p class="small"><a href="related.html">Every rule, regulation and notification under this Act, section by section</a></p></section>' : ''}
       ${cmp ? `<section><h2>Earlier law</h2><p class="small"><a href="${cmp.otherId}.html">${e(cmp.otherTitle)}: matching sections</a><br><a href="${base}compare.html?a=${act.id}&amp;b=${cmp.otherId}">Open both side by side</a></p></section>` : ''}
@@ -479,7 +509,7 @@ ${body}
       <section><h2>Source and checks</h2><p class="small">${verificationBadge(act)} ${act.verification.status === 'verified' ? e(act.verification.verifiedBy || '') : 'Not yet checked by a person.'}<br>${pdf ? `<a href="${pdf}" target="_blank" rel="noopener">Official PDF</a> · ` : ''}<a href="#about">Details of this edition</a></p></section>
     </aside>`;
     const body = `
-  <div class="act-layout${act.pdfOnly || !act.parts.length ? ' no-toc' : ''} has-rel" data-act="${act.id}" data-act-title="${e(act.title)}" data-unit="${e(act.unit)}">
+  <div class="act-layout${act.pdfOnly || !act.parts.length ? ' no-toc' : ''} has-rel" data-act="${act.id}"${byLaw.has(act.id) ? ` data-notif="${byLaw.get(act.id).length}"` : ''} data-act-title="${e(act.title)}" data-unit="${e(act.unit)}">
     ${act.parts.length ? `<aside class="toc" id="toc" aria-label="Contents">
       <details open>
         <summary>Contents</summary>
@@ -501,7 +531,7 @@ ${body}
           <a class="btn-sm" href="${base}compare.html?a=${act.id}${cmp ? `&amp;b=${cmp.otherId}` : ''}">Compare</a>
         </span>
       </div>
-      <nav class="reader-tabs" aria-label="This instrument">${act.parts.length ? '<button type="button" class="tabs-contents" id="toc-open" aria-controls="toc" aria-expanded="false">Contents</button>' : ''}<a href="#top-text" class="on">Text</a>${act.schedules?.length ? '<a href="#schedules">Schedules and forms</a>' : ''}${kids.length || register || cmp ? '<a href="#related">Related</a>' : ''}<a href="#about">About this edition</a>${act.parts.length > 1 ? '<span class="pos-chip" id="pos-chip" aria-hidden="true"></span>' : ''}</nav>
+      <nav class="reader-tabs" aria-label="This instrument">${act.parts.length ? '<button type="button" class="tabs-contents" id="toc-open" aria-controls="toc" aria-expanded="false">Contents</button>' : ''}${act.parts.length && byLaw.has(act.id) ? '<button type="button" class="tabs-contents tabs-nf" id="nf-open" aria-expanded="false">On this section</button>' : ''}<a href="#top-text" class="on">Text</a>${act.schedules?.length ? '<a href="#schedules">Schedules and forms</a>' : ''}${kids.length || register || cmp ? '<a href="#related">Related</a>' : ''}${byLaw.has(act.id) ? `<a href="notifications.html">Notifications <span class="tag">${byLaw.get(act.id).length}</span></a>` : ''}<a href="#about">About this edition</a>${act.parts.length > 1 ? '<span class="pos-chip" id="pos-chip" aria-hidden="true"></span>' : ''}</nav>
       ${act.parts.length > 1 ? '<p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all parts</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all parts</button></p>' : ''}
       <span id="top-text"></span>
       ${act.preamble ? `<p class="preamble">${e(stripMarkers(act.preamble))}</p>` : ''}
@@ -792,7 +822,7 @@ ${body}
           <li><a href="compare.html"><strong>Split reader and compare</strong><span>Two laws side by side with synchronised scrolling, an inspector and highlighted differences</span></a></li>
           <li><a href="compare.html?a=companies-act-2017&amp;b=companies-ordinance-1984"><strong>Act 2017 against Ordinance 1984</strong><span>Each section beside the section it replaced</span></a></li>
           <li><a href="search.html"><strong>Search by meaning</strong><span>Describe it in your own words; runs on your device</span></a></li>
-          <li><a href="notices.html"><strong>Notices</strong><span>${nNotices.toLocaleString('en')} SECP notifications, circulars, directives and guidelines (PDF)</span></a></li>
+          <li><a href="notifications.html"><strong>Notifications</strong><span>${(notifRows.length || nNotices).toLocaleString('en')} S.R.O.s, circulars and notices of FBR, SECP and others, linked to the sections they act under</span></a></li>
         </ul></section>
       <section class="ws-card ws-wide" aria-labelledby="h-off"><h2 id="h-off">Offline</h2><p class="muted small">Pinned laws and the laws in your collections can be kept on this device, with the text the split reader needs, so they open without a connection.</p><p><button type="button" class="btn-sm" id="ws-offline">Keep pinned laws offline</button> <span class="muted small" id="ws-offline-status" aria-live="polite"></span></p></section>
     </div>
@@ -855,6 +885,82 @@ ${body}
     // section matches between an Act and the law it replaced
     const pairsIndex = (extras.comparisons || []).map((c) => ({ a: c.act, b: c.otherId, pairs: c.pairs.map((p) => [p.a, p.o, p.src || '']) }));
     write('comparison/pairs.json', JSON.stringify(pairsIndex));
+  }
+
+  // ---------- notifications: one hub for every regulator, a Notifications tab on each law, and a panel on each section ----------
+  if (notifRows.length) {
+    const slimRow = (r) => ({ i: r.id, r: r.reg, k: r.kind, n: r.no || '', d: r.date || '', t: r.title, u: r.url, l: r.laws, g: r.tags, o: r.origin.map((x) => [x.law, x.a, x.l]), a: r.affects.map((x) => [x.law, x.a, x.l]), f: r.refs });
+    write('notifications/index.json', JSON.stringify({ regs: notifRegs, regsFull: notifRegFull, laws: lawsUsed, rows: notifRows.map(slimRow) }));
+    for (const [l, rows] of byLaw) {
+      const sections = {};
+      for (const r of rows) {
+        for (const x of r.origin) if (x.law === l) (sections[x.a] = sections[x.a] || []).push([r.id, 'o']);
+        for (const x of r.affects) if (x.law === l) (sections[x.a] = sections[x.a] || []).push([r.id, 'a']);
+      }
+      write(`notifications/by-law/${l}.json`, JSON.stringify({ law: l, title: byId.get(l).title, regs: notifRegs, laws: lawsUsed, rows: rows.map(slimRow), sections }));
+    }
+    write('notifications/laws.json', JSON.stringify(Object.fromEntries([...byLaw].map(([l, rows]) => [l, rows.length]))));
+    const regCount = Object.fromEntries(Object.keys(notifRegs).map((k) => [k, notifRows.filter((r) => r.reg === k).length]));
+    const kinds = [...new Set(notifRows.map((r) => r.kind))].sort();
+    write(
+      'notifications.html',
+      layout({
+        title: `Notifications — ${site.name}`,
+        description: 'S.R.O.s, circulars, orders and notices of FBR, SECP and other regulators, each tied to the law and the section it acts under or affects.',
+        base: '',
+        page: 'notifications',
+        body: `
+  <section class="nf" id="nf-hub" data-total="${notifRows.length}">
+    <h1>Notifications</h1>
+    <p class="muted nf-lede">Every S.R.O., circular, general order and notice we hold from the regulators' own sites (${notifRows.length.toLocaleString('en')} so far), each tied to the law and the section it acts under or affects. The links are read from each notification's own wording: they are leads, so read the notification itself. FBR documents open on FBR's own site.</p>
+    <div class="nf-regs" role="group" aria-label="Regulator"><button type="button" class="chip" data-reg="" aria-pressed="true">All regulators <span class="count">${notifRows.length.toLocaleString('en')}</span></button>${Object.entries(notifRegs).filter(([k]) => regCount[k]).map(([k, n]) => `<button type="button" class="chip" data-reg="${k}" aria-pressed="false">${e(n)} <span class="count">${regCount[k].toLocaleString('en')}</span></button>`).join('')}</div>
+    <form class="searchbar searchbar-lg" id="nf-form" role="search"><label class="sr-only" for="nf-q">Search notifications</label><input id="nf-q" type="search" placeholder="Search by number, subject, law or section: “501(I)/2023”, “steel”, “section 8”" autocomplete="off"><button type="submit">Search</button></form>
+    <div class="nf-layout">
+      <aside class="nf-facets" aria-label="Narrow down">
+        <h2>Narrow down</h2>
+        <label>Kind<select id="nf-kind"><option value="">All kinds</option>${kinds.map((k) => `<option value="${e(k)}">${e(k)}</option>`).join('')}</select></label>
+        <label>Law it affects<select id="nf-law"><option value="">All laws</option>${[...byLaw].sort((x, y) => y[1].length - x[1].length).map(([l, rows]) => `<option value="${l}">${e(byId.get(l).title)} (${rows.length})</option>`).join('')}</select></label>
+        <div class="nf-years"><label>From year<input id="nf-from" type="number" min="1900" max="2100" placeholder="any"></label><label>To year<input id="nf-to" type="number" min="1900" max="2100" placeholder="any"></label></div>
+        <label class="toggle"><input type="checkbox" id="nf-linked"> Only those linked to a section</label>
+        <label class="toggle"><input type="checkbox" id="nf-origin"> Only those with an enabling section</label>
+        <p class="muted small">SECP's notices also have their own page with a search of opening words: <a href="notices.html">SECP notices archive</a>.</p>
+      </aside>
+      <div class="nf-results"><p class="nf-count" id="nf-count" aria-live="polite">Loading…</p><div id="nf-list" class="nf-list"></div><p><button type="button" class="btn-sm" id="nf-more" hidden>Show more</button></p></div>
+    </div>
+  </section>`,
+      })
+    );
+    for (const [l, rows] of byLaw) {
+      const a = byId.get(l);
+      write(
+        `acts/${l}/notifications.html`,
+        layout({
+          title: `Notifications on ${a.title} — ${site.name}`,
+          description: `Notifications, circulars and orders made under or affecting ${a.title}, by year and by section.`,
+          base: '../../',
+          page: 'act',
+          body: `
+  <section class="nf" id="nf-law" data-law="${l}" data-unit="${e(a.unit)}">
+    <p class="crumbs"><a href="../../index.html">Library</a> / <a href="index.html">${e(a.title)}</a></p>
+    <h1>${e(a.title)}</h1>
+    <nav class="reader-tabs" aria-label="This instrument"><a href="index.html">Text</a>${(a.schedules || []).length ? '<a href="index.html#schedules">Schedules and forms</a>' : ''}<a href="notifications.html" class="on" aria-current="page">Notifications <span class="tag">${rows.length}</span></a><a href="index.html#about">About this edition</a></nav>
+    <p class="muted nf-lede">Everything made under, or affecting, this ${e(typeLabel(a.type))}, newest first. The same notifications appear beside each section in the text.</p>
+    <div class="nf-layout">
+      <aside class="nf-facets" aria-label="Narrow down">
+        <h2>Show notifications for</h2>
+        <label>A ${e(a.unit.toLowerCase())} or schedule<input id="nf-sec" type="search" placeholder="e.g. 8, 237, Sixth Schedule" autocomplete="off"></label>
+        <label>Kind<select id="nf-kind"><option value="">All kinds</option></select></label>
+        <label>Subject<select id="nf-tag"><option value="">Any</option>${['Exemption', 'Rate', 'Value', 'Procedure', 'Amendment', 'Withdrawal', 'Jurisdiction', 'Penalty'].map((t) => `<option>${t}</option>`).join('')}</select></label>
+        <label>Search the titles<input id="nf-q" type="search" placeholder="word or number" autocomplete="off"></label>
+        <p class="muted small">Subjects are worked out from each notification's own words, so they are a guide, not a ruling.</p>
+      </aside>
+      <div class="nf-results"><p class="nf-count" id="nf-count" aria-live="polite">Loading…</p><div id="nf-list" class="nf-list nf-timeline"></div><p><button type="button" class="btn-sm" id="nf-more" hidden>Show more</button></p></div>
+      <aside class="nf-glance" aria-label="At a glance"><section class="ws-card"><h2>At a glance</h2><div id="nf-glance"></div></section><section class="ws-card"><h2>Most notified</h2><ol id="nf-top" class="nf-top"></ol></section></aside>
+    </div>
+  </section>`,
+        })
+      );
+    }
   }
 
   // ---------- sources & updates ----------
