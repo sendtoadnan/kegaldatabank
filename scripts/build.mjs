@@ -106,9 +106,28 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
   const written = [];
 
   fs.rmSync(outDir, { recursive: true, force: true });
+  // Large laws keep only their first Part in index.html (later Parts are part-N.html). A link from another page to a provision in a
+  // later Part is pointed at that Part's own page, so it also works without scripts; with scripts either address opens the same place.
+  const partOfAnchor = new Map();
+  for (const a of acts) {
+    if (a.pdfOnly || a.parts.length < 3 || a.parts.reduce((n, q) => n + q.sections.length, 0) < 120) continue;
+    const m = new Map();
+    a.parts.forEach((q, pi) => { if (pi > 0) for (const x of q.sections) m.set(provisionAnchor(x.no), pi + 1); });
+    partOfAnchor.set(a.id, m);
+  }
+  const partLinks = (rel, html) => {
+    const own = /^acts\/([^/]+)\//.exec(rel);
+    return html.replace(/href="((?:\.\.\/|acts\/)?)([a-z0-9-]+\/)?index\.html#(s-[a-z0-9-]+)"/g, (whole, pre, dir, anchor) => {
+      const id = dir ? dir.slice(0, -1) : own && own[1];
+      const n = id && partOfAnchor.get(id) && partOfAnchor.get(id).get(anchor);
+      if (!n || (rel === `acts/${id}/index.html` && !dir)) return whole;
+      return `href="${pre}${dir || ''}part-${n}.html#${anchor}"`;
+    });
+  };
   const write = (rel, content) => {
     const file = path.join(outDir, rel);
     fs.mkdirSync(path.dirname(file), { recursive: true });
+    if (typeof content === 'string' && rel.endsWith('.html') && content.includes('index.html#s-')) content = partLinks(rel, content);
     fs.writeFileSync(file, content);
     written.push(rel);
   };

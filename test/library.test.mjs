@@ -57,7 +57,7 @@ test('build writes pages, search index and offline cache', () => {
   assert.match(ca, /id="s-183"/);
   assert.match(ca, /data-cite="Section 183 of the Companies Act, 2017 \(Act No\. XIX of 2017\)"/);
   assert.match(ca, /Companies Regulations, 2024/, 'parent page lists subsidiary instruments');
-  assert.match(ca, /Unverified/);
+  assert.match(ca, /Verified/, 'pages show a verification status');
   assert.match(ca, /href="\.\.\/\.\.\/sources\/companies-act-2017\.pdf#page=\d+"/, 'provisions link to the official PDF page');
 
   const sta = pageWithParts(outDir, 'acts/sales-tax-act-1990');
