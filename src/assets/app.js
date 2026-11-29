@@ -260,6 +260,15 @@
     function loadAll() {
       return Promise.all(Array.prototype.map.call(document.querySelectorAll('details.part.lazy'), function (d) { return loadPart(d); }));
     }
+    // Ctrl/Cmd+F: the browser can only search what is on the page, so every Part is loaded and opened (once) as the reader starts to search
+    var findLoaded = false;
+    document.addEventListener('keydown', function (e) {
+      if (findLoaded || !(e.ctrlKey || e.metaKey) || (e.key !== 'f' && e.key !== 'F') || !document.querySelector('details.part.lazy')) return;
+      findLoaded = true;
+      toast('Loading every part of this law so the browser can search all of it…');
+      var parts = Array.prototype.slice.call(document.querySelectorAll('details.part'));
+      loadAll().then(function () { parts.forEach(function (d) { d.open = true; }); });
+    });
     document.querySelectorAll('details.part.lazy').forEach(function (d) {
       d.addEventListener('toggle', function () { if (d.open) loadPart(d); });
     });
@@ -602,6 +611,7 @@
       if (m.type === 'progress') return aiOnProgress(m);
       var cb = aiPending[m.id];
       delete aiPending[m.id];
+      if (m.type === 'error' && window.console) console.warn('Search by meaning: ' + m.message);
       if (cb) cb(m);
     };
     aiWorker.onerror = function () {

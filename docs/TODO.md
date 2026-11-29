@@ -185,4 +185,5 @@ Updated whenever Claude asks for something or you report back. Status: Done / Pe
 | 109 | You | Spot-check the converted laws against their PDFs (gaps are listed in each law's caution) | Waiting |
 | 110 | Claude | PSX Rule Book (222 pp) and CDC Regulations (252 pp) are the last PDF-only; replace page-by-page fallbacks by real provisions when a layout-aware parser exists; re-download FE Manual chapters from SBP (changed since 23 Nov) | Pending |
 | 110a | Claude | Task 110 done 29 Nov 2026: PSX Rule Book and CDC Regulations read into chapters and clauses; FE Manual files are identical to SBP's (no re-download needed) | Done |
+| 111 | Claude | EPZA added (laws, notifications); six 'can do' items done: self-hosted search, Compare speed, Ctrl+F, gap fill (2 of 61 recovered: the rest are omitted provisions or text not in the scan), build:local, ITR Part II page index | Done 29 Nov 2026 |
 

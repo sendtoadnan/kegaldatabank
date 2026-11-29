@@ -367,3 +367,4 @@ details.toc-fold > summary.toc-part { display: flex; align-items: center; gap: 6
 .search-page .facets { min-height: 70vh; }
 #search-results, .search-results { min-height: 60vh; }
 .top-row { text-align: right; margin: 8px 0 0; }
+.page-links { margin: 6px 0 0 14px; font-size: 0.92rem; } .page-links > summary { cursor: pointer; min-height: 32px; color: var(--accent-2); } .page-links ul { margin: 6px 0; padding-left: 18px; }

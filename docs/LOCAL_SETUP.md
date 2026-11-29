@@ -23,3 +23,12 @@ In Claude: `/model` switches to a cheaper model for routine work, `/clear` start
 ## Where things live
 - **OneDrive `Pak Legal Data Bank`** — your PDFs, section-wise regulations and notifications, the Unified folder. Work here.
 - **Documents/kegaldatabank** — the website project (code and data), backed up on GitHub. Keep it out of OneDrive and iCloud: syncing the hidden `.git` folder can corrupt it.
+
+## Building without stalls (iCloud-synced folders)
+If the repository lives in a folder that iCloud or OneDrive syncs (Documents, Desktop), `npm run build` can stall for many minutes: the build rewrites about 1.5 GB in `dist/`. Build and preview outside the synced folder:
+
+    npm run build:local      # writes to ~/Library/Caches/kegaldatabank/dist
+    npm run serve:local      # http://localhost:8080 from the same folder
+
+The best fix is to keep the repository itself outside synced folders (for example `~/dev/kegaldatabank`): `git clone` it there and keep working from the new folder. The PDFs and working papers stay in OneDrive.
+
