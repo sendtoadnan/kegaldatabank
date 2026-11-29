@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: 22
       - name: Check editions
-        run: node scripts/check_updates.mjs --json data/update-check.json --markdown update-report.md
+        run: node scripts/check_updates.mjs --files --json data/update-check.json --markdown update-report.md
       - name: Save the report for the Sources page
         run: |
           if git diff --quiet -- data/update-check.json; then exit 0; fi

@@ -934,10 +934,10 @@ ${body}
     // text of every instrument that has sections, one file each, fetched by the compare page
     for (const a of acts) {
       if (a.pdfOnly || !a.parts.length) continue;
-      write(
-        `text/${a.id}.json`,
-        JSON.stringify({ id: a.id, title: a.title, unit: a.unit, status: a.status || 'in-force', verified: a.verification.status === 'verified' ? 1 : 0, p: a.parts.flatMap((p) => p.sections.map((s) => ({ no: displayNo(s.no), key: s.no, title: stripMarkers(s.title), part: p.heading, anchor: provisionAnchor(s.no), text: plainText(s) }))) })
-      );
+      const textObj = { id: a.id, title: a.title, unit: a.unit, status: a.status || 'in-force', verified: a.verification.status === 'verified' ? 1 : 0, p: a.parts.flatMap((p) => p.sections.map((s) => ({ no: displayNo(s.no), key: s.no, title: stripMarkers(s.title), part: p.heading, anchor: provisionAnchor(s.no), text: plainText(s) }))) };
+      write(`text/${a.id}.json`, JSON.stringify(textObj));
+      // the first screenful of each text, fetched and drawn first by the compare page while the whole text arrives
+      write(`text/${a.id}.head.json`, JSON.stringify({ ...textObj, p: textObj.p.slice(0, 30), head: 1, total: textObj.p.length }));
     }
     // section matches between an Act and the law it replaced
     const pairsIndex = (extras.comparisons || []).map((c) => ({ a: c.act, b: c.otherId, pairs: c.pairs.map((p) => [p.a, p.o, p.src || '']) }));

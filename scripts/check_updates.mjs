@@ -165,6 +165,28 @@ export async function check(manifest, { saved = new Map() } = {}) {
   return results;
 }
 
+// Laws whose official file address is known (sourcePdfUrl, a .pdf on the regulator's own site) are compared byte for byte with the copy we hold:
+// the same hash means the regulator has not changed the file; a different hash means a newer or re-issued file to look at.
+export async function checkFiles(actsDir, pdfDir) {
+  const crypto = await import('node:crypto');
+  const out = new Map();
+  for (const f of fs.readdirSync(actsDir).filter((n) => n.endsWith('.json') && !/ 2\./.test(n))) {
+    const act = JSON.parse(fs.readFileSync(path.join(actsDir, f), 'utf8'));
+    if (!act.sourcePdfUrl || !/\.pdf$/i.test(new URL(act.sourcePdfUrl).pathname) || !act.sourcePdf) continue;
+    const local = path.join(pdfDir, act.sourcePdf);
+    if (!fs.existsSync(local)) continue;
+    try {
+      const res = await fetch(act.sourcePdfUrl, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; LegalDatabank update check)' }, redirect: 'follow', signal: AbortSignal.timeout(90000) });
+      if (!res.ok) { out.set(act.id, { status: 'unreachable', note: `HTTP ${res.status}` }); continue; }
+      if (Number(res.headers.get('content-length') || 0) > 60e6) { out.set(act.id, { status: 'unreachable', note: 'file too large to compare' }); continue; }
+      const theirs = crypto.createHash('sha256').update(Buffer.from(await res.arrayBuffer())).digest('hex');
+      const ours = crypto.createHash('sha256').update(fs.readFileSync(local)).digest('hex');
+      out.set(act.id, { status: theirs === ours ? 'same' : 'changed', url: act.sourcePdfUrl });
+    } catch (err) { out.set(act.id, { status: 'unreachable', note: String(err.message || err).slice(0, 80) }); }
+  }
+  return out;
+}
+
 const LABEL = { newer: 'Newer edition', current: 'Up to date', manual: 'Check manually' };
 
 export function toMarkdown(results, checkedAt) {
@@ -194,6 +216,16 @@ async function main() {
   if (saved.size) console.log(`Read ${saved.size} saved page(s): ${[...saved.keys()].join(', ')}`);
   const results = await check(manifest, { saved });
   const checkedAt = new Date().toISOString().slice(0, 10);
+  if (args.includes('--files')) {
+    const files = await checkFiles(path.join(ROOT, 'data', 'acts'), path.join(ROOT, 'sources', 'pdf'));
+    let same = 0, changed = 0;
+    for (const r of results) {
+      const f = files.get(r.id); if (!f || f.status === 'unreachable') continue;
+      if (f.status === 'same') { same++; if (r.status === 'manual') Object.assign(r, { status: 'current', latest: { date: checkedAt, title: "The regulator's file is identical to ours" }, note: undefined }); }
+      else { changed++; Object.assign(r, { status: 'newer', latest: { date: checkedAt, title: "The regulator's file has changed since we saved it", url: f.url } }); }
+    }
+    console.log(`File check: ${files.size} files compared; identical ${same}, changed ${changed}, unreachable ${[...files.values()].filter((x) => x.status === 'unreachable').length}`);
+  }
   for (const r of results) {
     const extra = r.status === 'newer' ? ` -> ${r.latest.date} ${r.latest.title}` : r.status === 'manual' ? ` (${r.note})` : '';
     console.log(`${LABEL[r.status].padEnd(15)} ${r.id.padEnd(40)} ${String(r.edition || '—').padEnd(10)}${extra}`);

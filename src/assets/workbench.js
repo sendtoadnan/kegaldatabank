@@ -258,9 +258,9 @@
     var selA = $('#cmp-a'), selB = $('#cmp-b'), note = $('#cmp-note'), sync = $('#cmp-sync'), diffBox = $('#cmp-diff');
     var panes = { a: $('#pane-a'), b: $('#pane-b') };
     var state = { a: null, b: null, pairs: [], map: { a: {}, b: {} }, lock: 0 };
-    var params = new URLSearchParams(location.search), textCache = {};
+    var params = new URLSearchParams(location.search), textCache = {}, headCache = {};
     // start downloading the two texts at once, in parallel with the law list and the matched-section table
-    (function () { var a0 = params.get('a') || 'companies-act-2017', b0 = params.get('b') || (a0 === 'companies-act-2017' ? 'companies-ordinance-1984' : ''); if (/^[a-z0-9-]+$/.test(a0)) fetchText(a0).catch(function () {}); if (/^[a-z0-9-]+$/.test(b0)) fetchText(b0).catch(function () {}); })();
+    (function () { var a0 = params.get('a') || 'companies-act-2017', b0 = params.get('b') || (a0 === 'companies-act-2017' ? 'companies-ordinance-1984' : ''); if (/^[a-z0-9-]+$/.test(a0)) { fetchHead(a0).catch(function () {}); fetchText(a0).catch(function () {}); } if (/^[a-z0-9-]+$/.test(b0)) { fetchHead(b0).catch(function () {}); fetchText(b0).catch(function () {}); } })();
     Promise.all([loadActs(), fetch(BASE + 'comparison/pairs.json').then(function (r) { return r.json(); })]).then(function (r) {
       actList = r[0]; var acts = r[0].filter(function (a) { return !a.pdf; }); state.pairs = r[1];
       var opts = acts.map(function (a) { return '<option value="' + esc(a.id) + '">' + esc(a.t) + '</option>'; }).join('');
@@ -304,12 +304,21 @@
       });
       $$('[data-jump]', box).forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); ensureAll(); var t = $('.cmp-sec[data-key="' + a.dataset.jump.replace(/"/g, '\\"') + '"]', panes[other]); if (t) { state.lock = 0; scrollTo(other, t); mark(other, t); } }); });
     }
+    function fetchHead(id) { return headCache[id] || (headCache[id] = fetch(BASE + 'text/' + id + '.head.json').then(function (r) { if (!r.ok) throw new Error('head'); return r.json(); })); }
     function fetchText(id) { return textCache[id] || (textCache[id] = fetch(BASE + 'text/' + id + '.json').then(function (r) { return r.json(); })); }
     function go() {
       history.replaceState(null, '', '?a=' + selA.value + '&b=' + selB.value);
       note.textContent = 'Loading…';
+      // first screenful of both texts at once, then the whole texts
+      var want = selA.value + '|' + selB.value, drawnFull = false, headDrawn = false;
+      Promise.all([fetchHead(selA.value), fetchHead(selB.value)]).then(function (h) {
+        if (drawnFull || want !== selA.value + '|' + selB.value) return;
+        state.a = h[0]; state.b = h[1]; buildMap(); renderAll(); headDrawn = true; note.textContent = 'Loading the rest of both texts…';
+      }).catch(function () {});
       Promise.all([fetchText(selA.value), fetchText(selB.value)]).then(function (r) {
-        state.a = r[0]; state.b = r[1]; buildMap(); renderAll();
+        if (want !== selA.value + '|' + selB.value) return;
+        drawnFull = true;
+        state.a = r[0]; state.b = r[1]; buildMap(); renderAll(headDrawn);
         var mapped = Object.keys(state.map.a).length;
         diffBox.disabled = !mapped; if (!mapped) diffBox.checked = false;
         recordSplit(); renderTabs();
@@ -347,9 +356,11 @@
     // The two texts are drawn in pieces: the first screenful at once, the rest in small chunks while the reader starts, so the page is
     // usable at once. ensureAll() draws what is left (before a jump or when a matching section is not on the page yet).
     var FIRST = 30, CHUNK = 80, rest = null, restTimer = 0;
-    function renderAll() {
+    function renderAll(keep) {
       var other = { a: 'b', b: 'a' }, diff = diffBox.checked, pending = {};
-      clearTimeout(restTimer); rest = {};
+      clearTimeout(restTimer);
+      if (rest) ['a', 'b'].forEach(function (sd) { if (rest[sd] && rest[sd].io && rest[sd].io.disconnect) rest[sd].io.disconnect(); });
+      rest = {};
       ['a', 'b'].forEach(function (side) {
         var data = state[side], oside = other[side], odata = state[oside];
         var byKey = {}; odata.p.forEach(function (s) { byKey[s.key] = s; });
@@ -363,8 +374,9 @@
           var tag = m && m.src === 'probable' ? ' <span class="src">probable match</span>' : '';
           return '<article class="cmp-sec" data-key="' + esc(s.key) + '"><h2><span class="no">' + esc(s.no) + '</span><a href="' + actUrl(data.id, s.anchor) + '">' + esc(s.title || 'Open ' + data.unit.toLowerCase() + ' ' + s.no) + '</a>' + tag + '</h2>' + html + '</article>';
         }
-        bodyEl.innerHTML = data.p.slice(0, FIRST).map(one).join('');
-        rest[side] = { next: FIRST, one: one, body: bodyEl, list: data.p };
+        // keep: the first screenful of this text is already on the page (drawn from the short copy), so only the rest is added
+        if (!keep) bodyEl.innerHTML = data.p.slice(0, FIRST).map(one).join('');
+        rest[side] = { next: keep ? $$('.cmp-sec', bodyEl).length : FIRST, one: one, body: bodyEl, list: data.p };
       });
       ['a', 'b'].forEach(function (side) { bindPane(side); watchDiffs(side, pending); });
       restTimer = setTimeout(pump, 60);

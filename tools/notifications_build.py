@@ -287,6 +287,8 @@ def collect_other(reg, folder):
         epza_fix = {"sro amendment in sro 10761 2024 nscl": ("Amendment in S.R.O. 1076(I)/2024 (NSCL)", "1076(I)/2024", "2024-10-07"), "sro amendment in sro 13881 2023 allowed pkr": ("Amendment in S.R.O. 1388(I)/2023 (allowed in PKR)", "1388(I)/2023", "")}
         _ef = epza_fix.get(re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()) if reg == "epza" else None
         if _ef: title = _ef[0]
+        if reg == "epza" and re.search(r"eligibility", n, re.I): kind, title = "guideline", "Eligibility and procedure of investment"
+        if reg == "epza" and re.fullmatch(r"guidelines", title.strip(), re.I): title = "Guidelines for filling up and submission of investment application forms"
         dm = re.search(r"(20\d{2})[-_]?(\d{2})[-_]?(\d{2})", n) or None
         date = ""
         if dm:
