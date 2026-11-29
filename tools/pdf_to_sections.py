@@ -69,15 +69,19 @@ lines = _lines
 # a clause label alone on a line ("(b):", "(e).") is joined to the next line
 _j = []
 for pg, t in lines:
+    mreg = re.fullmatch(r"(?:Regulation|Rule)[\s\-–:]*(\d{1,3}[A-Z]?)\.?", t, re.I)
+    if mreg: t = mreg.group(1) + "."
     if _j and re.fullmatch(r"\(\s*[0-9A-Za-z]{1,4}\s*\)[:.]?", _j[-1][1]): _j[-1] = (_j[-1][0], re.sub(r"[:.]$", "", _j[-1][1]) + " " + t)
     else: _j.append((pg, t))
 lines = _j
 _bs = body_start()
 front = [t for _, t in lines[:_bs]]
+_nums = [int(m.group(1)) for t in front for m in [re.match(r"^(\d{1,3})[.:]\s+[A-Z\[]", t)] if m]
+EXPECT = max(_nums) if _nums else 0
 lines = lines[_bs:]
 
 NUM = r"(\d{1,3}[A-Z]{0,2})"
-RUNIN = re.compile(rf"^{NUM}\.\s*(.{{2,140}}?)[.,]?\s*[—–\-]{{1,6}}\s*(.*)$")
+RUNIN = re.compile(rf"^{NUM}\.\s*(.{{2,140}}?)[.,]?\s*[—–\-_][\s—–\-_.]{{0,12}}\s*(.*)$")
 RUNIN_NODASH = re.compile(rf"^{NUM}\.\s+([A-Z][^.]{{2,120}}?)\.\s*(\(\d+\).*|[A-Z].*)$")
 HEADONLY = re.compile(rf"^{NUM}\.\s+([A-Z][^.;:]{{2,110}}[^.;:,])$")
 NUMONLY = re.compile(rf"^{NUM}[.:]$")
@@ -109,7 +113,8 @@ while i < len(lines):
     pg, t = lines[i]
     nxt = lines[i + 1][1] if i + 1 < len(lines) else ""
     is_head = bool(SCHED.match(t)) and len(t) < 50 and t.upper() == t and not re.search(r"\bUNDER\b|\bIN THE\b|\bOF THE\b", t)
-    if in_sched or (sections and is_head and len(sections) >= 3):
+    if not is_head and re.fullmatch(r"(The )?(First|Second|Third|Fourth|Fifth|Sixth) Schedule\.?", t, re.I): is_head = True
+    if in_sched or (sections and is_head and len(sections) >= 3 and (not EXPECT or last[0] >= 0.85 * EXPECT)):
         in_sched = True
         if is_head:
             sched.append({"title": t.strip("[] "), "text": [], "page": pg})
@@ -166,7 +171,8 @@ while i < len(lines):
             n, suf = key(m.group(1)); ln, _ = last
             if not suf and ln + 2 <= n <= ln + 6:
                 expect = f"{ln + 1}."
-                if not any(l[1].startswith(expect + " ") or l[1] == expect for l in lines[i + 1:i + 400]):
+                strong = bool(RUNIN.match(t))      # "N. Heading.-text": a heading even if the expected number is also found elsewhere
+                if strong or not any(l[1].startswith(expect + " ") or l[1] == expect for l in lines[i + 1:i + 400]):
                     gaps.append(f"{ln + 1}" + ("" if n == ln + 2 else f"-{n - 1}"))
                     g = m.groups(); hit = (g[0], g[1], g[2] if len(g) > 2 else "")
     if not hit and not sections and re.match(r"^(Short title|Title)\b[^.]{0,80}?\.\s*[—–\-]{1,6}", t):
@@ -174,7 +180,7 @@ while i < len(lines):
         if m: hit = ("1", m.group(1), m.group(2)); gaps.append("1 (number not in the scan)")
     if not hit and sections and not in_sched:
         # the scan sometimes loses the number: an unnumbered "Heading.-(1) text" line stands in for the expected next provision
-        m = re.match(r"^([A-Z][^.;:()]{3,100}?)\s*(?:\.\s*[—–\-]{1,6}|[—–\-]{2,6})\s*(\{?\(?1\)?.*|[A-Z].*)?$", t)
+        m = re.match(r"^([A-Z][^.;:()]{3,100}?)\s*(?:\.?\s*[—–\-_][\s—–\-_.]{0,12}|[—–\-_]{2,6})\s*(\{?\(?1\)?.*|[A-Z].*)?$", t)
         want = f"{last[0] + 1}"
         if m and not t.startswith(("Provided", "Explanation")) and not any(l[1].startswith(want + ".") for l in lines[i + 1:i + 250]) and ((m.group(2) or "")[:1] in ("(", "T", "A", "N", "E", "I", "W", "S") or (not m.group(2) and nxt[:1].isupper())):
             hit = (want, m.group(1), m.group(2) or ""); gaps.append(f"{want} (number not in the scan)")
@@ -233,6 +239,28 @@ shown = [s for p in final_parts for s in p["sections"]]
 for s in shown[:SHOW]: print(f"   {s['no']:>5} p{s['page']:<3} {s['title'][:60]}  [{len(s['text'])} paras]")
 big = sorted(shown, key=lambda s: -sum(len(x) for x in s["text"]))[:2]
 for s in big: print(f"   longest: {s['no']} {sum(len(x) for x in s['text'])} chars")
+MAXN = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 0
+if MAXN:      # the editor says how many provisions the instrument has: later numbered items (annexure lists) are not provisions
+    cut = None
+    for kind, obj in order:
+        if kind == "sec" and key(obj["no"])[0] > MAXN:
+            cut = obj; break
+    if cut is not None:
+        keep = []
+        for kind, obj in order:
+            if obj is cut: break
+            keep.append((kind, obj))
+        extra = [l for k, o in order[len(keep):] if k == "sec" for l in [o["no"] + ". " + o["title"]] + o["raw"]]
+        order = keep
+        sched.append({"title": "Annexures and forms (as printed)", "text": extra, "page": lines[-1][0]})
+        final_parts = []; cur_part = None
+        for kind, obj in order:
+            if kind == "part": cur_part = {"heading": obj["heading"], "sections": []}; final_parts.append(cur_part)
+            elif kind == "sec":
+                if cur_part is None: cur_part = {"heading": "Provisions", "sections": []}; final_parts.append(cur_part)
+                cur_part["sections"].append({"no": obj["no"], "title": obj["title"], "page": obj["page"], "text": paras(obj["raw"])})
+        final_parts = [p for p in final_parts if p["sections"]]
+        n = sum(len(p["sections"]) for p in final_parts); nums = [key(x["no"])[0] for p in final_parts for x in p["sections"]]
 MIN = float(sys.argv[sys.argv.index("--min") + 1]) if "--min" in sys.argv else 0.0
 ordered = all(a <= b for a, b in zip(nums, nums[1:]))
 ok = n >= 3 and n >= MIN * (max(nums) if nums else 1) and ordered
