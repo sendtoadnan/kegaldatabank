@@ -377,6 +377,59 @@ ${body}
   }
 
   // ---------- one page per instrument ----------
+  // A register entry (data/related/<act>.json) may name an instrument that the library holds under a slightly different name, or a circular or
+  // notification that is in the Notifications hub but not an instrument of its own. Both are found here so a reader is never told
+  // "not in library" about something the site has.
+  const normT = (t) => String(t).toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\b(the|of|and|for|in|to)\b/g, ' ').replace(/\s+/g, ' ').trim();
+  const noYear = (t) => normT(t).replace(/\b(19|20)\d{2}\b/g, '').replace(/\s+/g, ' ').trim();
+  const actByTitle = new Map(); const actByTitleNoYear = new Map();
+  for (const a of acts) {
+    if (a.status === 'repealed' && /ordinance|act/i.test(a.type || '') === false) continue;
+    actByTitle.set(normT(a.title), a);
+    const k = noYear(a.title); actByTitleNoYear.set(k, actByTitleNoYear.has(k) ? null : a);
+  }
+  // S.R.O. numbers only count where the text says S.R.O. or carries the "(I)" of the series; a circular's "16 of 2017" is not an S.R.O.
+  const sroKey = (x) => {
+    const t = String(x || '');
+    if (/circular|direction|directive/i.test(t) || !/S\.?\s*R\.?\s*O|\(\s*[Il1]\s*\)/i.test(t)) return '';
+    const m = /(\d{1,4})\s*\(?\s*[Il1]?\s*\)?\s*(?:\/|\bof\b)\s*(\d{2,4})/i.exec(t);
+    if (!m) return '';
+    const y = m[2].length === 4 ? m[2] : (Number(m[2]) < 50 ? '20' : '19') + m[2];
+    return `sro${Number(m[1])}/${y}`;
+  };
+  // circulars, directions and directives are numbered "No. 16 of 2017"
+  const circKey = (x) => { const m = /(circular|direction|directive)s?\s*(?:no\.?)?\s*0*(\d{1,3})\s*(?:of\s*|\/)?\s*(\d{4})/i.exec(x || ''); return m ? { k: `c${Number(m[2])}/${m[3]}`, kind: m[1].toLowerCase() } : null; };
+  const words = (t) => new Set((String(t).toLowerCase().match(/[a-z]{4,}/g) || []).filter((w) => !['secp', 'circular', 'direction', 'directive', 'section', 'companies', 'company', 'under', 'with', 'from', 'that', 'this', 'their', 'shall', 'notification'].includes(w)));
+  const overlap = (a, b) => { const A = words(a); if (!A.size) return 0; const B = words(b); let n = 0; for (const w of A) if (B.has(w)) n++; return n / A.size; };
+  const noticeIdx = new Map();
+  const addIdx = (k, r) => { if (!noticeIdx.has(k)) noticeIdx.set(k, []); noticeIdx.get(k).push(r); };
+  for (const r of notifRows) {
+    for (const k of new Set([sroKey(r.no), sroKey(r.title)])) if (k) addIdx(k, r);
+    for (const c of [circKey(r.no), circKey(r.title)]) if (c) addIdx(c.k, r);
+  }
+  const regResolved = new WeakMap();
+  const resolveReg = (i) => {
+    if (regResolved.has(i)) return regResolved.get(i);
+    const res = {};
+    if (!i.library) {
+      const a = actByTitle.get(normT(i.title)) || actByTitleNoYear.get(noYear(i.title));
+      if (a && a.status !== 'repealed' === (i.status !== 'repealed')) res.library = a.id;
+      if (!res.library) {
+        const desc = String(i.title).split('—').slice(1).join(' ') || i.title;
+        const sk = [sroKey(i.number), sroKey(i.title)].filter(Boolean);
+        const ck = [circKey(i.number), circKey(i.title)].filter(Boolean);
+        let hit = sk.flatMap((k) => noticeIdx.get(k) || []).find((r) => r.url && (r.kind !== 'circular' && r.kind !== 'directive'));
+        // several notices can carry the same circular number (SECP numbers restart in series): the one whose title says the same thing wins
+        if (!hit) hit = ck.flatMap((c) => (noticeIdx.get(c.k) || []).map((r) => [c, r])).filter(([c, r]) => r.url && (r.kind === c.kind || overlap(desc, r.title) >= 0.2)).sort((a, b) => overlap(desc, b[1].title) - overlap(desc, a[1].title))[0]?.[1];
+        if (hit) res.notice = hit;
+      }
+    }
+    regResolved.set(i, res);
+    return res;
+  };
+  const effLib = (i) => i.library || resolveReg(i).library || '';
+  const noticeLink = (r, up) => `<a href="${/^https?:/.test(r.url) ? e(r.url) : up + e(r.url)}" target="_blank" rel="noopener">PDF</a> · <a href="${up}notifications.html?q=${encodeURIComponent(r.no || r.title.slice(0, 40))}">details in Notifications</a>`;
+
   for (const act of acts) {
     const base = '../../';
     const parent = act.parent ? byId.get(act.parent) : null;
@@ -399,9 +452,10 @@ ${body}
         ({ kid, provisions }) => `<li><a href="../${kid.id}/index.html#${provisionAnchor(provisions[0])}">${e(kid.title)}</a> <span class="muted">— ${e(kid.unit.toLowerCase())}${provisions.length > 1 ? 's' : ''} ${provisions.map((n) => `<a href="../${kid.id}/index.html#${provisionAnchor(n)}">${e(displayNo(n))}</a>`).join(', ')}</span></li>`
       );
       for (const i of register?.instruments || []) {
-        if (!(i.sections || []).includes(no) || (i.library && cited.get(no)?.has(i.library))) continue;
-        const name = i.library ? `<a href="../${i.library}/index.html">${e(i.title)}</a>` : i.url ? `<a href="${e(i.url)}" target="_blank" rel="noopener">${e(i.title)}</a>` : e(i.title);
-        const tag = i.status === 'repealed' ? '<span class="badge bad">Repealed</span>' : i.library ? '' : '<span class="badge warn">Not in library yet</span>';
+        const lib = effLib(i), nt = resolveReg(i).notice;
+        if (!(i.sections || []).includes(no) || (lib && cited.get(no)?.has(lib))) continue;
+        const name = lib ? `<a href="../${lib}/index.html">${e(i.title)}</a>` : i.url ? `<a href="${e(i.url)}" target="_blank" rel="noopener">${e(i.title)}</a>` : e(i.title);
+        const tag = i.status === 'repealed' ? '<span class="badge bad">Repealed</span>' : lib ? '' : nt ? `<span class="badge ok">In Notifications</span> <span class="small">${noticeLink(nt, '../../')}</span>` : '<span class="badge warn">Not in library or Notifications yet</span>';
         out.push(`<li>${name} ${tag}${otherLaw(i)}</li>`);
       }
       return out.length ? `<div class="prov-related"><h4>Rules, regulations and notifications</h4><ul>${out.join('')}</ul></div>` : '';
@@ -617,10 +671,11 @@ ${body}
         .slice()
         .sort((x, y) => (x.status === 'repealed') - (y.status === 'repealed') || !!y.library - !!x.library)
         .map((i) => {
-          const name = i.library ? `<a href="../${i.library}/index.html">${e(i.title)}</a>` : i.url ? `<a href="${e(i.url)}" target="_blank" rel="noopener">${e(i.title)}</a>` : e(i.title);
+          const lib = effLib(i), nt = resolveReg(i).notice;
+          const name = lib ? `<a href="../${lib}/index.html">${e(i.title)}</a>` : i.url ? `<a href="${e(i.url)}" target="_blank" rel="noopener">${e(i.title)}</a>` : e(i.title);
           const state = i.status === 'repealed'
             ? `<span class="badge bad">Repealed</span>${i.replacedBy ? ` <span class="muted small">replaced by <a href="../${i.replacedBy}/index.html">${e(byId.get(i.replacedBy).title)}</a></span>` : ''}`
-            : i.library ? '<span class="badge ok">In library</span>' : '<span class="badge warn">Not in library yet</span>'
+            : lib ? '<span class="badge ok">In library</span>' : nt ? `<span class="badge ok">In Notifications</span><br><span class="small">${noticeLink(nt, '../../')}</span>` : '<span class="badge warn">Not in library or Notifications yet</span>'
           const other = otherLaw(i);
           const secs = (i.sections || []).map((n) => `<a href="index.html#${provisionAnchor(n)}">${e(displayNo(n))}</a>`).join(', ') || '<span class="muted">to confirm</span>';
           const latest = [i.latest ? e(i.latest) : '', i.seen ? `<span class="muted small">seen ${dateLabel(i.seen.date)} · ${evidenceLink(base, i.seen.screenshot)}</span>` : '', pageLink(i.secpPage)].filter(Boolean).join('<br>');
@@ -641,8 +696,8 @@ ${body}
           const words = delegation(s);
           const fromLibrary = [...(cited.get(s.no)?.values() || [])].map(({ kid, provisions }) => `<a href="../${kid.id}/index.html#${provisionAnchor(provisions[0])}">${e(kid.title)}</a> <span class="muted small">(${provisions.map(displayNo).join(', ')})</span>`);
           const fromRegister = register.instruments
-            .filter((i) => (i.sections || []).includes(s.no) && !(i.library && cited.get(s.no)?.has(i.library)))
-            .map((i) => (i.library ? `<a href="../${i.library}/index.html">${e(i.title)}</a>` : `${e(i.title)}${i.status === 'repealed' ? ' <span class="badge bad">Repealed</span>' : ' <span class="badge warn">Not in library yet</span>'}${otherLaw(i)}`));
+            .filter((i) => (i.sections || []).includes(s.no) && !(effLib(i) && cited.get(s.no)?.has(effLib(i))))
+            .map((i) => (effLib(i) ? `<a href="../${effLib(i)}/index.html">${e(i.title)}</a>` : `${e(i.title)}${i.status === 'repealed' ? ' <span class="badge bad">Repealed</span>' : resolveReg(i).notice ? ` <span class="badge ok">In Notifications</span> <span class="small">${noticeLink(resolveReg(i).notice, '../../')}</span>` : ' <span class="badge warn">Not in library or Notifications yet</span>'}${otherLaw(i)}`));
           const found = [...fromLibrary, ...fromRegister];
           if (!words && !found.length) return '';
           // Sections whose details are fixed in each order or notice need no rule or regulation.
