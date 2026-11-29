@@ -2,6 +2,11 @@
  "_about": "What changed in the library, newest first. Shown on the Workspace page and the home page. Each entry: date (YYYY-MM-DD), kind (New | Updated | Checked | Forms), text, optional act (instrument id) to link to.",
  "entries": [
   {
+   "date": "2026-11-30",
+   "kind": "Forms",
+   "text": "Last forms audit items settled: Patents Rules forms P-1 to P-xx, buy-back schedules, unclaimed shares forms, demutualization forms, REIT and securitization schedules and a share registrars form added from the official PDFs; all other items checked and explained in docs/FORMS_AUDIT.md"
+  },
+  {
    "date": "2026-11-29",
    "kind": "New",
    "text": "Find a form (in the Workspace): one box lists every form, annexure, schedule and appendix of every law; type Form 9, EE-2 or change of registered office and choose from the list"

@@ -6,7 +6,6 @@ Made by `tools/forms_audit.py`. A heading is listed when the PDF prints it on it
   - p.3: THE FIRST SCHEDULE —  THE SECOND SCHEDULE
   - p.3: THE FIFTH SCHEDULE —  
 - **Asset Backed Securitization Regulations, 2022** (`asset-backed-securitization-regulations-2022`)
-  - p.8: Schedule-II —  
   - p.45: Forms —  
   - p.60: SCHEDULE - IV —  Contents of Information Memorandum
 - **Auditors (Reporting Obligations) Regulations, 2018** (`auditors-reporting-obligations-regulations-2018`)
@@ -148,8 +147,6 @@ Made by `tools/forms_audit.py`. A heading is listed when the PDF prints it on it
   - p.3: FIRST SCHEDULE — 8 8
 - **Corporate Restructuring Companies Rules, 2019** (`corporate-restructuring-companies-rules-2019`)
   - p.2: Form-II, subject to such general or special conditions as it — subsequently imposed. 
-- **Credit Rating Companies Regulations, 2016** (`credit-rating-companies-regulations-2016`)
-  - p.49: Annexure E —  Undertaking to be filed by director/CEO (On
 - **Federal Excise Act, 2005** (`federal-excise-act-2005`)
   - p.70: forms — including syrup form 
 - **Federal Excise Rules, 2005** (`federal-excise-rules-2005`)
@@ -173,44 +170,12 @@ Made by `tools/forms_audit.py`. A heading is listed when the PDF prints it on it
   - p.168: Form I; and — (iii) Statement of Composition and Distribution of surplus in respect of policyh
 - **Intermediaries (Registration) Regulations, 2017** (`intermediaries-registration-regulations-2017`)
   - p.18: SCHEDULE-I — Fees (both for online and offline mode)
-- **Listed Companies (Buy-back of Shares) Regulations, 2019** (`listed-companies-buy-back-regulations-2019`)
-  - p.12: [SCHEDULE I]26 —  SCHEDULE II
-  - p.13: [SCHEDULE III]29 —  SCHEDULE IV
 - **Modaraba Companies and Modaraba (Floatation and Control) Ordinance, 1980** (`modaraba-ordinance-1980`)
   - p.12: First Schedule to the Code of Civil Procedure, 1908 (Act V o —  27.
 - **Non-Banking Finance Companies (Establishment and Regulation) Rules, 2003** (`nbfc-rules-2003`)
   - p.31: forms — of business. iii) Any
 - **Patents Rules, 2003** (`patents-rules-2003`)
   - p.11: the Fourth Schedule to these rules by registered post. —  18.
-  - p.25: Form P-28. —  
-  - p.27: Form P-4 —  63.
-  - p.34: Form P-1 — Fee: Rs. 
-  - p.35: Form P-1A — Fee: Rs. 
-  - p.40: Form P-2 — Fee: Rs. 
-  - p.46: Form P-3 — Fee: Rs. 
-  - p.49: Form P-5 — Fee: Rs. 
-  - p.50: Form P-6 — Fee: Rs. 
-  - p.51: Form P-7 — Fee: Rs. 
-  - p.52: Form P-8 — Fee: Rs. 
-  - p.53: Form P-9 — Fee: Rs. 
-  - p.55: Form P-10 — Fee: Rs. 
-  - p.56: Form P-11 — Fee: Rs. 
-  - p.57: Form P-12 — Fee: Rs. 
-  - p.58: Form P-13 — Fee: Rs. 
-  - p.59: Form P-14 — Fee: Rs. 
-  - p.60: Form P-15 — Fee: Rs. 
-  - p.61: Form P-16 — Fee: Rs. 
-  - p.63: Form P-18 — Fee: Rs. 
-  - p.65: Form P-20 — Fee: Rs. 
-  - p.66: Form P-21 — Fee: Rs. 
-  - p.67: Form P-22 — Fee: Rs. 
-  - p.70: Form P-23 — Fee: Rs. 
-  - p.71: Form P-24 — Fee: Rs. 
-  - p.72: Form P-25 — Fee: Rs. 
-  - p.73: Form P-26 — Fee: Rs. 
-  - p.74: Form P-27 — Fee: Rs. 
-  - p.76: Form P-29 — Fee: Rs. 
-  - p.77: Form P-30 — Fee: Rs. 
   - p.78: Form PTA-1 — Fee: Rs. 
   - p.79: Form PTA-2 — Fee: Rs. 
   - p.80: Form PTA-3 — Fee: Rs. 
@@ -237,8 +202,6 @@ Made by `tools/forms_audit.py`. A heading is listed when the PDF prints it on it
   - p.53: Annexure - E —  A:
 - **Real Estate Investment Trust Regulations, 2022** (`reit-regulations-2022`)
   - p.5: Schedules — annexed to
-  - p.33: [Schedule-I — Important Note: It is advised that the RMC shall practice due diligence in prepa
-  - p.60: Schedule-III —  FEES
 - **Sales Tax Act, 1990** (`sales-tax-act-1990`)
   - p.185: Annex-C — [See condition 146(b)] 
 - **Sales Tax Rules, 2006** (`sales-tax-rules-2006`)
@@ -247,13 +210,23 @@ Made by `tools/forms_audit.py`. A heading is listed when the PDF prints it on it
   - p.215: Form STR-23, 24, 25 & 26 added by Notification No. S.R.O. 27 — reported as PTCL 2019 St. 3219. ..
 - **Securities Brokers (Licensing and Operations) Regulations, 2016** (`securities-brokers-licensing-operations-regulations-2016`)
   - p.4: Annexure B; —  5
-- **Share Registrars and Balloters Regulations, 2017** (`share-registrars-balloters-regulations-2017`)
-  - p.18: FORM C — . - [Regulation 7(1)]
-- **Stock Exchanges (Corporatisation, Demutualization and Integration) Regulations, 2012** (`stock-exchanges-demutualization-regulations-2012`)
-  - p.69: FORM II — Form of unconditional undertaking on non-judicial stamp paper of Rs.20/- 
 - **Structuring of Debt Securities Regulations, 2020** (`structuring-debt-securities-regulations-2020`)
   - p.11: Schedule II; —  (iii)
-- **Unclaimed Shares, Modaraba Certificates, Dividend, Other Instruments and Undistributed Assets Regulations, 2017** (`unclaimed-shares-regulations-2017`)
-  - p.7: FORM D —  Claim for Refund
 
 Not checked (image-only PDFs without a recognition run; use --ocr): securities-act-2015
+
+## Triage of the remaining items (30 Nov 2026)
+
+Every instrument above was read against its PDF. Result:
+
+**Added from the PDF on 30 Nov 2026** (`tools/forms_pages.py`): Listed Companies (Buy-back) Regulations 2019 (Schedules I to V); Patents Rules 2003 (44 forms, P-1 to P-xx, including the "reverse" pages); Unclaimed Shares Regulations 2017 (Forms A to D); Stock Exchanges (Demutualization) Regulations 2012 (Forms I and II); REIT Regulations 2022 (Schedule I, Schedule III); Asset Backed Securitization Regulations 2022 (Schedule II); Share Registrars and Balloters Regulations 2017 (Form C, from the scan).
+
+**Not a gap:**
+- the heading is on the PDF's contents page or is a sentence that mentions a form or schedule (Anti-Terrorism Act, Auditors Reporting, Bond Pricing, Companies Act Seventh Schedule, Companies Registration Offices, Foreign Companies, Corporate Restructuring, Federal Excise Act, Income Tax Ordinance, Modaraba Ordinance, NBFC Rules, Private Placement, PPP EPZ, Securities Brokers, Structuring Debt Securities, Companies Incorporation, Patents Rules cross-references);
+- an address on a letterhead read as "FORMS" (Competition Commission Appeal and Investment Rules);
+- the form is on the site under another heading or as a PDF page link (Brokers and Agents Rules, Copyright Rules, GI Rules, Intermediaries Registration, Companies Cost Accounts, Companies Regulations 2024, Sales Tax Act annexures, Insurance Rules 2017 returns, Sales Tax Rules, Federal Excise Rules).
+
+**Have their own forms system:** Companies (Court) Rules 1997 (Forms 1 to 115 as PDF and Word, with the Companies Act sections each matches), Companies Ordinance 1984.
+
+**Page by page (already complete):** Prudential Regulations, Regulatory Framework for Exchange Companies.
+
