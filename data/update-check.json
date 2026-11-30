@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-29",
+ "checkedAt": "2026-11-30",
  "results": [
   {
    "id": "income-tax-ordinance-2001",
@@ -894,8 +894,11 @@
    "edition": "2021-12-31",
    "editionLabel": "As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument",
    "page": "https://www.cc.gov.pk/",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "competition-commission-conduct-of-business-regulations-2007",
@@ -903,8 +906,11 @@
    "edition": "2016-12-31",
    "editionLabel": "As published on the Competition Commission's website (23 Nov 2026), including S.R.O. 1200(I)/2016",
    "page": "https://cc.gov.pk/home/regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "competition-commission-investment-expenditure-regulations-2007",
@@ -912,8 +918,11 @@
    "edition": "2021-12-31",
    "editionLabel": "As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument",
    "page": "https://www.cc.gov.pk/",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "competition-commission-general-enforcement-regulations-2007",
@@ -921,8 +930,11 @@
    "edition": "2016-11-26",
    "editionLabel": "Revised to 26 November 2016, as published on the Competition Commission's website (23 Nov 2026)",
    "page": "https://cc.gov.pk/home/regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "competition-commission-reward-payment-informants-regulations-2014",
@@ -930,8 +942,11 @@
    "edition": "2021-12-31",
    "editionLabel": "20 June 2026 (no later change recorded)",
    "page": "https://www.cc.gov.pk/",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "competition-commission-appeal-rules-2007",
@@ -939,8 +954,11 @@
    "edition": "2021-12-31",
    "editionLabel": "As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument",
    "page": "https://www.cc.gov.pk/",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "competition-commission-investigating-officers-rules-2007",
@@ -948,8 +966,11 @@
    "edition": "2021-12-31",
    "editionLabel": "20 June 2026 (no later change recorded)",
    "page": "https://www.cc.gov.pk/",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "competition-commission-extension-exemption-rules-2007",
@@ -957,8 +978,11 @@
    "edition": "2021-12-31",
    "editionLabel": "20 June 2026 (no later change recorded)",
    "page": "https://cc.gov.pk/home/regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "competition-appellate-tribunal-rules-2015",
@@ -966,8 +990,11 @@
    "edition": "2021-12-31",
    "editionLabel": "As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument",
    "page": "https://www.cc.gov.pk/",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "modaraba-companies-rules-1981",
@@ -1101,8 +1128,11 @@
    "edition": "2022-01-28",
    "editionLabel": "As amended up to 28 January 2022",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "banking-companies-ordinance-1962",
@@ -1110,8 +1140,13 @@
    "edition": null,
    "editionLabel": "Edition date not stated on the State Bank's copy",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "newer",
+   "note": "No dated editions to compare: check the page by hand.",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file has changed since we saved it",
+    "url": "https://www.sbp.org.pk/assets/document/BankingCompaniesOrdinance-1962.pdf"
+   }
   },
   {
    "id": "sbp-banking-services-corporation-ordinance-2001",
@@ -1119,8 +1154,11 @@
    "edition": "2021-12-01",
    "editionLabel": "As amended up to 1 December 2021",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "deposit-protection-corporation-act-2016",
@@ -1137,8 +1175,11 @@
    "edition": "2016-07-29",
    "editionLabel": "As amended up to 29 July 2016",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "payment-systems-and-electronic-fund-transfers-act-2007",
@@ -1146,8 +1187,11 @@
    "edition": "2007-01-01",
    "editionLabel": "Edition date not stated on the State Bank's copy",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "microfinance-institutions-ordinance-2001",
@@ -1155,8 +1199,11 @@
    "edition": "2007-07-01",
    "editionLabel": "As amended up to 1 July 2007",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "electronic-transactions-ordinance-2002",
@@ -1164,8 +1211,11 @@
    "edition": "2002-01-01",
    "editionLabel": "Edition date not stated on the State Bank's copy",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "negotiable-instruments-act-1881",
@@ -1173,8 +1223,11 @@
    "edition": "1881-12-09",
    "editionLabel": "Edition date not stated on the State Bank's copy",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "pakistan-coinage-act-1906",
@@ -1182,8 +1235,11 @@
    "edition": "1906-03-02",
    "editionLabel": "Edition date not stated on the State Bank's copy",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "banks-nationalization-act-1974",
@@ -1191,8 +1247,11 @@
    "edition": "1974-03-07",
    "editionLabel": "Edition date not stated on the State Bank's copy",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "protection-of-economic-reforms-act-1992",
@@ -1200,8 +1259,11 @@
    "edition": "1992-07-23",
    "editionLabel": "As published in the Gazette of 28 July 1992",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "national-accountability-ordinance-1999",
@@ -1209,8 +1271,11 @@
    "edition": "2010-03-26",
    "editionLabel": "As modified on 26 March 2010",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "clearing-houses-licensing-operations-regulations-2016",
@@ -1263,8 +1328,11 @@
    "edition": "2025-05-16",
    "editionLabel": "16 May 2025",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "prudential-regulations-corporate-commercial-banking",
@@ -1272,8 +1340,11 @@
    "edition": "2024-06-01",
    "editionLabel": "June 2024",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "prudential-regulations-infrastructure-project-financing",
@@ -1281,8 +1352,11 @@
    "edition": "2016-01-30",
    "editionLabel": "30 January 2016 (date as listed by the State Bank)",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "prudential-regulations-agriculture-financing",
@@ -1290,8 +1364,11 @@
    "edition": "2024-02-12",
    "editionLabel": "12 February 2024",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "prudential-regulations-consumer-financing",
@@ -1299,8 +1376,11 @@
    "edition": "2016-08-03",
    "editionLabel": "3 August 2016",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "prudential-regulations-housing-finance",
@@ -1308,8 +1388,11 @@
    "edition": "2017-04-18",
    "editionLabel": "18 April 2017",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "companies-prohibition-unlawful-activities-regulations-2026",
@@ -1326,8 +1409,11 @@
    "edition": null,
    "editionLabel": "Edition date not stated (listed by the State Bank under 2016)",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "credit-bureau-regulations-2016",
@@ -1344,8 +1430,11 @@
    "edition": "2016-04-08",
    "editionLabel": "As listed by the State Bank (8 Apr 2016)",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "regulatory-framework-exchange-companies",
@@ -1353,8 +1442,11 @@
    "edition": null,
    "editionLabel": "As on the State Bank's page (listed Dec 2025)",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "business-conduct-fair-treatment-framework",
@@ -1362,8 +1454,11 @@
    "edition": null,
    "editionLabel": "As on the State Bank's page",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "lender-of-last-resort-regulations",
@@ -1371,8 +1466,11 @@
    "edition": null,
    "editionLabel": "As on the State Bank's page",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "sbp-aml-cft-cpf-regulations-2022",
@@ -1875,8 +1973,11 @@
    "edition": null,
    "editionLabel": "As published on the FMU's website (23 Nov 2026)",
    "page": "https://www.fmu.gov.pk/laws/",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "aml-cft-sanctions-rules-2020",
@@ -1884,8 +1985,11 @@
    "edition": null,
    "editionLabel": "As published on the FMU's website (23 Nov 2026)",
    "page": "https://www.fmu.gov.pk/laws/",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "counter-measures-high-risk-jurisdictions-rules-2020",
@@ -1893,8 +1997,11 @@
    "edition": null,
    "editionLabel": "As published on the FMU's website (23 Nov 2026)",
    "page": "https://www.fmu.gov.pk/laws/",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "fmu-aml-regulations-2015",
@@ -1902,8 +2009,11 @@
    "edition": null,
    "editionLabel": "As published on the FMU's website (23 Nov 2026)",
    "page": "https://www.fmu.gov.pk/laws/",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "suspicious-currency-transaction-reporting-regulations-2025",
@@ -1911,8 +2021,11 @@
    "edition": "2025-11-06",
    "editionLabel": "As published on the FMU's website (23 Nov 2026)",
    "page": "https://www.fmu.gov.pk/laws/",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "competition-merger-control-regulations-2016",
@@ -1920,8 +2033,11 @@
    "edition": "2016-12-28",
    "editionLabel": "As published on the Competition Commission's website (23 Nov 2026)",
    "page": "https://cc.gov.pk/home/regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "competition-leniency-regulations-2019",
@@ -1929,8 +2045,11 @@
    "edition": null,
    "editionLabel": "As published on the Competition Commission's website (23 Nov 2026)",
    "page": "https://cc.gov.pk/home/regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "competition-exemption-regulations-2020",
@@ -1938,8 +2057,11 @@
    "edition": null,
    "editionLabel": "As published on the Competition Commission's website (23 Nov 2026)",
    "page": "https://cc.gov.pk/home/regulations",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "psx-rule-book",
@@ -1947,8 +2069,11 @@
    "edition": "2025-08-27",
    "editionLabel": "27 August 2025 (PSX website)",
    "page": "https://www.psx.com.pk/psx/regulations/legal-framework",
-   "status": "manual",
-   "note": "No dated editions to compare: check the page by hand."
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   },
   {
    "id": "cdc-regulations",
@@ -1958,6 +2083,78 @@
    "page": "https://www.cdcpakistan.com",
    "status": "manual",
    "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "epza-ordinance-1980",
+   "title": "Export Processing Zones Authority Ordinance, 1980",
+   "edition": null,
+   "editionLabel": "As published on the Authority's website (29 Nov 2026)",
+   "page": "https://epza.gov.pk/epza-ordinance/",
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
+  },
+  {
+   "id": "epza-rules-1981",
+   "title": "Export Processing Zones Authority Rules, 1981",
+   "edition": null,
+   "editionLabel": "As published on the Authority's website (29 Nov 2026)",
+   "page": "https://epza.gov.pk/epza-rules/",
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
+  },
+  {
+   "id": "customs-epz-rules-1981",
+   "title": "Customs Export Processing Zones Rules, 1981",
+   "edition": null,
+   "editionLabel": "As published on the Authority's website (29 Nov 2026)",
+   "page": "https://epza.gov.pk/custom-epz-rules/",
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
+  },
+  {
+   "id": "private-public-participated-epz-rules-2023",
+   "title": "Private and Public Participated Export Processing Zones Rules, 2023",
+   "edition": null,
+   "editionLabel": "As published on the Authority's website (29 Nov 2026)",
+   "page": "https://epza.gov.pk/private-and-public-participated-epzs/",
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
+  },
+  {
+   "id": "epza-sros-standing-orders-public-notices",
+   "title": "Export Processing Zones Authority: SROs, Standing Orders and Public Notices",
+   "edition": null,
+   "editionLabel": "As published on the Authority's website (29 Nov 2026)",
+   "page": "https://epza.gov.pk/sros/",
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
+  },
+  {
+   "id": "epza-building-by-laws",
+   "title": "Export Processing Zones Authority Building By-Laws",
+   "edition": null,
+   "editionLabel": "As published on the Authority's website (29 Nov 2026)",
+   "page": "https://epza.gov.pk/building-by-laws/",
+   "status": "current",
+   "latest": {
+    "date": "2026-11-30",
+    "title": "The regulator's file is identical to ours"
+   }
   }
  ]
 }
