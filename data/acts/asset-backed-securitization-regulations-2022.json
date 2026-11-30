@@ -201,11 +201,13 @@
  "schedules": [
   {
    "title": "Annexure-A",
-   "page": 7
+   "page": 7,
+   "name": "Information and documents to be provided along-with application for registration as a"
   },
   {
    "title": "Annexure-B",
-   "page": 10
+   "page": 10,
+   "name": "Undertaking"
   },
   {
    "title": "Schedule-III [Format of the Prospectus - Special Purpose Vehicle (SPV)]",
@@ -418,7 +420,8 @@
     "• ------------------- [ Please mention Call Option /Put Option related conditions, if any, specifically mentioning whether Put Option shall be available to the Sukuk/TFC Holders or not]",
     "• ----------- Limited has been appointed as trustee/Investment Agent to secure the interests of the investors. ---------- has been appointed as the Market Maker for this Issue and the Sukuk/TFC shall be listed on the PSX via Initial Public",
     "[This form continues in the official PDF from page 27: the text shown here stops after 700 lines.]"
-   ]
+   ],
+   "name": "Advice for investors"
   },
   {
    "title": "Schedule II — Fit and proper criteria [regulation 3(3) and rule 4(c) of the Rules]",

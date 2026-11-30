@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Add a schedule, annexure or form to an instrument from a range of pages of its official PDF.
 
-usage: python3 tools/forms_pages.py <id> --from N --to M [--title "Schedule II"] [--split REGEX] [--ocr] [--apply]
+usage: python3 tools/forms_pages.py <id> --from N --to M [--title "Schedule II"] [--split REGEX] [--named] [--replace "Forms"] [--ocr] [--apply]
+  --named           the block title is "Form 9 — <the form's printed name>" (the capitals lines after the heading, up to its
+                    bracketed reference "[Pursuant to …]", which becomes the block's first line)
+  --replace TITLE   remove the existing schedule with this title (e.g. a bare "Forms" pointer) and put the new blocks in its place
   without --split   one block with the text of pages N-M, titled --title
   with --split      the text of pages N-M is cut at every line matching REGEX (case-insensitive); each such line (plus the line after it when
                     it is a bracketed reference or a title in capitals) is the heading of a block
@@ -47,6 +50,21 @@ if split:
     for n, i in enumerate(starts):
         end = starts[n + 1] if n + 1 < len(starts) else len(lines)
         head = lines[i][1]; body = lines[i + 1:end]
+        if "--named" in args:
+            name, j = [], 0
+            while j < len(body) and j < 12 and not body[j][1].startswith("[") and (body[j][1].upper() == body[j][1] or not name):
+                if re.search(r"[A-Za-z]{3}", body[j][1]): name.append(body[j][1])
+                j += 1
+            ref = []
+            if j < len(body) and body[j][1].startswith("["):
+                while j < len(body):
+                    ref.append(body[j][1]); j += 1
+                    if "]" in ref[-1]: break
+            nm = re.sub(r"\s+", " ", " ".join(name)).strip(" -–:")
+            if nm and nm == nm.upper(): nm = nm[0] + nm[1:].lower()
+            no = re.sub(r"^FORM[\s\-–]*", "", head, flags=re.I).strip()
+            body = ([(lines[i][0], re.sub(r"\s+", " ", " ".join(ref)))] if ref else []) + body[j:]
+            blocks.append((f"Form {no}" + (f" — {nm}" if nm else ""), lines[i][0], body, end - i)); continue
         if body and (body[0][1][:1] in "[(" or (body[0][1].upper() == body[0][1] and len(body[0][1]) > 6)): head += " " + body[0][1]; body = body[1:]
         blocks.append((re.sub(r"\s+", " ", head).strip(), lines[i][0], body, end - i))
 else:
@@ -60,8 +78,14 @@ for head, pg, body, n in blocks:
 print(f"{iid}: {len(new)} block(s) from pages {first}-{last}")
 for b in new: print(f"   p{b['page']:<4} {b['title'][:80]}  [{len(b['text'])} paras]")
 if APPLY and new:
-    have = {s["title"] for s in a.get("schedules", [])}
-    a.setdefault("schedules", []).extend(b for b in new if b["title"] not in have)
+    rep = opt("--replace")
+    sch = a.setdefault("schedules", [])
+    if rep:
+        at = next((k for k, x in enumerate(sch) if x.get("title") == rep), len(sch))
+        sch[:] = sch[:at] + new + [x for x in sch[at:] if x.get("title") != rep]
+    else:
+        have = {s["title"] for s in sch}
+        sch.extend(b for b in new if b["title"] not in have)
     note = "Forms and schedules added on 30 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form." + (" The PDF is a scan, so this recognised text may contain reading slips: check each form against the PDF page shown." if "--ocr" in args else "")
     c = (a.get("caution") or "").strip()
     if "Forms and schedules added on" not in c: a["caution"] = (c + " " + note).strip()

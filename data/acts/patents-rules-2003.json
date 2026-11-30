@@ -1052,7 +1052,8 @@
     "Address for service in Pakistan:",
     "I (or we) humbly pray that a patent may be granted to me (or us) for the said invention.",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2846"
-   ]
+   ],
+   "name": "Application for patent when the true and first inventor is sole or joint applicant"
   },
   {
    "title": "Form P-1A",
@@ -1080,7 +1081,8 @@
     "Address for service in Pakistan:",
     "I (or we) humbly pray that a patent may be granted to me (or us) for the said invention.",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2847"
-   ]
+   ],
+   "name": "Application for patent when the true and first inventor is NOT a party to the application"
   },
   {
    "title": "Form P-1A Reverse",
@@ -1123,7 +1125,8 @@
     "Address for service in Pakistan:",
     "I (or we) humbly pray that a patent may be granted to me (or us) for the said invention, and request that the term limited in such further patent for the duration thereof be the same as that of the original patent, or so much that term as is unexpired.",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2849"
-   ]
+   ],
+   "name": "Application for patent of addition when the true and first inventor is sole or joint applicant"
   },
   {
    "title": "Form P-1C",
@@ -1151,7 +1154,8 @@
     "Address for service in Pakistan:",
     "I (or we) humbly pray that a patent may be granted to me (or us) for the said invention, and request that the term limited in such further patent for the duration thereof be the same as that of the original patent, or so much that term as is unexpired.",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2850"
-   ]
+   ],
+   "name": "Application for patent of addition when the true and first inventor is NOT a party to the application"
   },
   {
    "title": "Form P-1C Reverse",
@@ -1194,7 +1198,11 @@
     "Address for service in Pakistan:",
     "I (or we) humbly pray that a patent may be granted to me (or us) for the said invention in priority to other applicants and that such patent shall have the date ________________________.",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2852"
-   ]
+   ],
+   "purpose": {
+    "text": "Application for the grant of Patents",
+    "from": "rule 8"
+   }
   },
   {
    "title": "Form P-2A",
@@ -1224,7 +1232,11 @@
     "Address for service in Pakistan:",
     "I (or we) humbly pray that a patent may be granted to me (or us) for the said invention in priority to other applicants and that such patent shall have the date ________________________.",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2853"
-   ]
+   ],
+   "purpose": {
+    "text": "Application for the grant of Patents",
+    "from": "rule 8"
+   }
   },
   {
    "title": "Form P-2A Reverse",
@@ -1267,7 +1279,8 @@
     "Address for service in Pakistan:",
     "I (or we) humbly pray that a patent may be granted to me (or us) for the said invention in priority to other applicants and that such patent shall have the date ________________________ and request that the term limited in such further patent for the duration thereof be the same as that of the original patent, or so much that term as is unexpired..",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2855"
-   ]
+   ],
+   "name": "Convention application for patent of addition"
   },
   {
    "title": "Form P-2C",
@@ -1324,7 +1337,8 @@
     "Insert (in full) the name, address, and nationality of the applicant or applicants.",
     "Here begin description of the nature of the invention.",
     "Patents Ordinance, 2000 Provisional Specification (Section 14) (To be supplied in duplicate with Forms P-1, P-1A, P-1B or P-1C) _____________________________________________________________ _____________________________________________________________ _____________________________________________________________ _____________________________________________________________ _____________________________________________________________ _____________________________________________________________ _____________________________________________________________ _____________________________________________________________ The following specification particularly describes the nature of this invention:- Dated this ___________ day of ____________________, 20___ 2858"
-   ]
+   ],
+   "name": "Provisional Specification"
   },
   {
    "title": "Form P-3A",
@@ -1341,7 +1355,8 @@
     "Drawing (s):",
     "Address for service in Pakistan:",
     "The following specification particularly describes and ascertains the nature of this invention and the manner in which it is to be performed:- Dated this ___________ day of ____________________, 20___ 2859"
-   ]
+   ],
+   "name": "Application for complete specification"
   },
   {
    "title": "Form P-4",
@@ -1352,7 +1367,8 @@
     "Insert address for service in Pakistan.",
     "Insert name, designation and address of the signatory. In case of Agent, also include latest tele- communication details.",
     "Patents Ordinance, 2000 Application for extension of time/Postponement of normal acceptance (Sections 16(6), 27(3), 32(2), 88(1) & Rules 8(8), 14(6), 14(7), 21(2), 24(3), (62) I (or we) _____________________________________________________________ _____________________________________________________________ _____________________________________________________________ _____________________________________________________________ hereby apply for ______ months extension of time under following provisions of the Ordinance or the Rules:- _____________________________________________________________ _____________________________________________________________ _____________________________________________________________ _____________________________________________________________ The reasons for making this application are as follows:- _____________________________________________________________ _____________________________________________________________ _____________________________________________________________ _____________________________________________________________ My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2860"
-   ]
+   ],
+   "name": "Application for extension of time/Postponement of normal acceptance"
   },
   {
    "title": "Form P-5",
@@ -1366,7 +1382,8 @@
     "Patents Ordinance, 2000 Application for deletion of reference (Section 17(2) (Rule 15(2)) (To be accompanied in duplicate by a copy of the direction issued under section 17(1))",
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby apply for the deletion of a reference inserted pursuant to a direction under sub-section (1) of section 17.",
     "The facts relied upon in support of the application are as under,- _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2861"
-   ]
+   ],
+   "name": "Application for deletion of reference"
   },
   {
    "title": "Form P-6",
@@ -1383,7 +1400,8 @@
     "Patents Ordinance, 2000 Application for substitution of applicant (Section 18(1) (Rule 16(1))",
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby request that you enter (or substitute) my (or our) name(s) as applicant(s) or joint applicant(s) in respect of the above referred patent application presently pending in the name of _______________________________________________________________ I (or we) claim to be so entitled by virtue of _____________________________ _______________________________________________________________ _______________________________________________________________ And in proof whereof I (or we) transmit the accompanying ____________ with an attested copy thereof.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2862"
-   ]
+   ],
+   "name": "Application for substitution of applicant"
   },
   {
    "title": "Form P-7",
@@ -1406,7 +1424,8 @@
     "(e) Under Rule 31(3) against the correction advertised under section 51(4) in respect of application for patent No._____________;",
     "(f) Under _____________________________________________________.",
     "The grounds of my (or our) opposition are as follows,- _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2863"
-   ]
+   ],
+   "name": "Notice of Opposition"
   },
   {
    "title": "Form P-8",
@@ -1421,7 +1440,8 @@
     "Patents Ordinance, 2000 Notice of intention to attend hearings (Section 23(2))(Rule 18(10))",
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby give notice that the hearing in the above referenced matter fixed on ______ day of ________, 20__ will be attended by myself (or ourselves) or by some person on my (or our) behalf.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2864"
-   ]
+   ],
+   "name": "Notice of intention to attend hearings"
   },
   {
    "title": "Form P-9",
@@ -1438,7 +1458,8 @@
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby give make following observations on the novelty of the above referenced patent application.",
     "_______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ And in proof whereof I (or we) transmit the accompanying ____________ with an attested copy thereof.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2865"
-   ]
+   ],
+   "name": "Application for third party observations"
   },
   {
    "title": "Form P-9",
@@ -1455,7 +1476,8 @@
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby give make following observations on the novelty of the above referenced patent application.",
     "_______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ And in proof whereof I (or we) transmit the accompanying ____________ with an attested copy thereof.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2866"
-   ]
+   ],
+   "name": "Application for third party observations"
   },
   {
    "title": "Form P-10",
@@ -1470,7 +1492,8 @@
     "(Section 27(1))(Rule 21(1))",
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ desire to have a patent sealed on my (or our) application referenced above and request that the following address may be entered on the Register as my (or our) address for service in Pakistan.",
     "_______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2867"
-   ]
+   ],
+   "name": "Request for sealing"
   },
   {
    "title": "Form P-11",
@@ -1489,7 +1512,8 @@
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby request that you substitute my (or our) name(s) as applicant(s)  in respect of the above referred patent application presently pending in the name of ______________________________________________________________.",
     "I (or we) claim to be so entitled by virtue of _____________________________ _______________________________________________________________ _______________________________________________________________ And in proof whereof I (or we) transmit the accompanying ____________ with an attested copy thereof.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2868"
-   ]
+   ],
+   "name": "Application for the amendment of a patent"
   },
   {
    "title": "Form P-12",
@@ -1507,7 +1531,8 @@
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby leave the prescribed fee of Rs.___________________________________ for payment of ____________ annuity in respect of the above referenced patent.",
     "The said annuity is falling due on _______ day of __________, 20___.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2869"
-   ]
+   ],
+   "name": "Application for renewal of patent"
   },
   {
    "title": "Form P-13",
@@ -1523,7 +1548,8 @@
     "Patents Ordinance, 2000 Application for restoration of patent.",
     "(Section 45(1))(Rule 25(1)) I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby apply for an order of the Controller for the restoration of the patent No._____________ dated the _______ day of ____________, 20___ granted to _______________________________________________________________ The circumstances which have led to the omission to pay the fee of Rs._____________ on or before the ______ day of _________, 20__ are as follows:- I (or we) declare that I (or we) have not assigned the patent to any other person and that the facts and maters stated herein are true to the best of my (or our) knowledge, information and belief.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2870"
-   ]
+   ],
+   "name": "Application for restoration of patent"
   },
   {
    "title": "Form P-14",
@@ -1539,7 +1565,8 @@
     "Patents Ordinance, 2000 Application for revocation of patent.",
     "(Section 47)(Rule 26(1))",
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby give notice of my (or our) intention to revoke the above referenced patent granted (or sealed) in the name of _______________________________________________________________ The grounds of my (or our) revocation are as follows,- _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2871"
-   ]
+   ],
+   "name": "Application for revocation of patent"
   },
   {
    "title": "Form P-15",
@@ -1557,7 +1584,8 @@
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby offer to surrender the above referenced patent dated __________ day of ________, 20___ granted to _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ I (or we) declare that no action for infringement or for the revocation of the letters patent in question is pending before a Court.",
     "My (or our) reasons for making this offer are as follows,- _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ I (or we) declare that the facts and matters stated herein are true to the best of my (or our) knowledge, information and belief.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2872"
-   ]
+   ],
+   "name": "Surrender of patent"
   },
   {
    "title": "Form P-16",
@@ -1576,7 +1604,8 @@
     "I (or we) declare that no action for infringement or for the revocation of the letters patent in question is pending before a Court.",
     "My (or our) reasons for making this amendment are as follows,- _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ I (or we) declare that the facts and matters stated herein are true to the best of my (or our) knowledge, information and belief.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2873"
-   ]
+   ],
+   "name": "Application for amendment of pending specification/accepted specification"
   },
   {
    "title": "Form P-17",
@@ -1595,7 +1624,8 @@
     "We attach a copy of the amended specification along as well copy of the as “as- filed” specification.",
     "My (or our) reasons for making this amendment is to meet the objection contained in the Examiner Report dated __________ day of _________, 20__.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2874"
-   ]
+   ],
+   "name": "Application to amend specification when the amendment is made to meet an objection contained in an examiner's report"
   },
   {
    "title": "Form P-18",
@@ -1613,7 +1643,8 @@
     "Our grounds for making this request are as under,- _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ ________________________________________________ And in proof whereof I (or we) transmit the accompanying documents.",
     "I (or we) declare that the facts and matters stated herein are true to the best of my (or our) knowledge, information and belief.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2875"
-   ]
+   ],
+   "name": "Application for Directions of Controller"
   },
   {
    "title": "Form P-19",
@@ -1631,7 +1662,8 @@
     "Our grounds for making this request are as under,- _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ And in proof whereof I (or we) transmit the accompanying documents.",
     "I (or we) declare that the facts and matters stated herein are true to the best of my (or our) knowledge, information and belief.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2876"
-   ]
+   ],
+   "name": "Application for directions of Controller"
   },
   {
    "title": "Form P-20",
@@ -1648,7 +1680,8 @@
     "Our grounds for making this request are as under,- _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ And in proof whereof I (or we) transmit the accompanying documents.",
     "I (or we) declare that the facts and matters stated herein are true to the best of my (or our) knowledge, information and belief.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2877"
-   ]
+   ],
+   "name": "Request for decision of Controller"
   },
   {
    "title": "Form P-21",
@@ -1663,7 +1696,8 @@
     "Patents Ordinance, 2000 Request for correction of clerical error(s) (Section 44, 51(2))(Rule 31(1))",
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby request that the following clerical error(s) ________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ ________________________ in the _______________________________________________________________ No._______________ of the ______ day of _______, 20__ may be corrected in the manner shown in red ink in the official copy of the original ___________ ___________________________________________________ hereunto annexed.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2878"
-   ]
+   ],
+   "name": "Request for correction of clerical errors"
   },
   {
    "title": "Form P-22",
@@ -1681,7 +1715,8 @@
     "My (or our) grounds for making this request are as under,- _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ And in proof whereof I (or we) transmit the accompanying documents.",
     "I (or we) declare that the facts and matters stated herein are true to the best of my (or our) knowledge, information and belief.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2879"
-   ]
+   ],
+   "name": "Application for grant of non-voluntary license"
   },
   {
    "title": "Form P-22A",
@@ -1705,7 +1740,8 @@
     "I (or we) declare that the facts and matters stated herein are true to the best of my (or our) knowledge, information and belief.",
     "My (or our) address for service in Pakistan is:- I pray that I am entitled to an exclusive privilege of marketing the said product for a period of five year after obtaining the marketing approval of the Ministry of Health, Government of Pakistan, or until the patent on the said application is granted or rejected, whatever period is earlier.",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2880"
-   ]
+   ],
+   "name": "Application for grant of exclusive marketing rights"
   },
   {
    "title": "Form P-22B",
@@ -1723,7 +1759,8 @@
     "My (or our) grounds for making this request are as under,- _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ And in proof whereof I (or we) transmit the accompanying documents.",
     "I (or we) declare that the facts and matters stated herein are true to the best of my (or our) knowledge, information and belief.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2881"
-   ]
+   ],
+   "name": "Application for to the Federal Government for Exploitation of patent"
   },
   {
    "title": "Form P-23",
@@ -1743,7 +1780,8 @@
     "(d) our address for service appearing in the Register as ___________________ shall be altered to read as____________________________________________ An attested copy of____________________________endorsing (a), (b) (c) or",
     "(d) is Attached herewith.",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2882"
-   ]
+   ],
+   "name": "Application for alternation of a name, nationality Address or address for service"
   },
   {
    "title": "Form P-24",
@@ -1763,7 +1801,8 @@
     "(Section 55(1))(Rule 37(a))",
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby apply that you will enter my (or our) name (or names) in the Register as proprietor (or part proprietor) of patent(s) No(s)_______________ dated _______ day of _________, 202___ granted to ______________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ of which the title is____________________________________________________ _______________________________________________________________ I (or we) claim to be so entitled by virtue of _____________________________ _______________________________________________________________ _______________________________________________________________ And in proof whereof I (or we) transmit the accompanying ____________ with an attested copy thereof.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2883"
-   ]
+   ],
+   "name": "Application for recordal of assignment by an assignee"
   },
   {
    "title": "Form P-25",
@@ -1784,7 +1823,8 @@
     "(Section 55(2))(Rule 37(b))",
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby apply that you will the following person___________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________i n the Register as proprietor (or part proprietor) of Patent(s) No(s)__________ dated_________day of _________,202_____granted to _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ of which the title is_____________________________________________________ _______________________________________________________________ The said person(s) are so entitled by virtue of____________________________ _______________________________________________________________ _______________________________________________________________ And in proof whereof I (or we) transmit the accompanying ____________ with an attested copy thereof.",
     "My (or our) address for service in Pakistan is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2884"
-   ]
+   ],
+   "name": "Application for recordal of assignment etc"
   },
   {
    "title": "Form P-26",
@@ -1799,7 +1839,8 @@
     "Patents Ordinance, 2000 Request for certificate of the Controller.",
     "(Section 57(1))(Rule 42(1))",
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby request the Controller to furnish me (or us) with his certificate to the effect that ________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ My (or our) address is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2885"
-   ]
+   ],
+   "name": "Request for certificate of the Controller"
   },
   {
    "title": "Form P-27",
@@ -1821,7 +1862,8 @@
     "(f) Classification of the patent(s) _______________________________;",
     "(g) Other _____________________________________________________.",
     "My address is:- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2886"
-   ]
+   ],
+   "name": "Request for search"
   },
   {
    "title": "Form P-28",
@@ -1839,7 +1881,11 @@
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby authorize _______________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ ________________________ to act as my (or our) Agent and to perform the functions, acts and deeds deemed permissible by the Ordinance and the Rules and to receive all notices, requisitions and communications until further notice.",
     "And I (or we) revoke the previous authority given by me (or us) to ________ _______________________________________________________________ ________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ ________________________ in this matter.",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2887"
-   ]
+   ],
+   "purpose": {
+    "text": "Address for service",
+    "from": "rule 7"
+   }
   },
   {
    "title": "Form P-29",
@@ -1857,7 +1903,8 @@
     "(Section 98)(Rule 58)",
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby submit a certified copy and a sealed duplicate of the order of the High Court of ______________ at _______________ dated __________________.",
     "I (or we) in the light of the said order request the Controller to record, correct and/or rectify the following entry in the Register __________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ ________________________ The present entry in the Register to the above effect is as under,- _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ My (or our) address for service in Pakistan is,- Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2888"
-   ]
+   ],
+   "name": "Application consequent upon a court or high court order"
   },
   {
    "title": "Form P-30",
@@ -2177,7 +2224,8 @@
     "(b) a compulsory license is granted, that undertaking shall not have effect to the extent necessary for effect to be given to any such license.",
     "(7) In subparagraph (4) above, references to material derived from deposited biological material are references to material so derived",
     "[This continues in the official PDF from page 88: the text shown here stops after 700 lines.]"
-   ]
+   ],
+   "name": "Application for issuance of duplicate patent"
   }
  ],
  "caution": "Forms and schedules added on 30 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form."

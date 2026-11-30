@@ -6971,23 +6971,34 @@
  "schedules": [
   {
    "title": "First Schedule",
-   "page": 279
+   "page": 279,
+   "purpose": {
+    "text": "Goods dutiable",
+    "from": "section 18"
+   }
   },
   {
    "title": "Second Schedule",
-   "page": 279
+   "page": 279,
+   "noName": true
   },
   {
    "title": "Third Schedule",
-   "page": 279
+   "page": 279,
+   "noName": true
   },
   {
    "title": "Fourth Schedule",
-   "page": 281
+   "page": 281,
+   "noName": true
   },
   {
    "title": "Fifth Schedule",
-   "page": 281
+   "page": 281,
+   "purpose": {
+    "text": "Goods dutiable",
+    "from": "section 18"
+   }
   }
  ]
 }

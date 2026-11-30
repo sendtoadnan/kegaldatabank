@@ -446,13 +446,16 @@
         "5. For copies per page of the record pending before the Appellate bench Rs. 100/-",
         "6. For certified copy of the order passed by the",
         "Appellate Bench Rs. 1000/-"
-      ]
+      ],
+      "name": "Table of fees"
     },
     {
       "title": "SCHEDULE II",
       "text": [
         "[rule 7]"
-      ]
+      ],
+      "page": 17,
+      "name": "Table of fees"
     },
     {
       "title": "Form - A",
@@ -474,7 +477,11 @@
         ">(b) Date of receipt by post",
         ">(c) Registration number",
         ">(d) Signature of the Registrar"
-      ]
+      ],
+      "purpose": {
+        "text": "Particulars to be appended to the appeal by the appellant",
+        "from": "Schedule II, Form-A"
+      }
     },
     {
       "title": "FORM-B BEFORE THE APPELLATE BENCH NO. COMPETITION COMMISSION OF PAKISTAN",

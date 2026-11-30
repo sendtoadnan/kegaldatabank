@@ -161,11 +161,13 @@
  "schedules": [
   {
    "title": "Annexure-A",
-   "page": 6
+   "page": 6,
+   "name": "Final return"
   },
   {
    "title": "Annexure-A1",
-   "page": 11
+   "page": 11,
+   "name": "Statement of compliance by all directors & ceo"
   }
  ]
 }

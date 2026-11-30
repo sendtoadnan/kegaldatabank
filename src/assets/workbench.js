@@ -77,7 +77,10 @@
     }
     // reader tabs follow the section being read
     var tabs = $$('.reader-tabs a');
-    var targets = tabs.map(function (a) { return (a.getAttribute('href') === '#related' || a.getAttribute('href') === '#about') ? null : $(a.getAttribute('href')); }); // the Related panel is always beside the text
+    // only tabs that point within this page ("#schedules") follow the reading position; the Notifications tab is a link to
+    // another page, and Netlify rewrites it to "/acts/<id>/notifications", which is not a selector: reading it as one
+    // threw and stopped the rest of this script on every law page with that tab (Expand all, folds, position chip)
+    var targets = tabs.map(function (a) { var h = a.getAttribute('href') || ''; if (h.charAt(0) !== '#' || h === '#related' || h === '#about') return null; try { return document.getElementById(decodeURIComponent(h.slice(1))); } catch (e) { return null; } }); // the Related panel is always beside the text
     var setTab = function () {
       var cur = 0, best = -1e9;
       targets.forEach(function (t, i) { if (!t) return; var top = t.getBoundingClientRect().top; if (top <= 150 && top > best) { best = top; cur = i; } });
@@ -122,7 +125,21 @@
   }
   function renderPalette() {
     var q = palInput.value.trim();
-    loadActs().then(function (acts) {
+    // the list of laws loads once; if that takes more than 0.3 s, the box shows a spinner and a "Searching…" row
+    var ready = false, box = palInput.parentNode;
+    var slow = setTimeout(function () {
+      if (ready) return;
+      box.classList.add('pal-busy');
+      palList.innerHTML = '<li class="pal-state" role="presentation"><span class="ldb-spin" aria-hidden="true"></span> Searching\u2026</li>';
+      palList.setAttribute('aria-busy', 'true');
+    }, 300);
+    loadActs().catch(function () {
+      ready = true; clearTimeout(slow); box.classList.remove('pal-busy'); palList.removeAttribute('aria-busy'); paletteData = null;
+      palList.innerHTML = '<li class="pal-state" role="presentation">The list of laws could not be loaded. Check your connection and type again, or press Enter to search.</li>';
+      return null;
+    }).then(function (acts) {
+      if (!acts) return;
+      ready = true; clearTimeout(slow); box.classList.remove('pal-busy'); palList.removeAttribute('aria-busy');
       var out = [], words = q.toLowerCase().split(/\s+/).filter(Boolean);
       if (!q) {
         load(K.hist, []).slice(0, 5).forEach(function (h) { out.push({ head: 'Recent', t: h.title, s: h.label || '', href: actUrl(h.act, h.anchor) }); });
@@ -558,7 +575,16 @@
     initial();
     var t0 = targetEl(); if (t0) setTimeout(function () { t0.scrollIntoView(); }, 50);
     window.addEventListener('hashchange', function () { var t = targetEl(); if (t) { openFor(t); syncToc(t); t.scrollIntoView(); } });
-    $$('[data-fold-all]').forEach(function (b) { b.addEventListener('click', function () { var on = b.dataset.foldAll === 'expand'; all.forEach(function (d) { d.open = on; }); }); });
+    // Expand all / Collapse all: one listener for the whole page, so buttons added or re-drawn later (parts loaded late,
+    // the Urdu dictionary rewriting the page) still work; the folds are found when the button is pressed, and the
+    // Contents sidebar groups and the lists inside each fold (rules under a law on the home page) follow the text
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('[data-fold-all]'); if (!b) return;
+      e.preventDefault();
+      var on = b.dataset.foldAll === 'expand';
+      $$('details.fold, details.toc-fold, details.fold .act-kids > details').forEach(function (d) { if (d.open !== on) d.open = on; });
+      if (!on) b.scrollIntoView({ block: 'nearest' });   // the page gets shorter: keep the buttons in view
+    });
     ['idx-filter', 'guide-filter', 'toc-filter'].forEach(function (id) {
       var box = document.getElementById(id); if (!box) return;
       box.addEventListener('input', function () { if (box.value.trim()) { all.forEach(function (d) { d.open = true; }); tocFolds.forEach(function (d) { d.open = true; }); } else initial(); });

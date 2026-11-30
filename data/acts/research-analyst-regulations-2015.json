@@ -456,15 +456,18 @@
  "schedules": [
   {
    "title": "Annexure – I",
-   "page": 14
+   "page": 14,
+   "name": "Application for registration as a research analyst"
   },
   {
    "title": "Annexure – Ia",
-   "page": 16
+   "page": 16,
+   "name": "Application for registration as a research analyst (individual)"
   },
   {
    "title": "Annexure – Ii",
-   "page": 18
+   "page": 18,
+   "name": "Licensing department"
   },
   {
    "title": "Annexure – Iii",
@@ -495,7 +498,8 @@
     "|4|Society of Actuaries, USA|Fellow of the Society of Actuaries",
     "|5|Institute and Faculty of Actuaries, UK|Fellow of Institute and Faculty of Actuaries",
     "]"
-   ]
+   ],
+   "name": "Code of Communication"
   }
  ],
  "frontNotes": [

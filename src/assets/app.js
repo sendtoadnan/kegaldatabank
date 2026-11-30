@@ -22,6 +22,50 @@
     });
   }
 
+  // ---------- progress feedback shared by every search box ----------
+  // A thin bar at the top of the window while something downloads or works; real progress where the size is known.
+  var Busy = (function () {
+    var bar = null, n = 0;
+    function el() {
+      if (!bar) { bar = document.createElement('div'); bar.className = 'ldb-topbar'; bar.setAttribute('aria-hidden', 'true'); bar.innerHTML = '<span></span>'; document.body.appendChild(bar); }
+      return bar;
+    }
+    return {
+      start: function () { n++; var b = el(); b.classList.add('on', 'ind'); b.firstChild.style.width = ''; },
+      set: function (f) { var b = el(); b.classList.add('on'); b.classList.remove('ind'); b.firstChild.style.width = Math.max(3, Math.min(100, f * 100)) + '%'; },
+      stop: function () { n = Math.max(0, n - 1); if (!n && bar) { bar.classList.remove('on', 'ind'); bar.firstChild.style.width = '0'; } }
+    };
+  })();
+  window.LDBBusy = Busy;
+  var SPIN = '<span class="ldb-spin" aria-hidden="true"></span>';
+  function mb(n) { return (n / 1e6).toFixed(n < 1e7 ? 1 : 0); }
+  // fetch a JSON file and report bytes as they arrive (the size comes from a small companion file, since compressed
+  // responses do not say how large the unpacked file is)
+  function fetchJsonProgress(url, expected, onp) {
+    return fetch(url).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      if (!r.body || !r.body.getReader || !window.TextDecoder) return r.json();
+      var reader = r.body.getReader(), chunks = [], got = 0;
+      var pump = function () {
+        return reader.read().then(function (x) {
+          if (x.done) return;
+          chunks.push(x.value); got += x.value.length; if (onp) onp(got, expected || 0);
+          return pump();
+        });
+      };
+      return pump().then(function () {
+        var all = new Uint8Array(got), o = 0;
+        chunks.forEach(function (c) { all.set(c, o); o += c.length; });
+        return JSON.parse(new TextDecoder().decode(all));
+      });
+    });
+  }
+  function skeletonHtml(n) {
+    var rows = '';
+    for (var i = 0; i < (n || 3); i++) rows += '<div class="ldb-skel" aria-hidden="true"><i style="width:38%"></i><i style="width:94%"></i><i style="width:72%"></i></div>';
+    return rows;
+  }
+
   function reEscape(s) {
     return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   }
@@ -332,7 +376,12 @@
           .then(function (j) { sched = j ? j.s.map(function (x) { return norm(x.x); }) : []; run(); })
           .catch(function () { sched = []; });
       };
-      filter.addEventListener('input', function () { loadSched(); loadAll().then(function () { run(); }); });
+      filter.addEventListener('input', function () {
+        loadSched();
+        var lazyLeft = document.querySelector('details.part.lazy');
+        if (lazyLeft && status && filter.value.trim().length > 1) { status.innerHTML = SPIN + ' Loading every part of this law to search it\u2026'; Busy.start(); }
+        loadAll().then(function () { if (lazyLeft) Busy.stop(); run(); }, function () { if (lazyLeft) Busy.stop(); if (status) status.textContent = 'Some parts could not be loaded: the count covers the parts on the page.'; run(); });
+      });
       function run() {
         if (!tocItems) prepare();
         var q = norm(filter.value.trim());
@@ -549,9 +598,19 @@
     );
   }
 
-  var indexPromise;
+  var indexPromise, indexReady = false, indexListeners = [];
+  function onIndexProgress(fn) { indexListeners.push(fn); }
   function loadIndex() {
-    indexPromise = indexPromise || fetch(BASE + 'search-index.json').then(function (r) { return r.json(); });
+    if (indexPromise) return indexPromise;
+    Busy.start();
+    indexPromise = fetch(BASE + 'search-index-size.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+      .then(function (meta) {
+        return fetchJsonProgress(BASE + 'search-index.json', meta.bytes, function (got, total) {
+          if (total) Busy.set(got / total);
+          indexListeners.forEach(function (fn) { fn(got, total); });
+        });
+      })
+      .then(function (ix) { indexReady = true; Busy.stop(); return ix; }, function (err) { Busy.stop(); indexPromise = null; throw err; });
     return indexPromise;
   }
 
@@ -676,16 +735,29 @@
     var meaningFor;
     aiOnProgress = function (m) {
       var bar = document.getElementById('meaning-status');
-      if (bar) bar.textContent = 'Downloading the AI model, once only: ' + Math.round(m.loaded / 1e6) + ' of ' + Math.round(m.total / 1e6) + ' MB\u2026';
+      if (!bar) return;
+      var pct = m.total ? Math.round(m.loaded / m.total * 100) : 0;
+      bar.innerHTML = '<span class="ldb-meter" role="progressbar" aria-label="Downloading the AI model" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><span style="width:' + pct + '%"></span></span>' +
+        '<span>Getting search by meaning ready, once only: downloading the model, ' + Math.round(m.loaded / 1e6) + ' of ' + Math.round(m.total / 1e6) + ' MB \u00b7 <button type="button" class="linkish" id="meaning-stop">Stop</button></span>';
+      var stop = document.getElementById('meaning-stop');
+      if (stop) stop.onclick = function () {
+        if (aiWorker) { aiWorker.terminate(); aiWorker = null; }
+        aiPending = {};
+        inMeaning.checked = false; store('ldb-ai-search', false);
+        render();
+        setStatus('Search by meaning stopped. Ordinary search still works.');
+      };
     };
     // Waits for a pause in typing: working out the meaning takes longer than matching words.
     var renderMeaning = function (index, q) {
       clearTimeout(meaningTimer);
       var mine = meaningFor = {};
-      meaningBox.innerHTML = '<h2 class="result-head">Closest in meaning</h2><p class="muted small" id="meaning-status">Working\u2026</p>';
+      meaningBox.innerHTML = '<h2 class="result-head">Closest in meaning</h2><p class="muted small meaning-status" id="meaning-status">' + SPIN + ' Finding passages that mean the same\u2026</p>';
+      meaningBox.setAttribute('aria-busy', 'true');
       meaningTimer = setTimeout(function () {
         aiSearch(q, function (m) {
           if (mine !== meaningFor) return;
+          meaningBox.setAttribute('aria-busy', 'false');
           meaningBox.innerHTML = m.type === 'results'
             ? meaningHtml(m.hits, index, fCat.value, fType.value)
             : '<h2 class="result-head">Closest in meaning</h2><p class="empty">Search by meaning could not start: it needs an internet connection the first time, and a recent browser. Ordinary search still works.</p>';
@@ -693,8 +765,80 @@
       }, 500);
     };
 
+    var statusEl = document.getElementById('search-status'), qSpin = document.getElementById('q-spin');
+    var goBtn = document.getElementById('q-go'), goSpin = document.getElementById('q-go-spin'), goText = document.getElementById('q-go-t');
+    var setStatus = function (html) { if (statusEl) statusEl.innerHTML = html; };
+    var seq = 0, slowTimer = null;
+    var setBusy = function (on) {
+      results.setAttribute('aria-busy', on ? 'true' : 'false');
+      if (!on) { clearTimeout(slowTimer); if (qSpin) qSpin.hidden = true; if (goSpin) goSpin.hidden = true; if (goText) goText.textContent = 'Search'; if (goBtn) goBtn.removeAttribute('aria-disabled'); }
+    };
+    // show that a search is running only when it takes long enough to notice (0.3 s), so quick answers never flicker
+    var startBusy = function (mine) {
+      clearTimeout(slowTimer);
+      results.setAttribute('aria-busy', 'true');
+      slowTimer = setTimeout(function () {
+        if (mine !== seq) return;
+        if (qSpin) qSpin.hidden = false; if (goSpin) goSpin.hidden = false; if (goText) goText.textContent = 'Searching'; if (goBtn) goBtn.setAttribute('aria-disabled', 'true');
+        if (!indexReady) results.innerHTML = skeletonHtml(3);
+        else if (!results.querySelector('.result, .empty, .ldb-note')) results.innerHTML = skeletonHtml(3);
+        setStatus(indexReady ? SPIN + ' Searching\u2026' : SPIN + ' Loading the search index, once only\u2026');
+      }, 300);
+    };
+    onIndexProgress(function (got, total) {
+      if (results.getAttribute('aria-busy') !== 'true') return;
+      setStatus(SPIN + ' Loading the search index, once only: ' + mb(got) + (total ? ' of ' + mb(total) : '') + ' MB');
+    });
+    // a word that matches nothing may be a typing slip: suggest the closest word of the library's titles
+    var vocab = null;
+    var suggest = function (index, q) {
+      if (!vocab) {
+        vocab = {};
+        var add = function (t) { (String(t || '').toLowerCase().match(/[a-z]{4,}/g) || []).forEach(function (w) { vocab[w] = (vocab[w] || 0) + 1; }); };
+        index.acts.forEach(function (a) { add(a.title); (a.aliases || []).forEach(add); });
+        index.provisions.forEach(function (p) { add(p.title); });
+      }
+      var dist = function (a, b) {
+        if (Math.abs(a.length - b.length) > 2) return 9;
+        var prev = [], cur, i, j;
+        for (j = 0; j <= b.length; j++) prev[j] = j;
+        for (i = 1; i <= a.length; i++) { cur = [i]; for (j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = cur; }
+        return prev[b.length];
+      };
+      var changed = false;
+      var out = q.split(/\s+/).map(function (w) {
+        var lw = w.toLowerCase();
+        if (lw.length < 5 || !/^[a-z]+$/.test(lw) || vocab[lw]) return w;
+        var best = null, bd = 3, bn = 0;
+        Object.keys(vocab).forEach(function (v) { var d = dist(lw, v); if (d < bd || (d === bd && vocab[v] > bn)) { best = v; bd = d; bn = vocab[v]; } });
+        if (best && bd <= 2) { changed = true; return best; }
+        return w;
+      }).join(' ');
+      return changed ? out : '';
+    };
+    var emptyHtml = function (index, q) {
+      var s = suggest(index, q);
+      var filtersOn = fCat.value || fType.value || fStatus.value;
+      return '<div class="ldb-note empty"><strong>No provisions match \u201c' + esc(q) + '\u201d.</strong><ul>' +
+        (s ? '<li>Did you mean <a href="#" data-suggest="' + esc(s) + '">' + esc(s) + '</a>?</li>' : '') +
+        '<li>Use fewer words, or check the spelling</li>' +
+        (filtersOn ? '<li><a href="#" data-clear-filters>Remove the filters</a></li>' : '') +
+        (!inMeaning.checked ? '<li>Try <a href="#" data-try-meaning>search by meaning</a>: describe it in your own words</li>' : '') +
+        '<li>Browse the <a href="' + BASE + 'contents.html">Index</a> by subject</li></ul></div>';
+    };
+    results.addEventListener('click', function (ev) {
+      var a = ev.target.closest('[data-suggest], [data-try-meaning], [data-clear-filters], [data-retry]');
+      if (!a) return;
+      ev.preventDefault();
+      if (a.hasAttribute('data-suggest')) input.value = a.getAttribute('data-suggest');
+      if (a.hasAttribute('data-try-meaning')) { inMeaning.checked = true; store('ldb-ai-search', true); }
+      if (a.hasAttribute('data-clear-filters')) { fCat.value = ''; fType.value = ''; fStatus.value = ''; }
+      render();
+    });
+
     var render = function () {
       var q = input.value.trim();
+      var mine = ++seq, t0 = (window.performance && performance.now()) || Date.now();
       var url = new URL(location.href);
       ['q', 'cat', 'type', 'status', 'text', 'notes', 'ai', 'meaning'].forEach(function (k) { url.searchParams.delete(k); });
       if (q) url.searchParams.set('q', q);
@@ -707,14 +851,18 @@
       history.replaceState(null, '', url);
       if (help) help.hidden = !!q;
       if (!q) {
+        setBusy(false); setStatus('');
         results.innerHTML = '';
         return;
       }
       if (!inText.checked && !inNotes.checked && !inMeaning.checked) {
+        setBusy(false); setStatus('');
         results.innerHTML = '<p class="empty">Tick at least one of “Provision text”, “Amendment notes” or “Search by meaning”.</p>';
         return;
       }
+      startBusy(mine);
       Promise.all([loadIndex(), inNotes.checked ? loadNotes() : null]).then(function (loaded) {
+        if (mine !== seq) return;            // a newer search has started: this answer is no longer wanted
         var index = loaded[0];
         var html = '';
         var j = jump(index, q);
@@ -737,7 +885,7 @@
           html += '<h2 class="result-head">Provisions <span class="count">' + hits.length + '</span></h2>';
           html += hits.length
             ? '<ol class="result-list">' + hits.slice(0, 100).map(function (r) { return resultHtml(r, terms, q); }).join('') + '</ol>'
-            : '<p class="empty">No provisions match all of those words. Try fewer words or remove a filter.</p>';
+            : emptyHtml(index, q);
         }
         if (inNotes.checked) {
           var noteHits = searchNotes(index, loaded[1], q, fCat.value, fType.value);
@@ -747,6 +895,17 @@
             : '<p class="empty">No amendment notes match all of those words.</p>';
         }
         results.innerHTML = html;
+        setBusy(false);
+        var secs = (((window.performance && performance.now()) || Date.now()) - t0) / 1000;
+        var parts = [];
+        if (found.length) parts.push(found.length + (found.length === 1 ? ' law or rule' : ' laws and rules'));
+        if (inText.checked) {
+          var laws = {};
+          hits.forEach(function (r) { laws[r.a.id] = 1; });
+          parts.push('<strong>' + hits.length.toLocaleString('en') + (hits.length === 1 ? ' provision' : ' provisions') + '</strong>' + (hits.length ? ' in ' + Object.keys(laws).length + (Object.keys(laws).length === 1 ? ' law' : ' laws') : ''));
+        }
+        if (inNotes.checked) parts.push(noteHits.length + (noteHits.length === 1 ? ' amendment note' : ' amendment notes'));
+        setStatus(parts.join(' \u00b7 ') + ' \u00b7 ' + (secs < 10 ? secs.toFixed(2) : Math.round(secs)) + ' s' + (inMeaning.checked ? ' \u00b7 search by meaning below' : ''));
         if (inMeaning.checked) {
           // After "Laws and rules", before the word matches.
           var heads = results.querySelectorAll('h2.result-head');
@@ -754,12 +913,18 @@
           renderMeaning(index, q);
         }
       }, function () {
-        results.innerHTML = '<p class="empty">The search index could not be loaded.</p>';
+        if (mine !== seq) return;
+        setBusy(false);
+        var note = '<div class="ldb-note err" role="alert"><strong>The search index could not be loaded.</strong> Check your connection and <a href="#" data-retry>try again</a>. Laws you kept for offline reading still open.</div>';
+        // keep what was already found: the note goes above it
+        if (results.querySelector('.result')) { var old = results.querySelector('.ldb-note.err'); if (old) old.remove(); results.insertAdjacentHTML('afterbegin', note); } else results.innerHTML = note;
+        setStatus('Search failed: the search index could not be loaded.');
       });
     };
 
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
+      if (goBtn && goBtn.getAttribute('aria-disabled') === 'true') return;   // a search is already running
       render();
     });
     var debounce;
@@ -787,6 +952,8 @@
         var q = homeForm.querySelector('input').value.trim();
         if (!q) return;
         ev.preventDefault();
+        var hb = homeForm.querySelector('button');
+        if (hb) { if (hb.getAttribute('aria-disabled') === 'true') return; hb.setAttribute('aria-disabled', 'true'); hb.innerHTML = SPIN + ' Opening'; }
         loadIndex()
           .then(function (index) {
             var j = jump(index, q);

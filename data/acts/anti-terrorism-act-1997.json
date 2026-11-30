@@ -945,7 +945,8 @@
     "(List of Organizations under Observation)",
     "[See section 11D (1)(a)]"
    ],
-   "page": 53
+   "page": 53,
+   "name": "List of organizations under observation"
   },
   {
    "title": "THE THIRD SCHEDULE",
@@ -965,7 +966,8 @@
     "thereby; or",
     "(iii) firing or use of explosive by any device, including bomb blast in the court premises.]"
    ],
-   "page": 53
+   "page": 53,
+   "name": "Scheduled offences"
   },
   {
    "title": "THE FOURTH SCHEDULE",
@@ -1003,7 +1005,11 @@
     "'Added by the Anti-terrorism (Amdt.) Act, 2013 (XIII of 2013), s. 14.",
     "Page 49 of 50"
    ],
-   "page": 53
+   "page": 53,
+   "purpose": {
+    "text": "Measure to be taken against a proscribed organization",
+    "from": "section 11E"
+   }
   }
  ],
  "numberingGaps": [

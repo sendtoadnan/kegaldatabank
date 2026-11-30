@@ -384,19 +384,22 @@
    ]
   }
  ],
- "caution": "Largely repealed by S.R.O. 210(I)/2024; check which provisions remain.",
+ "caution": "Largely repealed by S.R.O. 201(I)/2024; check which provisions remain.",
  "schedules": [
   {
    "title": "Annexure A",
-   "page": 11
+   "page": 11,
+   "name": "Company registration office certificate of incorporation on change of company name"
   },
   {
    "title": "Annexure B",
-   "page": 12
+   "page": 12,
+   "name": "Certificate of conversion"
   },
   {
    "title": "Annexure C",
-   "page": 13
+   "page": 13,
+   "name": "Company registration office certificate of registration of mortgage or charge or pledge"
   },
   {
    "title": "Annexure D",
@@ -434,43 +437,53 @@
     "|25.|Application for issuance of Certified copy of documents filed, registered or recorded [(Section 462(5)|1 day",
     "|26.|Application for inspection of documents kept by the Registrar [Section 462(5)]|1 hour",
     "|27.|Issuance of Acknowledgement of filing of any return or document,|2 days"
-   ]
+   ],
+   "name": "Time Frame for the disposal of various matters"
   },
   {
    "title": "Annexure E",
-   "page": 16
+   "page": 16,
+   "name": "Company registration office acknowledgement of filing"
   },
   {
    "title": "Annexure F",
-   "page": 17
+   "page": 17,
+   "name": "Company registration office acknowledgement of filing"
   },
   {
    "title": "Annexure G",
-   "page": 18
+   "page": 18,
+   "name": "Register of companies"
   },
   {
    "title": "Annexure H",
-   "page": 19
+   "page": 19,
+   "name": "Register of foreign companies"
   },
   {
    "title": "Annexure I",
-   "page": 20
+   "page": 20,
+   "name": "Register of mortgages/ charges/ pledge as of"
   },
   {
    "title": "Annexure J",
-   "page": 21
+   "page": 21,
+   "name": "Chronological index of mortgages, charges, pledge etc., entered in register"
   },
   {
    "title": "Annexure K",
-   "page": 22
+   "page": 22,
+   "name": "Company registration office certificate on allowing status of inactive company"
   },
   {
    "title": "Annexure L",
-   "page": 23
+   "page": 23,
+   "name": "Register of inactive companies"
   },
   {
    "title": "Annexure M",
-   "page": 24
+   "page": 24,
+   "name": "Company registration office certificate on granting status of active company"
   }
  ]
 }

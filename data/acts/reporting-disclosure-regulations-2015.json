@@ -137,7 +137,12 @@
         "(4) The statement must be signed by the director, executive officer or substantial shareholder, and in the case of a Company, by its Chief Executive, Director,",
         "Secretary or Authorized Person.",
         "(5) Please furnish separate statement for each class of equity security beneficially owned."
-      ]
+      ],
+      "page": 6,
+      "purpose": {
+        "text": "Reporting of beneficial ownership in the listed equity securities under section 101 to section 103 of the Act",
+        "from": "regulation 3"
+      }
     },
     {
       "title": "FORM 2",
@@ -184,7 +189,12 @@
         "(4) The statement must be signed by the director, executive officer or substantial shareholder, and in the case of a Company, by its Chief Executive, Director,",
         "Secretary or Authorized Person.",
         "(5) Please furnish separate statement for each class of equity security beneficially owned."
-      ]
+      ],
+      "page": 8,
+      "purpose": {
+        "text": "Reporting of beneficial ownership in the listed equity securities under section 101 to section 103 of the Act",
+        "from": "regulation 3"
+      }
     },
     {
       "title": "FORM 3",
@@ -213,7 +223,8 @@
         "Date Nature Rate Change in Securities (No. of shares) owned, Total ClosingSignature o1 of held or controlled by Shareholdingauthorized change Private beneficial officer of the",
         "Self Spouse Dependent(s) ownership Company",
         "Company with date"
-      ]
+      ],
+      "name": "Register of Directors' interest to be maintained by company under section 102 of the Securities Act, 2015"
     },
     {
       "title": "FORM 4",
@@ -252,7 +263,12 @@
         "In case of online submission In case of physical submission",
         "Fee for. filing of 3,000 5,000 statements/ returns",
         "[No. SMD/BO/POL/01/2015]\""
-      ]
+      ],
+      "page": 11,
+      "purpose": {
+        "text": "Reporting of beneficial ownership in the listed equity securities under section 101 to section 103 of the Act",
+        "from": "regulation 3"
+      }
     }
   ],
   "frontNotes": [],

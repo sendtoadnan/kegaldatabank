@@ -490,7 +490,8 @@
  "schedules": [
   {
    "title": "Schedule",
-   "page": 16
+   "page": 16,
+   "noName": true
   }
  ],
  "sourcePdfUrl": "https://ipo.gov.pk/system/files/IPO-Act-2012.pdf"

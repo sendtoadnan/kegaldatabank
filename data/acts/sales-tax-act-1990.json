@@ -5735,19 +5735,26 @@
  "schedules": [
   {
    "title": "First Schedule",
-   "page": 143
+   "page": 143,
+   "name": "Omitted"
   },
   {
    "title": "Second Schedule",
-   "page": 143
+   "page": 143,
+   "name": "Omitted"
   },
   {
    "title": "Third Schedule",
-   "page": 143
+   "page": 143,
+   "purpose": {
+    "text": "Scope of tax",
+    "from": "section 3"
+   }
   },
   {
    "title": "Fourth Schedule",
-   "page": 148
+   "page": 148,
+   "name": "Omitted by the Finance Act, 1998"
   },
   {
    "title": "Fifth Schedule",
@@ -5789,35 +5796,55 @@
     "|806[21.|[***] omitted",
     "Sales Tax Act, 1990",
     "801 New serial numbers 13 and 14 inserted by Finance Act, 2020 shall have effect from the 1st June, 2020. 802 Serial numbers 15 and 18 omitted by Finance (Supplementary) Act, 2022. 803 Serial number(s) 16, 17 and 21 omitted by Finance Act, 2024. 804 Serial numbers 17 substituted by Finance Act, 2022. 805 Serial number 19 omitted by Finance Act, 2022. 806 New serial number 21 added by Finance Act, 2022."
-   ]
+   ],
+   "purpose": {
+    "text": "Zero rating",
+    "from": "section 4"
+   }
   },
   {
    "title": "Sixth Schedule",
-   "page": 153
+   "page": 153,
+   "purpose": {
+    "text": "Exemption",
+    "from": "section 13"
+   }
   },
   {
    "title": "Annex-I",
-   "page": 182
+   "page": 182,
+   "name": "Details of materials and equipments"
   },
   {
    "title": "Annex-A",
-   "page": 183
+   "page": 183,
+   "name": "Indemnity bond"
   },
   {
    "title": "Seventh Schedule",
-   "page": 205
+   "page": 205,
+   "name": "Omitted"
   },
   {
    "title": "Eighth Schedule",
-   "page": 205
+   "page": 205,
+   "purpose": {
+    "text": "Scope of tax",
+    "from": "section 3"
+   }
   },
   {
    "title": "Annex-B",
-   "page": 214
+   "page": 214,
+   "name": "Details of Input goods"
   },
   {
    "title": "Ninth Schedule",
-   "page": 215
+   "page": 215,
+   "purpose": {
+    "text": "Scope of tax",
+    "from": "section 3"
+   }
   },
   {
    "title": "Tenth Schedule",
@@ -5842,7 +5869,11 @@
     "|5.|Kerb stone (volume greater than 1 cubic feet)|Rs. 10 per piece]",
     "Note: No input tax adjustment shall be allowed against the tax paid under this Schedule.]",
     "1041 New paragraph (2) and its Table along with Note inserted by Finance Act, 2020."
-   ]
+   ],
+   "purpose": {
+    "text": "Scope of tax",
+    "from": "section 3"
+   }
   },
   {
    "title": "Eleventh Schedule",
@@ -5887,11 +5918,19 @@
     "Sales Tax Act, 1990",
     "1056[(ix) Supply of sand, stone, gravel/crush and clay to low cost housing schemes sponsored or approved by Naya Pakistan Housing and Development Authority.]",
     "1056 New clause (ix) inserted by Finance Act, 2020."
-   ]
+   ],
+   "purpose": {
+    "text": "Scope of tax",
+    "from": "section 3"
+   }
   },
   {
    "title": "Twelfth Schedule",
-   "page": 225
+   "page": 225,
+   "purpose": {
+    "text": "Levy and collection of tax on specified goods on value addition",
+    "from": "section 7A"
+   }
   },
   {
    "title": "Thirteenth Schedule",

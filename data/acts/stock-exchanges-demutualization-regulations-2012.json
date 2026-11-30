@@ -867,19 +867,23 @@
  "schedules": [
   {
    "title": "Annexure I",
-   "page": 60
+   "page": 60,
+   "name": "Trading right entitlement (tre) certificate"
   },
   {
    "title": "Annexure-Ii",
-   "page": 61
+   "page": 61,
+   "name": "Pakistan stock exchange limited trading right entitlement (tre) certificate"
   },
   {
    "title": "Annexure Iii",
-   "page": 62
+   "page": 62,
+   "name": "Application under section 88(1) read with section 87(2) of the securities act, 2015"
   },
   {
    "title": "Annexure Iv",
-   "page": 65
+   "page": 65,
+   "name": "Documents to be submitted with application for self-listing"
   },
   {
    "title": "FORM I",
@@ -891,7 +895,8 @@
     "1. We hereby apply for the listing of our ordinary shares on the Pakistan Stock Exchange Limited.",
     "2. Necessary information and documents as required under the Stock Exchanges (Corporatisation, Demutualization and Integration) Regulations, 2012 are enclosed herewith.",
     "Yours faithfully, ______________________ SIGNATURE & ADDRESS"
-   ]
+   ],
+   "name": "Application for self-listing of shares of the Exchange"
   },
   {
    "title": "FORM II",
@@ -905,7 +910,8 @@
     "(3) That the Commission shall have the right, at any time to suspend or remove the said shares for any reason which the Commission considers sufficient in public interest;",
     "(4) That the Exchange and/or the security may be delisted by the Commission in the event of non-compliance and breach of this undertaking.",
     "Yours faithfully (Signature of Authorized Person) Common Seal of the Exchange]"
-   ]
+   ],
+   "name": "Form of unconditional undertaking"
   }
  ],
  "frontNotes": [

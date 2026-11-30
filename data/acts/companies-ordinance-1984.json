@@ -7992,11 +7992,13 @@
  "schedules": [
   {
    "title": "First Schedule",
-   "page": 337
+   "page": 337,
+   "name": "Table A"
   },
   {
    "title": "Second Schedule",
-   "page": 363
+   "page": 363,
+   "name": "Matters to be specified in prospectus and reports to be set out therein section 1 matters to be specified"
   },
   {
    "title": "Fourth Schedule",
@@ -8180,7 +8182,8 @@
     "(a) cost or valuation, as the case may be;",
     "(b) the book value; and",
     "(d) the sale price and the mode of disposal (e.g. by tender or negotiation) and the particulars of the purchaser.”"
-   ]
+   ],
+   "name": "Requirements as to balance sheet and profit and loss account of listed companies"
   },
   {
    "title": "Fifth Schedule",
@@ -8354,15 +8357,18 @@
     "(e) pension, gratuities, company’s contribution to provident, superannuation and other staff funds, compensation for loss of office and in connection with retirement from office;",
     "(f) other perquisites and benefits in cash or in kind stating their nature and, where practicable, their approximate monetary values; and",
     "(g) the amounts, if material, by which any items shown above are affected by any change in an accounting policy.”"
-   ]
+   ],
+   "name": "Requirement as to balance sheet and profit and loss account of non-listed companies"
   },
   {
    "title": "Sixth Schedule",
-   "page": 415
+   "page": 415,
+   "name": "Table of fees to be paid to the registrar and the commission"
   },
   {
    "title": "Seventh Schedule",
-   "page": 418
+   "page": 418,
+   "name": "Enactments repealed"
   },
   {
    "title": "Eighth Schedule",
@@ -8376,7 +8382,8 @@
     "(2) Where any inquiry under sub-section (l) has been undertaken every past or present member, director, manager or other officer of the Stock Exchange to which the enquiry relates, and every other person who has had any dealing in the course of his business with such Stock Exchange or with the director, manager or officer thereof, shall furnish such information and documents in his custody or power or within his knowledge relating to or having a bearing on the subject-matter of the enquiry as the person conducting the enquiry may require''; and",
     "Companies Ordinance, 1984",
     "(c) section 28 shall be renumbered as sub-section (1) of that section and, after sub-section (1) renumbered as aforesaid, the following new sub- section shall be added, namely:- Where the Federal Government has, under sub-section (1), “(2) directed that any of its powers and functions shall be exercised or performed also by any specified authority, such authority may, by notification in the official Gazette direct that any of the said powers and functions may, subject to such limitations, restrictions or conditions, if any, as it may from time to time impose, be exercised or performed by any officer of the authority specified by it.”"
-   ]
+   ],
+   "name": "Amendment of ordinance. xvii of 1969"
   }
  ]
 }

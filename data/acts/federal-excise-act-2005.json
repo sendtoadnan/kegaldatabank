@@ -2140,19 +2140,23 @@
  "schedules": [
   {
    "title": "First Schedule",
-   "page": 70
+   "page": 70,
+   "name": "Table 1"
   },
   {
    "title": "Second Schedule",
-   "page": 87
+   "page": 87,
+   "name": "Goods on which duty is collectible under sales tax mode with entitlement for adjustment with sales tax and vice versa"
   },
   {
    "title": "Third Schedule",
-   "page": 88
+   "page": 88,
+   "name": "Conditional exemptions"
   },
   {
    "title": "Annex-A",
-   "page": 97
+   "page": 97,
+   "name": "Indemnity bond"
   },
   {
    "title": "Fourth Schedule",
@@ -2161,7 +2165,11 @@
     "1[FOURTH SCHEDULE] [Omitted]",
     "PCPPI—4311(19)FBR—24-09-2019—2,000 Copies.",
     "1 Fourth Schedule omitted by Finance Act, 2021. 103"
-   ]
+   ],
+   "purpose": {
+    "text": "Duties specified in the First Schedule to be levied",
+    "from": "section 3"
+   }
   }
  ]
 }

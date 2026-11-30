@@ -510,7 +510,11 @@
     "(Official Seal and Stamp)",
     "* Name of the company."
    ],
-   "page": 26
+   "page": 26,
+   "purpose": {
+    "text": "Registration as Pension Fund Manager",
+    "from": "rule 4"
+   }
   },
   {
    "title": "FORM III",
@@ -550,7 +554,8 @@
     "(b) Registered or business address.",
     "(11) The principal broker."
    ],
-   "page": 27
+   "page": 27,
+   "name": "Information to be contained in the application for authorization of pension fund"
   },
   {
    "title": "FORM III",
@@ -699,7 +704,11 @@
     "a performance record over the last ten financial years; or if the pension fund has not been in existence during the whole of",
     "that period in which it has been in existence, showing the highest and lowest issue price of the units during each of those years."
    ],
-   "page": 28
+   "page": 28,
+   "purpose": {
+    "text": "Authorization of pension fund",
+    "from": "rule 6"
+   }
   },
   {
    "title": "SCHEDULE II",
@@ -903,7 +912,8 @@
     "Glossary\"",
     "Secretary to the Commission"
    ],
-   "page": 31
+   "page": 31,
+   "name": "Contents of the constitutive document of the pension fund"
   },
   {
    "title": "FORM I [See rule 5(1)]",
@@ -933,7 +943,8 @@
     "A Bank Draft No.",
     "for rupees fifty thousand (Rs.50,000/-) in the name of the Commission, as non-refundable processing fee is enclosed.",
     "Yours faithfully, (To be signed by the Chief Executive and at least two directors) 169 Inserted vide SRO 298(I)/2024 date 22 February 2024"
-   ]
+   ],
+   "name": "Application for registration as pension fund manager"
   }
  ],
  "sourcePdfUrl": "https://www.secp.gov.pk/document/sro-975-i-2004-vps-rules-2005-amended-upto-28-04-2017/"

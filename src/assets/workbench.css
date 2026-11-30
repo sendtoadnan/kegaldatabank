@@ -236,9 +236,16 @@ mark { color: var(--text); }
 details.fold > summary, details.toc-fold > summary { cursor: pointer; list-style: none; }
 details.fold > summary::-webkit-details-marker, details.toc-fold > summary::-webkit-details-marker { display: none; }
 .part-sum, .cat-sum { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; }
-.part-sum::before, .cat-sum::before, details.toc-fold > summary::before, details.az-letter > summary::before { content: ''; flex: none; width: 0.55em; height: 0.55em; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform .15s; margin-inline-end: 4px; }
-details[open] > .part-sum::before, details[open] > .cat-sum::before, details.toc-fold[open] > summary::before, details.az-letter[open] > summary::before { transform: rotate(45deg); }
-html[dir='rtl'] .part-sum::before, html[dir='rtl'] .cat-sum::before, html[dir='rtl'] details.toc-fold > summary::before { transform: rotate(135deg); }
+.part-sum::before, .cat-sum::before, .sched-sum::before, details.toc-fold > summary::before, details.az-letter > summary::before { content: ''; flex: none; width: 0.55em; height: 0.55em; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform .15s; margin-inline-end: 4px; }
+details[open] > .part-sum::before, details[open] > .sched-sum::before, details[open] > .cat-sum::before, details.toc-fold[open] > summary::before, details.az-letter[open] > summary::before { transform: rotate(45deg); }
+/* each schedule, annexure or form folds on its own inside the "Schedules, annexures and forms" group */
+.sched-fold { border-top: 1px solid var(--border); }
+.sched-sum { display: flex; align-items: center; gap: 10px; padding: 12px 0; cursor: pointer; list-style: none; min-height: 44px; }
+.sched-sum::-webkit-details-marker { display: none; }
+.sched-sum:focus-visible { outline: 2px solid var(--accent, #1a56db); outline-offset: 2px; border-radius: 4px; }
+.sched-h { margin: 0; font-size: 1.02rem; line-height: 1.35; }
+.sched-fold > .provision.schedule { margin-top: 0; }
+html[dir='rtl'] .part-sum::before, html[dir='rtl'] .cat-sum::before, html[dir='rtl'] .sched-sum::before, html[dir='rtl'] details.toc-fold > summary::before { transform: rotate(135deg); }
 .part-sum h2, .cat-sum h2, details.az-letter > summary h3 { margin: 0; flex: 1; }
 .part-count { color: var(--muted); font-size: 0.82rem; white-space: nowrap; }
 .part > .part-sum { position: sticky; top: calc(var(--topbar-h, 57px) + 44px); z-index: 2; background: var(--bg); border-bottom: 1px solid var(--border); }
@@ -392,3 +399,39 @@ details.toc-fold > summary.toc-part { display: flex; align-items: center; gap: 6
 
 .rel-nf-list { list-style: none; margin: 8px 0 0; padding: 0; } .rel-nf { margin: 6px 0; } .rel-more { margin: 6px 0; } .rel-more > summary { cursor: pointer; min-height: 32px; color: var(--accent-2); }
 .rel-subject h2 { font-size: 0.95rem; }
+
+/* ---------- progress feedback for every search box ---------- */
+.ldb-topbar { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 300; pointer-events: none; opacity: 0; transition: opacity .2s; }
+.ldb-topbar.on { opacity: 1; }
+.ldb-topbar span { display: block; height: 100%; width: 0; background: var(--accent); transition: width .25s ease; }
+.ldb-topbar.ind span { width: 35%; animation: ldb-slide 1.1s ease-in-out infinite; }
+@keyframes ldb-slide { from { transform: translateX(-100%); } to { transform: translateX(300%); } }
+.ldb-spin { display: inline-block; width: 1em; height: 1em; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; animation: ldb-rot .7s linear infinite; vertical-align: -0.15em; flex: none; }
+@keyframes ldb-rot { to { transform: rotate(360deg); } }
+.ldb-inbox { position: relative; flex: 1 1 260px; display: flex; min-width: 0; }
+.ldb-inbox input { flex: 1; min-width: 0; padding-right: 4.2rem; }
+.ldb-in-spin { position: absolute; right: 40px; top: 50%; transform: translateY(-50%); color: var(--muted); display: inline-flex; }
+.search-status { min-height: 1.6em; margin: 8px 0 0; color: var(--muted); font-size: .92rem; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-variant-numeric: tabular-nums; }
+.search-status strong { color: var(--text); }
+button[aria-disabled='true'] { cursor: progress; opacity: .8; }
+.ldb-skel { padding: 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); margin: 8px 0; }
+.ldb-skel i { display: block; height: 11px; border-radius: 6px; margin: 7px 0; background: linear-gradient(90deg, var(--surface-2) 25%, var(--bg) 45%, var(--surface-2) 65%); background-size: 300% 100%; animation: ldb-shimmer 1.3s ease-in-out infinite; }
+@keyframes ldb-shimmer { from { background-position: 100% 0; } to { background-position: 0 0; } }
+.ldb-note { padding: 14px 16px; border-radius: 10px; margin: 10px 0; }
+.ldb-note.empty { background: var(--surface-2); }
+.ldb-note.err { background: var(--bad-bg); color: var(--bad-fg); }
+.ldb-note ul { margin: 6px 0 0; padding-left: 18px; }
+.ldb-note a { font-weight: 600; }
+.meaning-status { display: flex; flex-direction: column; gap: 6px; }
+.ldb-meter { display: block; height: 8px; border-radius: 4px; background: var(--surface-2); overflow: hidden; max-width: 28rem; }
+.ldb-meter span { display: block; height: 100%; background: var(--accent); transition: width .3s ease; }
+.pal-state { padding: 10px 14px; color: var(--muted); display: flex; gap: 8px; align-items: center; }
+.pal-busy { position: relative; }
+@media (prefers-reduced-motion: reduce) { .ldb-spin, .ldb-topbar.ind span { animation-duration: 3s; } .ldb-skel i { animation: none; } }
+.search-page > .search-status { grid-column: 1 / -1; margin-top: 0; }
+.searchbar button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+/* a hidden attribute always wins over a component's own display (the spinners stayed visible) */
+.ldb-spin[hidden], .ldb-in-spin[hidden], .ldb-topbar[hidden], .ldb-skel[hidden], .ldb-note[hidden] { display: none !important; }
+.ff-repealed { margin: 6px 0; }
+.ff-pu { display: block; color: var(--muted, #666); font-style: italic; font-size: .92em; }
+.ff-pu > span { font-style: normal; font-weight: 600; }

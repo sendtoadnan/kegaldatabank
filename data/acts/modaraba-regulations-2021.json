@@ -761,11 +761,13 @@
     "(xi) Details of any inquiry, investigation conducted by the Commission or any other regulatory or professional body or government agency during the last five years; and",
     "(xii) Any other information as may be required by the Commission.",
     "Signatures _________________ use additional sheets if required."
-   ]
+   ],
+   "name": "Information to be provided by promoters, major shareholders (other than a body corporate), proposed directors and proposed chief executive of the…"
   },
   {
    "title": "Annexure-B",
-   "page": 35
+   "page": 35,
+   "name": "Affidavit"
   },
   {
    "title": "Schedule I",
@@ -925,7 +927,8 @@
     "(xii) Any other information as may be required by the Commission.",
     "Signatures _________________ use additional sheets if required.",
     "Page 35 of 52"
-   ]
+   ],
+   "name": "Fit and proper criteria"
   },
   {
    "title": "Schedule-II [see regulation 5(7)]",
@@ -1047,7 +1050,8 @@
     "Latest Income Tax Form or Wealth Statement to be submitted by the customer.",
     "I certify and undertake that the information furnished above is true to be best of my knowledge ______________________________ CUSTOMER’S SIGNATURE & STAMP COUNTER SIGNED BY:",
     "AUTHORIZED SIGNATURE & STAMP (MODARABA OFFICIAL) Signature & Stamp of concerned official * use additional sheet if required Page 43 of 52"
-   ]
+   ],
+   "name": "Customer’s basic fact sheet – other than individuals"
   },
   {
    "title": "SCHEDULE –III [see regulation 14(1)]",
@@ -1080,7 +1084,8 @@
     "Provision of 100% of the difference resulting from the outstanding balance of principal against the facility less the amount of Liquid Assets realizable without recourse to a Court of Law and adjusted FSV of mortgaged, pledged, leased or collaterally held assets as valued by valuers fulfilling prescribed eligibility criteria, in accordance with the requirements provided in regulation",
     "14.",
     "Page 45 of 52"
-   ]
+   ],
+   "name": "Classification determinant treatment of income provisions to be made"
   },
   {
    "title": "SCHEDULE – IV [see regulation 14(8)]",
@@ -1105,7 +1110,8 @@
     "(iii) Pledged stocks The value of the pledged stocks of perishable and non-perishable goods to be considered for provisioning purpose shall be the FSV. In case of pledged stocks, FSV provided by evaluators should not be more than six months old at each balance sheet date. The goods should be perfectly pledged, the operation of the godown(s) or warehouse(s) should be in the control of the modaraba and regular valid insurance/takaful for the benefit of the modaraba, premium payment receipts and other documents should be available. In case of perishable goods, the evaluator should also give the approximate date when these are expected to be of no value. The modaraba shall receive monthly stock statements and conduct quarterly inspections of the pledged goods.",
     "(g) Non-performing finance against which security or in case of lease (Ijarah), additional security is not available, or where mortgaged, pledged or leased assets have not been valued and verified by external auditors, such finance shall continue to be classified and provided for according to the time-based criteria prescribed in Schedule-III.",
     "Page 47 of 52"
-   ]
+   ],
+   "name": "Uniform criteria for determining the value of assets held as collateral"
   },
   {
    "title": "Schedule V [see Regulation 31(10)(c)]",
@@ -1123,7 +1129,11 @@
     "مضاربہ کم سے کم کریڈٹ ریٹنگA- کا حامل ہے۔",
     "5.",
     "یاد رکھیے کہ مضاربہ یا اسکا کوئی بھی نمائندہ کسی بھی مد میں نقد رقم وصول کرنے کا مجاز نہیں ہے۔ انتباہ: مضاربہ کےCOM بہت سے خطرات جیسا کہ کریڈٹ اور سیالیت کے خطرات سے مشروط ہیں ۔ ممکنہ خریداروں کو آگاہ کیا جا تا ہے کہ مضاربہ کےCOM میں سرمایہ کاری نے کر سے پہلے حسب ضرورت احتیاط کومد نظررکھ یں۔ Page 48 of 52"
-   ]
+   ],
+   "purpose": {
+    "text": "Places of business",
+    "from": "regulation 31"
+   }
   },
   {
    "title": "Schedule-VI [see Regulation 17(1)(c)]",
@@ -1194,7 +1204,8 @@
     "Over one year Commitments that can be unconditionally cancelled at any time without notice 20% 50% 0% D.",
     "Rating Grid Rating Grade PACRA/ JCR – VIS AAA AA+ AA AA- A+ A A- BBB+ BBB BBB- BB+ BB BB- Page 52 of 52 B+ B B- CCC+ and below [File No. SY/SECP/8/13]",
     "(Bilal Rasul) Secretary to the Commission"
-   ]
+   ],
+   "name": "Capital adequacy ratio"
   }
  ],
  "caution": "Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form."

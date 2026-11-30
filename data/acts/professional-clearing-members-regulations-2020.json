@@ -278,7 +278,8 @@
  "schedules": [
   {
    "title": "Annexure A",
-   "page": 9
+   "page": 9,
+   "name": "Information and Documents to be provided along-with application for licence as a professional clearing member"
   },
   {
    "title": "Annexure B",
@@ -292,15 +293,18 @@
     "|* The above fees shall be deposited into the designated bank account of the Commission, along-with",
     "|applicable collection charges.",
     "**In case application for license is refused by the Commission, half the fee shall be refunded to the applicant."
-   ]
+   ],
+   "name": "Licensing and renewal fees"
   },
   {
    "title": "Annexure C",
-   "page": 12
+   "page": 12,
+   "name": "Information and Documents to be provided along-with application for registration to act as a professional clearing member"
   },
   {
    "title": "Annexure D",
-   "page": 13
+   "page": 13,
+   "name": "Fit and proper criteria fit and proper criteria for applicant, directors and senior management officers of professional clearing members"
   }
  ]
 }

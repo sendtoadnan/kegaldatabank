@@ -3577,7 +3577,11 @@
         "FORM THE INDIAN COMPANIES ACT, 1913, filed by . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . LIMITED, pursuant to . (Signatures of the persons above-named as directors or proposed directors or of their agents authorised in writing.)",
         "FORM 2",
         "FORM THE INDIAN COMPANIES ACT, 1913. STATEMENT IN LIEU OF PROSPECCTUS filed by ..............................................LIMITED, pursuant to sub-section (1) of section 154 of the Indian Companies Act, 1913."
-      ]
+      ],
+      "purpose": {
+        "text": "Conversion of private company into public company",
+        "from": "section 154"
+      }
     },
     {
       "title": "THIRD SCHEDULE",
@@ -3686,7 +3690,8 @@
         "NOTE (1)-There shall not be required to be shown : - (a) in the case of a Company the ordinary business of which includes the lending of money, loans made by the Company in the ordinary course of its business; or",
         ">(b) loans made by the Company to any employee of the Company if the loan does not exceed twenty thousand rupees and is certified by the directors of the Company to have been made in accordance with any practice adopted or about to be adopted by the Company with respect to loans to its employees.",
         "NOTE (2)-The foregoing shall not apply in relation to a Managing Director of the Company, and in the case of any other director who holds any salaried employment or office in the Company there shall not be required to be included in the said total amount any sums paid to him except sums paid by way of directors’ fees. (Where a company is a holding company then the Balance-Sheet shall disclose the particulars required by section 132A,)]"
-      ]
+      ],
+      "name": "Section a table"
     }
   ],
   "frontNotes": [],

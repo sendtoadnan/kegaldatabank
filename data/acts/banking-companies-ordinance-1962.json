@@ -3259,7 +3259,11 @@
  "schedules": [
   {
    "title": "Second Schedule",
-   "page": 101
+   "page": 101,
+   "purpose": {
+    "text": "Accounts and balance-sheet",
+    "from": "section 34"
+   }
   },
   {
    "title": "Third Schedule",
@@ -3280,11 +3284,16 @@
     "4. If the debtor is adjudged insolvent either before or after he has been included in any such list, but before such list is settled, the name and address of the assignee or the receiver of his estate, as the case may be, should be stated in, or added to the list.",
     "5. If the original debtor dies either before or after he has been included in any such list, but before such list is settled, there shall be substituted in his place the names and addresses of legal representatives as far as the official liquidator is able to ascertain.",
     "____________"
-   ]
+   ],
+   "name": "List of Debtors"
   },
   {
    "title": "Fourth Schedule",
-   "page": 109
+   "page": 109,
+   "purpose": {
+    "text": "Power of State Bank to control advances by banking Companies",
+    "from": "section 25"
+   }
   }
  ],
  "frontNotes": [

@@ -162,26 +162,31 @@
  "schedules": [
   {
    "title": "Appendix-I",
-   "page": 8
+   "page": 8,
+   "name": "Initimation to the commission for appointment of cost auditor(s)"
   },
   {
    "title": "Appendix-Ii",
-   "page": 10
+   "page": 10,
+   "name": "Cost auditor’s report"
   },
   {
    "title": "Appendix Iii",
-   "page": 12
+   "page": 12,
+   "name": "Particulars to be included in cost auditors' report to the directors of the company"
   },
   {
    "title": "Schedule",
-   "page": 19
+   "page": 19,
+   "noName": true
   },
   {
    "title": "Schedule V (File No. CLD/CCD/PR/07/2020)",
    "page": 19,
    "text": [
     "(File No. CLD/CCD/PR/07/2020)"
-   ]
+   ],
+   "noName": true
   }
  ]
 }
