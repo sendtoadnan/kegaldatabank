@@ -310,11 +310,13 @@
  "schedules": [
   {
    "title": "Annexure I",
-   "page": 8
+   "page": 8,
+   "name": "Ballot paper for voting through post"
   },
   {
    "title": "Annexure Ii",
-   "page": 10
+   "page": 10,
+   "name": "Results of voting on resolutions / execution report"
   }
  ],
  "frontNotes": [

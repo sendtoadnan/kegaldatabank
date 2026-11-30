@@ -5735,11 +5735,13 @@
  "schedules": [
   {
    "title": "First Schedule",
-   "page": 143
+   "page": 143,
+   "name": "Omitted"
   },
   {
    "title": "Second Schedule",
-   "page": 143
+   "page": 143,
+   "name": "Omitted"
   },
   {
    "title": "Third Schedule",
@@ -5747,7 +5749,8 @@
   },
   {
    "title": "Fourth Schedule",
-   "page": 148
+   "page": 148,
+   "name": "Omitted by the Finance Act, 1998"
   },
   {
    "title": "Fifth Schedule",
@@ -5807,7 +5810,8 @@
   },
   {
    "title": "Seventh Schedule",
-   "page": 205
+   "page": 205,
+   "name": "Omitted"
   },
   {
    "title": "Eighth Schedule",

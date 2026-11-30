@@ -337,7 +337,8 @@
  "schedules": [
   {
    "title": "Annexure I",
-   "page": 25
+   "page": 25,
+   "name": "Affidavit"
   },
   {
    "title": "Annexure Ii",
@@ -353,7 +354,8 @@
     "|Reporting for change of Partner, Director, Chief Executive|5,000/-",
     "|Annual reporting fee- for Individual|500/-",
     "|Annual reporting fee – for Company, Firm, LLP|2,000/-"
-   ]
+   ],
+   "name": "Schedule of fees"
   },
   {
    "title": "Form A",

@@ -1034,7 +1034,7 @@ ${body}
             const bare = ttl.replace(/^\s*\[?\s*(?:THE\s+)?(?:(?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH)\s+SCHEDULE|(?:FORM|ANNEXURE|ANNEX|APPENDIX|SCHEDULE)[\s\-–:.]*(?:NO\.?\s*)?[A-Za-z0-9\-–.]*)\s*/i, '').replace(/[\[(][^\])]*[\])]?/g, '').replace(/[\s—–:\-]+/g, ' ').trim();
             if (bare.length >= 6 || !desc) return ttl;
             const ref = (/\[[^\]]*(?:rule|regulation|section|see)[^\]]*\]?|\((?:see\s+)?(?:rule|regulation|section)[^()]*(?:\([^()]*\)[^()]*)*\)/i.exec(ttl) || [''])[0];
-            const label = ttl.replace(/\s*[\[(].*$/, '').replace(/\s*[—–:-]\s*$/, '');
+            const label = ttl.replace(/\s*(?:\[|\((?![A-Za-z0-9]{1,4}\))).*$/, '').replace(/\s*[—–:-]\s*$/, '');   // keep a part letter: "SCHEDULE-II (B)"
             return label + ' — ' + desc + (ref ? ' ' + ref : '');
           })().slice(0, 240),
           h: x.text ? `${lawBase(a)}#sched-${k + 1}` : `${lawBase(a)}#schedules`, pg: x.page || 0, o: x.page ? `${pdfUrl}#page=${x.page}` : '', ...(f ? { dp: `forms/${f.pdf}`, dd: f.docx ? `forms/${f.docx}` : '' } : {}) });

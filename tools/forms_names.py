@@ -10,7 +10,8 @@ a line that opens like a form's name ("Application for …", "Notice of …"). I
 (the build shows "Form P-1 — <name>" in Find a form). Nothing is guessed: no heading found, no name. Scans without a
 text layer are left alone, unless --ocr: then each page is first read with Apple Vision (~/Library/Caches/kegaldatabank-ocr/ocrpdf), which also
 sees headings printed as part of an image, and the text layer is the fallback.
-Prints every name found, for a person to look over.
+Names a person read from the page where these rules miss the heading are in tools/forms_names_manual.json and are
+applied first. Prints every name found, for a person to look over.
 """
 import json, re, subprocess, sys, tempfile
 from pathlib import Path
@@ -108,17 +109,25 @@ def name_from(lines):
 def bare(title):
     return re.sub(r"[\[(][^\])]*[\])]?", "", LABEL.sub("", title or "")).strip(" -–—:.")
 
+MANUAL = json.loads((ROOT / "tools/forms_names_manual.json").read_text())["names"]
+
 ids = args or sorted(p.stem for p in (ROOT / "data/acts").glob("*.json"))
 total = 0
 for iid in ids:
     path = ROOT / "data/acts" / f"{iid}.json"; a = json.loads(path.read_text())
     sch = a.get("schedules") or []
-    todo = [x for x in sch if len(bare(x.get("title"))) < 6 and not x.get("name")]
+    todo = [x for x in sch if len(bare(x.get("title"))) < 6 and not x.get("name") or f"{iid}|{x.get('title')}" in MANUAL]
     if not todo: continue
     pdf = ROOT / "sources/pdf" / a.get("sourcePdf", "-")
     doc = fitz.open(pdf) if a.get("sourcePdf") and pdf.exists() else None
     got = 0
     for x in todo:
+        k1, k2 = f"{iid}|{x['title']}|{x.get('page')}", f"{iid}|{x['title']}"
+        hand = MANUAL[k1] if k1 in MANUAL else MANUAL.get(k2)
+        if hand is not None:
+            # read by a person from the PDF page (tools/forms_names_manual.json); "" = no printed heading
+            if not hand: x.pop("name", None); got += 1; continue
+            x["name"] = hand; got += 1; total += 1; print(f"{iid[:34]:<34} {x['title'][:28]:<28} -> {hand}  (by hand)"); continue
         if rejected(iid, x["title"]): continue
         lines = []
         if doc and x.get("page") and 0 < x["page"] <= len(doc):
