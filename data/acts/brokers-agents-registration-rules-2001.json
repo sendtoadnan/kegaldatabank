@@ -442,7 +442,11 @@
     "Signature of member (s).",
     "Date"
    ],
-   "page": 9
+   "page": 9,
+   "purpose": {
+    "text": "Application for registration of agent",
+    "from": "rule 13"
+   }
   },
   {
    "title": "FORM D",

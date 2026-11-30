@@ -175,7 +175,8 @@
     "Deponents (Signed with names, father/husband's names, designations, residential addresses and CNIC numbers) Place :",
     "Date:",
     "Verified/Attested by Class-I Magistrate/Oath Commissioner /Notary Public Seal of Attesting Officer"
-   ]
+   ],
+   "name": "Declaration/ indemnity"
   },
   {
    "title": "FORM EE-IV [See Regulation 3(1)(d)]",
@@ -193,7 +194,11 @@
     "Date:",
     "(Signature with name of Auditors) [No. CLD/RD/602(1)-A/2004]",
     "Busha 211211 (BUSHRA ASLAM ) Secretary to the Commission"
-   ]
+   ],
+   "purpose": {
+    "text": "Application procedure for striking off",
+    "from": "regulation 3"
+   }
   }
  ],
  "frontNotes": [],

@@ -699,7 +699,11 @@
     "ADVOCATE (Name) Solemnly affirmed before me on this ______ day of _____________ at ______________ by the Deponent above named who is identified to me by ________________, Advocate.",
     "Signature______________________________",
     "OATH COMMISSIONER FOR TAKING AFFIDAVIT (Name and Seal) 7 Name of the applicant"
-   ]
+   ],
+   "purpose": {
+    "text": "Registration of a margin financier",
+    "from": "rule 9"
+   }
   },
   {
    "title": "FORM III [See rule 17(1)(e)]",
@@ -729,7 +733,11 @@
     "ADVOCATE (Name) Solemnly affirmed before me on this ______ day of _____________ at ______________ by the Deponent above named who is identified to me by ________________, Advocate.",
     "Signature______________________________",
     "OATH COMMISSIONER FOR TAKING AFFIDAVIT (Name and Seal) 13 Name of the applicant 14 Name of the authorized intermediary 15 Name of the authorized intermediary"
-   ]
+   ],
+   "purpose": {
+    "text": "Registration of a trading financier",
+    "from": "rule 17"
+   }
   },
   {
    "title": "FORM IV [See rule 25(1) (e)]",
@@ -758,7 +766,11 @@
     "ADVOCATE (Name) Solemnly affirmed before me on this ______ day of _____________ at ______________ by the Deponent above named who is identified to me by ________________, Advocate.",
     "Signature______________________________",
     "OATH COMMISSIONER FOR TAKING AFFIDAVIT (Name and Seal) 22 Name of the authorized intermediary 23 Name of the authorized intermediary"
-   ]
+   ],
+   "purpose": {
+    "text": "Registration of a securities lender and borrower",
+    "from": "rule 25"
+   }
   },
   {
    "title": "Form V [See rule 13 (b)]",
@@ -776,7 +788,11 @@
     "(h) Conditions under which agreement may be altered, terminated and implications thereof;",
     "(i) Default management procedures that shall apply in the event of default by a margin financier or financee in completing their respective obligations as  per rules; and",
     "(j) Signature(s) of the authorized persons of margin financiers and financee."
-   ]
+   ],
+   "purpose": {
+    "text": "Conditions applicable to margin financiers",
+    "from": "rule 13"
+   }
   },
   {
    "title": "Form VI [See rule 22(1)(a)]",
@@ -815,7 +831,11 @@
     "(a) the words “only in cash” shall be omitted; and",
     "(b) the words “provided that such percentage shall not be less than twenty-five per cent and” shall be omitted.",
     "No. SMD/SE/2(6)2002 -sd- (Abdul-Rehman Qureshi) Advisor/Secretary"
-   ]
+   ],
+   "purpose": {
+    "text": "Additional conditions applicable to brokers who are trading financiers",
+    "from": "rule 22"
+   }
   }
  ],
  "frontNotes": [

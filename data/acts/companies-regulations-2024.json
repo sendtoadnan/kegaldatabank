@@ -4116,7 +4116,11 @@
   },
   {
    "title": "Annexure-A",
-   "page": 245
+   "page": 245,
+   "purpose": {
+    "text": "Reservation of Name",
+    "from": "regulation 3"
+   }
   },
   {
    "title": "Annexure-B",
@@ -4245,7 +4249,11 @@
   },
   {
    "title": "Annexure – V",
-   "page": 276
+   "page": 276,
+   "purpose": {
+    "text": "Conditions applicable to section 42 companies",
+    "from": "regulation 100"
+   }
   },
   {
    "title": "Appendix-1 [Regulation 121(1)(f)]",

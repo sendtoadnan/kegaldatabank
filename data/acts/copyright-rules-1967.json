@@ -732,7 +732,11 @@
     "Place...........",
     "Date...."
    ],
-   "page": 22
+   "page": 22,
+   "purpose": {
+    "text": "Prohibition on importation and exportation of infringing copies",
+    "from": "rule 18"
+   }
   },
   {
    "title": "FORM VII",
@@ -770,7 +774,11 @@
     "(Licensee)",
     "THE COPYRIGHT RULES, 1967"
    ],
-   "page": 25
+   "page": 25,
+   "purpose": {
+    "text": "Consideration of the application",
+    "from": "rule 9"
+   }
   },
   {
    "title": "SECOND SCHEDULE",
@@ -1057,7 +1065,11 @@
     "31. The proceeding of the Board in matters of hearing of any matter",
     "shall be in English or Urdu as the parties may so desire."
    ],
-   "page": 26
+   "page": 26,
+   "purpose": {
+    "text": "Application for Registration of Copyright",
+    "from": "rule 4"
+   }
   },
   {
    "title": "FORM A",
@@ -1088,7 +1100,8 @@
     "....",
     "---------"
    ],
-   "page": 33
+   "page": 33,
+   "name": "Reference under section 4(2)"
   },
   {
    "title": "FORM B",
@@ -1116,7 +1129,8 @@
     "Date..",
     "....."
    ],
-   "page": 34
+   "page": 34,
+   "name": "Reference under section 6(2)"
   },
   {
    "title": "FORM C",
@@ -1149,7 +1163,8 @@
     "Date",
     "....."
    ],
-   "page": 35
+   "page": 35,
+   "name": "Reference under section 65 of the Ordinance"
   },
   {
    "title": "FORM D",
@@ -1178,7 +1193,8 @@
     "'Date",
     ".. . ."
    ],
-   "page": 36
+   "page": 36,
+   "noName": true
   },
   {
    "title": "FORM E",
@@ -1207,7 +1223,8 @@
     ".of the Signatory",
     "Date"
    ],
-   "page": 37
+   "page": 37,
+   "name": "Application under section 36 of the Ordinance"
   },
   {
    "title": "FORM F",
@@ -1241,7 +1258,8 @@
     "the Signatory ---",
     "Date................"
    ],
-   "page": 38
+   "page": 38,
+   "name": "Application under section 37 of the Ordinance"
   },
   {
    "title": "FORM G",
@@ -1275,7 +1293,8 @@
     "Signatory.......",
     "Date--"
    ],
-   "page": 39
+   "page": 39,
+   "name": "Application under section 41 of the Ordinance"
   },
   {
    "title": "FORM H",
@@ -1312,7 +1331,8 @@
     "signatory.",
     "Date"
    ],
-   "page": 40
+   "page": 40,
+   "name": "Appeal under section 76 of the Ordinance"
   },
   {
    "title": "FORM I",
@@ -1332,7 +1352,12 @@
     "copyright Board.",
     "(Seal) COPYRIGHT BOARD (PROCEDURE) REGULATIONS, 1981"
    ],
-   "page": 41
+   "page": 41,
+   "purpose": {
+    "text": "Register",
+    "from": "rule 3"
+   },
+   "name": "Summons to party or witness"
   },
   {
    "title": "FORM J",
@@ -1492,7 +1517,8 @@
     "Order, and copyright does not subsist therein under this Order, it shall",
     "continue to subsist therein as if such Order in Council had not been"
    ],
-   "page": 42
+   "page": 42,
+   "noName": true
   },
   {
    "title": "THE SCHEDULE",

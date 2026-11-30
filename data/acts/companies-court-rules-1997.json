@@ -2702,7 +2702,11 @@
   "schedules": [
     {
       "title": "Appendix I — Forms (Forms 1 to 115, with the rule that prescribes each)",
-      "page": 64
+      "page": 64,
+      "purpose": {
+        "text": "Forms",
+        "from": "rule 14"
+      }
     },
     {
       "title": "Appendix II — Statements of receipts and payments",

@@ -680,7 +680,8 @@
     "10.",
     "Particulars of application for floatation of modaraba submitted in the past, if any, with decision thereon along with particulars of existing modaraba under the management of the modaraba company or associated undertakings.",
     "Verification and signatures of all directors Dated:"
-   ]
+   ],
+   "noName": true
   },
   {
    "title": "FORM NO. II [See rule 3 (2) (d)]",
@@ -690,7 +691,8 @@
     "CERTIFICATE (See Section 10) Issued under section 10 of the Modaraba Companies and Modaraba (Floatation and Control) Ordinance, 1980 (XXXI of 1980).",
     "We, the undersigned members of the Religious Board constituted under the provision of section 9 of the Modaraba Companies and Modaraba (Floatation and Control) Ordinance, 1980 (XXXI of 1980) hereby certify that the business proposed to be undertaken by the modaraba as per draft prospectus submitted to us is not opposed to the injunctions of Islam.",
     "Issued under our signatures and seal this _______ day of _______200 Signed Chairman Member Member"
-   ]
+   ],
+   "name": "Certificate issued under section 10"
   },
   {
    "title": "FORM No. III (See Section 11)",
@@ -709,7 +711,8 @@
     "The modaraba certificates shall be listed for trading in Stock Exchange.",
     "5.",
     "Other conditions."
-   ]
+   ],
+   "noName": true
   },
   {
    "title": "FORM NO. IV [See rule 3 (2) (g)]",
@@ -884,7 +887,11 @@
     "(iii) The Company shall undertake such business as is approved by the Registrar in terms of the prospectus.",
     "(iv) The promoters, sponsors or persons holding controlling interest shall not transfer any shares held by them without the prior permission in writing of the Registrar.",
     "(v) Other conditions."
-   ]
+   ],
+   "purpose": {
+    "text": "Registration of Modaraba Company",
+    "from": "rule 4"
+   }
   },
   {
    "title": "FORM No. XI [See rule 9 (3)]",
@@ -977,7 +984,11 @@
     "• Where the auditor’s report contains a reference to any other report, statement or remarks which they have made on the financial statements examined by them, such statement or remarks shall be annexed to the auditor’s report and shall be deemed to be a part of the auditor’s report.",
     "v. Where no Zakat is deductible, substitute “no Zakat was deductible at source under the Zakat and Ushr Ordinance, 1980 (XVIII of 1980)”.",
     "The paragraph is not required in cases where the auditor of the Modaraba is same in the previous year.]"
-   ]
+   ],
+   "purpose": {
+    "text": "Submission of annual report by modaraba company",
+    "from": "rule 9"
+   }
   },
   {
    "title": "FORM No. XII (See rule 14)",

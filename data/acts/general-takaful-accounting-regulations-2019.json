@@ -495,7 +495,11 @@
     "Chief Executive Officer",
     "Company Name:"
    ],
-   "page": 13
+   "page": 13,
+   "purpose": {
+    "text": "Provisions applicable only to regulatory returns",
+    "from": "regulation 4"
+   }
   },
   {
    "title": "FORM GCT",
@@ -881,7 +885,11 @@
     "0o",
     "Net"
    ],
-   "page": 20
+   "page": 20,
+   "purpose": {
+    "text": "Provisions applicable only to regulatory returns",
+    "from": "regulation 4"
+   }
   },
   {
    "title": "FORM GHT",
@@ -954,7 +962,11 @@
     "Chief Executive Officer",
     "Company Name:"
    ],
-   "page": 21
+   "page": 21,
+   "purpose": {
+    "text": "Provisions applicable only to regulatory returns",
+    "from": "regulation 4"
+   }
   },
   {
    "title": "FORM GIT",

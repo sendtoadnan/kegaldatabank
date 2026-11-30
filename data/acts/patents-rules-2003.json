@@ -1198,7 +1198,11 @@
     "Address for service in Pakistan:",
     "I (or we) humbly pray that a patent may be granted to me (or us) for the said invention in priority to other applicants and that such patent shall have the date ________________________.",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2852"
-   ]
+   ],
+   "purpose": {
+    "text": "Application for the grant of Patents",
+    "from": "rule 8"
+   }
   },
   {
    "title": "Form P-2A",
@@ -1228,7 +1232,11 @@
     "Address for service in Pakistan:",
     "I (or we) humbly pray that a patent may be granted to me (or us) for the said invention in priority to other applicants and that such patent shall have the date ________________________.",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2853"
-   ]
+   ],
+   "purpose": {
+    "text": "Application for the grant of Patents",
+    "from": "rule 8"
+   }
   },
   {
    "title": "Form P-2A Reverse",
@@ -1271,7 +1279,8 @@
     "Address for service in Pakistan:",
     "I (or we) humbly pray that a patent may be granted to me (or us) for the said invention in priority to other applicants and that such patent shall have the date ________________________ and request that the term limited in such further patent for the duration thereof be the same as that of the original patent, or so much that term as is unexpired..",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2855"
-   ]
+   ],
+   "name": "Convention application for patent of addition"
   },
   {
    "title": "Form P-2C",
@@ -1872,7 +1881,11 @@
     "IN THE MATTER OF I (or we) _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ hereby authorize _______________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ ________________________ to act as my (or our) Agent and to perform the functions, acts and deeds deemed permissible by the Ordinance and the Rules and to receive all notices, requisitions and communications until further notice.",
     "And I (or we) revoke the previous authority given by me (or us) to ________ _______________________________________________________________ ________ _______________________________________________________________ _______________________________________________________________ _______________________________________________________________ ________________________ in this matter.",
     "Dated this ___________ day of ____________________, 20___ Signature _____________________________________________ Name: ________________________________________ Designation: ___________________________________ Address: ______________________________________ _______________________________________________ To Controller of Patents The Patent Office Karachi 2887"
-   ]
+   ],
+   "purpose": {
+    "text": "Address for service",
+    "from": "rule 7"
+   }
   },
   {
    "title": "Form P-29",

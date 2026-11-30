@@ -81,6 +81,7 @@ window.LDB_UR = {
   'Where a law replaced another, choosing a section on the left shows the matching section on the right. Those matches were found automatically (by heading and wording, or from a printed comparison) and are leads to confirm, not a published table. Highlighting marks words that are in only one of the two texts.': 'جہاں ایک قانون نے دوسرے کی جگہ لی، بائیں جانب کوئی دفعہ منتخب کرنے پر دائیں جانب متعلقہ دفعہ دکھائی دیتی ہے۔ یہ ملاپ خود کار طریقے سے (عنوان اور الفاظ سے، یا چھپے ہوئے موازنے سے) نکالے گئے ہیں اور تصدیق طلب اشارے ہیں، شائع شدہ جدول نہیں۔ نمایاں الفاظ وہ ہیں جو صرف ایک متن میں ہیں۔',
   'In force': 'نافذ العمل',
   'Repealed': 'منسوخ شدہ',
+  'Used for': 'مقصد',
   'Official PDF': 'سرکاری پی ڈی ایف',
   'Pin': 'پن کریں',
   'Pinned': 'پن شدہ',

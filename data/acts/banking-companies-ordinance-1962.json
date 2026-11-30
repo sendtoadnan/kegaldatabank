@@ -3259,7 +3259,11 @@
  "schedules": [
   {
    "title": "Second Schedule",
-   "page": 101
+   "page": 101,
+   "purpose": {
+    "text": "Accounts and balance-sheet",
+    "from": "section 34"
+   }
   },
   {
    "title": "Third Schedule",
@@ -3285,7 +3289,11 @@
   },
   {
    "title": "Fourth Schedule",
-   "page": 109
+   "page": 109,
+   "purpose": {
+    "text": "Power of State Bank to control advances by banking Companies",
+    "from": "section 25"
+   }
   }
  ],
  "frontNotes": [

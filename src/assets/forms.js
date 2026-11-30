@@ -64,6 +64,8 @@
     return out.map(function (x) { return x[1]; });
   }
   // the form's name without its repeated "Form 9 —" prefix
+  // no printed name: what the instrument says it is for (tools/forms_purpose.py), shown apart from a printed name
+  function purpose(r) { return r.pu ? ' <span class="ff-pu"><span>Used for</span>: ' + esc(r.pu) + (r.pf ? ' (' + esc(r.pf) + ')' : '') + '</span>' : ''; }
   function name(r) { return r.t.replace(/^(form|annexure|annex|appendix|schedule)[\s\-–:.]*(no\.?\s*)?[A-Za-z0-9\-]*\s*(—\s*)?/i, '') || r.t; }
   function label(r) { return (r.ty === 'Schedule' && !r.no ? 'Schedule' : r.ty + (r.no ? ' ' + r.no : '')); }
   function lawLine(r) { return r.lt + (r.pt && r.pt !== r.lt ? ' · under ' + r.pt : ''); }
@@ -74,7 +76,7 @@
     active = -1;
     if (!options.length || !input.value.trim()) { list.innerHTML = ''; list.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); return; }
     list.innerHTML = options.map(function (r, i) {
-      return '<li role="option" id="ff-o' + i + '" data-i="' + i + '" aria-selected="false"><strong>' + esc(label(r)) + '</strong> <span class="ff-t">' + esc(name(r).slice(0, 90)) + '</span><span class="ff-l">' + esc(lawLine(r)) + (r.st === 'r' ? ' · <span class="badge bad">Repealed</span>' + (r.nw ? ' now ' + esc(r.nw.l) + (r.rb ? ' (' + esc(r.rb) + ')' : '') : '') : '') + '</span></li>';
+      return '<li role="option" id="ff-o' + i + '" data-i="' + i + '" aria-selected="false"><strong>' + esc(label(r)) + '</strong> <span class="ff-t">' + esc(name(r).slice(0, 90)) + '</span>' + purpose(r) + '<span class="ff-l">' + esc(lawLine(r)) + (r.st === 'r' ? ' · <span class="badge bad">Repealed</span>' + (r.nw ? ' now ' + esc(r.nw.l) + (r.rb ? ' (' + esc(r.rb) + ')' : '') : '') : '') + '</span></li>';
     }).join('');
     list.hidden = false; input.setAttribute('aria-expanded', 'true');
   }
@@ -96,7 +98,7 @@
   }
   function choose(r) {
     pick.hidden = false;
-    pick.innerHTML = '<h2>' + esc(label(r)) + '</h2><p class="ff-pt">' + esc(r.t) + '</p><p class="muted small">' + esc(lawLine(r)) + '</p>' + (r.st === 'r' ? '<p class="ff-repealed"><span class="badge bad">Repealed</span> ' + (r.nw ? 'Use <a href="' + link(r.nw.h) + '">' + esc(r.nw.l + ' — ' + r.nw.t) + '</a> of the ' + esc(r.rb) + ' instead.' : r.rb ? 'Replaced by the ' + esc(r.rb) + '.' : 'Kept for matters of earlier periods.') + '</p>' : '') + '<p class="ff-actions">' + actions(r) + '</p>';
+    pick.innerHTML = '<h2>' + esc(label(r)) + '</h2><p class="ff-pt">' + esc(r.t) + purpose(r) + '</p><p class="muted small">' + esc(lawLine(r)) + '</p>' + (r.st === 'r' ? '<p class="ff-repealed"><span class="badge bad">Repealed</span> ' + (r.nw ? 'Use <a href="' + link(r.nw.h) + '">' + esc(r.nw.l + ' — ' + r.nw.t) + '</a> of the ' + esc(r.rb) + ' instead.' : r.rb ? 'Replaced by the ' + esc(r.rb) + '.' : 'Kept for matters of earlier periods.') + '</p>' : '') + '<p class="ff-actions">' + actions(r) + '</p>';
     var c = pick.querySelector('[data-cite]');
     if (c) c.addEventListener('click', function () { if (navigator.clipboard) navigator.clipboard.writeText(c.dataset.cite); c.textContent = 'Copied'; setTimeout(function () { c.textContent = 'Copy reference'; }, 1500); });
     list.hidden = true; input.setAttribute('aria-expanded', 'false');
@@ -107,7 +109,7 @@
     var n = found.length;
     count.textContent = q.trim() || kind ? n.toLocaleString('en') + ' match' + (n === 1 ? '' : 'es') + (n > shown ? ', showing the first ' + shown : '') : rows.length.toLocaleString('en') + ' forms, annexures, schedules and appendices: start typing to narrow them down.';
     results.innerHTML = found.slice(0, shown).map(function (r, i) {
-      return '<li class="ff-res"><div><strong>' + esc(label(r)) + '</strong> <span class="ff-t">' + esc(name(r).slice(0, 200)) + '</span><br><span class="muted small">' + esc(lawLine(r)) + '</span>' + (r.st === 'r' ? '<br><span class="small"><span class="badge bad">Repealed</span> ' + (r.nw ? 'now <a href="' + link(r.nw.h) + '">' + esc(r.nw.l + ' — ' + r.nw.t) + '</a>' : r.rb ? 'replaced by the ' + esc(r.rb) : '') + '</span>' : '') + '</div><div class="ff-actions">' + actions(r) + '</div></li>';
+      return '<li class="ff-res"><div><strong>' + esc(label(r)) + '</strong> <span class="ff-t">' + esc(name(r).slice(0, 200)) + '</span>' + purpose(r) + '<br><span class="muted small">' + esc(lawLine(r)) + '</span>' + (r.st === 'r' ? '<br><span class="small"><span class="badge bad">Repealed</span> ' + (r.nw ? 'now <a href="' + link(r.nw.h) + '">' + esc(r.nw.l + ' — ' + r.nw.t) + '</a>' : r.rb ? 'replaced by the ' + esc(r.rb) : '') + '</span>' : '') + '</div><div class="ff-actions">' + actions(r) + '</div></li>';
     }).join('');
     Array.prototype.forEach.call(results.querySelectorAll('[data-cite]'), function (b) { b.addEventListener('click', function () { if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.cite); b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy reference'; }, 1500); }); });
     more.hidden = n <= shown;
@@ -152,7 +154,7 @@
   loadList().then(function (d) {
     results.setAttribute('aria-busy', 'false'); if (window.LDBBusy) window.LDBBusy.stop();
     rows = d.rows;
-    rows.forEach(function (r) { r._h = (r.ty + ' ' + r.no + ' ' + r.t + ' ' + r.lt + ' ' + r.pt + ' ' + r.al).toLowerCase(); });
+    rows.forEach(function (r) { r._h = (r.ty + ' ' + r.no + ' ' + r.t + ' ' + r.lt + ' ' + r.pt + ' ' + r.al + ' ' + (r.pu || '')).toLowerCase(); });
     var q0 = new URL(location.href).searchParams.get('q');
     if (q0) { input.value = q0; run(false); } else run(false);
   }).catch(function () {

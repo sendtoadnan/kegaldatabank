@@ -1032,12 +1032,14 @@ ${body}
             // a title that is only a label ("FORM-A [See rule 4(1)]", "Annexure-B") gets the form's printed name from its first lines
             const ttl = String(x.title || '').replace(/\s+/g, ' ').trim();
             const bare = ttl.replace(/^\s*\[?\s*(?:THE\s+)?(?:(?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH)\s+SCHEDULE|(?:FORM|ANNEXURE|ANNEX|APPENDIX|SCHEDULE)[\s\-–:.]*(?:NO\.?\s*)?[A-Za-z0-9\-–.]*)\s*/i, '').replace(/[\[(][^\])]*[\])]?/g, '').replace(/[\s—–:\-]+/g, ' ').trim();
-            if (bare.length >= 6 || !desc) return ttl;
+            if (!desc) return ttl;
+            // a longer title ("Appendix V — Form 4") still gets the printed name stored for it
+            if (bare.length >= 6) return x.name && !ttl.toLowerCase().includes(x.name.toLowerCase().slice(0, 24)) ? ttl + ' — ' + x.name : ttl;
             const ref = (/\[[^\]]*(?:rule|regulation|section|see)[^\]]*\]?|\((?:see\s+)?(?:rule|regulation|section)[^()]*(?:\([^()]*\)[^()]*)*\)/i.exec(ttl) || [''])[0];
             const label = ttl.replace(/\s*(?:\[|\((?![A-Za-z0-9]{1,4}\))).*$/, '').replace(/\s*[—–:-]\s*$/, '');   // keep a part letter: "SCHEDULE-II (B)"
             return label + ' — ' + desc + (ref ? ' ' + ref : '');
           })().slice(0, 240),
-          h: x.text ? `${lawBase(a)}#sched-${k + 1}` : `${lawBase(a)}#schedules`, pg: x.page || 0, o: x.page ? `${pdfUrl}#page=${x.page}` : '', ...(f ? { dp: `forms/${f.pdf}`, dd: f.docx ? `forms/${f.docx}` : '' } : {}) });
+          h: x.text ? `${lawBase(a)}#sched-${k + 1}` : `${lawBase(a)}#schedules`, pg: x.page || 0, ...(x.purpose && !x.name ? { pu: x.purpose.text, pf: x.purpose.from } : {}), o: x.page ? `${pdfUrl}#page=${x.page}` : '', ...(f ? { dp: `forms/${f.pdf}`, dd: f.docx ? `forms/${f.docx}` : '' } : {}) });
       });
     }
     // a repealed instrument's form points to the form of its replacement with the closest name ("Form 29" of 2018 -> "Form 9" of 2024)

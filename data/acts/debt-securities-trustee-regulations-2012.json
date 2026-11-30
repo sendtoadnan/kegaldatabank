@@ -280,7 +280,11 @@
  "schedules": [
   {
    "title": "Annexure-I",
-   "page": 12
+   "page": 12,
+   "purpose": {
+    "text": "Application procedure for registration",
+    "from": "regulation 5"
+   }
   },
   {
    "title": "Annexure-Ii",
@@ -289,7 +293,11 @@
   },
   {
    "title": "Annexure-Iii",
-   "page": 17
+   "page": 17,
+   "purpose": {
+    "text": "Renewal of Registration",
+    "from": "regulation 7"
+   }
   },
   {
    "title": "FORM B [see regulation 6(2)]",

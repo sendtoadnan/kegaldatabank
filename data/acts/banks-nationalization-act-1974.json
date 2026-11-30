@@ -488,7 +488,8 @@
  "schedules": [
   {
    "title": "The Schedule",
-   "page": 20
+   "page": 20,
+   "noName": true
   }
  ],
  "sourcePdfUrl": "https://www.sbp.org.pk/assets/documents/laws_regulations/BanksNationalizationAct1974.pdf"

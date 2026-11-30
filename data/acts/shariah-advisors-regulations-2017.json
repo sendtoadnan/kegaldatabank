@@ -390,7 +390,11 @@
     "11. Are you aware of any conflict of interest with the company or entity that has appointed you as a Shariah Advisor? Yes_______      No________ Explanation (if Yes)",
     "12. References.",
     "Sr. # Name Address Contact # (Signature)"
-   ]
+   ],
+   "purpose": {
+    "text": "Application procedure for Registration of Shariah Advisor",
+    "from": "regulation 6"
+   }
   },
   {
    "title": "Form B",
@@ -460,7 +464,11 @@
     "c) Resolution of firm, LLP, company signed by all partners/directors.",
     "d) Original paid bank challan evidencing payment of registration fee as specified in Annexure II.",
     "Signature________________________________ Name of the applicant______________________ Correspondence Address____________________ Date____________________________________"
-   ]
+   ],
+   "purpose": {
+    "text": "Change of partner, director, chief executive",
+    "from": "regulation 9"
+   }
   }
  ],
  "caution": "Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form."

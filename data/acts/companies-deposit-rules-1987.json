@@ -402,7 +402,11 @@
     "CERTIFICATE OF AUDITORS Certified that the information contained in this return is correct.",
     "Chartered Accountant Dated: ..............................................",
     "Place: ..............................................."
-   ]
+   ],
+   "purpose": {
+    "text": "Return of deposits to be filed with the Registrar",
+    "from": "rule 15"
+   }
   }
  ],
  "caution": "Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form."

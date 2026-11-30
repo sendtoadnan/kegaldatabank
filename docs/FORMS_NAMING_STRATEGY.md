@@ -4,6 +4,19 @@ Written 1 Dec 2026 (task 124). **138** schedules, annexures, appendices and form
 Find a form (`forms.html`): 86 forms, 34 schedules, 11 annexures/annexes, 2 appendices and 5 others. This note sets
 out how to name them without guessing, in the order the work should be done, and lists every item with its route.
 
+## Progress (1 Dec 2026: steps 1 to 7 carried out)
+| Step | Tool | Result |
+|---|---|---|
+| 1 Fix the page | `tools/forms_find_page.py --apply` | 5 pages set (Competition appeal schedules, Reporting and Disclosure Forms 1, 2 and 4); the other shared pages are right (short forms printed on one page); Trade Marks 0-2/O-2 and 0-3/O-3 are duplicates to merge |
+| 2 Read the heading better | `tools/forms_names.py --ocr --crop` + reading the recognised text | 9 names by the enlarged top-of-page reading; Copyright Forms A–I, 12 Geographical Indications forms, Sales Tax STR-27/32 and others read from the page and kept in `tools/forms_names_manual.json` |
+| 3 The instrument's own lists | `tools/forms_purpose.py` (fee schedule) | Trade Marks forms TM-6, 9, 13, 23, TMA-1 described from the First Schedule's fee entries |
+| 4 What it is for | `tools/forms_purpose.py --apply` | 71 items show "Used for: <heading of the provision> (section/rule N)" in Find a form, in a lighter style |
+| 5 Regulator listings | — | Not needed for the IPO forms: their printed headings were readable in step 2. FBR and IPO pages remain the next source for the 19 below |
+| 6 A person reads the rest | `tools/forms_names_sheet.py` → `docs/FORMS_NAMES_CHECKLIST.html` | 138 rows: 71 with only a "used for" line, 48 Foreign Exchange Manual Appendix V forms whose page prints no clear heading, 19 others |
+| 7 Accept the label | empty name in `tools/forms_names_manual.json` → `noName` | 10 items whose page prints no heading (lists of banks or laws, bare tables) |
+
+`python3 tools/forms_names_sheet.py --report` gives the current count. The table at the end of this note is the plan as made on 1 Dec 2026, before these steps.
+
 ## Rules that do not change
 - A **name** (`schedules[].name`) is only what is printed on the form's or schedule's own page in the official PDF
   (or the trusted printed edition). Nothing is typed from memory or made up.

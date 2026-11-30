@@ -2539,7 +2539,11 @@
     "(b) Insert address for service in Pakistan.",
     "(c) Signature of opponent."
    ],
-   "page": 54
+   "page": 54,
+   "purpose": {
+    "text": "A counter-statement in answer to a notice of opposition under section 28(4) for each application opposed, or in answer to an application under any of sections 73, 80…",
+    "from": "First Schedule (fees), entry for TM-6"
+   }
   },
   {
    "title": "FORM TM-7",
@@ -2651,7 +2655,11 @@
     "(a) Insert name and address of the applicant.",
     "(b) Signature of the applicant."
    ],
-   "page": 56
+   "page": 56,
+   "purpose": {
+    "text": "A counter-statement in answer to a notice of opposition under the First Schedule (section 82) and the Second Schedule (section 83) for Registration of collective mark…",
+    "from": "First Schedule (fees), entry for TM-9"
+   }
   },
   {
    "title": "FORM TM-10",
@@ -2715,7 +2723,11 @@
     "2 Note. 2|.- This form alongwith the registration fee shall be submitted to the Trade Mark Registry within one",
     "month of its receipt from the Registry."
    ],
-   "page": 58
+   "page": 58,
+   "purpose": {
+    "text": "Registration",
+    "from": "rule 33"
+   }
   },
   {
    "title": "FORM TM-12",
@@ -2748,7 +2760,11 @@
     "\"Not.- Renewal fee shall be de posited by the registered proprietor within six months of the date of publication",
     "of the advertisement regarding non-payment of renewal fee in the Journall.-"
    ],
-   "page": 58
+   "page": 58,
+   "purpose": {
+    "text": "Renewal of registration",
+    "from": "rule 51"
+   }
   },
   {
    "title": "FORM TM-13",
@@ -2777,7 +2793,11 @@
     "(b) Signature of the registered proprietor.",
     "TO rate plate or he restoraion of the mark shal be moved within six month of the expiration or the last"
    ],
-   "page": 59
+   "page": 59,
+   "purpose": {
+    "text": "Request for restoration under section 35(6) of a trade mark removed from the register",
+    "from": "First Schedule (fees), entry for TM-13"
+   }
   },
   {
    "title": "FORM TM-14",
@@ -3193,7 +3213,11 @@
     "Signature of Transferee.",
     "Additional numbers may be given in a signed schedule on the back of the Form."
    ],
-   "page": 68
+   "page": 68,
+   "purpose": {
+    "text": "Application under section 70(2)(a) to register a subsequent proprietor in a case of assignment or trans mission of a single trade mark- If made within six months from…",
+    "from": "First Schedule (fees), entry for TM-23"
+   }
   },
   {
    "title": "FORM TM-24",
@@ -3906,7 +3930,8 @@
     "(d) Signature of the applicant.",
     "Additional numbers and specifications may be given in a signed schedule on the back of the Form."
    ],
-   "page": 84
+   "page": 84,
+   "name": "Notice of opposition to proposal for conversion of specification, under section 97(5) and rule 72"
   },
   {
    "title": "FORM TM-43",
@@ -4182,7 +4207,11 @@
     "(a) Insert full name, address and nationality. See rule 8",
     "b) Insert name and address of agent."
    ],
-   "page": 90
+   "page": 90,
+   "purpose": {
+    "text": "Agency",
+    "from": "rule 10"
+   }
   },
   {
    "title": "FORM TM-49",
@@ -4201,7 +4230,11 @@
     "Date of application and registration",
     "(a) Here specify the goods of the registration."
    ],
-   "page": 91
+   "page": 91,
+   "purpose": {
+    "text": "Application for registration and proceedings relating the reto",
+    "from": "rule 39"
+   }
   },
   {
    "title": "FORM TM-50",
@@ -4493,7 +4526,11 @@
     "Fee: See entry No.56",
     "of the First Schedule"
    ],
-   "page": 98
+   "page": 98,
+   "purpose": {
+    "text": "Objection to acceptance",
+    "from": "rule 27"
+   }
   },
   {
    "title": "SECOND SCHEDULE",
@@ -4533,7 +4570,11 @@
     "Fee: See entry No.62",
     "of the First Schedule"
    ],
-   "page": 98
+   "page": 98,
+   "purpose": {
+    "text": "Application for registration as a trade mark agent under rule 119",
+    "from": "First Schedule (fees), entry for TMA-1"
+   }
   },
   {
    "title": "SECOND SCHEDULE",
@@ -4593,7 +4634,11 @@
     "Fee: See entry No.65",
     "of the First Schedule"
    ],
-   "page": 99
+   "page": 99,
+   "purpose": {
+    "text": "Restoration of removed names",
+    "from": "rule 124"
+   }
   },
   {
    "title": "SECOND SCHEDULE",
@@ -4655,7 +4700,11 @@
     "Certificate of Registration of",
     "Trade Marks."
    ],
-   "page": 100
+   "page": 100,
+   "purpose": {
+    "text": "Alteration in the Register of trade mark agents",
+    "from": "rule 125"
+   }
   },
   {
    "title": "SECOND SCHEDULE",
@@ -4715,7 +4764,11 @@
     "Registrar of Trade Marks.",
     "To,"
    ],
-   "page": 100
+   "page": 100,
+   "purpose": {
+    "text": "Procedure for giving notice",
+    "from": "rule 32"
+   }
   },
   {
    "title": "FORM 0-2",
@@ -4745,7 +4798,8 @@
     "Note._ Upon any change of ownership of this Trade Mark, or change in address, application",
     "should at once be made to register the change."
    ],
-   "page": 102
+   "page": 102,
+   "name": "Certificate of Registration of Trade Mark"
   },
   {
    "title": "FORM 0-3",
@@ -4789,7 +4843,8 @@
     "Registrar of the Trade Marks,",
     "Government of Pakistan."
    ],
-   "page": 102
+   "page": 102,
+   "name": "Notice of expiration of last Registration"
   },
   {
    "title": "THE FOURTH SCHEDULE",
@@ -5213,7 +5268,8 @@
     "_ Registration is for ten years from the date first above -mentioned and may then be renewed for a period of ten years, and also at the expiration of each period of ten years thereafter. (See section 35 of the Trade Marks Ordinance 2001 and rules 45-39(2)(b) of the Trade Marks Rules, 2003.",
     "Note.     Upon any change of ownership of this Trade Mark, or change in address, application should at once be made to register the change.",
     "_"
-   ]
+   ],
+   "name": "Certificate of Registration of Trade Mark"
   },
   {
    "title": "FORM O-3",
@@ -5233,7 +5289,8 @@
     "was registered on this............................................day  of ................................20......, in the Reg ister of trade mark agents maintained under rule 115 of the Trade Marks Rules, 2003.",
     "Registrar of the Trade Marks, .        Government of Pakistan.",
     "_                  _"
-   ]
+   ],
+   "name": "Notice of expiration of last Registration"
   }
  ],
  "numberingGaps": [

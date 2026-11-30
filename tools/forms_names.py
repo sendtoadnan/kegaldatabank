@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Give each schedule, annexure and form its printed name, read from the official PDF page it starts on.
 
-usage: python3 tools/forms_names.py [<id> ...] [--ocr] [--apply]
+usage: python3 tools/forms_names.py [<id> ...] [--ocr] [--crop] [--apply]
+  --crop: when nothing else gives a name, read the top half of the page again, enlarged three times
 
 For schedules whose title is only a label ("Annexure-B", "FORM-A [See rule 4(1)]", "Form P-1"), the name is read
 from the first lines of its PDF page (or of its own text when the PDF is not held): fee notes, letterheads, place
@@ -18,7 +19,7 @@ from pathlib import Path
 import fitz
 
 ROOT = Path(__file__).resolve().parent.parent
-args = [a for a in sys.argv[1:] if not a.startswith("--")]; APPLY = "--apply" in sys.argv; OCR = "--ocr" in sys.argv
+args = [a for a in sys.argv[1:] if not a.startswith("--")]; APPLY = "--apply" in sys.argv; OCR = "--ocr" in sys.argv; CROP = "--crop" in sys.argv
 OCRBIN = Path.home() / "Library/Caches/kegaldatabank-ocr/ocrpdf"
 
 def ocr_page(pdf, page):
@@ -26,6 +27,16 @@ def ocr_page(pdf, page):
         out = Path(d) / "p.txt"
         subprocess.run([str(OCRBIN), str(pdf), str(out), str(page), str(page)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         return [l for l in out.read_text().split("\n") if not l.startswith("<<<page")] if out.exists() else []
+
+def ocr_top(pdf, page, part=0.5, zoom=3):
+    """Step 2 of docs/FORMS_NAMING_STRATEGY.md: read only the top part of the page, enlarged, where headings sit."""
+    src = fitz.open(pdf); r = src[page - 1].rect
+    clip = fitz.Rect(r.x0, r.y0, r.x1, r.y0 + r.height * part)
+    out = fitz.open(); pg = out.new_page(width=clip.width * zoom, height=clip.height * zoom)
+    pg.show_pdf_page(pg.rect, src, page - 1, clip=clip)
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / "top.pdf"; out.save(f)
+        return ocr_page(f, 1)
 
 def from_label(lines, title):
     # the page may start with the end of the previous form: begin at this form's own label when it is on the page
@@ -116,7 +127,7 @@ total = 0
 for iid in ids:
     path = ROOT / "data/acts" / f"{iid}.json"; a = json.loads(path.read_text())
     sch = a.get("schedules") or []
-    todo = [x for x in sch if len(bare(x.get("title"))) < 6 and not x.get("name") or f"{iid}|{x.get('title')}" in MANUAL]
+    todo = [x for x in sch if len(bare(x.get("title"))) < 6 and not x.get("name") or f"{iid}|{x.get('title')}" in MANUAL or f"{iid}|{x.get('title')}|{x.get('page')}" in MANUAL]
     if not todo: continue
     pdf = ROOT / "sources/pdf" / a.get("sourcePdf", "-")
     doc = fitz.open(pdf) if a.get("sourcePdf") and pdf.exists() else None
@@ -126,7 +137,7 @@ for iid in ids:
         hand = MANUAL[k1] if k1 in MANUAL else MANUAL.get(k2)
         if hand is not None:
             # read by a person from the PDF page (tools/forms_names_manual.json); "" = no printed heading
-            if not hand: x.pop("name", None); got += 1; continue
+            if not hand: x.pop("name", None); x["noName"] = True; got += 1; continue      # the page prints no heading: keep the label
             x["name"] = hand; got += 1; total += 1; print(f"{iid[:34]:<34} {x['title'][:28]:<28} -> {hand}  (by hand)"); continue
         if rejected(iid, x["title"]): continue
         lines = []
@@ -136,6 +147,8 @@ for iid in ids:
         if not lines: lines = x.get("text") or []
         n = name_from(from_label(ocr_page(pdf, x["page"]), x["title"])) if OCR and doc and x.get("page") and OCRBIN.exists() else ""
         n = n or name_from(lines)
+        if not n and CROP and doc and x.get("page") and OCRBIN.exists():
+            n = name_from(from_label(ocr_top(pdf, x["page"]), x["title"]))
         if n:
             got += 1; total += 1
             print(f"{iid[:34]:<34} {x['title'][:28]:<28} -> {n}")
