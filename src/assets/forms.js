@@ -137,10 +137,22 @@
   });
   more.addEventListener('click', function () { shown += 80; renderResults(last, input.value); });
 
-  fetch(BASE + 'forms-index.json').then(function (r) { return r.json(); }).then(function (d) {
+  // loading the list: spinner, busy flag and the top bar; a failure offers a retry
+  results.setAttribute('aria-busy', 'true');
+  count.innerHTML = '<span class="ldb-spin" aria-hidden="true"></span> Loading the list of forms\u2026';
+  if (window.LDBBusy) window.LDBBusy.start();
+  var loadList = function () {
+    return fetch(BASE + 'forms-index.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+  };
+  loadList().then(function (d) {
+    results.setAttribute('aria-busy', 'false'); if (window.LDBBusy) window.LDBBusy.stop();
     rows = d.rows;
     rows.forEach(function (r) { r._h = (r.ty + ' ' + r.no + ' ' + r.t + ' ' + r.lt + ' ' + r.pt + ' ' + r.al).toLowerCase(); });
     var q0 = new URL(location.href).searchParams.get('q');
     if (q0) { input.value = q0; run(false); } else run(false);
-  }).catch(function () { count.textContent = 'The list of forms could not be loaded. Try again, or use the search page.'; });
+  }).catch(function () {
+    results.setAttribute('aria-busy', 'false'); if (window.LDBBusy) window.LDBBusy.stop();
+    count.innerHTML = 'The list of forms could not be loaded. Check your connection and <button type="button" class="linkish" id="ff-retry">try again</button>.';
+    var rb = document.getElementById('ff-retry'); if (rb) rb.addEventListener('click', function () { location.reload(); });
+  });
 })();

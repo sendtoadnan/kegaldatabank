@@ -168,6 +168,11 @@ window.LDB_UR = {
   'Show more': 'مزید دکھائیں',
   'Read it on the law page': 'قانون کے صفحے پر پڑھیں',
   'Open the form table': 'فارموں کی جدول کھولیں',
+  'Searching…': 'تلاش جاری ہے…',
+  'Searching': 'تلاش جاری ہے',
+  'Opening': 'کھولا جا رہا ہے',
+  'Loading the list of forms…': 'فارموں کی فہرست لوڈ ہو رہی ہے…',
+  'Search by meaning stopped. Ordinary search still works.': 'معنی کے لحاظ سے تلاش روک دی گئی۔ عام تلاش اب بھی کام کرتی ہے۔',
   // display menu and dynamic strings
   'Display': 'ڈسپلے',
   'Text size': 'متن کا سائز',

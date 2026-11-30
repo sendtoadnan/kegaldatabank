@@ -191,4 +191,4 @@ Updated whenever Claude asks for something or you report back. Status: Done / Pe
 | 115 | Claude | Find a form page built (1,053 forms, annexures, schedules and appendices; search by number, code or words) | Done 29 Nov 2026 |
 | 116 | Claude | Forms audit: all 42 remaining items triaged; 7 laws got their missing forms/schedules (Patents Rules 44 forms and others) | Done 30 Nov 2026 |
 | 117 | You | Save the 27 circulars/S.R.O.s listed in docs/REGISTER_MISSING_NOTICES.md from SECP's website (so the Companies Act register can link them) | Waiting |
-
+| 118 | Claude | Search progress feedback (preview approved 30 Nov 2026): index and AI model download progress, spinner after 0.3 s, skeleton rows, busy state and live-region announcements, result count and time, "Did you mean", retry on failure; also the palette, Find a form, the in-law filter and the home box | Done 30 Nov 2026 |

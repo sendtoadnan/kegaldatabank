@@ -4,6 +4,11 @@
   {
    "date": "2026-11-30",
    "kind": "Updated",
+   "text": "Search shows that it is working: download progress for the search index and the AI model, a spinner and placeholder rows while results load, the number of results and the time taken, a spelling suggestion and next steps when nothing matches, and a retry when the connection fails"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "Updated",
    "text": "Section lists of the Companies Act now show every notice the Notifications hub links to the section (made under it or affecting it) with kind, number, date, draft/amended/withdrawn status and PDF; every law page lists the other instruments of its subject; four broken notice links fixed"
   },
   {

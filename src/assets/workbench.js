@@ -122,7 +122,21 @@
   }
   function renderPalette() {
     var q = palInput.value.trim();
-    loadActs().then(function (acts) {
+    // the list of laws loads once; if that takes more than 0.3 s, the box shows a spinner and a "Searching…" row
+    var ready = false, box = palInput.parentNode;
+    var slow = setTimeout(function () {
+      if (ready) return;
+      box.classList.add('pal-busy');
+      palList.innerHTML = '<li class="pal-state" role="presentation"><span class="ldb-spin" aria-hidden="true"></span> Searching\u2026</li>';
+      palList.setAttribute('aria-busy', 'true');
+    }, 300);
+    loadActs().catch(function () {
+      ready = true; clearTimeout(slow); box.classList.remove('pal-busy'); palList.removeAttribute('aria-busy'); paletteData = null;
+      palList.innerHTML = '<li class="pal-state" role="presentation">The list of laws could not be loaded. Check your connection and type again, or press Enter to search.</li>';
+      return null;
+    }).then(function (acts) {
+      if (!acts) return;
+      ready = true; clearTimeout(slow); box.classList.remove('pal-busy'); palList.removeAttribute('aria-busy');
       var out = [], words = q.toLowerCase().split(/\s+/).filter(Boolean);
       if (!q) {
         load(K.hist, []).slice(0, 5).forEach(function (h) { out.push({ head: 'Recent', t: h.title, s: h.label || '', href: actUrl(h.act, h.anchor) }); });

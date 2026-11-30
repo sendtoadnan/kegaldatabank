@@ -844,9 +844,10 @@ ${body}
     <h1>Search the library</h1>
     <form class="searchbar" id="search-form" role="search">
       <label class="sr-only" for="q">Search</label>
-      <input id="q" name="q" type="search" placeholder="Words or phrases, or jump: &ldquo;s 204 CA 2017&rdquo;" autocomplete="off" autofocus>
-      <button type="submit">Search</button>
+      <span class="ldb-inbox"><input id="q" name="q" type="search" placeholder="Words or phrases, or jump: &ldquo;s 204 CA 2017&rdquo;" autocomplete="off" autofocus aria-describedby="search-status"><span class="ldb-in-spin" id="q-spin" hidden><span class="ldb-spin" aria-hidden="true"></span></span></span>
+      <button type="submit" id="q-go"><span class="ldb-spin" id="q-go-spin" aria-hidden="true" hidden></span><span id="q-go-t">Search</span></button>
     </form>
+    <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
     <aside class="facets" aria-label="Narrow the results">
     <div class="filters">
       <label>Practice area
@@ -869,7 +870,7 @@ ${body}
     <div class="search-body">
     <p class="muted small">Search by meaning finds sections on your topic even when the words differ: try a plain question such as <em>can a director borrow money from the company?</em> It runs on your own device, so what you type is not sent anywhere. The first use downloads about 35&nbsp;MB. It shows only the law's own text, but can miss sections, so do not rely on it alone.</p>
     <p class="muted small">Tips: use quotes for an exact phrase (<code>"proceeds of crime"</code>). All words must match. Laws and rules can be found by short names and topics too: see the <a href="search-guide.html">Search guide</a>.</p>
-    <div id="results" aria-live="polite"></div>
+    <div id="results" aria-busy="false"></div>
     </div>
     <section id="search-help" class="search-help">
       <h2>How to search</h2>
@@ -1557,7 +1558,10 @@ ${body}
       ];
     }),
   };
-  write('search-index.json', JSON.stringify(index));
+  const indexJson = JSON.stringify(index);
+  write('search-index.json', indexJson);
+  // its size, so the first search of a visit can show real download progress (the file itself is ~5 MB)
+  write('search-index-size.json', JSON.stringify({ bytes: Buffer.byteLength(indexJson) }));
 
   // Search by meaning: vectors are made on a local machine (tools/ai) and committed, so builds need no model.
   // A passage whose wording has changed has no vector until make_vectors is run again.
