@@ -979,8 +979,8 @@ ${body}
   // ---------- forms: every form, annexure, schedule and appendix of every instrument, found from one box ----------
   {
     const ROMAN = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8, IX: 9, X: 10, XI: 11, XII: 12, XIII: 13, XIV: 14, XV: 15, XVI: 16, XVII: 17, XVIII: 18, XIX: 19, XX: 20 };
-    const ORD = { FIRST: 1, SECOND: 2, THIRD: 3, FOURTH: 4, FIFTH: 5, SIXTH: 6, SEVENTH: 7, EIGHTH: 8, NINTH: 9, TENTH: 10 };
-    const SCH = /^\s*\[?\s*(?:THE\s+)?(?:(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH)\s+SCHEDULE|(FORM|ANNEXURE|ANNEX|APPENDIX|SCHEDULE)[\s\-–:.]*(?:NO\.?\s*)?([A-Z]{1,3}\s?[-–]\s?[0-9IVXl]{1,4}|[0-9]{1,3}[A-Z]?(?:[-–.][0-9]+)?|[IVXl]{1,5}|[A-Z]))(?![A-Za-z0-9])/i;
+    const ORD = { FIRST: 1, SECOND: 2, THIRD: 3, FOURTH: 4, FIFTH: 5, SIXTH: 6, SEVENTH: 7, EIGHTH: 8, NINTH: 9, TENTH: 10, ELEVENTH: 11, TWELFTH: 12 };
+    const SCH = /^\s*\[?\s*(?:THE\s+)?(?:(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|ELEVENTH|TWELFTH)\s+SCHEDULE|(FORM|ANNEXURE|ANNEX|APPENDIX|SCHEDULE)[\s\-–:.]*(?:NO\.?\s*)?([A-Z]{1,3}\s?[-–]\s?[0-9IVXl]{1,4}|[0-9]{1,3}[A-Z]?(?:[-–.][0-9]+)?|[IVXl]{1,5}|[A-Z]))(?![A-Za-z0-9])/i;
     const KIND = { FORM: 'Form', ANNEXURE: 'Annexure', ANNEX: 'Annexure', APPENDIX: 'Appendix', SCHEDULE: 'Schedule' };
     // "IX", "9", "EE-II", "EE-2" all become one comparable key
     const nkey = (x) => {
