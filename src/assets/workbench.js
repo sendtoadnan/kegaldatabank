@@ -572,7 +572,16 @@
     initial();
     var t0 = targetEl(); if (t0) setTimeout(function () { t0.scrollIntoView(); }, 50);
     window.addEventListener('hashchange', function () { var t = targetEl(); if (t) { openFor(t); syncToc(t); t.scrollIntoView(); } });
-    $$('[data-fold-all]').forEach(function (b) { b.addEventListener('click', function () { var on = b.dataset.foldAll === 'expand'; all.forEach(function (d) { d.open = on; }); }); });
+    // Expand all / Collapse all: one listener for the whole page, so buttons added or re-drawn later (parts loaded late,
+    // the Urdu dictionary rewriting the page) still work; the folds are found when the button is pressed, and the
+    // Contents sidebar groups and the lists inside each fold (rules under a law on the home page) follow the text
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('[data-fold-all]'); if (!b) return;
+      e.preventDefault();
+      var on = b.dataset.foldAll === 'expand';
+      $$('details.fold, details.toc-fold, details.fold .act-kids > details').forEach(function (d) { if (d.open !== on) d.open = on; });
+      if (!on) b.scrollIntoView({ block: 'nearest' });   // the page gets shorter: keep the buttons in view
+    });
     ['idx-filter', 'guide-filter', 'toc-filter'].forEach(function (id) {
       var box = document.getElementById(id); if (!box) return;
       box.addEventListener('input', function () { if (box.value.trim()) { all.forEach(function (d) { d.open = true; }); tocFolds.forEach(function (d) { d.open = true; }); } else initial(); });
