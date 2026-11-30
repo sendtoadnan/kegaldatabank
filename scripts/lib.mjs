@@ -122,7 +122,8 @@ export function citation(act, no, section) {
 
 // Duplicate numbers get a suffix ("12-2") for uniqueness; readers see the printed number.
 export function displayNo(no) {
-  return String(no).replace(/-\d+$/, '');
+  // only after an ordinary number ("12-2", "5A-2"); coded numbers such as SBP's "R-1" keep their hyphen
+  return String(no).replace(/^(\d+[A-Za-z]*)-\d+$/, '$1');
 }
 
 export const FN_RE = /\{fn:([^}]+)\}/g;
