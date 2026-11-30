@@ -4562,7 +4562,8 @@
     "(a) Insert full name, address and nationality of the applicant.",
     "(b) Signature of the applicant."
    ],
-   "page": 98
+   "page": 98,
+   "name": "Restoration of the Trade Mark abandoned for non-compliance of the requirements of the Registry"
   },
   {
    "title": "FORM TMA-1",
@@ -4626,7 +4627,8 @@
     "agent or an advocate practicing before the Trade marks Registry or, as the case",
     "may be, of the post held in the Trade Marks Registry, may be specified.]"
    ],
-   "page": 98
+   "page": 98,
+   "name": "Application for registration as a trade mark agent"
   },
   {
    "title": "FORM TMA-2",
@@ -4725,7 +4727,8 @@
     "registered",
     "agent"
    ],
-   "page": 100
+   "page": 100,
+   "noName": true
   },
   {
    "title": "FORM O-1",
@@ -4771,7 +4774,7 @@
    }
   },
   {
-   "title": "FORM 0-2",
+   "title": "FORM O-2",
    "text": [
     "GOVERNMENT OF PAKISTAN",
     "THE TRADE MARKS REGISTRY, KARACHI",
@@ -4802,7 +4805,7 @@
    "name": "Certificate of Registration of Trade Mark"
   },
   {
-   "title": "FORM 0-3",
+   "title": "FORM O-3",
    "text": [
     "GOVERNMENT OF PAKISTAN",
     "THE TRADE MARKS REGISTRY, KARACHI",
@@ -5255,42 +5258,6 @@
    ],
    "page": 112,
    "name": "List of Associations referred to in rule 101(1)"
-  },
-  {
-   "title": "FORM O-2",
-   "page": 102,
-   "text": [
-    "GOVERNMENT OF PAKISTAN THE TRADE MARKS REGISTRY, KARACHI TRADE MARKS ORDINANCE, 2001 Certificate of Registration of Trade Mark. Section 33(4) TRADE MARK No............................",
-    "Dated.............................",
-    "Certified  that  the  Trade  Mark,  of  which  a  representation  is  annexed  hereto  has  been registered  in  the  name  of.................................................................... ............................................  in class    ....................................    under    No................................................................   as    of    the    date ........................................................................ in  respect  of .....................................................................",
-    "Sealed at my direction, this ..................................................  day of ..................... 200.....",
-    "Registrar of Trade Marks.",
-    "_ Registration is for ten years from the date first above -mentioned and may then be renewed for a period of ten years, and also at the expiration of each period of ten years thereafter. (See section 35 of the Trade Marks Ordinance 2001 and rules 45-39(2)(b) of the Trade Marks Rules, 2003.",
-    "Note.     Upon any change of ownership of this Trade Mark, or change in address, application should at once be made to register the change.",
-    "_"
-   ],
-   "name": "Certificate of Registration of Trade Mark"
-  },
-  {
-   "title": "FORM O-3",
-   "page": 102,
-   "text": [
-    "GOVERNMENT OF PAKISTAN THE TRADE MARKS REGISTRY, KARACHI TRADE MARKS ORDINANCE, 2001 Notice of expiration of last Registration. Section 35(2) registered Trade Mark No............................",
-    "Class.......................",
-    "Notice is hereby given as required in section 35(2) of the Trade Marks Ordinance, 2001, that the registration of the aforesaid trade mark will expire on .....................................................  and that the  registration  can  be  renewed  for  a  further  period  of  ten  years  on  receipt  in  this  off ice  of an application    on    the    enclosed    form    TM-12    accompanied    by    the    prescribed    fee        of Rs..............................................  on or before the said date.",
-    "Dated this............................day of...................20.....",
-    "Registrar of Trade Marks.",
-    "_ FORM O-4.",
-    "Fee : See entry No.63 of the Firs t Schedule No............................",
-    "This               is",
-    "GOVERNMENT OF PAKISTAN",
-    "MINISTRY OF COMMERCE TRADE MARKS ORDINANCE, 2001 Certificate of Registration as a trade mark agent [Rule 121]",
-    "to               certify              that..................................................                  of ...........................................................................................",
-    "was registered on this............................................day  of ................................20......, in the Reg ister of trade mark agents maintained under rule 115 of the Trade Marks Rules, 2003.",
-    "Registrar of the Trade Marks, .        Government of Pakistan.",
-    "_                  _"
-   ],
-   "name": "Notice of expiration of last Registration"
   }
  ],
  "numberingGaps": [

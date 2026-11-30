@@ -477,7 +477,11 @@
         ">(b) Date of receipt by post",
         ">(c) Registration number",
         ">(d) Signature of the Registrar"
-      ]
+      ],
+      "purpose": {
+        "text": "Particulars to be appended to the appeal by the appellant",
+        "from": "Schedule II, Form-A"
+      }
     },
     {
       "title": "FORM-B BEFORE THE APPELLATE BENCH NO. COMPETITION COMMISSION OF PAKISTAN",

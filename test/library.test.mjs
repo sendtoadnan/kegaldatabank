@@ -152,6 +152,15 @@ test('extracted instruments have complete, ordered numbering', () => {
   const { acts } = loadLibrary();
   for (const a of acts.filter((x) => x.sourcePdf && !x.pdfOnly)) {
     const nos = a.parts.flatMap((p) => p.sections.map((s) => s.no));
+    if (a.numbering === 'codes') {
+      // regulations numbered by series ("R-1", "G-1", "O-1", as in SBP Prudential Regulations): each series in order, no gaps
+      const series = {};
+      for (const n of nos) { const m = /^([A-Z]{1,3})-(\d+)$/.exec(n); if (m) (series[m[1]] = series[m[1]] || []).push(+m[2]); }
+      assert.ok(Object.keys(series).length, `${a.id}: no coded regulations`);
+      for (const [k, v] of Object.entries(series)) assert.deepEqual(v, v.map((_, i) => i + 1), `${a.id}: series ${k} not 1..${v.length} in order`);
+      assert.equal(new Set(nos).size, nos.length, `${a.id}: duplicate provision numbers`);
+      continue;
+    }
     const base = nos.map((n) => parseInt(n, 10));
     for (let i = 1; i < base.length; i++) assert.ok(base[i] >= base[i - 1], `${a.id}: ${nos[i]} follows ${nos[i - 1]}`);
     const have = new Set(base);

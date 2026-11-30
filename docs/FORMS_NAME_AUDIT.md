@@ -2,13 +2,14 @@
 
 Made by `tools/forms_name_audit.py`: the words of each name Find a form shows are looked for on the item's official PDF page (and the next), in the text layer and, where needed, in the page read by Apple Vision. Items without a PDF page are checked against their own text. ok = at least 80% of the name's words are on the page.
 
-**791 named items: mismatch 4, no-pdf-page 25, ok 758, partly 4**
+**838 named items: mismatch 5, no-pdf-page 25, ok 804, partly 4**
 
 | Verdict | Instrument | Item | Page | Words found | Name shown | Words not found |
 |---|---|---|---|---|---|---|
 | mismatch | companies-court-rules-1997 | Appendix I | 64 | 0% | Forms | forms |
 | mismatch | companies-court-rules-1997 | Appendix II | 210 | 0% | Statements of receipts and payments | statements receipts payments |
 | mismatch | foreign-exchange-manual | Appendix IV | 1 | 0% | List of Authorized Dealers | list authorized dealers |
+| mismatch | foreign-exchange-manual | Appendix V | 1 | 0% | Statement of cancelled/unutilized L/Cs with forward cover | statement cancelled unutilized forward cover |
 | mismatch | securities-act-2015 | The Schedule | 127 | 0% | repeals | repeals |
 | no-pdf-page | foreign-exchange-manual | Appendix III-1 | — | 28% | NOTIFICATION NO. F.E. 21/48-SB DATED THE 1ST JULY, 1948 — Export of jewellery to Acceding  | notification dated july export acceding |
 | no-pdf-page | foreign-exchange-manual | Appendix III-2 | — | 71% | NOTIFICATION NO. F.E. 28/49-SB DATED THE 14TH MAY, 1949 — Import of gold and silver in tra | may import |
@@ -39,10 +40,3 @@ Made by `tools/forms_name_audit.py`: the words of each name Find a form shows ar
 | partly | companies-easy-exit-regulations-2014 | FORM EE-III | 7 | 50% | Declaration/ indemnity [See Regulation 3(1)(c)] | declaration indemnity |
 | partly | credit-bureau-rules-2016 | FORM B | 5 | 75% | Declaration of fidelity and secrecy in terms of section 28(2) of the Credit Bureaus Act, 2 | declaration terms |
 | partly | geographical-indications-rules-2020 | FORM GI-03 | 39 | 75% | Advertisement for registration of authorised user | registration |
-
-## Reviewed by hand (1 Dec 2026)
-- **mismatch, but right:** Companies (Court) Rules Appendix I "Forms" and Appendix II "Statements of receipts and payments" (pages 64 and 210 are correct; the names are our own descriptions of what each appendix holds, not headings); Securities Act Schedule "repeals (section 178)" (the page is a table "Short title / Extent of repeal"); Foreign Exchange Manual Appendix IV "List of Authorized Dealers" (printed on page 1 of its own PDF: the audit read it from the Manual's PDF).
-- **partly, but right:** the missing words are misread on the scan itself (Credit Bureau Rules Form B "DĘCLARATION … IN TERM$", Geographical Indications GI-03 "REGISTRAȚION", Easy Exit EE-III); AML Act Schedule I "Predicate offences" is the subject named by section 2(xxvi), not a printed heading.
-- **no-pdf-page:** Foreign Exchange Manual Appendix III notifications (titles as published by the State Bank on its web page) and three items whose reference "[see …]" ends the title; nothing to correct.
-- **Fixed by this audit:** Foreign Exchange Manual Appendix V "Form 8" on page 174 is Form 89 (the PDF prints "8 9"); 72 Appendix V forms had no name although each page prints one (now named); 40 names from earlier passes corrected on 1 Dec 2026 (split words, letterheads, misread scans).
-- **Duplicates to merge (for a person):** Trade Marks Rules "FORM 0-2"/"FORM O-2" and "FORM 0-3"/"FORM O-3" are the same two forms read twice (text layer and recognition); both carry the printed name.
