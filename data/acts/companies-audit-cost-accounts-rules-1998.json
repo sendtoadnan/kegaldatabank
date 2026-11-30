@@ -9,7 +9,7 @@
  ],
  "aliases": [],
  "amendedUpToLabel": "As published on SECP's website",
- "status": "in-force",
+ "status": "repealed",
  "source": {
   "name": "Securities and Exchange Commission of Pakistan",
   "url": "https://www.secp.gov.pk/document/the-companies-audit-of-cost-accounts-rules-1998/"
@@ -76,11 +76,13 @@
    ]
   }
  ],
- "caution": "Made under the repealed Companies Ordinance 1984; applicability under the Companies Act 2017 is to be confirmed.",
+ "caution": "Repealed by regulation 8(a) of the Companies (Maintenance and Audit of Cost Accounts) Regulations, 2020. Kept for matters of earlier periods.",
  "schedules": [
   {
    "title": "Appendix-Ii",
-   "page": 4
+   "page": 4,
+   "name": "Cost auditors' report"
   }
- ]
+ ],
+ "replacedBy": "companies-cost-accounts-regulations-2020"
 }

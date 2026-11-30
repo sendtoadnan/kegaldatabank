@@ -9,7 +9,7 @@
  ],
  "aliases": [],
  "amendedUpToLabel": "As published on SECP's website",
- "status": "in-force",
+ "status": "repealed",
  "source": {
   "name": "Securities and Exchange Commission of Pakistan",
   "url": "https://www.secp.gov.pk/document/companies-general-provisions-and-forms-regulations-2018/"
@@ -696,7 +696,8 @@
     "4. In case a body corporate is a member, NIC number may be omitted to be given.",
     "5. In case of foreign nationals, indicate “passport number” in the space provided for “NIC No.” Pakistani nationals will only indicate “NIC No.”",
     "6. This form is to be filed within 30 days of the date indicated in S.No.1.4"
-   ]
+   ],
+   "name": "Annual return of company not having share capital"
   },
   {
    "title": "Form C",
@@ -722,7 +723,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Annual return of companies in case there is no change of particulars since last annual return filed with the registrar"
   },
   {
    "title": "Form D",
@@ -752,7 +754,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Annual return of inactive company"
   },
   {
    "title": "FORM 1",
@@ -783,7 +786,8 @@
     "CERTIFICATE OF RECEIPT OF SUBSCRIPTION MONEY [Section 17(3) and Regulation 4]",
     "Page 37 of 99 I / We have examined the record of M/S <Name of company>, and it is, hereby, verified that a total amount of Rs. < amount> has been received by the company on account of subscription money as per following details:",
     "S.NO Name of Subscriber Shares agreed to be taken as per Memorandum of Association Amount received by the company date of receipt No Par value Signature: ________________________ Name: ___________________________ Date: ____________________________"
-   ]
+   ],
+   "name": "Receipt of subscription money"
   },
   {
    "title": "Form 2",
@@ -824,7 +828,8 @@
     "NOCs (original) of registered charge holders/creditors.",
     "5.",
     "In case of conversion of a company limited by guarantee to a company limited by shares, particulars of persons who have agreed to take shares in the proposed capital of the company along with number of shares against each."
-   ]
+   ],
+   "name": "Application for conversion of status of"
   },
   {
    "title": "FORM 2A",
@@ -861,7 +866,8 @@
     "A copy of the order of the Commission, allowing the conversion.",
     "3.",
     "In case of conversion of a company limited by guarantee to a company limited by shares, auditors’ certificate verifying receipt of consideration money on the format of Appendix to Form 3."
-   ]
+   ],
+   "name": "Filing of altered memorandum and articles of association after approval of the commission for conversion of status of"
   },
   {
    "title": "FORM 3",
@@ -935,7 +941,8 @@
     "APPENDIX TO FORM 3 (On letterhead of practicing chartered accountant/cost and management accountant) AUDITORS’ CERTIFICATE VERIFYING RECEIPT OF CONSIDERATION MONEY [Section 70(1) and Regulations 4 & 12]",
     "I / We have examined the record of M/S <Name of company>, and it is, hereby, reported that a total amount of Rs. < amount> has been received on account of consideration money against allotment of <# Number of shares > each of <Face value > by the company and shares have been issued to each allottee.",
     "Signature: ________________________ Name: ___________________________ Date: _____________________________ Page 44 of 99"
-   ]
+   ],
+   "name": "Return of allotments of shares"
   },
   {
    "title": "Form 3A",
@@ -970,7 +977,8 @@
     "3.3 Signature",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Change of more than twenty five percent in shareholding or membership or voting rights"
   },
   {
    "title": "Form 4",
@@ -1002,7 +1010,8 @@
     "Copy of the Special Resolution",
     "2.",
     "Amended/revised Copy of the Memorandum of Association"
-   ]
+   ],
+   "name": "Intimation about principal line of business or change therein"
   },
   {
    "title": "Form 5",
@@ -1041,7 +1050,8 @@
     "No objection certificate from relevant department of the Commission or other relevant authority, where applicable.",
     "5.",
     "No objection certificate from all registered creditors."
-   ]
+   ],
+   "name": "Petition for alteration of memorandum"
   },
   {
    "title": "Form 6",
@@ -1072,7 +1082,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Notice of consolidation, division or sub-division of shares, specifying the shares so consolidated, divided or sub-divided or the cancellation of…"
   },
   {
    "title": "Form 7",
@@ -1108,7 +1119,8 @@
     "Page 51 of 99",
     "1.",
     "Amended Memorandum of Association and if applicable, copy of articles of association."
-   ]
+   ],
+   "name": "Notice of alteration in share capital"
   },
   {
    "title": "Form 8",
@@ -1135,7 +1147,8 @@
     "2. Copy of NOC of registered creditors",
     "3. Amended copy of the memorandum of association and if applicable, copy of articles of association",
     "4. Name availability letter"
-   ]
+   ],
+   "name": "Application for change of name"
   },
   {
    "title": "Form 9",
@@ -1160,7 +1173,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Notice of the court’s order disallowing / confirming the variations of the rights of holders of/special class of shares"
   },
   {
    "title": "Form 10",
@@ -1203,7 +1217,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date Page 55 of 99"
-   ]
+   ],
+   "name": "Particulars of mortgages, charges, pledge, etc"
   },
   {
    "title": "Form 11",
@@ -1236,7 +1251,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date Page 57 of 99"
-   ]
+   ],
+   "name": "Particulars of mortgage or charge subject to which property has been acquired"
   },
   {
    "title": "Form 12",
@@ -1251,7 +1267,8 @@
     "Gist of the terms or conditions or extent or operation relating to the mortgaged, charged, etc.",
     "Names address and description of the mortgagees or trustees for the redeemable capital or debentures or persons entitled to charges Particulars relating to issue of redeemable capital debentures of the series Total amount secured by series of debenture / redeemabl e capital Date and amount of each issue of the series / redeemable capital Dates of resolutions authorizing the issue of the series / redeemable capital Date and description of covering deed Particulars of modification of mortgage, charge etc.",
     "Memorandum of satisfaction Receiver / manager Date of Registration of modification Date of brief description of instrument of modification Brief particulars of nature and extent of modification Amount Nature Date of satisfaction Names, address and date of appointment Mode of appointment Date of ceasing to act Page 58 of 99"
-   ]
+   ],
+   "name": "Register of Mortgages, charges, pledge etc., to be maintained by a company"
   },
   {
    "title": "Form 13",
@@ -1286,7 +1303,8 @@
     "3.5 Date Enclosures:",
     "1.",
     "Copy of verified deed, if any"
-   ]
+   ],
+   "name": "Registration of entire series of debentures/redeemable capital"
   },
   {
    "title": "Form 14",
@@ -1314,7 +1332,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Particulars of an issue of redeemable capital / debentures in a series when more than one issue in the series is made"
   },
   {
    "title": "FORM 15",
@@ -1370,7 +1389,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Notice of appointment or change of nominee or change in his particulars"
   },
   {
    "title": "Form 17",
@@ -1401,7 +1421,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Memorandum of complete satisfaction of mortgage, charge, pledge, etc"
   },
   {
    "title": "Form 18",
@@ -1434,7 +1455,8 @@
     "3.2 Name of person giving notice Page 66 of 99",
     "3.3 Signatures Day Month Year",
     "3.4 Date"
-   ]
+   ],
+   "name": "Notice of appointment/cessation of receiver or manager"
   },
   {
    "title": "Form 19",
@@ -1457,7 +1479,8 @@
     "3.2 Name of Receiver/Manager",
     "3.3 Signatures Day Month Year",
     "3.4 Date Page 67 of 99"
-   ]
+   ],
+   "name": "Notice to be given by receiver /manager on ceasing to act as such"
   },
   {
    "title": "Form 20",
@@ -1490,7 +1513,8 @@
     "3.2 Name of Receiver/ Manager",
     "3.3 Signatures Day Month Year",
     "3.4 Date"
-   ]
+   ],
+   "name": "Receiver or manager’s abstract of receipts and payments"
   },
   {
    "title": "Form 21",
@@ -1514,7 +1538,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Notice of situation of registered office or any change therein"
   },
   {
    "title": "FORM 22",
@@ -1550,7 +1575,8 @@
     "3.5 Date Enclosures:",
     "1.",
     "Evidence of receipt of amount of minimum subscription by the Company"
-   ]
+   ],
+   "name": "Declaration regarding compliance with the conditions of section 19 of the companies act, 2017 before commencing business in case of a company…"
   },
   {
    "title": "FORM 23",
@@ -1586,7 +1612,8 @@
     "Statement in Lieu of Prospectus",
     "2.",
     "Evidence of receipt of amount of minimum subscription by the Company"
-   ]
+   ],
+   "name": "Declaration before commencing business in case of a company filing statement in lieu of prospectus"
   },
   {
    "title": "Form 24",
@@ -1613,7 +1640,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Notice of rectification of register of members/directors"
   },
   {
    "title": "Form 25",
@@ -1684,7 +1712,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Statutory report"
   },
   {
    "title": "Form 26",
@@ -1716,7 +1745,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Special resolution"
   },
   {
    "title": "FORM 27 [Section 315(5) and Regulation 4]",
@@ -1760,7 +1790,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Consent to act as director / chief executive"
   },
   {
    "title": "Form 29",
@@ -1803,7 +1834,8 @@
     "3.3 Signatures Page 83 of 99",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Particulars of directors and officers, including the chief executive, secretary, chief financial officer, auditors and legal adviser or of any…"
   },
   {
    "title": "Form 30",
@@ -1833,7 +1865,8 @@
     "(ix) Name of registration authority of foreign company or body corporate Page 84 of 99",
     "(x) Country of incorporation of foreign company or body corporate * Add additional columns for more companies, if needed.",
     "Signature Name of Signatory Date Day Month Year Page 85 of 99"
-   ]
+   ],
+   "name": "Notification of particulars of beneficial ownership to the company"
   },
   {
    "title": "Form 31",
@@ -1871,7 +1904,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Return containing particulars of substantial shareholders /officers for companies’ global register of beneficial ownership"
   },
   {
    "title": "Form 32",
@@ -1903,7 +1937,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date Page 89 of 99"
-   ]
+   ],
+   "name": "Return containing particulars of companies for companies’ global register of beneficial ownership"
   },
   {
    "title": "Form 33",
@@ -1929,7 +1964,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Page 90 of 99 Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Notice of address at which books of accounts are maintained"
   },
   {
    "title": "Form 34",
@@ -1951,7 +1987,8 @@
     "2.3.7 Share holders holding 10%",
     "2.3.8 General Public Page 91 of 99 a.  Local b.  Foreign",
     "2.3.9 Others (to be specified) Note: In case there are more than one class of shares carrying voting rights, the information regarding each such class shall be given separately."
-   ]
+   ],
+   "name": "Pattern of shareholding"
   },
   {
    "title": "FORM 36",
@@ -1986,7 +2023,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Notice to dissenting shareholders"
   },
   {
    "title": "FORM 37",
@@ -2054,7 +2092,8 @@
     "2.21.3 Less_____________",
     "2.21.4 Intangible assets and any other amount required to be deducted (vide note above) _ _ _ _ _ _ _ _ _ _ _ _ _ _",
     "2.21.5 Net worth as on…………………"
-   ]
+   ],
+   "name": "Information to be furnished in relation to any offer of a scheme or contract involving the transfer of shares or any class of shares in the…"
   },
   {
    "title": "Form 38",
@@ -2081,7 +2120,8 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date"
-   ]
+   ],
+   "name": "Application for obtaining status of inactive company"
   },
   {
    "title": "Form 39",
@@ -2106,8 +2146,10 @@
     "3.3 Signatures",
     "3.4 Registration No of Authorized Intermediary, if applicable Day Month Year",
     "3.5 Date CLD/CCD/PR (17)/2017"
-   ]
+   ],
+   "name": "Application for conversion of status from inactive to active company"
   }
  ],
- "caution": "Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form."
+ "caution": "Repealed by regulation 148(1)(ii) of the Companies Regulations, 2024: in part from 12 February 2024 (a few regulations and forms were at first kept), and wholly by S.R.O. 459(I)/2025 of 26 March 2025. Its forms are replaced by the forms of the Companies Regulations, 2024 (for example Form 29, particulars of directors and officers, is now Form 9). Kept for matters of earlier periods. Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form.",
+ "replacedBy": "companies-regulations-2024"
 }

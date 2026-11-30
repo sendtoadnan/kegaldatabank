@@ -9,7 +9,7 @@
  ],
  "aliases": [],
  "amendedUpToLabel": "As published on SECP's website",
- "status": "in-force",
+ "status": "repealed",
  "source": {
   "name": "Securities and Exchange Commission of Pakistan",
   "url": "https://www.secp.gov.pk/document/book-building-regulations-2015/"
@@ -449,7 +449,8 @@
  "schedules": [
   {
    "title": "Appendix-A",
-   "page": 17
+   "page": 17,
+   "name": "Disclosures to be made in the Prospectus"
   },
   {
    "title": "Appendix-B",
@@ -457,11 +458,13 @@
   },
   {
    "title": "Appendix-C",
-   "page": 20
+   "page": 20,
+   "name": "Record to be maintained by the Designated Institution"
   },
   {
    "title": "Annexure-A",
-   "page": 22
+   "page": 22,
+   "name": "Information and documents to be submitted along with application under regulation 15"
   },
   {
    "title": "Annexure-B",
@@ -489,7 +492,8 @@
     "2.",
     "Unless restricted, suspended or cancelled this certificate of registration is valid for one year from the date of its issuance.",
     "For and on behalf of the Securities and Exchange Commission of Pakistan (authorized signatory) *** Page 26 of 29"
-   ]
+   ],
+   "name": "Certificate of registration as a book runner"
   },
   {
    "title": "SCHEDULE I [regulation 16 & 18]",
@@ -506,7 +510,8 @@
     "(3) Fee prescribed at serial No. 1 (b) above shall be paid by the Book Runner at the time of filing application for renewal of its registration under regulation 17.",
     "(4) All the fees indicated above shall be paid through pay order or demand draft or a bank challan in favour of the Securities and Exchange Commission of Pakistan.",
     "*** Page 27 of 29"
-   ]
+   ],
+   "name": "F e e s"
   },
   {
    "title": "FORM C [regulations 18]",
@@ -518,7 +523,8 @@
     "Pursuant to the decision of the board of directors (BoD) of …. [name of the applicant]..... taken in its meeting held on ……[date of meeting]….., we hereby apply for renewal of registration as a Book Runner under regulation 17 of the Book Building Regulation, 2015 (the Regulations). The information and documents mentioned at Annexure-B of these Regulations and the document evidencing payment of the renewal fee are attached herewith.",
     "Date: ____________________ Signature:_________________ Place: ____________________ Name of the chief executive officer, the company secretary or the chief financial officer duly authorized by the BoD through a resolution for signing and submission of this application.",
     "*** Page 29 of 29"
-   ]
+   ],
+   "name": "Application for grant of renewal of certificate of registration as a book runner"
   },
   {
    "title": "FORM D [regulation 18]",
@@ -533,8 +539,10 @@
     "2.",
     "Unless cancelled, restricted or suspended this renewal of the certificate of registration is valid for a period of one year from the date of issue provided that the applicant remains eligible under the Regulations for registration as a Book Runner.",
     "For and on behalf of the Securities and Exchange Commission of Pakistan Authorized Signatory ________________________________________________________________________________ F.No.SMD/CIW/Misc./14/2007 (Bushra Aslam) Secretary to the Commission"
-   ]
+   ],
+   "name": "Certificate of renewal of registration as a book runner"
   }
  ],
- "caution": "Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form."
+ "caution": "Repealed by regulation 25(1)(i) of the Public Offering Regulations, 2017. Kept for matters of earlier periods. Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form.",
+ "replacedBy": "public-offering-regulations-2017"
 }

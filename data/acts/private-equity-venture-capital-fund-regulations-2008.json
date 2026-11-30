@@ -9,7 +9,7 @@
  ],
  "aliases": [],
  "amendedUpToLabel": "As published on SECP's website",
- "status": "in-force",
+ "status": "repealed",
  "source": {
   "name": "Securities and Exchange Commission of Pakistan",
   "url": "https://www.secp.gov.pk/document/private-equity-and-venture-capital-fund-regulations-2008/"
@@ -616,11 +616,12 @@
    ]
   }
  ],
- "caution": "Likely superseded by the Private Funds Regulations 2015; to be confirmed. Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form.",
+ "caution": "Repealed by regulation 17 of the Private Funds Regulations, 2015 (with a one-year transition for existing fund management companies). Kept for matters of earlier periods. Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form.",
  "schedules": [
   {
    "title": "Annexure A",
-   "page": 30
+   "page": 30,
+   "name": "Information to be provided by Promoters, proposed director and proposed chief executive of the FMC"
   },
   {
    "title": "Annexure B",
@@ -667,7 +668,8 @@
     "(Name of the applicant) Authorized signatory .............................. ……................",
     "(Name)             (Signatures) Date:",
     "Place:"
-   ]
+   ],
+   "name": "Application for registration by a foreign entity when only foreign money is to be invested instructions"
   },
   {
    "title": "SCHEDULE I [See Rules 4, 5, 7A and Regulations 6, 10 & 32]",
@@ -678,7 +680,8 @@
     "SUBJECT OF APPLICATION AMOUNT (RS.) Form I Application for permission to form an FMC 500,000 Form II Application for license to provide PE & VC Fund Management Services 250,000 Form IV Application for renewal of license to provide PE & VC Fund Management Services 250,000 B) Application Fee under these Regulations: (Regulations 6 and 10) Form",
     "SUBJECT OF APPLICATION AMOUNT (RS.) Form III Application for registration as a Fund 1,000,000 Form I Application for registration of a Fund 1,000,000 C) Other Fees: (Regulation 33)",
     "HEAD OF FEE AMOUNT (RS.) Supervisory Fee for the FMC 250,000"
-   ]
+   ],
+   "name": "Amount of Fees"
   },
   {
    "title": "SCHEDULE II [See Regulation 3(c)]",
@@ -750,7 +753,8 @@
     "6.",
     "Names of persons on the board of the FMC who are related to the applicant.",
     "FITNESS & PROPRIETARY OF KEY EXECUTIVES Signature_________________________________________________________ *use additional sheets if required"
-   ]
+   ],
+   "name": "Fit and proper criteria application and scope"
   },
   {
    "title": "SCHEDULE III [See Regulation 9(b)]",
@@ -781,7 +785,8 @@
     "21) Procedure for change of Trustee;",
     "22) Utilization of Investible Fund; and",
     "23) Arbitration."
-   ]
+   ],
+   "name": "Contents of the Trust Deed of the Fund"
   },
   {
    "title": "SCHEDULE IV [See Regulation 28]",
@@ -812,7 +817,8 @@
     "21) Exit method for Eligible Investors.",
     "22) Disclosures required under these Regulations.",
     "23) Any other information that the Commission may specify."
-   ]
+   ],
+   "name": "Contents of Placement Memorandum"
   },
   {
    "title": "SCHEDULE V [See Regulation 21(b)]",
@@ -824,7 +830,8 @@
     "a. I have examined the Constitutive Documents carefully and I understand that investment in this Private Equity and Venture Capital Fund (i.e. STATE NAME OF THE FUND) may involve risks which I am willing to undertake;",
     "b. the Units of the Fund have not been recommended by the SECP and in making an investment decision, I will rely on my own judgement of the Private Equity and Venture Capital Fund and the terms of the offer including the merits and risks involved.",
     "________________________________ Name, if individual ________________________________ Signature, if individual ________________________________ Name, if entity By: _____________________________ Title: ____________________________ ________________________________ Seal, if entity"
-   ]
+   ],
+   "name": "Declaration by eligible investor"
   },
   {
    "title": "SCHEDULE VI [See Regulation 29]",
@@ -841,7 +848,8 @@
     "7)  Governing law.",
     "8) Arbitration.",
     "9) Exit Mechanism for the Holder."
-   ]
+   ],
+   "name": "Contents of Subscription Agreement"
   },
   {
    "title": "SCHEDULE VII [See Regulation 34]",
@@ -860,7 +868,9 @@
     "In Schedule 1, part B the words “Application for registration as a Venture Capital Fund” shall be deleted.",
     "Non-Banking Finance Companies and Notified Entities Regulations, 2007.",
     "In Schedule 1, part B the letter and figure “Rs. 500,000” shall be deleted."
-   ]
+   ],
+   "name": "Enactment repeal"
   }
- ]
+ ],
+ "replacedBy": "private-funds-regulations-2015"
 }

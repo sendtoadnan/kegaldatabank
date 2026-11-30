@@ -6084,7 +6084,8 @@
   },
   {
    "title": "Form STR-4",
-   "page": 171
+   "page": 171,
+   "name": "Stocks declaration form"
   },
   {
    "title": "Form STR-5",
@@ -6096,7 +6097,8 @@
   },
   {
    "title": "Form STR-7",
-   "page": 174
+   "page": 174,
+   "name": "Reported as PTCL 2019 St"
   },
   {
    "title": "Annex A",
@@ -6108,7 +6110,8 @@
   },
   {
    "title": "Annex B (Imports)",
-   "page": 179
+   "page": 179,
+   "name": "Goods declaration – imports (gdi)"
   },
   {
    "title": "Annex C1",
@@ -6116,11 +6119,13 @@
   },
   {
    "title": "Annex D (Exports)",
-   "page": 182
+   "page": 182,
+   "name": "Goods declaration – exports (gde)"
   },
   {
    "title": "Annex E (Excises)",
-   "page": 183
+   "page": 183,
+   "name": "Federal excises"
   },
   {
    "title": "Annex E1 (Natural Gas)",
@@ -6128,35 +6133,43 @@
   },
   {
    "title": "Annex F (Carry forwards)",
-   "page": 185
+   "page": 185,
+   "name": "Carry forward summary"
   },
   {
    "title": "Annex G (Arrears)",
-   "page": 186
+   "page": 186,
+   "name": "Sales tax arrears"
   },
   {
    "title": "Annex H (Stocks)",
-   "page": 187
+   "page": 187,
+   "name": "Consumption of inputs/stock statement"
   },
   {
    "title": "Annex I",
-   "page": 190
+   "page": 190,
+   "name": "Debit & credit notes (dcn)"
   },
   {
    "title": "Annex J (Production)",
-   "page": 191
+   "page": 191,
+   "name": "Production data"
   },
   {
    "title": "Annex K",
-   "page": 192
+   "page": 192,
+   "name": "Table substituted by Notification No"
   },
   {
    "title": "Annex P (Breakup of services)",
-   "page": 195
+   "page": 195,
+   "name": "Breakup of services provided"
   },
   {
    "title": "Form STR-10",
-   "page": 197
+   "page": 197,
+   "name": "Annual Sales Tax Return"
   },
   {
    "title": "Form STR-11",
@@ -6164,19 +6177,23 @@
   },
   {
    "title": "Form STR-12",
-   "page": 201
+   "page": 201,
+   "name": "Authorization for zero-rated supply"
   },
   {
    "title": "Form STR-13",
-   "page": 202
+   "page": 202,
+   "name": "Letter of authorization"
   },
   {
    "title": "Form STR-14",
-   "page": 203
+   "page": 203,
+   "name": "Demand note"
   },
   {
    "title": "Form STR-19",
-   "page": 211
+   "page": 211,
+   "name": "Warrant of attachment"
   },
   {
    "title": "Form STR-20",
@@ -6200,7 +6217,8 @@
   },
   {
    "title": "Form STR-30",
-   "page": 227
+   "page": 227,
+   "name": "Approval of declaration of input-output ratios"
   },
   {
    "title": "Form STR-32",
@@ -6208,15 +6226,18 @@
   },
   {
    "title": "Form STR-34",
-   "page": 230
+   "page": 230,
+   "name": "Monthly statement by online marketplace against digitally ordered goods"
   },
   {
    "title": "Form STR-35",
-   "page": 231
+   "page": 231,
+   "name": "Monthly statement by payment intermediary against digitally ordered goods"
   },
   {
    "title": "Form STR-36",
-   "page": 232
+   "page": 232,
+   "name": "Monthly statement by courier against digitally ordered goods"
   }
  ],
  "frontNotes": [

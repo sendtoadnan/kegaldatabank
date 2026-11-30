@@ -262,7 +262,8 @@
  "schedules": [
   {
    "title": "Annexure-A",
-   "page": 12
+   "page": 12,
+   "name": "Information and documents to be submitted along with application under rule 5"
   },
   {
    "title": "Annexure-B",
@@ -270,7 +271,8 @@
   },
   {
    "title": "Annexure-C",
-   "page": 18
+   "page": 18,
+   "name": "Information to be provided alongwith application for renewal"
   },
   {
    "title": "FORM B [ rule 6]",
@@ -284,7 +286,8 @@
     "2.",
     "Unless restricted, suspended or cancelled this certificate of registration is valid for three years from the date of its issuance.",
     "For and on behalf of the Securities and Exchange Commission of Pakistan (authorized signatory)"
-   ]
+   ],
+   "name": "Certificate of registration as an underwriter"
   },
   {
    "title": "SCHEDULE I [rules 5 and 7]",
@@ -299,7 +302,8 @@
     "(2) Fee prescribed at serial number 1(a) above shall be paid by the applicant at the time of filing application under rule 5.",
     "(3) Fee prescribed at serial No. 1 (b) above shall be paid by the underwriter at the time of filing application for renewal of its registration under rule 7.",
     "(4) All the fees indicated above shall be paid through pay order or demand draft or a bank challan in favour of the Securities and Exchange Commission of Pakistan."
-   ]
+   ],
+   "name": "F e e s"
   },
   {
    "title": "SCHEDULE II [rule 9(1)(k)]",
@@ -316,7 +320,8 @@
     "(vii) the time period within which modifications and alteration may be made in the underwriting agreement;",
     "(viii) a clause stating that the underwriting agreement shall not be modified unilaterally and in any way other than in writing;",
     "(ix) a clause stating that the underwriting arrangement does not absolve the issuer or offeror, as the case may be, of the obligations  and responsibilities placed on it under the Companies Ordinance, 1984(XLVII of 1984), the Act, the Ordinance or any other law for the time being in force."
-   ]
+   ],
+   "name": "Terms of underwriting agreement"
   },
   {
    "title": "FORM C [rule 7(1)]",
@@ -328,7 +333,8 @@
     "Pursuant to the decision of the board of directors (BoD) of …. [name of the applicant]..... taken in its meeting held on ……[date of meeting]….., we hereby apply for renewal of registration as underwriter under rule 7(1) of the Underwriters  Rules, 2015 (the Rules). The information and documents mentioned at Annexure ‘C’ of these Rules and the document evidencing payment of the renewal fee are attached herewith.",
     "Date: ____________________ Signature:_________________ Place:",
     "______________________________________ Name of the chief executive officer, the company secretary or the chief financial officer duly authorized by the BoD through a resolution for signing and submission of this application."
-   ]
+   ],
+   "name": "Application for grant of renewal of certificate of registration as underwriter"
   },
   {
    "title": "FORM D [rule 7(2)]",
@@ -344,7 +350,8 @@
     "Unless cancelled, restricted or suspended this renewal of the certificate of registration is valid for a period of three years from the date of issue provided that the applicant remains eligible under the Rules for registration as underwriter.",
     "For and on behalf of the Securities and Exchange Commission of Pakistan Authorized Signatory __________________________________________________________________________________ [No.SMD/Misc.(Prosp)/30/2003]",
     "(Bushra Aslam) Secretary to the Commission"
-   ]
+   ],
+   "name": "Certificate of renewal of registration as underwriter"
   }
  ],
  "caution": "Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form."

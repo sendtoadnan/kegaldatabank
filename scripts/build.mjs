@@ -995,29 +995,70 @@ ${body}
     for (const g of JSON.parse(fs.readFileSync(path.join(dataDir || path.join(ROOT, 'data'), 'contents-groups.json'), 'utf8')).groups) for (const id of g.items) familyOf.set(id, byId.get(g.items[0]));
     for (const a of acts) {
       const parent = (a.parent ? byId.get(a.parent) : null) || (familyOf.get(a.id) && familyOf.get(a.id).id !== a.id ? familyOf.get(a.id) : null);
-      const common = { i: a.id, lt: a.title, pt: parent ? parent.title : '', al: (a.aliases || []).slice(0, 4).join(' ') };
+      const common = { i: a.id, lt: a.title, pt: parent ? parent.title : '', al: (a.aliases || []).slice(0, 4).join(' '), ...(a.status === 'repealed' ? { st: 'r' } : {}) };
       (a.schedules || []).forEach((x, k) => {
         const m = SCH.exec(x.title || '');
         const ty = m ? (m[1] ? 'Schedule' : KIND[m[2].toUpperCase()]) : 'Schedule';
         const no = m ? (m[1] ? String(ORD[m[1].toUpperCase()]) : m[3].replace(/\s+/g, '').replace(/^([A-Za-z]+)[-–]/, '$1-')) : '';
         const f = formsIndex[a.id]?.[String(k + 1)];
         // a short title ("Form 9") gets what the form is for, from the first lines of its text
-        const desc = (() => {
-          const ls = (x.text || []).filter((t) => !/^\s*THE\s.*(ACT|REGULATIONS|RULES|ORDINANCE)\b.*[A-Z]{4}/.test(t) || t.length < 60).filter((t) => !/^(\[|\()?\s*(See|Page)\b/i.test(t));
-          let d = ls.slice(0, 2).join(' ').replace(/Page \d+ of \d+/g, '').replace(/PART-?\s*I\b.*$/i, '').replace(/\s+/g, ' ').trim();
-          if (d && d === d.toUpperCase()) d = d.charAt(0) + d.slice(1).toLowerCase();
-          return d.slice(0, 150);
+        // the form's printed name, from its first lines: skip fee notes, letterheads, serial-number and place/date lines and
+        // bracketed references; take the heading (a run of capitals lines, or a line that opens like a form's name)
+        const desc = x.name || (() => {
+          const SKIP = /^\s*(\[|\(|fee\b|to be stamped|insert\b|sr\.?\s*no|s\.\s*no|no\.\s|islamabad|karachi|lahore|dated?\b|securities and exchange commission|state bank|intellectual property|government of|the gazette|page \d|part\s*-?\s*[ivx1-9]+\b|\d|_|\.{3}|registrar\b|to\b|from\b|sir\b|dear\b|subject\b|ref\b|\*|of the\b|first\b|second\b|schedule\b|under section|form\b|annexure\b|annex\b|appendix\b|figures in|note\b|comical)/i;
+          const HEAD = /^(application|notice|return|declaration|certificate|particulars|statement|register|consent|report|form of|format|undertaking|affidavit|agreement|licence|license|list|schedule of|request|intimation|memorandum|articles|petition|order|summons|bond|power of attorney|deed|letter|undertaking|information|details|contents|criteria|fit and proper|fees?\b|amount of fees|pattern|proxy|resolution|nomination|authority|certified|annual|half[- ]yearly|quarterly|monthly|prospectus|offer|circular|balance sheet|profit and loss|cash flow|revenue account|time frame|conditions|countries|table|composition|code of|terms|questionnaire|checklist|undertaking|guarantee|indemnity|receipt|challan|invoice|claim|appeal|objection|opposition|renewal|registration|transfer|assignment|withdrawal|surrender|cancellation|change|alteration|grant|refusal|search|examination|request|reply|response|verification|account|accounts|ledger|record|minutes)/i;
+          const upper = (t) => { const L = t.replace(/[^A-Za-z]/g, ''); return L.length >= 4 && L.replace(/[^A-Z]/g, '').length / L.length > 0.75; };
+          const ls = (x.text || []).slice(0, 10).map((t) => String(t).replace(/\s+/g, ' ').trim()).filter(Boolean);
+          let out = '';
+          for (let k = 0; k < ls.length && !out; k++) {
+            const t = ls[k].replace(/^[A-Z][A-Za-z ]+(?:Ordinance|Act|Rules|Regulations),?\s*(19|20)\d{2}\s+(?=[A-Z])/, '');
+            if (SKIP.test(t) || t.length < 5) continue;
+            if (/^\s*THE\s.*(ACT|REGULATIONS|RULES|ORDINANCE)\b/.test(t) && upper(t)) continue;
+            if (upper(t)) { const run = [t.replace(/\s*\[.*$/, '')]; for (let j = k + 1; j < ls.length && upper(ls[j]) && !SKIP.test(ls[j]) && run.join(' ').length < 160; j++) run.push(ls[j].replace(/\s*\[.*$/, '')); out = run.join(' '); }
+            else if (HEAD.test(t)) {
+              let o = t;
+              // a name that runs onto the next line or two ("… and to register a" / "domain name")
+              for (let j = k + 1; j < ls.length && j <= k + 2 && !/[.:;)\]]$/.test(o) && /^[a-z(&/]|^[A-Za-z][a-z]*( [a-z][a-z]*){0,6}$/.test(ls[j]) && !SKIP.test(ls[j]) && !HEAD.test(ls[j]); j++) o += ' ' + ls[j];
+              out = o.split(/(?<=[a-z)])\.\s|\s\[|\s\((?=to be|see|please)/i)[0];
+            }
+            else break;
+          }
+          out = out.replace(/\s+/g, ' ').replace(/[\s:;,.—–-]+$/, '').trim();
+          if (out && upper(out)) out = out.charAt(0) + out.slice(1).toLowerCase().replace(/\b(pakistan|secp|cnic|ntn|cuin|ipo|llp|tpa|nbfc|reit|psx|cdc|sbp|ifd)\b/g, (w) => (w === 'pakistan' ? 'Pakistan' : w.toUpperCase()));
+          return out.length > 150 ? out.slice(0, 147).replace(/\s\S*$/, '') + '…' : out;
         })();
         const pdfUrl = a.sourcePdfUrl ? a.sourcePdfUrl : `sources/${a.id}.pdf`;
-        rows.push({ ...common, ty, no: m && m[1] ? ORD[m[1].toUpperCase()] + ' (' + m[1].toLowerCase() + ')' : no, nk: m ? (m[1] ? String(ORD[m[1].toUpperCase()]) : nkey(m[3])) : '', t: (String(x.title || '').replace(/\s+/g, ' ') + ((x.title || '').length <= 16 && desc ? ' — ' + desc : '')).slice(0, 240),
+        rows.push({ ...common, ty, no: m && m[1] ? ORD[m[1].toUpperCase()] + ' (' + m[1].toLowerCase() + ')' : no, nk: m ? (m[1] ? String(ORD[m[1].toUpperCase()]) : nkey(m[3])) : '', t: (() => {
+            // a title that is only a label ("FORM-A [See rule 4(1)]", "Annexure-B") gets the form's printed name from its first lines
+            const ttl = String(x.title || '').replace(/\s+/g, ' ').trim();
+            const bare = ttl.replace(/^\s*\[?\s*(?:THE\s+)?(?:(?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH)\s+SCHEDULE|(?:FORM|ANNEXURE|ANNEX|APPENDIX|SCHEDULE)[\s\-–:.]*(?:NO\.?\s*)?[A-Za-z0-9\-–.]*)\s*/i, '').replace(/[\[(][^\])]*[\])]?/g, '').replace(/[\s—–:\-]+/g, ' ').trim();
+            if (bare.length >= 6 || !desc) return ttl;
+            const ref = (/\[[^\]]*(?:rule|regulation|section|see)[^\]]*\]?|\((?:see\s+)?(?:rule|regulation|section)[^()]*(?:\([^()]*\)[^()]*)*\)/i.exec(ttl) || [''])[0];
+            const label = ttl.replace(/\s*[\[(].*$/, '').replace(/\s*[—–:-]\s*$/, '');
+            return label + ' — ' + desc + (ref ? ' ' + ref : '');
+          })().slice(0, 240),
           h: x.text ? `${lawBase(a)}#sched-${k + 1}` : `${lawBase(a)}#schedules`, pg: x.page || 0, o: x.page ? `${pdfUrl}#page=${x.page}` : '', ...(f ? { dp: `forms/${f.pdf}`, dd: f.docx ? `forms/${f.docx}` : '' } : {}) });
       });
+    }
+    // a repealed instrument's form points to the form of its replacement with the closest name ("Form 29" of 2018 -> "Form 9" of 2024)
+    {
+      const words = (t) => new Set(String(t).toLowerCase().replace(/^(form|annexure|appendix|schedule)[\s\-–]*[a-z0-9-]*\s*(—|-)?/, '').match(/[a-z]{4,}/g) || []);
+      for (const a of acts) {
+        if (a.status !== 'repealed' || !a.replacedBy || !byId.get(a.replacedBy)) continue;
+        const cand = rows.filter((r) => r.i === a.replacedBy && r.ty === 'Form').map((r) => ({ r, w: words(r.t) }));
+        for (const r of rows.filter((x) => x.i === a.id && x.ty === 'Form')) {
+          const w = words(r.t); let best = null, bs = 0;
+          for (const c of cand) { let n = 0; for (const x of w) if (c.w.has(x)) n++; const sc = n / Math.max(1, Math.min(w.size, c.w.size) + Math.abs(w.size - c.w.size) / 3); if (sc > bs) { bs = sc; best = c.r; } }
+          r.rb = byId.get(a.replacedBy).title;
+          if (best && bs >= 0.6) r.nw = { l: best.ty + ' ' + best.no, t: best.t.replace(/^[^—]*—\s*/, '').slice(0, 120), h: best.h };
+        }
+      }
     }
     // forms of older rules matched to a current Act
     for (const m of extras.formMaps) {
       const act = byId.get(m.act);
       for (const f of m.forms) {
-        rows.push({ i: m.id, lt: m.instrument, pt: act ? act.title : '', al: '', ty: 'Form', no: String(f.form), nk: nkey(String(f.form)), t: `${f.title}${f.rule ? ` (rule ${f.rule})` : ''}${f.act2017.length ? ` — ${act ? act.title : 'Act'}, ${f.act2017.map((n) => 'section ' + displayNo(n)).join(', ')}` : ''}`.slice(0, 260), h: `acts/${m.act}/forms-${m.id}.html`, pg: 0, o: '' });
+        rows.push({ i: m.id, lt: m.instrument, pt: act ? act.title : '', al: '', ty: 'Form', no: String(f.form), nk: nkey(String(f.form)), t: `${f.title}${f.rule ? ` (rule ${f.rule})` : ''}${f.act2017.length ? ` — ${act ? act.title : 'Act'}, ${f.act2017.map((n) => 'section ' + displayNo(n)).join(', ')}` : ''}`.slice(0, 260), h: `acts/${m.act}/forms-${m.id}.html`, pg: 0, o: '', old: 1 });
       }
     }
     write('forms-index.json', JSON.stringify({ n: rows.length, rows }));

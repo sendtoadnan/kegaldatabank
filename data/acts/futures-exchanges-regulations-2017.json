@@ -512,15 +512,18 @@
  "schedules": [
   {
    "title": "Annexure I",
-   "page": 24
+   "page": 24,
+   "name": "Fit and Proper Criteria"
   },
   {
    "title": "Annexure Ii",
-   "page": 36
+   "page": 36,
+   "name": "Guidelines for formulation of code of conduct for directors and senior management officers of a futures exchange"
   },
   {
    "title": "Annexure Iii",
-   "page": 38
+   "page": 38,
+   "name": "Terms of reference of operational, regulatory and system audit of futures exchange under regulation 19 under regulation 20"
   }
  ]
 }

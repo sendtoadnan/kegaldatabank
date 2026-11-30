@@ -1547,11 +1547,13 @@
  "schedules": [
   {
    "title": "Annexure – I",
-   "page": 51
+   "page": 51,
+   "name": "Statement of assets and liabilities (life)"
   },
   {
    "title": "Annexure Ii",
-   "page": 53
+   "page": 53,
+   "name": "Statements required to be filed by life and non-life insurers"
   },
   {
    "title": "Annexure Iii",
@@ -1563,7 +1565,8 @@
   },
   {
    "title": "Annexure V",
-   "page": 184
+   "page": 184,
+   "name": "Requirements of Form LI and LJ of these Rules"
   },
   {
    "title": "Annexure – Vi",
@@ -1596,11 +1599,13 @@
     "* Latest Photograph of the applicant must be attached",
     "Signature_______________________________________________________",
     "*use additional sheets if required"
-   ]
+   ],
+   "name": "Information to be provided by proposed director and proposed chief executive of the insurance broker"
   },
   {
    "title": "Annexure – Vii",
-   "page": 189
+   "page": 189,
+   "name": "Declaration for the Purposes of Sub-rule 1(g) of Rule 39 of the Insurance Rules, 2017"
   }
  ]
 }

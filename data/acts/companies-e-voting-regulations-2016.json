@@ -9,7 +9,7 @@
  ],
  "aliases": [],
  "amendedUpToLabel": "As published on SECP's website",
- "status": "in-force",
+ "status": "repealed",
  "source": {
   "name": "Securities and Exchange Commission of Pakistan",
   "url": "https://www.secp.gov.pk/document/companies_e_voting_regulations_2016/"
@@ -154,11 +154,12 @@
    ]
   }
  ],
- "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes of the Gazette are not separated. Not found in the scan, check the PDF: 6 (number not in the scan), 7 (number not in the scan), 8 (number not in the scan), 9-10, 12 (number not in the scan).",
+ "caution": "Repealed by regulation 12 of the Companies (Postal Ballot) Regulations, 2018. Kept for matters of earlier periods. Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes of the Gazette are not separated. Not found in the scan, check the PDF: 6 (number not in the scan), 7 (number not in the scan), 8 (number not in the scan), 9-10, 12 (number not in the scan).",
  "schedules": [],
  "numberingGaps": [
   9,
   10
  ],
- "sourcePdfUrl": "https://www.secp.gov.pk/document/companies_e_voting_regulations_2016/"
+ "sourcePdfUrl": "https://www.secp.gov.pk/document/companies_e_voting_regulations_2016/",
+ "replacedBy": "companies-postal-ballot-regulations-2018"
 }

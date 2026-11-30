@@ -7233,11 +7233,13 @@
  "schedules": [
   {
    "title": "First Schedule",
-   "page": 307
+   "page": 307,
+   "name": "Table a"
   },
   {
    "title": "Second Schedule",
-   "page": 368
+   "page": 368,
+   "name": "Statement in lieu of prospectus to be delivered to registrar by a company which does not issue a prospectus section 1"
   },
   {
    "title": "Third Schedule",
@@ -7245,7 +7247,8 @@
   },
   {
    "title": "Fourth Schedule",
-   "page": 379
+   "page": 379,
+   "name": "Disclosure requirements as to financial statements of listed companies and their subsidiaries"
   },
   {
    "title": "Fifth Schedule",
@@ -7363,7 +7366,8 @@
     "(i) Name and registered address; and",
     "(ii) Relationship with company or directors, if any.",
     "136 Omitted expression “ in cash or in kind” vide SRO No. 1169(I)/2017 dated 7th November 2017."
-   ]
+   ],
+   "name": "Disclosure requirements as to financial statements of non-listed companies and their subsidiaries"
   },
   {
    "title": "Sixth Schedule",
@@ -7372,15 +7376,18 @@
     "(See section 258)",
     "OFFENCES PUNISHABLE UNDER SECTION 258 (SERIOUS FRAUD)",
     "1. Offences punishable under section 496."
-   ]
+   ],
+   "name": "Offences punishable under section 258"
   },
   {
    "title": "Seventh Schedule",
-   "page": 399
+   "page": 399,
+   "name": "Table of fees to be paid to the registrar and the commission"
   },
   {
    "title": "Eighth Schedule",
-   "page": 417
+   "page": 417,
+   "name": "Direct complaint to the court by the commission"
   }
  ]
 }

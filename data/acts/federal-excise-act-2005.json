@@ -2140,7 +2140,8 @@
  "schedules": [
   {
    "title": "First Schedule",
-   "page": 70
+   "page": 70,
+   "name": "Table 1"
   },
   {
    "title": "Second Schedule",
@@ -2152,7 +2153,8 @@
   },
   {
    "title": "Annex-A",
-   "page": 97
+   "page": 97,
+   "name": "Indemnity bond"
   },
   {
    "title": "Fourth Schedule",

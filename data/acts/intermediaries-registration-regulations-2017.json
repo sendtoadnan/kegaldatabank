@@ -277,7 +277,8 @@
  "schedules": [
   {
    "title": "Annexure-I",
-   "page": 8
+   "page": 8,
+   "name": "Application for registration as an intermediary"
   },
   {
    "title": "Annexure-A",
@@ -285,27 +286,33 @@
   },
   {
    "title": "Annexure-Ii",
-   "page": 11
+   "page": 11,
+   "name": "Corporatization and compliance department"
   },
   {
    "title": "Annexure -Iii",
-   "page": 12
+   "page": 12,
+   "name": "Application for renewal of registration as an intermediary"
   },
   {
    "title": "Annexure -Iv",
-   "page": 13
+   "page": 13,
+   "name": "Corporatization and compliance department"
   },
   {
    "title": "Annexure -V",
-   "page": 14
+   "page": 14,
+   "name": "Notice of appointment/renewal of agreement with authorized intermediary/ change in employee or partner or director authoried by intermediary"
   },
   {
    "title": "Annexure -Vi",
-   "page": 16
+   "page": 16,
+   "name": "Notice of removal of authorized intermediary"
   },
   {
    "title": "Annexure -Vii",
-   "page": 17
+   "page": 17,
+   "name": "Register of registered intermediaries"
   }
  ]
 }

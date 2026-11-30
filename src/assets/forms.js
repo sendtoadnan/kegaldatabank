@@ -35,31 +35,36 @@
     return { ty: ty, words: words, codes: codes, joined: joined };
   }
   function score(r, p) {
-    if (kind && r.ty !== kind) return -1;
-    if (p.ty && !kind && r.ty !== p.ty) return -1;
+    if (kind && r.ty !== kind) return -1000;
+    if (p.ty && !kind && r.ty !== p.ty) return -1000;
     var hay = r._h, s = 0, i;
     for (i = 0; i < p.words.length; i++) {
       var w = p.words[i];
-      if (new RegExp('(^|[^a-z0-9])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(hay)) s += 1; else if (!(codes_has(p, w))) return -1; else s += 0;
+      if (new RegExp('(^|[^a-z0-9])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(hay)) s += 1; else if (!(codes_has(p, w))) return -1000; else s += 0;
     }
     if (p.joined.length && p.joined.indexOf(r.nk) >= 0) s += 60;
     else if (p.codes.length) {
       var hit = p.codes.some(function (c) { return r.nk === c; });
       var prefix = p.codes.some(function (c) { return c && r.nk.indexOf(c) === 0 && r.nk.length === c.length + 1 && /[a-z]/.test(r.nk.charAt(c.length)); });
-      if (hit) s += 50; else if (prefix) s += 15; else return -1;
+      if (hit) s += 50; else if (prefix) s += 15; else return -1000;
     }
     if (p.ty && r.ty === p.ty) s += 10;
     if (r.h.indexOf('#sched') >= 0) s += 1;      // a form printed on its law's page ahead of a table of forms
     if (!p.words.length && !p.ty) s += 1;
+    // the form in use now comes first: forms of older rules matched to the Act next, repealed instruments' forms last
+    if (r.old) s -= 2;
+    if (r.st === 'r') s -= 30;
     return s;
   }
   function codes_has(p, w) { return p.codes.indexOf(key(w)) >= 0; }
   function find(q) {
     var p = parse(q), out = [];
-    rows.forEach(function (r) { var sc = score(r, p); if (sc >= 0) out.push([sc, r]); });
+    rows.forEach(function (r) { var sc = score(r, p); if (sc > -1000) out.push([sc, r]); });
     out.sort(function (a, b) { return b[0] - a[0] || a[1].lt.localeCompare(b[1].lt) || (parseInt(a[1].nk, 10) || 0) - (parseInt(b[1].nk, 10) || 0); });
     return out.map(function (x) { return x[1]; });
   }
+  // the form's name without its repeated "Form 9 —" prefix
+  function name(r) { return r.t.replace(/^(form|annexure|annex|appendix|schedule)[\s\-–:.]*(no\.?\s*)?[A-Za-z0-9\-]*\s*(—\s*)?/i, '') || r.t; }
   function label(r) { return (r.ty === 'Schedule' && !r.no ? 'Schedule' : r.ty + (r.no ? ' ' + r.no : '')); }
   function lawLine(r) { return r.lt + (r.pt && r.pt !== r.lt ? ' · under ' + r.pt : ''); }
   function link(href) { return /^https?:/.test(href) ? href : BASE + href; }
@@ -69,7 +74,7 @@
     active = -1;
     if (!options.length || !input.value.trim()) { list.innerHTML = ''; list.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); return; }
     list.innerHTML = options.map(function (r, i) {
-      return '<li role="option" id="ff-o' + i + '" data-i="' + i + '" aria-selected="false"><strong>' + esc(label(r)) + '</strong> <span class="ff-t">' + esc(r.t.replace(/^(form|annexure|annex|appendix|schedule)[\s\-–:.]*(no\.?\s*)?[A-Za-z0-9\-]*\s*/i, '').slice(0, 90)) + '</span><span class="ff-l">' + esc(lawLine(r)) + '</span></li>';
+      return '<li role="option" id="ff-o' + i + '" data-i="' + i + '" aria-selected="false"><strong>' + esc(label(r)) + '</strong> <span class="ff-t">' + esc(name(r).slice(0, 90)) + '</span><span class="ff-l">' + esc(lawLine(r)) + (r.st === 'r' ? ' · <span class="badge bad">Repealed</span>' + (r.nw ? ' now ' + esc(r.nw.l) + (r.rb ? ' (' + esc(r.rb) + ')' : '') : '') : '') + '</span></li>';
     }).join('');
     list.hidden = false; input.setAttribute('aria-expanded', 'true');
   }
@@ -91,7 +96,7 @@
   }
   function choose(r) {
     pick.hidden = false;
-    pick.innerHTML = '<h2>' + esc(label(r)) + '</h2><p class="ff-pt">' + esc(r.t) + '</p><p class="muted small">' + esc(lawLine(r)) + '</p><p class="ff-actions">' + actions(r) + '</p>';
+    pick.innerHTML = '<h2>' + esc(label(r)) + '</h2><p class="ff-pt">' + esc(r.t) + '</p><p class="muted small">' + esc(lawLine(r)) + '</p>' + (r.st === 'r' ? '<p class="ff-repealed"><span class="badge bad">Repealed</span> ' + (r.nw ? 'Use <a href="' + link(r.nw.h) + '">' + esc(r.nw.l + ' — ' + r.nw.t) + '</a> of the ' + esc(r.rb) + ' instead.' : r.rb ? 'Replaced by the ' + esc(r.rb) + '.' : 'Kept for matters of earlier periods.') + '</p>' : '') + '<p class="ff-actions">' + actions(r) + '</p>';
     var c = pick.querySelector('[data-cite]');
     if (c) c.addEventListener('click', function () { if (navigator.clipboard) navigator.clipboard.writeText(c.dataset.cite); c.textContent = 'Copied'; setTimeout(function () { c.textContent = 'Copy reference'; }, 1500); });
     list.hidden = true; input.setAttribute('aria-expanded', 'false');
@@ -102,7 +107,7 @@
     var n = found.length;
     count.textContent = q.trim() || kind ? n.toLocaleString('en') + ' match' + (n === 1 ? '' : 'es') + (n > shown ? ', showing the first ' + shown : '') : rows.length.toLocaleString('en') + ' forms, annexures, schedules and appendices: start typing to narrow them down.';
     results.innerHTML = found.slice(0, shown).map(function (r, i) {
-      return '<li class="ff-res"><div><strong>' + esc(label(r)) + '</strong> <span class="ff-t">' + esc(r.t.slice(0, 200)) + '</span><br><span class="muted small">' + esc(lawLine(r)) + '</span></div><div class="ff-actions">' + actions(r) + '</div></li>';
+      return '<li class="ff-res"><div><strong>' + esc(label(r)) + '</strong> <span class="ff-t">' + esc(name(r).slice(0, 200)) + '</span><br><span class="muted small">' + esc(lawLine(r)) + '</span>' + (r.st === 'r' ? '<br><span class="small"><span class="badge bad">Repealed</span> ' + (r.nw ? 'now <a href="' + link(r.nw.h) + '">' + esc(r.nw.l + ' — ' + r.nw.t) + '</a>' : r.rb ? 'replaced by the ' + esc(r.rb) : '') + '</span>' : '') + '</div><div class="ff-actions">' + actions(r) + '</div></li>';
     }).join('');
     Array.prototype.forEach.call(results.querySelectorAll('[data-cite]'), function (b) { b.addEventListener('click', function () { if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.cite); b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy reference'; }, 1500); }); });
     more.hidden = n <= shown;

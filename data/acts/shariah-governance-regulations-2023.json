@@ -801,11 +801,13 @@
     "|Form K|Application for Renewal|25,000",
     "|Form L|Annual reporting fee|10,000",
     "P a g e 50 | 53"
-   ]
+   ],
+   "name": "Particulars Amount in rupees"
   },
   {
    "title": "Schedule III",
-   "page": 51
+   "page": 51,
+   "name": "Of annual report by the external shariah auditors"
   },
   {
    "title": "FORM-A [See regulation 4(1)]",
@@ -834,7 +836,8 @@
     "(i) Bank challan evidencing payment of non-refundable application fee as specified in Schedule I of the regulations.",
     "3.",
     "Scanned/electronic copies of the application and the required information/ documents have also been provided through email at islamic.finance@secp.gov.pk Yours faithfully, Name and signature of authorized officer P a g e  32 | 53"
-   ]
+   ],
+   "name": "Application for grant of shariah compliance certificate to a company"
   },
   {
    "title": "FORM-B [See Regulation 4(3)]",
@@ -848,7 +851,8 @@
     "3. This certificate shall remain valid unless voluntarily surrendered by the company or suspended or cancelled by the Commission as provided in sub-regulation (2) of regulation 4 of the Regulations.",
     "Specific Conditions, if any (Sign and Official Seal) Disclaimer: A Shariah compliance certificate granted under the Regulations, is subject to regulation 5 and shall not be considered as a substitute to any other regulatory approval or Halal certification, which may require separate approval or license from the respective regulatory authority.",
     "P a g e  33 | 53"
-   ]
+   ],
+   "name": "Shariah compliance certificate for a shariah compliant company"
   },
   {
    "title": "FORM-C [See regulation 8(1)]",
@@ -872,7 +876,8 @@
     "b. Commitment of issuer that it shall upheld the sanctity of Shariah principles of Islamic finance and adhere them in their true spirit; and vi). Bank challan evidencing payment of non-refundable application fee as specified in Schedule I of the Regulations.",
     "3.",
     "Scanned/electronic copies of the application and the required information/ documents have also been provided through email at islamic.finance@secp.gov.pk Yours faithfully, Name and signature of the Authorized Officer P a g e  34 | 53"
-   ]
+   ],
+   "name": "Application for grant of shariah compliance certificate to an issuer"
   },
   {
    "title": "FORM-D [See regulation 8(3)]",
@@ -888,7 +893,8 @@
     "and",
     "3. [Name of the issuer] shall submit annual Shariah review report or such other reports as specified in the applicable laws.",
     "Specific Conditions, if any (Sign and Official Seal) P a g e  35 | 53"
-   ]
+   ],
+   "name": "Grant of shariah compliance certificate to an issuer for a shariah compliant security"
   },
   {
    "title": "FORM-E [See regulation 8(3) 2nd Proviso]",
@@ -942,7 +948,8 @@
     "3.",
     "Scanned/electronic copies of the application and the required information/ documents have also been provided through email at islamic.finance@secp.gov.pk.",
     "Yours faithfully, Name and signature of the authorized officer P a g e  38 | 53"
-   ]
+   ],
+   "name": "Application for grant of shariah compliance certificate to a person other then issuer"
   },
   {
    "title": "FORM-G [See regulation 9(3)]",
@@ -956,7 +963,8 @@
     "2. [Name of the applicant/person] shall develop and implement a mechanism to ensure compliance with the Shariah principles and rules pertaining to the Shariah compliance securities; and",
     "3. [Name of the applicant/person] shall submit annual Shariah review report or such other reports as specified in the applicable laws.",
     "Specific Conditions, if any (Signature and Official Seal) P a g e  39 | 53"
-   ]
+   ],
+   "name": "Grant of shariah compliance certificate to a person other than issuer for shariah compliant security/ies"
   },
   {
    "title": "FORM-H [See regulation 16(1)]",
@@ -985,7 +993,8 @@
     "(e) Challan, in original, evidencing payment of fee as per the Schedule-II of fees specified in these regulations.",
     "(f) An affidavit as per specimen in Annexure-I signed by each of the Shariah scholar member(s), Islamic finance expert member (s) and CEO.",
     "Yours truly, (Name and signature) P a g e  41 | 53"
-   ]
+   ],
+   "name": "Application for registration"
   },
   {
    "title": "FORM I",
@@ -1027,7 +1036,8 @@
     "20. Are you aware of any conflict of interest with the company or entity that has appointed you as a registered person? No Yes Explanation (if Yes)",
     "21. References.",
     "Sr. # Name Address Contact # (Name, signature and date P a g e  45 | 53"
-   ]
+   ],
+   "name": "Particulars of applicant for registration"
   },
   {
    "title": "FORM J [see regulation 16(6)]",
@@ -1042,7 +1052,8 @@
     "3. [Name of the applicant/person] shall submit annual report as provided in the Regulations and such other reports as specified in the applicable laws.",
     "Specific Conditions, if any (Signature and Official Seal) Note: This registration shall only be valid for providing Shariah supervisory services to the Shariah compliant companies, Issuers of Shariah compliant securities and other regulated persons providing Islamic financial services within regulatory domain of the Commission including but not limited to takaful operators, modarabas, Islamic mutual funds, Islamic pension funds, NBFCs, securities exchange, futures exchange, clearing company, depository company, securities and future brokers, security advisors, credit rating companies, etc.",
     "P a g e  46 | 53"
-   ]
+   ],
+   "name": "Certificate of registration"
   },
   {
    "title": "FORM-K [see regulation 19(1)]",
@@ -1059,7 +1070,8 @@
     "a) Affidavit- specimen as per Annexure I (from the individual, each of the Shariah scholar member, Islamic finance expert member and CEO) b) In case of individual applicant, updated particulars on the “Form I” c) In case of person other than individual, i) a certified true copy of resolution passed by the governing body of the applicant;",
     "ii) updated particulars on the “Form I” of each of the Shariah scholar member, Islamic finance Expert Member, and CEO d) Bank Challan, in original, challan evidencing payment of fee as specified in Schedule II.",
     "Yours truly, Name and signature P a g e  47 | 53"
-   ]
+   ],
+   "name": "Application for renewal of registration"
   }
  ]
 }

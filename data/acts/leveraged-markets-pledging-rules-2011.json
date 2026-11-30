@@ -654,7 +654,8 @@
  "schedules": [
   {
    "title": "Annexure",
-   "page": 29
+   "page": 29,
+   "name": "Certificate of registration authorized intermediary"
   },
   {
    "title": "FORM I [See rule 3(4)]",
@@ -667,7 +668,8 @@
     "The registration number of the authorized intermediary is ______________________.",
     "Dated: _________________ Place: ISLAMABAD By order Sd/- For and on behalf of",
     "THE SECURITIES AND EXCHANGE COMMISSION OF PAKISTAN"
-   ]
+   ],
+   "name": "Certificate of registration authorized intermediary"
   },
   {
    "title": "FORM II [See rule 9 (1) (e)]",

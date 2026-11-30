@@ -423,3 +423,6 @@ button[aria-disabled='true'] { cursor: progress; opacity: .8; }
 @media (prefers-reduced-motion: reduce) { .ldb-spin, .ldb-topbar.ind span { animation-duration: 3s; } .ldb-skel i { animation: none; } }
 .search-page > .search-status { grid-column: 1 / -1; margin-top: 0; }
 .searchbar button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+/* a hidden attribute always wins over a component's own display (the spinners stayed visible) */
+.ldb-spin[hidden], .ldb-in-spin[hidden], .ldb-topbar[hidden], .ldb-skel[hidden], .ldb-note[hidden] { display: none !important; }
+.ff-repealed { margin: 6px 0; }

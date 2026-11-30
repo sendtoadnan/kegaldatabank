@@ -883,15 +883,18 @@
  "schedules": [
   {
    "title": "Annexure – A",
-   "page": 30
+   "page": 30,
+   "name": "Information to be supplied to undertake futures broker activity"
   },
   {
    "title": "Annexure B",
-   "page": 36
+   "page": 36,
+   "name": "Fit and proper criteria"
   },
   {
    "title": "Annexure C",
-   "page": 45
+   "page": 45,
+   "name": "Corporate governance code for futures broker"
   },
   {
    "title": "FORM – A-I",
@@ -952,7 +955,8 @@
     "4.12 Prior-permission of the Commission to undertake the futures broker activity in terms of regulation 5 of these Regulations.",
     "4.13  Any other information/document as required by the Commission.",
     "Note: In case any of the above documents/information have already been submitted to the Commission, the applicant may only provide an undertaking that there is no change in the earlier submitted document/information."
-   ]
+   ],
+   "name": "Application for licence as a futures broker"
   },
   {
    "title": "SCHEDULE I [see Regulations 6(1) and 9(1)]",
@@ -1001,7 +1005,8 @@
     "Trade payables",
     "2.",
     "Other liabilities Book Value less those overdue for more than 30 days As classified under the generally accepted accounting principles"
-   ]
+   ],
+   "name": "Computation of net capital balance"
   },
   {
    "title": "FORM B [see Regulation 8(2)]",
@@ -1012,7 +1017,8 @@
     "LICENCE AS FUTURES BROKER No.   ________________ Islamabad, ___________(date) The Securities and Exchange Commission of Pakistan having considered the application for licence by..... (Name of the company)…. being member  of ….. (name of futures exchange)…… … under section 51 of the Futures Market Act, 2016 and being satisfied that the said company is eligible for a licence, and that it would be in public interest and in the interest of the commodity market so to do, hereby grants licence, in exercise of the powers conferred by section 52 of the Futures Market Act, 2016 to .......(name of the company)…. subject to the provisions of the Futures Market Act, 2016 and the rules and regulations made thereunder, as amended from time to time.",
     "2. This licence is valid up to one year from the date of issuance.",
     "Signature of the Officer"
-   ]
+   ],
+   "name": "Licence as futures broker"
   },
   {
    "title": "FORM C [see Regulation 9(1)]",
@@ -1030,7 +1036,8 @@
     "65 Substituted vide SRO 1239(I)/2019 dated October 21, 2022. The substituted paragraph is reproduced below;",
     "Certified true copies of all the documents specified in Annexure B of the Futures Brokers (Licensing and Operations) Regulations, 2018 are enclosed.",
     "66 Inserted vide S.R.O. 1819 (I)/2023 Dated December 13, 2023."
-   ]
+   ],
+   "name": "Application for renewal of licence as a futures broker"
   }
  ],
  "caution": "Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form."
