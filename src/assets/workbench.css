@@ -236,9 +236,16 @@ mark { color: var(--text); }
 details.fold > summary, details.toc-fold > summary { cursor: pointer; list-style: none; }
 details.fold > summary::-webkit-details-marker, details.toc-fold > summary::-webkit-details-marker { display: none; }
 .part-sum, .cat-sum { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; }
-.part-sum::before, .cat-sum::before, details.toc-fold > summary::before, details.az-letter > summary::before { content: ''; flex: none; width: 0.55em; height: 0.55em; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform .15s; margin-inline-end: 4px; }
-details[open] > .part-sum::before, details[open] > .cat-sum::before, details.toc-fold[open] > summary::before, details.az-letter[open] > summary::before { transform: rotate(45deg); }
-html[dir='rtl'] .part-sum::before, html[dir='rtl'] .cat-sum::before, html[dir='rtl'] details.toc-fold > summary::before { transform: rotate(135deg); }
+.part-sum::before, .cat-sum::before, .sched-sum::before, details.toc-fold > summary::before, details.az-letter > summary::before { content: ''; flex: none; width: 0.55em; height: 0.55em; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform .15s; margin-inline-end: 4px; }
+details[open] > .part-sum::before, details[open] > .sched-sum::before, details[open] > .cat-sum::before, details.toc-fold[open] > summary::before, details.az-letter[open] > summary::before { transform: rotate(45deg); }
+/* each schedule, annexure or form folds on its own inside the "Schedules, annexures and forms" group */
+.sched-fold { border-top: 1px solid var(--border); }
+.sched-sum { display: flex; align-items: center; gap: 10px; padding: 12px 0; cursor: pointer; list-style: none; min-height: 44px; }
+.sched-sum::-webkit-details-marker { display: none; }
+.sched-sum:focus-visible { outline: 2px solid var(--accent, #1a56db); outline-offset: 2px; border-radius: 4px; }
+.sched-h { margin: 0; font-size: 1.02rem; line-height: 1.35; }
+.sched-fold > .provision.schedule { margin-top: 0; }
+html[dir='rtl'] .part-sum::before, html[dir='rtl'] .cat-sum::before, html[dir='rtl'] .sched-sum::before, html[dir='rtl'] details.toc-fold > summary::before { transform: rotate(135deg); }
 .part-sum h2, .cat-sum h2, details.az-letter > summary h3 { margin: 0; flex: 1; }
 .part-count { color: var(--muted); font-size: 0.82rem; white-space: nowrap; }
 .part > .part-sum { position: sticky; top: calc(var(--topbar-h, 57px) + 44px); z-index: 2; background: var(--bg); border-bottom: 1px solid var(--border); }

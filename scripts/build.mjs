@@ -485,6 +485,8 @@ ${body}
     const hand = handCheck(act, extras.checks);
 
     const schedAnchor = (k) => `sched-${k + 1}`;
+    // a schedule's label with its printed name when the label alone says nothing ("FORM TM-10 — Notice of attendance at hearing")
+    const schedLabel = (x) => (x.name && !String(x.title || '').toLowerCase().includes(String(x.name).toLowerCase().slice(0, 24)) ? `${x.title} — ${x.name}` : x.title);
     const inlineScheds = (act.schedules || []).map((x, k) => [x, k]).filter(([x]) => x.text);
     const pdfScheds = (act.schedules || []).filter((x) => !x.text);
     // Large laws: only the first Part is in the page; the others are loaded when opened (and are pages of their own: part-N.html)
@@ -496,7 +498,7 @@ ${body}
           <ol>${p.sections.map((s) => `<li><a href="${lazyParts && pi > 0 ? `part-${pi + 1}.html` : ''}#${provisionAnchor(s.no)}"><span class="toc-no">${e(displayNo(s.no))}</span> ${e(s.title || '—')}</a></li>`).join('')}</ol>
         </details></li>`
       )
-      .join('') + (inlineScheds.length ? `<li><span class="toc-part"><a href="#schedules">Schedules, annexures and forms</a></span><ol>${inlineScheds.map(([x, k]) => `<li><a href="#${schedAnchor(k)}">${e(x.title)}</a></li>`).join('')}</ol></li>` : '');
+      .join('') + (inlineScheds.length ? `<li class="toc-group"><details class="toc-fold toc-sched" data-part="schedules"><summary class="toc-part">Schedules, annexures and forms <span class="toc-n">${inlineScheds.length}</span></summary><ol>${inlineScheds.map(([x, k]) => `<li><a href="#${schedAnchor(k)}">${e(schedLabel(x))}</a></li>`).join('')}</ol></details></li>` : '');
 
     const partHtml = (p, pi, forceOpen) => `
       <details class="part fold" id="fold-part-${pi + 1}"${forceOpen || act.parts.length < 2 || act.parts.reduce((n, q) => n + q.sections.length, 0) <= 60 || pi === 0 ? ' open' : ''}>
@@ -571,14 +573,16 @@ ${body}
     const sourceNotes = act.sourceNotes ? `<p class="muted small source-notes">${e(act.sourceNotes)}</p>` : '';
 
     const schedules = act.schedules?.length
-      ? `<section class="schedules" id="schedules"><h2>Schedules, annexures and forms</h2>${pdfScheds.length ? `<p class="muted small">Schedules are mostly tables, so they are shown as published in the official PDF.</p><ul class="act-list">${act.schedules
+      ? `<section class="schedules"><details class="part fold sched-group" id="schedules"><summary class="part-sum"><h2 class="part-heading">Schedules, annexures and forms</h2><span class="part-count">${act.schedules.length} item${act.schedules.length === 1 ? '' : 's'}</span></summary>${pdfScheds.length ? `<p class="muted small">Schedules are mostly tables, so they are shown as published in the official PDF.</p><ul class="act-list">${act.schedules
           .map((x, k) => (x.text ? '' : `<li class="act-row" data-sched="${k}"><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${x.page}" target="_blank" rel="noopener"><span class="act-title">${e(x.title)}</span><span class="act-meta">Official PDF, page ${x.page}</span></a>${(() => { const f = formsIndex[act.id]?.[String(k + 1)]; return f ? `<span class="form-dl" role="group" aria-label="Download ${e(x.title)}"><a class="dl" href="${base}forms/${f.pdf}" download title="This form only, cut from the official PDF (${f.pages} page${f.pages === 1 ? '' : 's'})">PDF</a>${f.docx ? `<a class="dl" href="${base}forms/${f.docx}" download title="${f.docxNote === 'ocr' ? 'Word copy: text read by OCR from a scanned page, check it against the PDF' : 'Word copy made from the PDF; layout may differ slightly'}">Word${f.docxNote === 'ocr' ? ' (OCR)' : ''}</a>` : ''}</span>` : ''; })()}${Array.isArray(x.pageLinks) && x.pageLinks.length ? `<details class="page-links"><summary>${x.pageLinks.length} forms and parts, each opened at its page of the official PDF</summary><ul>${x.pageLinks.map((l) => `<li><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${l.page}" target="_blank" rel="noopener">${e(l.title)}</a> <span class="muted small">PDF p.${l.page}${l.to ? `–${l.to}` : ''}</span></li>`).join('')}</ul></details>` : ''}</li>`))
           .join('')}</ul>` : ''}${inlineScheds.length && act.schedulesNote ? `<p class="muted small">${e(act.schedulesNote)}</p>` : ''}${inlineScheds
           .map(([x, k]) => {
             const paras = renderParas(x.text, (t) => e(t));
-            return `<article class="provision schedule" id="${schedAnchor(k)}" data-no="" data-title="${e(x.title)}" data-cite="${e(x.title)}, ${e(act.title)}"><header class="prov-head"><h3><a class="prov-link" href="#${schedAnchor(k)}">${e(x.title)}</a></h3><div class="prov-tools" role="group" aria-label="Tools for ${e(x.title)}"><button type="button" data-action="link" title="Copy link to this schedule">Link</button>${pdf && x.page && !x.pdf ? `<a class="tool-link" href="${pdf}#page=${x.page}" target="_blank" rel="noopener" title="Open the official PDF at this page">PDF p.${e(x.page)}</a>` : ''}</div></header><div class="prov-body" lang="en" dir="ltr">${paras}</div></article>`;
+            // each schedule folds on its own: open where there are few, closed where there are many (the list stays scannable);
+            // a link to it (#sched-N) opens it and the group
+            return `<details class="fold sched-fold" data-fold="${inlineScheds.length > 5 ? 'closed' : 'open'}"><summary class="sched-sum"><h3 class="sched-h">${e(schedLabel(x))}</h3></summary><article class="provision schedule" id="${schedAnchor(k)}" data-no="" data-title="${e(x.title)}" data-cite="${e(x.title)}, ${e(act.title)}"><header class="prov-head"><div class="prov-tools" role="group" aria-label="Tools for ${e(x.title)}"><button type="button" data-action="link" title="Copy link to this schedule">Link</button>${pdf && x.page && !x.pdf ? `<a class="tool-link" href="${pdf}#page=${x.page}" target="_blank" rel="noopener" title="Open the official PDF at this page">PDF p.${e(x.page)}</a>` : ''}</div></header><div class="prov-body" lang="en" dir="ltr">${paras}</div></article></details>`;
           })
-          .join('')}</section>`
+          .join('')}</details></section>`
       : '';
 
     // Instruments recorded in the register whose text is not in the library yet.
@@ -638,7 +642,7 @@ ${body}
         </span>
       </div>
       <nav class="reader-tabs" aria-label="This instrument">${act.parts.length ? '<button type="button" class="tabs-contents" id="toc-open" aria-controls="toc" aria-expanded="false">Contents</button>' : ''}${act.parts.length && byLaw.has(act.id) ? '<button type="button" class="tabs-contents tabs-nf" id="nf-open" aria-expanded="false">On this section</button>' : ''}<a href="#top-text" class="on">Text</a>${act.schedules?.length ? '<a href="#schedules">Schedules and forms</a>' : ''}${kids.length || register || cmp ? '<a href="#related">Related</a>' : ''}${byLaw.has(act.id) ? `<a href="notifications.html">Notifications <span class="tag">${byLaw.get(act.id).length}</span></a>` : ''}<a href="#about">About this edition</a>${act.parts.length > 1 ? '<span class="pos-chip" id="pos-chip" aria-hidden="true"></span>' : ''}</nav>
-      ${act.parts.length > 1 ? `<p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all parts</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all parts</button>${lazyParts ? ' <span class="muted">Parts load as you open them: use Expand all before searching this page with Ctrl+F.</span>' : ''}</p>` : ''}
+      ${act.parts.length > 1 || inlineScheds.length ? `<p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button>${lazyParts ? ' <span class="muted">Parts load as you open them: use Expand all before searching this page with Ctrl+F.</span>' : ''}</p>` : ''}
       <span id="top-text"></span>
       ${act.preamble ? `<p class="preamble">${e(stripMarkers(act.preamble))}</p>` : ''}
       ${noteList(act.frontNotes, 'Amendment notes on the title and enacting text', 'front')}

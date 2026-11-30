@@ -154,6 +154,7 @@ window.LDB_UR = {
   'Securities market': 'سیکیورٹیز مارکیٹ',
   'Futures market': 'فیوچرز مارکیٹ',
   'Expand all parts': 'تمام حصے کھولیں',
+  'Expand all': 'سب کھولیں',
   'Collapse all parts': 'تمام حصے بند کریں',
   'Contents': 'فہرست',
   'On this section': 'اس دفعہ پر',
