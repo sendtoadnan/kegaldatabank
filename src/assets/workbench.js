@@ -77,7 +77,10 @@
     }
     // reader tabs follow the section being read
     var tabs = $$('.reader-tabs a');
-    var targets = tabs.map(function (a) { return (a.getAttribute('href') === '#related' || a.getAttribute('href') === '#about') ? null : $(a.getAttribute('href')); }); // the Related panel is always beside the text
+    // only tabs that point within this page ("#schedules") follow the reading position; the Notifications tab is a link to
+    // another page, and Netlify rewrites it to "/acts/<id>/notifications", which is not a selector: reading it as one
+    // threw and stopped the rest of this script on every law page with that tab (Expand all, folds, position chip)
+    var targets = tabs.map(function (a) { var h = a.getAttribute('href') || ''; if (h.charAt(0) !== '#' || h === '#related' || h === '#about') return null; try { return document.getElementById(decodeURIComponent(h.slice(1))); } catch (e) { return null; } }); // the Related panel is always beside the text
     var setTab = function () {
       var cur = 0, best = -1e9;
       targets.forEach(function (t, i) { if (!t) return; var top = t.getBoundingClientRect().top; if (top <= 150 && top > best) { best = top; cur = i; } });
