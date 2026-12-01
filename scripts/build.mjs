@@ -658,6 +658,7 @@ ${body}
       ${verification}
       ${caution}
       ${later}
+      <p class="small insp-link"><a href="${base}inspector.html#i-${act.id}">Its history: when it was made, every amendment found, and repeal</a></p>
       ${sourceNotes}
       ${pdfOnly}
       ${act.parts.length ? `<div class="act-actions"><button type="button" class="btn" data-print>Print</button>${hasNotes(act) ? `
@@ -943,6 +944,7 @@ ${body}
       <a href="contents.html">All laws</a>
       <a href="notices.html">Notices</a>
       <a href="forms.html">Find a form</a>
+      <a href="inspector.html">Inspector</a>
       <a href="#changes">What changed</a>
       <h2 class="ws-side-h">My collections</h2>
       <ul class="ws-side-list" id="side-cols"></ul>
@@ -960,6 +962,7 @@ ${body}
       <ul class="tool-list">
         <li><a href="compare.html"><strong>Split reader and compare</strong><span>Two laws side by side, synchronised scrolling, inspector and highlighted differences</span></a></li>
         <li><a href="compare.html?a=companies-act-2017&amp;b=companies-ordinance-1984"><strong>Act 2017 against Ordinance 1984</strong><span>Each section beside the section it replaced</span></a></li>
+        <li><a href="inspector.html"><strong>Inspector</strong><span>The life of every law, rule and regulation: made, each amendment, repeal, and what needs action</span></a></li>
         <li><a href="forms.html"><strong>Find a form</strong><span>Every form, annexure, schedule and appendix of every law: type "Form 9" and choose</span></a></li>
         <li><a href="search.html"><strong>Search by meaning</strong><span>Describe it in your own words; runs on your device</span></a></li>
         <li><a href="notifications.html"><strong>Notifications</strong><span>${(notifRows.length || nNotices).toLocaleString('en')} S.R.O.s, circulars and notices, linked to the sections they act under</span></a></li>
@@ -1092,6 +1095,7 @@ ${body}
       <a href="contents.html">All laws</a>
       <a href="notices.html">Notices</a>
       <a href="forms.html" aria-current="page">Find a form</a>
+      <a href="inspector.html">Inspector</a>
       <a href="workspace.html#changes">What changed</a>
     </nav>
     <section class="ws ws-main forms-page" aria-label="Find a form">
@@ -1113,6 +1117,76 @@ ${body}
   <script src="assets/forms.js" defer></script>`,
       })
     );
+  }
+
+  // ---------- Inspector: the life of every instrument (made → amended → repealed), from data/lifecycle.json ----------
+  {
+    const lcPath = path.join(dataDir || path.join(ROOT, 'data'), 'lifecycle.json');
+    const lc = fs.existsSync(lcPath) ? JSON.parse(fs.readFileSync(lcPath, 'utf8')) : { instruments: [] };
+    const byIdLc = new Map(lc.instruments.map((v) => [v.id, v]));
+    const lawBase = (a) => `acts/${a.id}/index.html`;
+    const title = (id) => (byId.get(id) ? byId.get(id).title : id);
+    const link = (id) => (byId.get(id) ? `<a href="${lawBase(byId.get(id))}">${e(title(id))}</a>` : e(id));
+    const fmt = (d) => { if (!d) return ''; const [y, m, dd] = d.split('-'); return dd ? `${+dd} ${['January','February','March','April','May','June','July','August','September','October','November','December'][+m - 1]} ${y}` : y; };
+    const STATE = { repealed: ['Repealed', 'bad'], amended: ['Amended', 'warn'], 'no amendment recorded': ['No amendment recorded', 'ok'] };
+    const SERIOUS = new Set(['repealed-shown-in-force', 'repeal-unexplained', 'replacement-missing', 'amendments-pending']);
+    const items = lc.instruments.filter((v) => byId.get(v.id)).sort((a, b) => a.title.localeCompare(b.title));
+    const cnt = (f) => items.filter(f).length;
+    const row = (v) => {
+      const [sl, sc] = STATE[v.state] || [v.state, ''];
+      const serious = v.issues.filter((i) => SERIOUS.has(i.code));
+      const events = [];
+      events.push(`<li class="t-made"><time>${e(fmt(v.made) || 'Date not recorded')}</time><span><strong>Made</strong>${v.number ? ` — ${e(v.number)}` : ''}</span></li>`);
+      for (const x of v.amendments) {
+        if (x.sources.includes('later')) continue;
+        const what = x.kinds.filter((k) => k !== 'amended').join(', ') || 'amended';
+        const where = x.where.length ? ` · ${e(x.where.slice(0, 8).join(', '))}${x.where.length > 8 ? ` and ${x.where.length - 8} more` : ''}` : '';
+        const src = x.sources.map((s) => (s === 'in the text' ? 'noted in the text' : s === 'notification' ? 'notification held' : s)).join(', ');
+        events.push(`<li class="t-amend"><time>${e(fmt(x.date) || 'date not stated')}</time><span><strong>Amended by ${e(x.by)}</strong> <span class="muted">(${e(what)}${where})</span> <span class="t-src">${e(src)}</span></span></li>`);
+      }
+      events.push(`<li class="t-edition"><time>${e(fmt(v.editionDate) || '')}</time><span><strong>Text on this site</strong> — ${e(v.edition || 'edition not stated')}</span></li>`);
+      for (const x of v.amendments.filter((x) => x.sources.includes('later'))) events.push(`<li class="t-later"><time>${e(fmt(x.date))}</time><span><strong>Amended by ${e(x.by)}</strong> — not yet worked into the text on this site <a href="notifications.html?q=${encodeURIComponent(x.by)}">in Notifications</a></span></li>`);
+      for (const r of v.repealedBy.filter((r) => r.partial)) events.push(`<li class="t-amend"><time>${e(fmt(r.date))}</time><span><strong>Partly repealed</strong> by ${link(r.by)} (${e((byId.get(r.by)?.unit || 'section').toLowerCase())} ${e(r.provision)})</span></li>`);
+      if (v.status === 'repealed') {
+        const full = v.repealedBy.filter((r) => !r.partial);
+        events.push(`<li class="t-repeal"><time>${e(fmt(full[0]?.date || ''))}</time><span><strong>Repealed</strong>${full.length ? ` by ${full.map((r) => (r.by ? `${link(r.by)} (${e((byId.get(r.by)?.unit || 'section').toLowerCase())} ${e(r.provision)})` : e(r.text || ''))).join('; ')}` : ''}${v.replacedBy ? ` · replaced by ${link(v.replacedBy)}` : ''}</span></li>`);
+      }
+      const q = [v.title, v.number, v.id, ...v.amendments.map((x) => x.by)].join(' ').toLowerCase();
+      return `<details class="fold insp-item" id="i-${e(v.id)}" data-fold="closed" data-state="${e(v.state)}" data-issues="${e(v.issues.map((i) => i.code).join(' '))}" data-q="${e(q)}"><summary class="sched-sum"><span class="insp-sum"><span class="insp-t">${e(v.title)}</span> <span class="badge ${sc}">${sl}</span>${v.amendments.length ? ` <span class="muted small">${v.amendments.length} amending instrument${v.amendments.length === 1 ? '' : 's'}</span>` : ''}${serious.length ? ` <span class="badge bad">Needs action</span>` : ''}</span></summary>
+        <div class="insp-body">${serious.length ? `<ul class="insp-issues">${serious.map((i) => `<li>${e(i.text)}</li>`).join('')}</ul>` : ''}<ol class="insp-tl">${events.join('')}</ol>${v.replaces.length ? `<p class="small"><strong>Replaced or repealed:</strong> ${v.replaces.map(link).join(', ')}</p>` : ''}${v.issues.filter((i) => !SERIOUS.has(i.code)).length ? `<p class="muted small">${v.issues.filter((i) => !SERIOUS.has(i.code)).map((i) => e(i.text)).join(' · ')}</p>` : ''}<p class="small"><a href="${lawBase(byId.get(v.id))}">Read it</a></p></div></details>`;
+    };
+    write(
+      'inspector.html',
+      layout({
+        title: `Inspector — ${site.name}`,
+        description: 'The life of every law, rule and regulation in the library: when it was made, every amending instrument, and its repeal, with the evidence for each.',
+        base: '',
+        page: 'inspector',
+        body: `
+  <div class="ws-shell" id="ws">
+    <nav class="ws-side" aria-label="Workspace">
+      <a href="workspace.html">Dashboard</a>
+      <a href="compare.html">Split reader and compare</a>
+      <a href="contents.html">All laws</a>
+      <a href="notices.html">Notices</a>
+      <a href="forms.html">Find a form</a>
+      <a href="inspector.html" aria-current="page">Inspector</a>
+      <a href="workspace.html#changes">What changed</a>
+    </nav>
+    <section class="ws ws-main insp-page" aria-label="Inspector">
+      <header class="ws-head"><div><h1>Inspector</h1><p class="muted">The life of each of the ${items.length} laws, rules and regulations: when it was made, every amending instrument found, where the text on this site stands, amendments not yet worked in, and repeal. The evidence for each step is shown: an amendment note printed in the official text, an amending notification held in Notifications, or the repeal provision of another law. “No amendment recorded” means none was found in these sources, not that none exists. Checked ${e(fmt(lc.generated || ''))}.</p></div></header>
+      <ul class="stat-tiles stat-tiles-sm"><li><strong>${cnt((v) => v.status !== 'repealed')}</strong><span>in force</span></li><li><strong>${cnt((v) => v.state === 'amended')}</strong><span>amended</span></li><li><strong>${cnt((v) => v.state === 'no amendment recorded')}</strong><span>no amendment recorded</span></li><li><strong>${cnt((v) => v.state === 'repealed')}</strong><span>repealed</span></li><li><strong>${cnt((v) => v.issues.some((i) => SERIOUS.has(i.code)))}</strong><span>need action</span></li></ul>
+      <div class="insp-tools"><label class="sr-only" for="insp-q">Filter by name, number or amending instrument</label><input id="insp-q" class="idx-filter" type="search" placeholder="Filter by name, number or amending instrument (e.g. S.R.O. 1350)" autocomplete="off">
+        <div class="ff-types" role="group" aria-label="Show"><button type="button" class="chip" data-f="" aria-pressed="true">All</button><button type="button" class="chip" data-f="amended" aria-pressed="false">Amended</button><button type="button" class="chip" data-f="no amendment recorded" aria-pressed="false">No amendment recorded</button><button type="button" class="chip" data-f="repealed" aria-pressed="false">Repealed</button><button type="button" class="chip" data-f="!action" aria-pressed="false">Needs action</button><button type="button" class="chip" data-f="!pending" aria-pressed="false">Amendments not yet in the text</button></div>
+        <p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button> <span class="muted" id="insp-count" aria-live="polite"></span></p></div>
+      <div class="insp-list">${items.map(row).join('')}</div>
+      <p class="muted small">Made by <code>tools/lifecycle.py</code>; the full report with every instrument is in the repository (<code>docs/LIFECYCLE_REPORT.md</code>).</p>
+    </section>
+  </div>
+  <script src="assets/inspector.js" defer></script>`,
+      })
+    );
+    globalThis.__lifecycle = byIdLc;
   }
 
   // ---------- compare: two laws side by side ----------

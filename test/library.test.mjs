@@ -283,3 +283,23 @@ test('Companies Act register entries are linked to the library or to Notificatio
   assert.match(sec, /More in Securities market/, 'a law page lists the other instruments of its subject');
 });
 
+
+test('the Inspector covers every instrument, and no law repealed by another is shown in force', () => {
+  const { acts } = loadLibrary();
+  const lc = JSON.parse(fs.readFileSync(new URL('../data/lifecycle.json', import.meta.url), 'utf8'));
+  const ids = new Set(lc.instruments.map((v) => v.id));
+  for (const a of acts) assert.ok(ids.has(a.id), `${a.id} is missing from data/lifecycle.json: run python3 tools/lifecycle.py`);
+  for (const v of lc.instruments) {
+    const codes = v.issues.map((i) => i.code);
+    assert.ok(!codes.includes('repealed-shown-in-force'), `${v.id}: repealed by another instrument but shown in force`);
+    assert.ok(!codes.includes('replacement-missing'), `${v.id}: replaced by an instrument not in the library`);
+    if (v.status === 'repealed') assert.equal(v.state, 'repealed', `${v.id}: status and state disagree`);
+  }
+  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-insp-'));
+  build({ outDir });
+  const page = fs.readFileSync(path.join(outDir, 'inspector.html'), 'utf8');
+  for (const a of acts) assert.ok(page.includes(`id="i-${a.id}"`), `${a.id} is not on the Inspector page`);
+  const law = fs.readFileSync(path.join(outDir, 'acts/companies-regulations-2024/index.html'), 'utf8');
+  assert.match(law, /inspector\.html#i-companies-regulations-2024/, 'a law page links to its history');
+  fs.rmSync(outDir, { recursive: true, force: true });
+});

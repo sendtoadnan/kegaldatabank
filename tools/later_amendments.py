@@ -37,6 +37,7 @@ for f in sorted((ROOT / "data/notifications").glob("*.json")):
     n = json.loads(f.read_text()); recs = n if isinstance(n, list) else next(v for v in n.values() if isinstance(v, list))
     for r in recs:
         t = r.get("title") or ""
+        if (r.get("k") or r.get("kind") or "") in ("circular", "directive", "guideline") or re.match(r"\s*circular", t, re.I): continue   # circulars direct; they do not amend the text of a law
         if not re.search(r"amend|substitut|insert|omit|repeal", t, re.I) or re.search(r"draft|consultation|proposed|public comments|explanation|clarification", t, re.I): continue
         nt = norm(t); best = None
         for k, (core, yr) in cores.items():
