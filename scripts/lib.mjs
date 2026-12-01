@@ -105,6 +105,7 @@ export function validateLibrary({ catalog, acts }, dataDir = DATA_DIR) {
 
   for (const act of acts) {
     if (act.parent && !ids.has(act.parent)) errors.push(`${act._file}: parent "${act.parent}" does not exist`);
+    for (const x of act.alsoUnder || []) if (!ids.has(x)) errors.push(`${act._file}: alsoUnder "${x}" does not exist`);
   }
   return errors;
 }

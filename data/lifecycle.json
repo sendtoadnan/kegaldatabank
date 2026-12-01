@@ -2212,6 +2212,35 @@
    "aliases": []
   },
   {
+   "id": "companies-appointment-of-trustees-act-1972",
+   "title": "Companies (Appointment of Trustees) Act, 1972",
+   "type": "act",
+   "number": "Act No. XV of 1972",
+   "made": "1972",
+   "madeHow": "year from its number",
+   "edition": "Pakistan Code text dated 11 November 2024",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    }
+   ],
+   "categories": [
+    "corporate"
+   ],
+   "parent": "",
+   "aliases": [
+    "Appointment of Trustees Act 1972"
+   ]
+  },
+  {
    "id": "companies-appointment-of-trustees-rules-1973",
    "title": "Companies (Appointment of Trustees) Rules, 1973",
    "type": "rules",
@@ -2235,7 +2264,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-appointment-of-trustees-act-1972",
    "aliases": []
   },
   {
@@ -3744,6 +3773,114 @@
    ]
   },
   {
+   "id": "companies-profits-workers-participation-act-1968",
+   "title": "Companies Profits (Workers Participation) Act, 1968",
+   "type": "act",
+   "number": "Act No. XII of 1968",
+   "made": "1968",
+   "madeHow": "year from its number",
+   "edition": "Pakistan Code text",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "Act IV of 2007",
+     "date": "2007-07-01",
+     "kinds": [
+      "inserted",
+      "substituted"
+     ],
+     "where": [
+      "2"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "Companies Profit (Workers Participation) (Amdt.) Ordinance, 1970",
+     "date": "",
+     "kinds": [
+      "added"
+     ],
+     "where": [
+      "2"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "Companies Profits (Workers Participation) (Amendment) Ordinance, 1970",
+     "date": "",
+     "kinds": [
+      "substituted"
+     ],
+     "where": [
+      "6"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "Labour Laws (Amdt.) Act, 1975",
+     "date": "",
+     "kinds": [
+      "substituted"
+     ],
+     "where": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "Labour Laws (Amdt.) Act, 1977",
+     "date": "",
+     "kinds": [
+      "inserted",
+      "omitted",
+      "substituted"
+     ],
+     "where": [
+      "3",
+      "4",
+      "5"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    }
+   ],
+   "categories": [
+    "corporate"
+   ],
+   "parent": "",
+   "aliases": [
+    "WPPF Act",
+    "Workers Profit Participation Act",
+    "Workers Participation Act 1968"
+   ]
+  },
+  {
    "id": "companies-profits-workers-participation-rules-1971",
    "title": "Companies Profits (Workers' Participation) Rules, 1971",
    "type": "rules",
@@ -3767,7 +3904,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-profits-workers-participation-act-1968",
    "aliases": []
   },
   {
@@ -15643,6 +15780,36 @@
    ]
   },
   {
+   "id": "listed-companies-takeovers-ordinance-2002",
+   "title": "Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Ordinance, 2002",
+   "type": "ordinance",
+   "number": "Ordinance No. CIII of 2002",
+   "made": "2002",
+   "madeHow": "year from its number",
+   "edition": "Pakistan Code text, as repealed by the Securities Act, 2015",
+   "editionDate": "",
+   "status": "repealed",
+   "state": "repealed",
+   "replacedBy": "securities-act-2015",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    }
+   ],
+   "categories": [
+    "corporate"
+   ],
+   "parent": "",
+   "aliases": [
+    "Takeovers Ordinance 2002",
+    "Take-Overs Ordinance 2002"
+   ]
+  },
+  {
    "id": "listed-companies-takeovers-regulations-2008",
    "title": "Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Regulations, 2008",
    "type": "regulations",
@@ -15697,7 +15864,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "listed-companies-takeovers-ordinance-2002",
    "aliases": [
     "Takeovers Regulations 2008"
    ]
@@ -22431,7 +22598,9 @@
    "state": "no amendment recorded",
    "replacedBy": "",
    "repealedBy": [],
-   "replaces": [],
+   "replaces": [
+    "listed-companies-takeovers-ordinance-2002"
+   ],
    "amendments": [],
    "issues": [],
    "categories": [

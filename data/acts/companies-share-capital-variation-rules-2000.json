@@ -82,5 +82,8 @@
  "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes of the Gazette are not separated. Not found in the scan, check the PDF: 1 (number not in the scan).",
  "schedules": [],
  "sourcePdfUrl": "https://www.secp.gov.pk/document/companies-share-capital-variation-in-rights-and-privileges-rules-2000/",
- "parent": "companies-ordinance-1984"
+ "parent": "companies-ordinance-1984",
+ "alsoUnder": [
+  "companies-act-2017"
+ ]
 }

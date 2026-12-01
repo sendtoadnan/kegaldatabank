@@ -99,7 +99,8 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
   const formSlug = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || 'form';
   const formFile = (id, x, k) => { const all = formsIndex[id] || {}; const want = formSlug(x.title); const byPos = all[String(k + 1)]; const base = (f) => String(f.pdf).split('/').pop().replace(/\.pdf$/, '').replace(/^\d+-/, ''); if (byPos && base(byPos) === want) return byPos; return Object.values(all).find((f) => base(f) === want) || null; };
   const byId = new Map(acts.map((a) => [a.id, a]));
-  const children = (id) => acts.filter((a) => a.parent === id);
+  // rules and regulations made under an Act (`parent`), and those a later Act continued as its own (`alsoUnder`, e.g. rules made under the repealed Companies Ordinance 1984 continue under s.509(2)(b) of the Companies Act 2017)
+  const children = (id) => acts.filter((a) => a.parent === id || (a.alsoUnder || []).includes(id));
   // the subject group of each instrument on the Index (our own arrangement): a law page lists its neighbours there
   const subjectGroups = JSON.parse(fs.readFileSync(path.join(dataDir || path.join(ROOT, 'data'), 'contents-groups.json'), 'utf8')).groups;
   const groupOf = new Map();
@@ -448,6 +449,7 @@ ${body}
   for (const act of acts) {
     const base = '../../';
     const parent = act.parent ? byId.get(act.parent) : null;
+    const alsoParents = (act.alsoUnder || []).map((id) => byId.get(id)).filter(Boolean);
     const kids = children(act.id);
     const pdf = act.sourcePdf ? pdfHref(act, base) : null;
     const register = registerFor(act.id);
@@ -557,6 +559,7 @@ ${body}
       act.enacted ? ['Enacted / notified', e(act.enacted)] : null,
       ['Amended up to', act.amendedUpToLabel ? e(act.amendedUpToLabel) : 'Not stated'],
       parent ? ['Made under', `<a href="../${parent.id}/index.html">${e(parent.title)}</a>`] : null,
+      alsoParents.length ? ['Continued under', alsoParents.map((p2) => `<a href="../${p2.id}/index.html">${e(p2.title)}</a>`).join(', ')] : null,
       searchTermsFor(act).length ? ['Also found by', `${searchTermsFor(act).map(e).join(' · ')} <a class="small" href="../../search-guide.html">Search guide</a>`] : null,
       ['Source', `<a href="${e(act.source.url)}" rel="noopener" target="_blank">${e(act.source.name)}</a>`],
       pdf ? ['Official PDF', `<a href="${pdf}" target="_blank" rel="noopener">Open the source PDF</a>`] : null,
@@ -620,7 +623,7 @@ ${body}
     const relPanel = `<aside class="rel-panel" id="related" aria-label="Related material">
       ${byLaw.has(act.id) ? '<section id="nf-panel"><h2>Notifications on this section</h2><p class="muted small" id="nf-panel-sec">Scroll to a section to see the notifications that act under or affect it.</p><div id="nf-panel-list"></div><p class="small"><a href="notifications.html">All notifications on this law</a></p></section>' : ''}
       ${(() => { const g = groupOf.get(act.id); if (!g) return ''; const sib = g.items.filter((id) => id !== act.id && byId.has(id) && !kids.some((k) => k.id === id) && !(parent && parent.id === id)); if (!sib.length) return ''; const li = (id) => `<li><a href="../${id}/index.html">${e(byId.get(id).title)}</a></li>`; return `<section class="rel-subject"><h2>More in ${e(g.name)}</h2><ul>${sib.slice(0, 8).map(li).join('')}</ul>${sib.length > 8 ? `<details class="rel-more"><summary>${sib.length - 8} more</summary><ul>${sib.slice(8).map(li).join('')}</ul></details>` : ''}<p class="small"><a href="../../contents.html#${g.id}">The whole subject on the Index</a></p></section>`; })()}
-      ${parent || kids.length ? `<section><h2>Related instruments</h2><ul>${parent ? `<li><span class="muted small">Made under</span><br><a href="../${parent.id}/index.html">${e(parent.title)}</a></li>` : ''}${kids.slice(0, 8).map((k) => `<li><a href="../${k.id}/index.html">${e(k.title)}</a></li>`).join('')}${kids.length > 8 ? `<li class="muted small">and ${kids.length - 8} more below</li>` : ''}</ul></section>` : ''}
+      ${parent || kids.length || alsoParents.length ? `<section><h2>Related instruments</h2><ul>${parent ? `<li><span class="muted small">Made under</span><br><a href="../${parent.id}/index.html">${e(parent.title)}</a></li>` : ''}${alsoParents.map((p2) => `<li><span class="muted small">Continued under</span><br><a href="../${p2.id}/index.html">${e(p2.title)}</a></li>`).join('')}${kids.slice(0, 8).map((k) => `<li><a href="../${k.id}/index.html">${e(k.title)}</a></li>`).join('')}${kids.length > 8 ? `<li class="muted small">and ${kids.length - 8} more below</li>` : ''}</ul></section>` : ''}
       ${register ? '<section><h2>Rules by section</h2><p class="small"><a href="related.html">Every rule, regulation and notification under this Act, section by section</a></p></section>' : ''}
       ${cmp ? `<section><h2>Earlier law</h2><p class="small"><a href="${cmp.otherId}.html">${e(cmp.otherTitle)}: matching sections</a><br><a href="${base}compare.html?a=${act.id}&amp;b=${cmp.otherId}">Open both side by side</a></p></section>` : ''}
       ${nForms ? `<section><h2>Forms</h2><p class="small"><a href="#schedules">${nForms} schedule${nForms === 1 ? '' : 's'}, annexure${nForms === 1 ? '' : 's'} and forms to download as PDF or Word</a></p></section>` : ''}

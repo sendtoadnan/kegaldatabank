@@ -6,13 +6,13 @@ Made by `tools/lifecycle.py` on 2026-12-02 (shown on the site as the Inspector, 
 
 | State | Instruments |
 |---|---|
-| no amendment recorded | 120 |
-| amended | 86 |
-| repealed | 36 |
+| no amendment recorded | 121 |
+| amended | 87 |
+| repealed | 37 |
 
 | Issue | Instruments |
 |---|---|
-| edition-date-unknown | 50 |
+| edition-date-unknown | 53 |
 | amendments-pending | 8 |
 | unverified | 3 |
 
@@ -63,6 +63,7 @@ Made by `tools/lifecycle.py` on 2026-12-02 (shown on the site as the Inspector, 
 | Commodity Exchange and Futures Contracts Rules, 2005 | S.R.O. 279(I)/2005 2005 | As published on SECP's website | repealed | — | Futures Brokers (Licensing and Operations) Regulations, 2018 34 | — |
 | Companies (Appointment of Legal Adviser) Rules, 1975 | S.R.O. 373(I)/1975 1975-04-02 | 20 June 2026 | amended | S.R.O. 1176(I)/2017 (2017-11-13) | — | — |
 | Companies (Appointment of Legal Advisers) Act, 1974 | Securities and Exchange Commission of Pakistan 1974 | As published on SECP's website | no amendment recorded | — | — | — |
+| Companies (Appointment of Trustees) Act, 1972 | Act No. XV of 1972 1972 | Pakistan Code text dated 11 November 202 | no amendment recorded | — | — | — |
 | Companies (Appointment of Trustees) Rules, 1973 | Securities and Exchange Commission of Pakistan 1973 | As published on SECP's website | no amendment recorded | — | — | — |
 | Companies (Asset Backed Securitization) Rules, 1999 | S.R.O. 520(I)/2022 1999 | Amended to 14 April 2022 (SECP) | no amendment recorded | — | — | — |
 | Companies (Audit of Cost Accounts) Rules, 1998 | Securities and Exchange Commission of Pakistan 1998 | As published on SECP's website | repealed | — |   | — |
@@ -91,6 +92,7 @@ Made by `tools/lifecycle.py` on 2026-12-02 (shown on the site as the Inspector, 
 | Companies (Share Capital Variation in Rights and Privileges) Rules, 2000 | S.R.O. 599(I)/2000 2000 | As published on SECP's website | no amendment recorded | — | — | — |
 | Companies Act, 2017 | Act No. XIX of 2017 2017 | 18 August 2022 | amended | Companies (Amendment) Act, 2020 (2020-08-26), Companies (Amendment) Act, 2021 (2021-12-01) | — | Companies Ordinance, 1984 |
 | Companies Ordinance, 1984 | Ordinance No. XLVII of 1984 1984-07-05 | As at 26 December 2018 | repealed | 188(I)/2005 (2005-02-21), 1(I)/2005 (2005-08-02), Companies (Amendment) Ordinance, 2002 (2007-06-30), Finance Act, 2007 (2007-06-30), Finance Act, 2008 (2008-06-27), S.R.O. 444(I)/2009 (2009-06-08), S.R.O. 447(I)/2009 (2009-06-08), Amendment in the Second Schedule to the Companies Ordinance 1984 (2011-07-08), Companies (Amendment) Act, 1999, Finance Act, 1995, Finance Act, 1999, S.R.O. 223(I)/2005 … +2 | Companies Act, 2017 509 | Indian Companies Act, 1913 |
+| Companies Profits (Workers Participation) Act, 1968 | Act No. XII of 1968 1968 | Pakistan Code text | amended | Act IV of 2007 (2007-07-01), Companies Profit (Workers Participation) (Amdt.) Ordinance, 1970, Companies Profits (Workers Participation) (Amendment) Ordinance, 1970, Labour Laws (Amdt.) Act, 1975, Labour Laws (Amdt.) Act, 1977 | — | — |
 | Companies Profits (Workers' Participation) Rules, 1971 | Securities and Exchange Commission of Pakistan 1971 | As published on SECP's website | no amendment recorded | — | — | — |
 | Companies Registration Offices (Establishment, Powers and Functions) Regulations, 2018 | S.R.O. 76(I)/2018 2018 | As published on SECP's website | repealed | S.R.O. 1374(I)/2022 (2022-08-02), S.R.O. 469(I)/2023 (2023-04-10) |   | Companies (Registration Offices) Regulations, 2003 |
 | Companies Regulations, 2024 | S.R.O. 201(I)/2024 2024-02-12 | 26 October 2026 (S.R.O. 1974(I)/2026; fo | amended | S.R.O. 1221(I)/2024 (2024-08-06), S.R.O. 1516(I)/2024 (2024-09-25), S.R.O. 459(I)/2025 (2025-03-26), S.R.O. 601(I)/2025 (2025-04-11), S.R.O. 1116(I)/2025 (2025-06-20), S.R.O. 1350(I)/2025 (2025-07-22), S.R.O. 1355(I)/2025 (2025-07-25), S.R.O. 1974(I)/2026 (2026-10-26) | — | Associations with Charitable and Not-for-Profit Objects Regulations, 2018, Companies (Easy Exit) Regulations, 2014, Companies (General Provisions and Forms) Regulations, 2018, Companies (Incorporation) Regulations, 2017, Companies Registration Offices (Establishment, Powers and Functions) Regulations, 2018, Foreign Companies Regulations, 2018, Group Companies Registration Regulations, 2008, Intermediaries (Registration) Regulations, 2017, Unlisted Companies (Buy-Back of Shares) Regulations, 2023 |
@@ -174,6 +176,7 @@ Made by `tools/lifecycle.py` on 2026-12-02 (shown on the site as the Inspector, 
 | Listed Companies (Buy-back of Shares) Regulations, 2019 |  2019 | SECP consolidated PDF, updated 15 Septem | amended | S.R.O. 857(I)/2019 (2019-07-25), S.R.O. 54(I)/2020 (2020-01-28), S.R.O. 1725(I)/2022 (2022-09-06) | — | — |
 | Listed Companies (Code of Corporate Governance) Regulations, 2017 | S.R.O. 1216(I)/2017 2017-11-22 | As made (S.R.O. 1216(I)/2017), SECP's co | repealed | S.R.O. 1475(I)/2018 (2018-12-05) | Listed Companies (Code of Corporate Governance) Regulations, 2019 39 | — |
 | Listed Companies (Code of Corporate Governance) Regulations, 2019 | S.R.O. 1163(I)/2019 2019-09-25 | 20 March 2025 | amended | S.R.O. 906(I)/2023 (2023-07-07), S.R.O. 920(I)/2024 (2024-06-12), S.R.O. 454(I)/2025 (2025-03-20) | — | Listed Companies (Code of Corporate Governance) Regulations, 2017 |
+| Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Ordinance, 2002 | Ordinance No. CIII of 2002 2002 | Pakistan Code text, as repealed by the S | repealed | — | Securities Act, 2015 | — |
 | Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Regulations, 2008 | S.R.O. 906(I)/2008 2008-08-29 | As published on SECP's website | repealed | Amendments to the Listed Companies Substantial Acquisition of Voting Shares and  (2009-06-23), S.R.O. 445(I)/2009 |   | — |
 | Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Regulations, 2017 | S.R.O. 749(I)/2017 2017-08-01 | SECP consolidated PDF, updated 24 Januar | amended | S.R.O. 638(I)/2021 (2021-05-28), S.R.O. 1828(I)/2022 (2022-09-30), S.R.O. 1086(I)/2023 (2024-01-24), S.R.O. 68(I)/2024 (2024-01-24) | — | Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Regulations, 2008 |
 | Members, Agents and Traders Eligibility Standards Rules, 2001 | S.R.O. 150(I)/2001 2001 | As published on SECP's website | repealed | — | Securities Brokers (Licensing and Operations) Regulations, 2016 38 | — |
@@ -232,7 +235,7 @@ Made by `tools/lifecycle.py` on 2026-12-02 (shown on the site as the Inspector, 
 | Sales Tax Special Procedures Rules, 2007 |  2007 | 30 June 2015 (FBR edition, with S.R.O. 4 | amended | S.R.O.482(I)2011 (2011-06-03), 1(I)/2012 (2012-01-02), 592(I)/2012 (2012-06-01), 801(I)/2012 (2012-06-30), 1486 (I)/2012 (2012-12-24), 243(I)/2013 (2013-03-26), 367(I)/2013 (2013-05-08), 510(I)/2013 (2013-06-12), 1028(I)/2014 (2014-11-14), 484(I)/2015 (2015-06-30), 583(I)/2017 (2017-07-01), 61(I)/2018 (2018-01-25) … +1 | — | — |
 | Secured Transactions Registry Regulations, 2020 | S.R.O. 348(I)/2020 2020-04-30 | 20 June 2026 (no later amendment recorde | no amendment recorded | — | — | — |
 | Securities (Leveraged Markets and Pledging) Rules, 2011 | S.R.O. 128(I)/2011 2011-02-18 | 20 June 2026 (no later amendment recorde | no amendment recorded | — | — | — |
-| Securities Act, 2015 | Act No. III of 2015 2015-05-13 | As enacted (Gazette, 18 May 2015) | no amendment recorded | — | — | — |
+| Securities Act, 2015 | Act No. III of 2015 2015-05-13 | As enacted (Gazette, 18 May 2015) | no amendment recorded | — | — | Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Ordinance, 2002 |
 | Securities Brokers (Licensing and Operations) Regulations, 2016 | S.R.O. 569(I)/2016 2016-06-24 | 8 April 2024 | amended | S.R.O. 1168(I)/2017 (2017-11-07), S.R.O. 77(I)/2018 (2018-01-29), S.R.O. 1356(I)/2018 (2018-11-06), S.R.O. 592(I)/2019 (2019-05-28), S.R.O. 1333(I)/2019 (2019-11-06), S.R.O. 77(I)/2020 (2020-02-03), S.R.O. 342(I)/2020 (2020-04-27), 233(I)/20 (2021-04-29), S.R.O. 556(I)/2021 (2021-04-29), S.R.O. 1665(I)/2021 (2021-12-30), S.R.O. 301(I)/2022 (2022-02-23), S.R.O. 808(I)/2022 (2022-06-15) … +6 | — | Brokers and Agents Registration Rules, 2001, Securities and Exchange Rules, 1971, Members, Agents and Traders Eligibility Standards Rules, 2001, Stock Exchange Members (Inspection of Books and Record) Rules, 2001 |
 | Securities Exchanges (Licensing and Operations) Regulations, 2016 | S.R.O. 1303(I)/2019 2016 | As published on SECP's website | amended | S.R.O. 1303(I)/2019 (2019-11-01), S.R.O. 548(I)/2020 (2020-06-11), S.R.O. 1269(I)/2020 (2020-11-26), S.R.O. 958(I)/2022 (2022-06-23), S.R.O. 413(I)/2023 (2023-03-29), S.R.O. 1062(I)/2023 (2023-08-10) | — | — |
 | Securities Managers (Licensing and Operations) Regulations, 2024 | S.R.O. 1805(I)/2024 2024-11-06 | 20 June 2026 | no amendment recorded | — | — | — |
