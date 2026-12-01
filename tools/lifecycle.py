@@ -223,9 +223,9 @@ def main():
     print("issues", dict(Counter(i["code"] for _, i in issues_all)))
     for k, i in issues_all:
         if i["code"] in ("repealed-shown-in-force", "repeal-unexplained", "replacement-missing"): print(f"  {i['code']:<24} {k:<55} {i['text'][:110]}")
-    if "--write" in sys.argv: report(out)
+    if "--write" in sys.argv: report(out, drafts)
 
-def report(out):
+def report(out, drafts=frozenset()):
     from collections import Counter
     L = ["# Lifecycle of the laws, rules and regulations", "",
          f"Made by `tools/lifecycle.py` on {date.today().isoformat()} (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.", "",
@@ -245,12 +245,13 @@ def report(out):
         L.append(f"| {v['title'].replace('|', '/')} | {v['number'] or ''} {v['made']} | {v['edition'][:40].replace('|', '/')} | {v['state']} | {am.replace('|', '/') or '—'} | {rb.replace('|', '/') or '—'} | {', '.join(titles.get(r, r) for r in v['replaces']).replace('|', '/') or '—'} |")
     # instruments that amending notifications name but the library does not hold
     have_y = {(core(v["title"]), year(v["title"])) for v in out.values()}
-    miss = {}
+    miss, circ = {}, {}
     for f in sorted((ROOT / "data/notifications").glob("*.json")):
         n = json.loads(f.read_text()); recs = n if isinstance(n, list) else next(x for x in n.values() if isinstance(x, list))
         for r in recs:
             t = r.get("title") or ""
             if re.search(r"draft|consultation", t, re.I): continue
+            if (r.get("no") or "").strip() in drafts or re.sub(r"^S\.R\.O\.\s*", "", (r.get("no") or "").strip()) in drafts: continue   # a draft (read from its text), not an amendment
             m = re.search(r"(?i:amend)\w*\s+(?i:to|in|of)\s+(?:(?i:the)\s+)?(?:(?i:rules?|chapter)\s+[^,]{1,40}?\s+(?i:of)\s+(?:(?i:the)\s+)?)?((?:(?:[A-Z(][\w&()'’.\-]*|and|of|for|the|in|on|&)\s+){1,12}(?:Rules|Regulations|Act|Ordinance|Order|Scheme),?\s*(?:18|19|20)\d\d)", t)
             if not m: continue
             nm = re.sub(r"\s+", " ", m.group(1)).strip()
@@ -262,9 +263,11 @@ def report(out):
             c = core(nm)
             if len(c) >= 10 and any(len(core(al)) >= 10 and (core(al) in c or c in core(al)) and (year(al) or year(v["title"])) == year(nm) for v in out.values() for al in (v.get("aliases") or [])): continue
             if len(c) < 10 or match_title(nm, {v["id"]: (v["title"], year(v["title"]), toks(v["title"] + " " + " ".join(v.get("aliases") or []))) for v in out.values()}): continue
-            miss.setdefault(nm, []).append(f"{r.get('no') or ''} ({r.get('date') or ''})".strip())
+            (circ if r.get("kind") == "circular" else miss).setdefault(nm, []).append(f"{r.get('no') or ''} ({r.get('date') or ''})".strip())   # circulars explain amendments, they never make them
     L += ["", "## Amended by notifications we hold, but not in the library", "", f"{len(miss)} instruments; each with the amending notifications held in Notifications.", ""]
     L += [f"- {k}: {', '.join(sorted(set(v))[:6])}{' …' if len(set(v)) > 6 else ''}" for k, v in sorted(miss.items())]
+    L += ["", "## Named only in circulars about amendments, not in the library", "", "Circulars explain amendments made by others (usually a Finance Act or an S.R.O.); listed so the gap stays visible.", ""]
+    L += [f"- {k}: circular {', '.join(sorted(set(v))[:6])}" for k, v in sorted(circ.items())]
     (ROOT / "docs/LIFECYCLE_REPORT.md").write_text("\n".join(L) + "\n")
     print("written docs/LIFECYCLE_REPORT.md")
 

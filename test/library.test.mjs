@@ -299,3 +299,20 @@ test('the Inspector covers every instrument, and no law repealed by another is s
     if (v.status === 'repealed') assert.equal(v.state, 'repealed', `${v.id}: status and state disagree`);
   }
 });
+
+test('schedule search text matches each instrument\'s schedules and new instruments start Unverified', () => {
+  // data/schedule-text/<id>.json is made by scripts/extract_schedule_text.py; when schedules are added or
+  // put inline it must be re-run, or search shows words twice or points to pages that moved.
+  const { acts } = loadLibrary();
+  const byId = new Map(acts.map((a) => [a.id, a]));
+  const dir = 'data/schedule-text';
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+    const st = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    const a = byId.get(st.id);
+    assert.ok(a, `${f}: no instrument ${st.id}`);
+    if (st.pdfOnly) continue;
+    assert.deepEqual(st.schedules.map((s) => s.title), (a.schedules || []).map((s) => s.title), `${st.id}: schedule text is stale: run scripts/extract_schedule_text.py ${st.id}`);
+  }
+  // a verified instrument names who checked it (or the editor's declaration): no tool may mark text verified on its own
+  for (const a of acts) if (a.verification?.status === 'verified') assert.ok(a.verification.verifiedBy, `${a.id}: verified without verifiedBy`);
+});

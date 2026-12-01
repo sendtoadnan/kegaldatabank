@@ -2822,7 +2822,9 @@
      "date": "2024-02-12"
     }
    ],
-   "replaces": [],
+   "replaces": [
+    "companies-general-provisions-forms-rules-1985"
+   ],
    "amendments": [
     {
      "by": "S.R.O. 928(I)/2020",
@@ -2869,6 +2871,175 @@
    ],
    "parent": "",
    "aliases": []
+  },
+  {
+   "id": "companies-general-provisions-forms-rules-1985",
+   "title": "Companies (General Provisions and Forms) Rules, 1985",
+   "type": "rules",
+   "number": "S.R.O. 1235(I)/85",
+   "made": "1985-12-14",
+   "edition": "SECP's Word file, as amended up to 30 May 2016",
+   "editionDate": "2016-05-30",
+   "status": "repealed",
+   "state": "repealed",
+   "replacedBy": "companies-general-provisions-forms-regulations-2018",
+   "repealedBy": [
+    {
+     "by": "auditors-reporting-obligations-regulations-2018",
+     "provision": "8",
+     "partial": true,
+     "date": "2018-04-26"
+    },
+    {
+     "by": "foreign-companies-regulations-2018",
+     "provision": "17",
+     "partial": false,
+     "date": "2018-10-05"
+    }
+   ],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "S.R.O. 897(I)/1986",
+     "date": "1986-09-28",
+     "kinds": [
+      "inserted"
+     ],
+     "where": [
+      "17A"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 596(I)/2001",
+     "date": "2001-08-21",
+     "kinds": [
+      "inserted",
+      "substituted"
+     ],
+     "where": [
+      "16"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 687(I)/2003",
+     "date": "2003-07-07",
+     "kinds": [
+      "added",
+      "inserted",
+      "omitted",
+      "renumbered",
+      "substituted"
+     ],
+     "where": [
+      "3",
+      "5",
+      "10",
+      "25",
+      "30",
+      "34",
+      "35"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 1003(I)/2003",
+     "date": "2003-10-29",
+     "kinds": [
+      "inserted",
+      "substituted"
+     ],
+     "where": [
+      "2A",
+      "14A",
+      "14B",
+      "17C"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 223(I)/2005",
+     "date": "2005-03-09",
+     "kinds": [
+      "substituted"
+     ],
+     "where": [
+      "14B"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 1014(I)/2005",
+     "date": "2005-09-28",
+     "kinds": [
+      "inserted",
+      "substituted"
+     ],
+     "where": [
+      "14B"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 10(I)/2007",
+     "date": "2007-01-05",
+     "kinds": [
+      "inserted"
+     ],
+     "where": [
+      "2",
+      "9A"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 464(I)/2016",
+     "date": "2016-05-30",
+     "kinds": [
+      "amended",
+      "inserted"
+     ],
+     "where": [
+      "12A",
+      "14C"
+     ],
+     "sources": [
+      "in the text",
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "corporate"
+   ],
+   "parent": "",
+   "aliases": [
+    "Companies General Provisions and Forms Rules 1985",
+    "Companies General Provision and Forms Rules 1985",
+    "Companies Forms Rules 1985",
+    "GPF Rules 1985"
+   ]
   },
   {
    "id": "companies-incorporation-regulations-2017",
@@ -6370,7 +6541,9 @@
    "state": "amended",
    "replacedBy": "",
    "repealedBy": [],
-   "replaces": [],
+   "replaces": [
+    "tracking-monitoring-cargo-rules-2012"
+   ],
    "amendments": [
     {
      "by": "10(I)/2012",
@@ -9331,7 +9504,9 @@
      "date": "2025-03-26"
     }
    ],
-   "replaces": [],
+   "replaces": [
+    "companies-general-provisions-forms-rules-1985"
+   ],
    "amendments": [
     {
      "by": "S.R.O. 926(I)/2020",
@@ -9852,6 +10027,85 @@
      "where": [],
      "sources": [
       "notification"
+     ]
+    },
+    {
+     "by": "Finance (Supplementary) Act, 2022",
+     "date": "",
+     "kinds": [
+      "substituted"
+     ],
+     "where": [
+      "3"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "Finance Act, 2015",
+     "date": "",
+     "kinds": [
+      "inserted"
+     ],
+     "where": [
+      "3"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "Finance Act, 2016",
+     "date": "",
+     "kinds": [
+      "inserted"
+     ],
+     "where": [
+      "3"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "Finance Act, 2021",
+     "date": "",
+     "kinds": [
+      "inserted"
+     ],
+     "where": [
+      "3"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "Finance Act, 2023",
+     "date": "",
+     "kinds": [
+      "added"
+     ],
+     "where": [
+      "3"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "Finance Act, 2025",
+     "date": "",
+     "kinds": [
+      "inserted",
+      "substituted"
+     ],
+     "where": [
+      "3"
+     ],
+     "sources": [
+      "in the text"
      ]
     }
    ],
@@ -23545,6 +23799,87 @@
    ],
    "parent": "",
    "aliases": []
+  },
+  {
+   "id": "tracking-monitoring-cargo-rules-2012",
+   "title": "Tracking and Monitoring of Cargo Rules, 2012",
+   "type": "rules",
+   "number": "S.R.O. 413(I)/2012",
+   "made": "2012-04-25",
+   "edition": "As made (S.R.O. 413(I)/2012, 25 April 2012), from FBR's Word file",
+   "editionDate": "",
+   "status": "repealed",
+   "state": "repealed",
+   "replacedBy": "customs-rules-2001",
+   "repealedBy": [
+    {
+     "by": "",
+     "text": "S.R.O. 996(I)/2023",
+     "provision": "",
+     "partial": false,
+     "date": "2023-08-01"
+    }
+   ],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "649(I)/2018",
+     "date": "2018-05-24",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "542(I)/2020",
+     "date": "2020-06-08",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1224(I)/2020",
+     "date": "2020-11-13",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1317(I)/2020",
+     "date": "2020-12-07",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "customs-act-1969",
+   "aliases": [
+    "Tracking Rules 2012"
+   ]
   },
   {
    "id": "trade-marks-amendment-act-2023",

@@ -6352,7 +6352,18 @@
    "url": "https://www.fbr.gov.pk/act-rules-ordinances/131226"
   },
   "pdfUrl": "https://download1.fbr.gov.pk/Docs/2025711172945966ICTOUpdatedupto30.06.2025.pdf",
-  "file": "ict-tax-on-services-ordinance-2001.pdf"
+  "file": "ict-tax-on-services-ordinance-2001.pdf",
+  "bodyEndPage": 5,
+  "schedules": [
+   {
+    "title": "Table-1",
+    "page": 6
+   },
+   {
+    "title": "Table-2",
+    "page": 13
+   }
+  ]
  },
  {
   "id": "sales-tax-special-procedure-withholding-rules-2007",
@@ -6718,5 +6729,51 @@
    "url": "https://www.secp.gov.pk"
   },
   "file": "secp-aml-cft-regulations-2018.pdf"
+ },
+ {
+  "id": "tracking-monitoring-cargo-rules-2012",
+  "title": "Tracking and Monitoring of Cargo Rules, 2012",
+  "number": "S.R.O. 413(I)/2012",
+  "enacted": "2012-04-25",
+  "type": "rules",
+  "unit": "Rule",
+  "parent": "customs-act-1969",
+  "categories": [
+   "tax"
+  ],
+  "aliases": [
+   "Tracking Rules 2012"
+  ],
+  "amendedUpToLabel": "As made (S.R.O. 413(I)/2012, 25 April 2012), from FBR's Word file",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/ShowSROs?Department=Customs"
+  },
+  "pdfUrl": "https://download1.fbr.gov.pk/SROs/20124281542033464SRO413dt25.4.2012.doc",
+  "file": "tracking-monitoring-cargo-rules-2012.pdf"
+ },
+ {
+  "id": "companies-general-provisions-forms-rules-1985",
+  "title": "Companies (General Provisions and Forms) Rules, 1985",
+  "number": "S.R.O. 1235(I)/85",
+  "enacted": "1985-12-14",
+  "type": "rules",
+  "unit": "Rule",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "Companies General Provisions and Forms Rules 1985",
+   "Companies General Provision and Forms Rules 1985",
+   "Companies Forms Rules 1985",
+   "GPF Rules 1985"
+  ],
+  "amendedUpTo": "2016-05-30",
+  "amendedUpToLabel": "SECP's Word file, as amended up to 30 May 2016",
+  "source": {
+   "name": "Securities and Exchange Commission of Pakistan",
+   "url": "https://www.secp.gov.pk/laws/rules/"
+  },
+  "file": "companies-general-provisions-forms-rules-1985.pdf"
  }
 ]

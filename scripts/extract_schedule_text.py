@@ -53,8 +53,10 @@ def extract_own_pdfs(act):
             end = max(start, min((later[0] - 1) if later else n, n))
             out[k] = {"title": sch[k]["title"], "page": start, "pdf": f,
                       "text": clean(" ".join(doc[i - 1].get_text() for i in range(start, end + 1)))}
-    out = [x for x in out if x]
-    return {"id": act["id"], "pdfOnly": False, "schedules": out} if out else None
+    if not any(out):
+        return None
+    out = [x or {"title": sch[k]["title"], "page": 0, "text": ""} for k, x in enumerate(out)]   # one slot per schedule, as below
+    return {"id": act["id"], "pdfOnly": False, "schedules": out}
 
 
 def extract(act):
@@ -111,10 +113,16 @@ def main():
             continue
         res = extract(act)
         if not res:
+            stale = OUT / f"{act['id']}.json"
+            if stale.exists() and not ids:            # schedules removed since the last run (only on a full run: a remote PDF may just be absent)
+                stale.unlink()
             continue
         w = sum(len(s["text"].split()) for s in res["schedules"])
-        if not w:                                      # a scan with no text layer: nothing to search
-            print(f"{act['id']}: no text layer, skipped")
+        if not w:                                      # a scan with no text layer, or every schedule now inline: nothing to search
+            stale = OUT / f"{act['id']}.json"
+            if stale.exists():
+                stale.unlink()                         # an old file would add words twice or point to pages that moved
+            print(f"{act['id']}: no PDF-page text, skipped")
             continue
         (OUT / f"{act['id']}.json").write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")))
         total += 1

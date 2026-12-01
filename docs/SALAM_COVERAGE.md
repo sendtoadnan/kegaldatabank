@@ -4,7 +4,7 @@
 
 - **Instruments in the book's contents that are now in the library: 104 of 114 = 91%** (all Unverified; the book is the source).
 - Of what has been scanned (109 instruments): 95%.
-- The book's notification index: 287 of 406 numbers appear in our data = 71%.
+- The book's notification index: 296 of 406 numbers appear in our data = 73%.
 - Pages read (OCR): 3,898 of the pages you scanned; Volume II Part 2 (Parts VI to IX) is not scanned, and about 85 pages inside scanned parts are missing (21 listed, plus most of the NBFC Rules 2003) from the binders (`docs/SCAN_GAPS.md`).
 - Verified against a scan by a person: 0 of the instruments taken from the book (task 64).
 
@@ -117,7 +117,7 @@ The book is a trusted source (CLAUDE.md, 12 Nov 2026). "Later changes" means the
 | III-1067 | Oversight Regulations for Self-Regulatory Bodies of Accountants, 2020 | oversight-regulations-accountants-2020 | 2026-06-20 |  |
 | III-1070(1) | Companies (Maintenance and Audit of Cost Accounts) Regulations, 2020 | companies-cost-accounts-regulations-2020 | 2020-12-14 |  |
 | III-1071 | Securities and Exchange Commission (Reinsurance Brokers) Regulations, 2021 | reinsurance-brokers-regulations-2021 | 2026-06-20 |  |
-| III-1093 | Modaraba Regulations, 2021 | modaraba-regulations-2021 |  | 2024-01-24 |
+| III-1093 | Modaraba Regulations, 2021 | modaraba-regulations-2021 | 2024-01-24 | 2024-01-24 |
 | III-1143 | Issuance of Convertible Debt Securities through Right Offer Regulations, 2022 | convertible-debt-right-offer-regulations-2022 | 2026-06-20 | 2022-09-21 |
 | III-1189 | Securities Managers (Licensing and Operations) Regulations, 2024 | securities-managers-regulations-2024 | 2026-06-20 | 2024-11-06 |
 | I-29 | Securities and Exchange Rules, 1971 | securities-exchange-rules-1971 | 2026-06-20 |  |

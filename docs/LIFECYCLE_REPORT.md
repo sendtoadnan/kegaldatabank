@@ -8,12 +8,12 @@ Made by `tools/lifecycle.py` on 2026-12-01 (shown on the site as the Inspector, 
 |---|---|
 | no amendment recorded | 121 |
 | amended | 85 |
-| repealed | 33 |
+| repealed | 35 |
 
 | Issue | Instruments |
 |---|---|
 | edition-date-unknown | 50 |
-| unverified | 24 |
+| unverified | 26 |
 | amendments-pending | 8 |
 
 ## Instruments needing action
@@ -73,7 +73,8 @@ Made by `tools/lifecycle.py` on 2026-12-01 (shown on the site as the Inspector, 
 | Companies (Easy Exit) Regulations, 2014 | S.R.O. 1083(I)/2014 2014-12-02 | 20 June 2026 | repealed | S.R.O. 846(I)/2015 (2015-08-25), S.R.O. 456(I)/2016 |   | — |
 | Companies (Further Issue of Shares) Regulations, 2018 | S.R.O. 1399(I)/2018 2018-11-14 | SECP consolidated copy after amendment,  | repealed | S.R.O. 573(I)/2019 (2019-05-23), S.R.O. 1194(I)/2019 (2019-10-04) |   | — |
 | Companies (Further Issue of Shares) Regulations, 2020 | S.R.O. 231(I)/2020 2020-03-16 | 13 January 2026 | amended | S.R.O. 1461(I)/2021 (2021-11-10), S.R.O. 1754(I)/2022 (2022-09-16), S.R.O. 361(I)/2024 (2024-03-04), S.R.O. 1665(I)/2025 (2025-08-29), S.R.O. 2458(I)/2025 (2025-12-16), S.R.O. 64(I)/2026 (2026-01-13) | — | Companies (Further Issue of Shares) Regulations, 2018 |
-| Companies (General Provisions and Forms) Regulations, 2018 | S.R.O. 1225(I)/2018  | As published on SECP's website | repealed | S.R.O. 928(I)/2020 (2020-09-28), S.R.O. 531(I)/2023 (2023-05-03), S.R.O. 627(I)/2023 (2023-05-22) | Companies Regulations, 2024 148 | — |
+| Companies (General Provisions and Forms) Regulations, 2018 | S.R.O. 1225(I)/2018  | As published on SECP's website | repealed | S.R.O. 928(I)/2020 (2020-09-28), S.R.O. 531(I)/2023 (2023-05-03), S.R.O. 627(I)/2023 (2023-05-22) | Companies Regulations, 2024 148 | Companies (General Provisions and Forms) Rules, 1985 |
+| Companies (General Provisions and Forms) Rules, 1985 | S.R.O. 1235(I)/85 1985-12-14 | SECP's Word file, as amended up to 30 Ma | repealed | S.R.O. 897(I)/1986 (1986-09-28), S.R.O. 596(I)/2001 (2001-08-21), S.R.O. 687(I)/2003 (2003-07-07), S.R.O. 1003(I)/2003 (2003-10-29), S.R.O. 223(I)/2005 (2005-03-09), S.R.O. 1014(I)/2005 (2005-09-28), S.R.O. 10(I)/2007 (2007-01-05), S.R.O. 464(I)/2016 (2016-05-30) | Auditors (Reporting Obligations) Regulations, 2018 8 (part); Foreign Companies Regulations, 2018 17 | — |
 | Companies (Incorporation) Regulations, 2017 | S.R.O. 704(I)/2017 2017-07-26 | SECP consolidated PDF, updated 3 May 202 | repealed | S.R.O. 483(I)/2018 (2018-04-17), S.R.O. 927(I)/2020 (2020-09-28), S.R.O. 530(I)/2021 (2022-04-18), S.R.O. 530(I)/2023 (2023-05-03) | Companies Regulations, 2024 148 | — |
 | Companies (Investment in Associated Companies or Associated Undertakings) Regulations, 2017 | S.R.O. 1240(I)/2017 2017-12-06 | 6 December 2017 (S.R.O. 1240(I)/2017, as | no amendment recorded | — | — | — |
 | Companies (Invitation and Acceptance of Deposit) Rules, 1987 | S.R.O. 778(I)/1987 1987-09-26 | 20 June 2026 (no later amendment recorde | amended | S.R.O. 738(I)/2009 (2009-09-07), S.R.O. 781(I)/2009 (2009-09-07), S.R.O. 954(I)/2003 | — | — |
@@ -122,7 +123,7 @@ Made by `tools/lifecycle.py` on 2026-12-01 (shown on the site as the Inspector, 
 | Customs Act, 1969 | Act No. IV of 1969  | 30 June 2026 | amended | Finance Ordinance, 1972 (1972-06-17), Finance Act, 1973 (1975-06-07), Finance Act, 1975 (1975-06-07), Finance Ordinance, 1979 (1979-06-28), Finance Act, 2017 (2021-09-15), Finance Act, 2018 (2021-09-15), Finance Act, 2019 (2021-09-15), Finance Act, 2020 (2021-09-15), Finance Act, 2021 (2021-09-15), S.R.O. 102(I)/83 (2023-03-13), S.R.O. 1380(I)/2023 (2023-11-27), Customs (Amendment) Act, 1999 … +58 | — | — |
 | Customs Export Processing Zones Rules, 1981 | S.R.O. 249(1)/81  | As published on the Authority's website  | no amendment recorded | — | — | — |
 | Customs Reward Rules, 2012 | S.R.O. 1386(I)/2012 2012-11-27 | As made (S.R.O. 1386(I)/2012, 27 Novembe | amended | 638(I)/2019 (2019-06-20), S.R.O. 1386(I)/2012 (2021-10-20), 2326(I)/2022 (2022-12-28), 1885(I)/2023 (2023-12-26), 576(I)/2025 (2025-04-07) | — | — |
-| Customs Rules, 2001 | S.R.O. 450(I)/2001  | 31 July 2026 (FBR consolidated edition) | amended | 10(I)/2012 (2012-01-02), 18(I)/2012 (2012-01-05), 204(I)/2012 (2012-02-27), 22(I)/2013 (2013-01-18), 47(I)/2013 (2013-01-24), 48(I)/2013 (2013-01-30), 54(I)/2013 (2013-01-31), ---(I)/2015 (2015-07-08), 11(I)/2017 (2017-01-04), 831(I)/2018 (2018-07-02), 1540(I)/2018 (2019-01-14), 445(I)/2019 (2019-04-09) … +97 | — | — |
+| Customs Rules, 2001 | S.R.O. 450(I)/2001  | 31 July 2026 (FBR consolidated edition) | amended | 10(I)/2012 (2012-01-02), 18(I)/2012 (2012-01-05), 204(I)/2012 (2012-02-27), 22(I)/2013 (2013-01-18), 47(I)/2013 (2013-01-24), 48(I)/2013 (2013-01-30), 54(I)/2013 (2013-01-31), ---(I)/2015 (2015-07-08), 11(I)/2017 (2017-01-04), 831(I)/2018 (2018-07-02), 1540(I)/2018 (2019-01-14), 445(I)/2019 (2019-04-09) … +97 | — | Tracking and Monitoring of Cargo Rules, 2012 |
 | DNFBPs (Regulatory Powers and Functions) Regulations, 2020 | S.R.O. 1319(I)/2020 2020-12-10 | As made (S.R.O. 1319(I)/2020, FBR) | no amendment recorded | — | — | — |
 | Debt Securities Trustee Regulations, 2012 | S.R.O. 339(I)/2012  | As published on SECP's website | no amendment recorded | — | — | — |
 | Deposit Protection Corporation Act, 2016 | Act No. XXXVII of 2016 2016-01-01 | Edition date not stated on the State Ban | amended | Act XXVII of 2024 (2024) | — | — |
@@ -139,7 +140,7 @@ Made by `tools/lifecycle.py` on 2026-12-01 (shown on the site as the Inspector, 
 | Financial Institutions (Recovery of Finances) Ordinance, 2001 | Ordinance No. XLVI of 2001 2001-08-30 | Pakistan Code edition (Ministry of Law a | no amendment recorded | — | — | — |
 | Financial Institutions (Secured Transactions) Act, 2016 | State Bank of Pakistan (legal page)  | Edition date not stated (listed by the S | no amendment recorded | — | — | — |
 | Financial Institutions (Secured Transactions) Registry Rules, 2019 | S.R.O. 41(I)/2020  | As published on SECP's website | no amendment recorded | — | — | — |
-| Foreign Companies Regulations, 2018 | S.R.O. 1224(I)/2018 2018-10-05 | 20 June 2026 | repealed | S.R.O. 926(I)/2020 (2020-09-28), S.R.O. 532(I)/2023 (2023-05-03) |   | — |
+| Foreign Companies Regulations, 2018 | S.R.O. 1224(I)/2018 2018-10-05 | 20 June 2026 | repealed | S.R.O. 926(I)/2020 (2020-09-28), S.R.O. 532(I)/2023 (2023-05-03) |   | Companies (General Provisions and Forms) Rules, 1985 |
 | Foreign Exchange Manual | State Bank of Pakistan, Exchange Policy Department  | Chapters as on the State Bank's website, | no amendment recorded | — | — | — |
 | Foreign Exchange Regulation Act, 1947 | Act No. VII of 1947 1947-03-11 | As published by the State Bank of Pakist | no amendment recorded | — | — | — |
 | Futures Brokers (Licensing and Operations) Regulations, 2018 | S.R.O. 1164(I)/2018 2018-09-25 | SECP consolidated PDF (file name says De | amended | S.R.O. 1478(I)/2018 (2018-12-07), S.R.O. 1239(I)/2019 (2019-10-21), 553(I)/2021 (2021-04-29), S.R.O. 1912(I)/2022 (2022-10-14), S.R.O. 1819(I)/2023 (2023-12-13), S.R.O. 2445(I)/2025 (2025-12-12) | — | Commodity Exchange and Futures Contracts Rules, 2005 |
@@ -163,7 +164,7 @@ Made by `tools/lifecycle.py` on 2026-12-01 (shown on the site as the Inspector, 
 | Insurance Rules, 2017 | S.R.O. 89(I)/2017 2017-02-09 | 3 March 2025 | amended | S.R.O. 658(I)/2018 (2018-05-28), S.R.O. 550(I)/2020 (2020-06-10), S.R.O. 1011(I)/2022 (2022-07-05), S.R.O. 1012(I)/2022 (2022-07-05), S.R.O. 1513(I)/2022 (2022-08-16), S.R.O. 435(I)/2023 (2023-03-28), S.R.O. 436(I)/2023 (2023-03-28), S.R.O. 1871(I)/2023 (2023-12-26), S.R.O. 309(I)/2025 (2025-03-03), S.R.O. 310(I)/2025 (2025-03-03), S.R.O. 313(I)/2025 (2025-03-03) | — | Securities and Exchange Commission (Insurance) Rules, 2002 |
 | Intellectual Property Organization of Pakistan Act, 2012 | Act No. XXII of 2012  | As published on IPO Pakistan's website ( | no amendment recorded | — | — | — |
 | Intermediaries (Registration) Regulations, 2017 | S.R.O. 705(I)/2017 2017-07-26 | 20 June 2026 (no later amendment recorde | repealed | S.R.O. 1521(I)/2018 (2018-12-14) | Companies Regulations, 2024 148 | — |
-| Islamabad Capital Territory (Tax on Services) Ordinance, 2001 | Ordinance No. XLII of 2001  | 30 June 2025 (FBR, as amended by the Fin | amended | 326(I)/2020 (2020-04-27) | — | — |
+| Islamabad Capital Territory (Tax on Services) Ordinance, 2001 | Ordinance No. XLII of 2001  | 30 June 2025 (FBR, as amended by the Fin | amended | 326(I)/2020 (2020-04-27), Finance (Supplementary) Act, 2022, Finance Act, 2015, Finance Act, 2016, Finance Act, 2021, Finance Act, 2023, Finance Act, 2025 | — | — |
 | Issuance of Convertible Debt Securities through Right Offer Regulations, 2022 | S.R.O. 1767(I)/2022 2022-09-21 | 20 June 2026 | no amendment recorded | — | — | — |
 | Issue of Commercial Papers Regulations, 2013 | S.R.O. 1036(I)/2013 2013-12-04 | 20 June 2026 | amended | S.R.O. 315(I)/2017 | — | — |
 | Joint Inspection Regulations, 2015 | S.R.O. 1020(I)/2015 2015-10-15 | 20 June 2026 | no amendment recorded | — | — | — |
@@ -262,6 +263,7 @@ Made by `tools/lifecycle.py` on 2026-12-01 (shown on the site as the Inspector, 
 | Takaful Rules, 2012 | S.R.O. 877(I)/2012 2012-07-16 | 22 October 2015 | amended | S.R.O. 1046(I)/2015 (2015-10-22) | — | — |
 | Third Party Administrators for Health Insurance Regulations, 2014 | Securities and Exchange Commission of Pakistan  | As published on SECP's website | no amendment recorded | — | — | — |
 | Third Schedule to the Companies Act, 2017 (Classification of Companies) | Updated to 29 December 2025  | 29 December 2025 | no amendment recorded | — | — | — |
+| Tracking and Monitoring of Cargo Rules, 2012 | S.R.O. 413(I)/2012 2012-04-25 | As made (S.R.O. 413(I)/2012, 25 April 20 | repealed | 649(I)/2018 (2018-05-24), 542(I)/2020 (2020-06-08), 1224(I)/2020 (2020-11-13), 1317(I)/2020 (2020-12-07) |   | — |
 | Trade Marks (Amendment) Act, 2023 | Intellectual Property Organization of Pakistan  | As published on IPO Pakistan's website ( | amended | Trade Marks (Amendment) Act, 2023 (compressed) (2023-08-05) | — | — |
 | Trade Marks Ordinance, 2001 | Intellectual Property Organization of Pakistan  | As amended in 2023 (IPO Pakistan) | amended | Act LVIII of 2023 (2023), 03-Trade Marks Ordinance 2001 (as amended in 2023) | Geographical Indications (Registration and Protection) Act, 2020 58 (part) | — |
 | Trade Marks Rules, 2004 | Intellectual Property Organization of Pakistan  | As published on IPO Pakistan's website ( | no amendment recorded | — | — | — |
@@ -273,15 +275,15 @@ Made by `tools/lifecycle.py` on 2026-12-01 (shown on the site as the Inspector, 
 
 ## Amended by notifications we hold, but not in the library
 
-10 instruments; each with the amending notifications held in Notifications.
+1 instruments; each with the amending notifications held in Notifications.
 
-- Companies Forms Rules 1985: S.R.O. 464(I)/2016 ()
-- Companies General Provision and Forms Rules 1985: S.R.O. 687(I)/2003 (2003-07-07)
-- Companies General Provisions and Forms Rules 1985: S.R.O. 10(I)/2007 (2007-01-05), S.R.O. 1003(I)/2003 (2002-10-26), S.R.O. 1050(I)/2014 (2014-11-26)
 - Debt Securities Trustees Regulations 2017: S.R.O. 1283(I)/2019 (2019-10-28), S.R.O. 1384(I)/2020 (2020-12-23)
-- Income Tax Rules, 1982: 11/1990 (1990-09-30), 16 (1982-10-13)
-- Income-Tax Rules, 1982: 7/1987 (1987-09-13)
-- SECP Code of Business Regulations 2000: S.R.O. 1077(I)/2015 ()
-- Tracking and Monitoring of Cargo Rules, 2012: 1224(I)/2020 (2020-11-13), 1317(I)/2020 (2020-12-07), 425(I)/2020 (2020-05-14), 542(I)/2020 (2020-06-08), 649(I)/2018 (2018-05-24)
-- Wealth Tax Act, 1963: 18/1991 (1991-07-02)
-- Wealth-Tax Act, 1963: 7/1994 (1994-07-10)
+
+## Named only in circulars about amendments, not in the library
+
+Circulars explain amendments made by others (usually a Finance Act or an S.R.O.); listed so the gap stays visible.
+
+- Income Tax Rules, 1982: circular 11/1990 (1990-09-30), 16 (1982-10-13)
+- Income-Tax Rules, 1982: circular 7/1987 (1987-09-13)
+- Wealth Tax Act, 1963: circular 18/1991 (1991-07-02)
+- Wealth-Tax Act, 1963: circular 7/1994 (1994-07-10)
