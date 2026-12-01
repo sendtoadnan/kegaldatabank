@@ -90,7 +90,7 @@ def match_title(name, acts_t):
     y = year(name); tw = toks(name); kind = tw & KINDW; best, bs = None, 0
     for k, (title, ty, tt) in acts_t.items():
         if y and ty and y != ty: continue
-        if (tt & KINDW) != kind and kind and (tt & KINDW): continue
+        if kind and (tt & KINDW) and not (kind <= (tt & KINDW)): continue   # a title may hold two kind words: "(Establishment and Regulation) Rules"
         if not tt or not tw: continue
         sc = len(tw & tt) / len(tw | tt)
         if len(tw) >= 3 and len(tw & tt) / len(tw) >= 0.85: sc = max(sc, 0.8)   # a shortened name: its words all within the full title
@@ -256,7 +256,11 @@ def report(out):
             nm = re.sub(r"\s+", " ", m.group(1)).strip()
             if re.match(r"(?i)(?:the\s+)?(?:\w+\s+)?(?:schedule|chapter)\b", nm):     # "Schedule II of the NBFC Rules, 2003": the instrument is the one named after "of"
                 nm = re.sub(r"(?i)^.*?\bof\s+(?:the\s+)?", "", nm, count=1)
+            if re.search(r"(?i)\(?chapter\s+[ivxlc\d]+", nm) and re.search(r"(?i)\bof\s", nm):   # "Customs Agents Licensing Rules (Chapter VIII) of Customs Rules, 2001"
+                nm = re.split(r"(?i)\bof\s+(?:the\s+)?", nm)[-1]
+            nm = re.sub(r"(?i)^.*?\bsche\w*dule\s+(?:table\s+\w+\s+|of\s+(?:the\s+)?)?", "", nm)   # "First Schedule Table B..", "Sixth Scehedule of .."
             c = core(nm)
+            if len(c) >= 10 and any(len(core(al)) >= 10 and (core(al) in c or c in core(al)) and (year(al) or year(v["title"])) == year(nm) for v in out.values() for al in (v.get("aliases") or [])): continue
             if len(c) < 10 or match_title(nm, {v["id"]: (v["title"], year(v["title"]), toks(v["title"] + " " + " ".join(v.get("aliases") or []))) for v in out.values()}): continue
             miss.setdefault(nm, []).append(f"{r.get('no') or ''} ({r.get('date') or ''})".strip())
     L += ["", "## Amended by notifications we hold, but not in the library", "", f"{len(miss)} instruments; each with the amending notifications held in Notifications.", ""]

@@ -1,0 +1,656 @@
+{
+ "id": "reit-regulations-2008",
+ "title": "Real Estate Investment Trust Regulations, 2008",
+ "number": "S.R.O. 94(I)/2008",
+ "type": "regulations",
+ "unit": "Regulation",
+ "categories": [
+  "corporate"
+ ],
+ "aliases": [
+  "REIT Regulations 2008"
+ ],
+ "enacted": "2008-01-31",
+ "amendedUpToLabel": "As made (S.R.O. 94(I)/2008)",
+ "status": "repealed",
+ "source": {
+  "name": "Securities and Exchange Commission of Pakistan",
+  "url": "https://www.secp.gov.pk"
+ },
+ "sourcePdf": "reit-regulations-2008.pdf",
+ "verification": {
+  "status": "unverified",
+  "note": "Added 1 Dec 2026 from the regulator's own PDF; not yet checked line by line."
+ },
+ "preamble": "",
+ "parts": [
+  {
+   "heading": "Chapter I",
+   "sections": [
+    {
+     "no": "1",
+     "title": "Short title and commencement",
+     "page": 1,
+     "text": [
+      "(1) These Regulations shall be called the Real Estate Investment Trust Regulations, 2008.",
+      "(2) They shall come into force at once."
+     ]
+    },
+    {
+     "no": "2",
+     "title": "Definitions",
+     "page": 1,
+     "text": [
+      "(1) In these Regulations, unless there is anything repugnant in the subject or context,-",
+      ">>(i) “Commission” means the Securities and Exchange Commission of Pakistan established under the Securities and Exchange Commission of Pakistan Act, 1997 (XLII of 1997);",
+      ">>(ii) “Connected Person” includes,-",
+      ">(a) any person who directly or indirectly controls, beneficially owns or holds ten (10) percent or more of the paid up capital of the RMC, Trustee, Valuer or the Quality Assurance Manager as the case may be;",
+      ">(b) any member of a group of which persons specified in sub-clauses (a) forms part of; or",
+      ">(c) any director or Key Executives of the RMC, Trustee, Valuer or the Quality Assurance Manager as the case may be, or any of their Connected Person as specified in sub-clauses (a) and (b): (Explanation):- In this definition the term “control” shall have the same meaning as assigned to the term “control” under the Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Ordinance, 2002;",
+      ">>(iii) “Customer Advances” mean the monies received by the Trustee as advance from customers against the sale of the Project or a part of it;",
+      ">>(iv) “Developmental REIT Scheme” means a REIT Scheme established for investment in Real Estate with the object of development of such Real Estate for industrial, commercial or residential purposes, through construction or refurbishment, and its subsequent sale;",
+      ">>(v) “Fee Schedule” means the schedule of fees annexed to these Regulations as Schedule V;",
+      ">>(vi) “Fit and Proper Criteria” means the criteria specified by the Commission and annexed to these Regulations as Schedule I;",
+      ">>(vii) “Form” means any of the forms annexed to these Regulations or any other forms as may be specified by the Commission for the purposes of these Regulations; (viii) \"Independent Director\" means a director who is not a Connected Person of the RMC or its promoters or directors or connected with promoters or directors of the RMC on the basis of family relationship and who does not have any other relationship with the RMC, its associated companies, directors, executives or related parties;",
+      ">>(ix) “IPO” means the first public offering of the Units of the REIT Scheme or the shares of the RMC;",
+      ">>(x) “Key Executives” includes the chief executive officer, chief financial officer, chief accounting officer, chief operating officer, company secretary, internal auditor or the compliance officer irrespective of their designation;",
+      ">>(xi) “Listed” in relation to securities or Units means securities or Units which have been allowed to be traded on a stock exchange;",
+      ">>(xii) “NBFC” means a non-banking finance company incorporated and licensed by the Commission; (xiii) “Net Assets” means the difference between the value of the assets and the liabilities of the REIT Scheme as given in the balance sheet at any given date;",
+      ">>(xiv) “NAV” of a Unit means the Net Assets divided by the number of Units outstanding at any given date;",
+      ">>(xv) “Offering Document” means a document containing information specified in Schedule III in order to invite the public to buy Units;",
+      ">>(xvi) “Ordinance” means the Companies Ordinance, 1984 (XLVII of 1984); (xvii) “Project” means a project of the REIT Scheme on a contiguous site in the case of a Developmental REIT scheme and a portfolio of buildings in the case of a Rental REIT Scheme, managed by the RMC as per the business plan approved by the Commission; (xviii) “Property Manager” means a person appointed by the RMC to manage the Real Estate for a Rental REIT Scheme;",
+      ">>(xix) “Quality Assurance Manager” means a company appointed by the RMC, which can provide architectural or engineering design services, construction supervision and quantity surveying services;",
+      ">>(xx) “Real Estate” means land and includes; (i) all attachments above and below the land; (ii) all things that form a natural part of the land; (iii) all things that are developed or installed, including buildings and site improvements; and (iv) all permanent building attachments such as plumbing, heating and cooling systems, electrical wiring and built-in items such as elevators, etc. and all rights and interests therein, whether the interest is freehold or leasehold, and whether the purpose or use thereof is residential, commercial or industrial;",
+      ">>(xxi) “Register” means the register of the Unit Holders; (xxii) “Regulations” means the Real Estate Investment Trust Regulations, 2008; (xxiii) “REIT Scheme” means a real estate investment trust which is a closed-end scheme launched by the RMC and registered under these Regulations, and includes Developmental REIT Scheme and Rental RIET Scheme; (xxiv) “REIT Assets” means all Real Estate and other assets of the REIT Scheme acquired in the name of the Trustee;",
+      ">>(xxv) “REIT Fund” means the fund raised through the issuance of Units; (xxvi) “RMC” means a REIT management company licensed by the Commission as a NBFC to launch REIT Scheme and provide REIT Management Services; (xxvii) “REIT Management Services” means the real estate investment trust management services provided by a RMC for the management of a REIT Scheme in accordance with these Regulations; (xxviii)“Rental REIT Scheme” means a REIT Scheme established for the object of making investments in commercial or residential Real Estate with the purpose of generating rental income from it; (xxix) “Rules” means the Non-Banking Finance Companies (Establishment and Regulation) Rules, 2003;",
+      ">(xxx) “Schedule” means the Schedules annexed to these Regulations; (xxxi) “Trust Deed” means the deed of trust executed between a RMC and a Trustee with respect to a REIT Scheme; (xxxii) “Trustee” means a trustee in respect of a REIT Scheme appointed in accordance with Regulation 12; (xxxiii)“Units” means units of the REIT Scheme; (xxxiv) “Unit Holder” means a person who is the legal owner of one or more Units and whose name appears in the Register of Unit Holders;",
+      "(xxxv) “Valuation Report” means the report prepared by the Valuer in accordance with Schedule IV; and (xxxvi) “Valuer” means a person appointed in accordance with Regulation 18 to value the Real Estate;",
+      "(2) Words and expressions used but not defined in these Regulations shall have the same meaning as assigned to them in the Ordinance, the Securities and Exchange Ordinance, 1969 (XVII of 1969), the Securities and Exchange Commission of Pakistan Act, 1997 (XLII of 1997) and the rules and regulations made under them."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter II — Reit Management Company",
+   "sections": [
+    {
+     "no": "3",
+     "title": "Conditions applicable to RMC",
+     "page": 4,
+     "text": [
+      "(1) In addition to the conditions and requirements of the Rules, a RMC shall:",
+      ">(a) at the time of applying for a licence as a NBFC, have a paid up capital of at least fifty (50) million rupees;",
+      ">(b) within 30 working days of the registration of the REIT Scheme, increase its paid up capital to at least five hundred (500) million rupees;",
+      "Provided that the Commission may, on a reasoned request of the RMC, extend the period by a further thirty (30) days.",
+      ">(c) clearly state in its memorandum of association that its exclusive object is to launch the REIT Scheme and provide REIT Management Services;",
+      ">(d) ensure that each of its promoters, proposed directors and Key Executives satisfy the Fit and Proper Criteria specified in Schedule I;",
+      ">(e) have:",
+      ">>(i) at least two directors who are also its promoters; and",
+      ">>(ii) at least one director who has at least five (5) years experience of developing or managing Real Estate projects;",
+      ">(f) maintain adequate financial, technical, organizational and human resources, and employ appropriate systems, procedures, processes and personnel to provide REIT Management Services in a proper and efficient manner on an ongoing basis;",
+      ">(g) maintain satisfactory internal controls and written compliance procedures which address all applicable regulatory requirements; and",
+      ">(h) pay such non-refundable application fees as specified in Schedule V.",
+      "(2) A RMC shall not:",
+      ">(a) unless otherwise permitted by the Commission, hold less than twenty (20) percent of the Units of the REIT Scheme managed by it for the life of the REIT Scheme, and such Units shall be held in an account marked as blocked and shall not be sold, transferred or encumbered without the prior written approval of the Commission;",
+      ">(b) hold more than fifty (50) percent of the Units of the REIT Scheme;",
+      ">(c) except for an Independent Director, appoint a person as a director who is a director of any other RMC;",
+      ">(d) appoint a person as a director if he is serving as a director on the board of ten or more companies at that time;",
+      ">(e) obtain, acquire or takeover the management of another REIT Scheme, without the prior written approval of the Commission; and",
+      ">(f) offer Units for consideration other than cash except for those Units that are issued to the RMC in lieu of the Real Estate and are transferred to the RMC at the value approved by the Commission."
+     ]
+    },
+    {
+     "no": "4",
+     "title": "Obligations of the RMC",
+     "page": 5,
+     "text": [
+      "A RMC shall:",
+      ">(a) ensure that the REIT Assets are vested in the Trustee, pursuant to the provisions of the Trust Deed, for the benefit of the Unit Holders;",
+      ">(b) appoint a Quality Assurance Manager or a Property Manager, as the case may be;",
+      ">(c) appoint a Valuer;",
+      ">(d) ensure that the Valuer prepares a Valuation Report of the Real Estate as and when required under these Regulations;",
+      ">(e) ensure that a REIT Scheme shall not undertake more than one Project and that the constitutive documents provides for this restriction;",
+      ">(f) ensure that after the disposal of the Project, the proceeds are distributed amongst the Unit Holders and the REIT Scheme is dissolved;",
+      ">(g) ensure, in the case of the registration of a Developmental REIT Scheme, that the approved value of Real Estate forming part of the REIT Scheme is not more than fifty (50) percent of the REIT Fund;",
+      ">(h) ensure that the Trust Deed is in accordance with Schedule II and provides for the time and modality of the extinguishment of the REIT Scheme and the manner in which the proportionate shares of the sale proceeds shall be transferred to its Unit Holders;",
+      ">(i) ensure that not less than ninety (90) percent of the profits arising out of the REIT Scheme shall be distributed to the Unit Holders as dividends in each financial year, and that the constitutive documents provide for the same;",
+      ">(j) ensure that the REIT Fund shall have a minimum fund size of five (5) billion rupees and the Trust Deed provides for the same;",
+      ">(k) ensure that the Units are listed in accordance with the listing regulations of the stock exchange and shall be freely tradable subject to Regulation 3(2)(a), and the Trust Deed provides for the same;",
+      ">(l) ensure that the running bills in respect of Project payments are countersigned by the Quality Assurance Manager or the Property Manager, as the case may be;",
+      ">(m) manage the REIT Scheme, in accordance with the constitutive documents and all applicable laws including notifications, circulars, guidelines and directives issued thereunder;",
+      ">(n) carry out all transactions involving the REIT Scheme managed by it on an arm’s length basis;",
+      ">(o) ensure, without prejudice to the generality of clause (n), that the financial and business aspects of the REIT Scheme are professionally managed;",
+      ">(p) maintain proper record of Customer Advances received and borrowings from financial institutions and capital markets for purposes of the REIT Scheme;",
+      ">(q) ensure that the Customer Advances are received in the name of the REIT Scheme and that the borrowings are repaid on their due dates;",
+      ">(r) ensure that the title to the Real Estate to be acquired for the purposes of the REIT Scheme is free from all defects and encumbrances and conduct due diligence to certify the same;",
+      ">(s) acquire the Real Estate approved under Regulation 6 in the name of the Trustee;",
+      ">(t) ensure that all material contracts, including Real Estate purchase agreements and rental agreements, entered in furtherance of the objects of the REIT Scheme are legal, valid, binding and enforceable by or on behalf of the Trustee in accordance with the stipulated terms of such contracts and agreements;",
+      ">(u) arrange insurance coverage in relation to the Real Estate and comply with any and all requirements of the Commission in this behalf;",
+      ">(v) have the business plan for the REIT Scheme approved by the Commission;",
+      ">(w) in case of a Developmental REIT Scheme, be responsible for the development or refurbishment and subsequent sale of the Real Estate according to the approved business plan;",
+      ">(x) in case of a Rental REIT Scheme, be responsible for the refurbishment and/or",
+      "subsequent rental of the Real Estate according to the approved business plan;",
+      ">(y) obtain the written approval of the Commission before making a public offer of the Units;",
+      ">(z) issue Units to the subscribers against the payment of the subscription amount into the REIT Fund;",
+      ">(aa) issue Units to itself after the REIT Scheme is registered under these Regulations;",
+      ">(bb) issue Units in dematerialized form which shall be deposited with a depository registered with the Commission pursuant to the Central Depository Companies (Establishment and Regulation) Rules 1996;",
+      ">(cc) ensure that the issue and transfer of the Units by it is carried out, after the registration of the REIT Scheme, in accordance with provisions of the constitutive documents and any directions, guidelines and circulars issued by the Commission;",
+      ">(dd) ensure that the Offering Document inviting the public to buy Units has the Valuation Report of the Real Estate and the approved business plan of the REIT scheme attached to it;",
+      ">(ee) maintain the Register of Unit Holders or appoint an agent for the purpose;",
+      ">(ff) obtain the written approval of the Commission before delegating one or more of its functions in relation to the REIT Scheme, and",
+      ">>(i) ensure that its delegates have sufficient experience and financial resources to enable them to conduct the delegated function;",
+      ">>(ii) demonstrate that proper due diligence procedures and management or administrative structures are in place for the selection and on-going monitoring of the delegates;",
+      ">>(iii) ensure that the agreement between the RMC and each of the delegate clearly documents (I) the demarcation of functions between the RMC and the delegate and (II) the consideration payable by the RMC for the performance of the delegated functions;",
+      ">>(iv) make payments to the delegate from its own account;",
+      ">>(v) if it delegates its power to maintain the Register to an agent approved by the Commission, inform the Commission, within two (2) working days of such delegation (gg) be responsible for the acts or omissions of all persons, to whom it delegates any of its functions as RMC and account to the Trustee for any loss in value of the REIT Assets where such loss is attributable to the RMC or any delegate of the RMC due to their negligence or wilful default;",
+      ">(hh) maintain at its registered office proper books of account and record of the activities undertaken in connection with the REIT Scheme in order to enable a true and fair view to be formed of the (i) REIT Assets and liabilities; (ii) the profit and loss accruing out of the operation of the REIT Scheme; (iii) transactions undertaken with respect to the REIT Scheme; (iv) amounts received by the RMC in respect of issue of Units; and (v) pay-outs, if any, by way of distributions to the Unit Holders;",
+      ">>(ii) within three (3) months of close of the financial year prepare and transmit to the Unit Holders, the Trustee, the Commission and the stock exchange(s) on which the Units are listed, the balance sheet, profit and loss statement, cash flow statement and statement of the movement in NAV of the REIT Scheme along with the report of the Trustee, the report of the auditor of the REIT Scheme the Valuation Report of the Real Estate and any other document as specified by the Commission;",
+      ">(jj) prepare and transmit to the Unit Holders, the Trustee, the Commission and the stock exchange(s) on which the Units are listed, within one (1) month of the close of the first and third quarter and two (2) months of the close of second quarter of the financial year of the REIT Scheme, the balance sheet of the REIT Scheme as at the end of that quarter along with profit and loss statement, a cash flow statement and a statement of changes in NAV for that quarter:",
+      "Provided that the Commission may, subject to such conditions as it considers necessary, allow the RMC to transmit the said quarterly accounts to the Unit Holders by placing them on its website;",
+      ">(kk) preserve the books of account of the REIT Scheme for at least five years after the extinguishment or revocation of the REIT Scheme;",
+      ">(ll) after the consent of the Trustee, appoint an auditor for the REIT Scheme for a period of one (1) year upon its establishment, and upon occurrence of any vacancy:",
+      "Provided that such auditor shall be from amongst the list of auditors approved by the Commission and shall not be the auditor of the RMC or the Valuer and has not been the auditor of the REIT Scheme for more than three consecutive years;",
+      ">(mm) obtain rating for the REIT Scheme as per the rating criteria of a rating company and such rating shall be updated annually, or at such other time as may be specified by the Commission;",
+      ">(nn) publish the rating of the REIT Scheme in the annual and quarterly accounts and all advertising and marketing materials of the REIT Scheme;",
+      ">(oo) furnish in respect of the REIT Scheme, to the Commission and the stock exchange(s) on which the Units are listed, such information within such time as the Commission may specify in exercise of powers under the Ordinance;",
+      ">(pp) ensure that a director immediately vacates his position if he becomes disqualified as per the Fit and Proper Criteria and inform the Commission of such compliance;",
+      ">(qq) before making any major change in the approved business plan of the REIT Scheme ensure that it has obtained;",
+      ">>(i) the written approval of the Commission; and",
+      ">>(ii) where the Units have been issued to the public obtain the approval of the Unit Holders through a special resolution, if directed by the Commission:",
+      "Provided that for the purpose of clause (ii) the RMC and its promoters shall not vote at such meetings and their presence shall not be counted towards requisite voting for special resolution;",
+      ">(rr) cause to happen a determination of the NAV of the REIT Assets on a quarterly basis;",
+      ">(ss) ensure that it conforms to the provisions of the Code of Corporate Governance; and",
+      ">(tt) ensure that the NAV of the REIT Scheme is published in the annual and quarterly accounts of the REIT Scheme."
+     ]
+    },
+    {
+     "no": "5",
+     "title": "Request for transfer of REIT Scheme and cancellation of licence of RMC",
+     "page": 9,
+     "text": [
+      "(1) A RMC may transfer the management of a REIT Scheme managed by it to another licensed RMC, after the approval of the Unit Holders through a special resolution:",
+      "Provided that in such case the RMC and its promoters shall not vote at such meetings and their presence shall not be counted towards requisite voting for special resolution.",
+      "(2) A RMC may apply to the Commission for the cancellation of its licence after it has transferred the management and the Units of the REIT Scheme to another RMC."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter III — Establishment Of A Real Estate Investment Trust Scheme",
+   "sections": [
+    {
+     "no": "6",
+     "title": "Approval of the Real Estate",
+     "page": 9,
+     "text": [
+      "(1) A RMC shall, prior to making an application for the registration of the REIT Scheme, obtain a written approval from the Commission of the Real Estate which is to be transferred to the proposed REIT Scheme.",
+      "(2) The Commission shall not accept any application where, in its opinion there may be impediments to sale, partial sale, transfer or renewal of the lease period of the proposed Real Estate or for any other reason.",
+      "(3) For the purpose of Regulation 6(1);",
+      ">(a) the RMC shall submit to the Commission, documents which show the exact location of the Real Estate;",
+      ">(b) the Real Estate shall be within the limits and surrounding areas of Islamabad, Rawalpindi, Karachi, Lahore, Peshawar, or Quetta; and",
+      ">(c) the RMC shall submit to the Commission, such other documents as required by the Commission on a case to case basis."
+     ]
+    },
+    {
+     "no": "7",
+     "title": "Conditions for registration of a REIT Scheme",
+     "page": 10,
+     "text": [
+      "A RMC, prior to making an application for the registration of the REIT Scheme shall:",
+      ">(a) submit a Valuation Report of the Real Estate for the approval of the Commission;",
+      ">(b) obtain approval of the name of the REIT Scheme from the Commission;",
+      ">(c) obtain from the Commission approval for the appointment of Trustee;",
+      ">(d) submit the business plan of the REIT Scheme for the approval of the Commission;",
+      ">(e) submit the draft Trust Deed for approval of the Commission;",
+      ">(f) in the case of a Developmental REIT Scheme: i. acquire the Real Estate in the name of Trustee and make full payment and pay all fees for the Real Estate acquired; and ii. obtain all requisite approvals from the concerned authorities for the construction of the Project:",
+      "Provided that subject to the provisions of the business plan, the RMC may after the registration of the REIT Scheme, receive cash for Units over and above twenty (20) percent Units, against the remaining value of Real Estate transferred to the Trustee.",
+      ">(g) in the case of registration of a Rental REIT Scheme: i. ensure that, in the case of leasehold the minimum remaining lease period of the Real Estate is thirty (30) years; and ii. ensure that a binding purchase agreement for the Real Estate to be acquired upon payment of a minimum twenty five (25) percent down payment for such Real Estate has been executed in the name of the Trustee after the approval of the Commission;",
+      ">(h) obtain a due diligence certificate from a lawyer that the Real Estate is vested in the Trustee free from defects and encumbrances."
+     ]
+    },
+    {
+     "no": "8",
+     "title": "Application for registration",
+     "page": 11,
+     "text": [
+      "Subject to the fulfilment of the requirements of Regulation 7, an application for the registration of a proposed REIT Scheme shall be submitted by the RMC to the Commission and such application shall be accompanied by the following information and documents:",
+      ">(a) copy of approvals granted under Regulation 7;",
+      ">(b) copy of the registered Trust Deed as approved by the Commission;",
+      ">(c) latest audited balance sheet and profit and loss statement of the RMC:",
+      "Provided that if the financial statements are older than six months, then a certificate from the auditor evidencing the net worth of the company shall be submitted and such certificate shall not be earlier than thirty (30) days of the date of the application;",
+      ">(d) list of the directors of RMC, their profile and consent to act as directors;",
+      ">(e) names of shareholders of the RMC along with their percentage of shareholding;",
+      ">(f) latest audited balance sheet, profit and loss account, cash flow statement and statement of change in equity of the Trustee and the names of its shareholders along with their percentage of shareholding;",
+      ">(g) consent of the Valuer to act as Valuer;",
+      ">(h) Valuation Report of the Real Estate approved by the Commission under Regulation 7;",
+      ">(i) copy of the approval of the Real Estate under Regulation 6;",
+      ">(j) photographs and drawings of the Real Estate along with the accessibility and location map;",
+      ">(k) copy of the title documents of the Real Estate;",
+      ">(l) certificate from the auditor of the REIT Scheme that: i. in the case of a Developmental REIT scheme the Real Estate has been acquired in the name of the Trustee; ii. all requisite approvals for the Project have been obtained by the RMC; and iii. the Real Estate is free of all encumbrances and all necessary approvals/ permissions/ NOCs of the concerned local authorities required prior to start of project as per local byelaws has been obtained;",
+      ">(m) in case of a Rental REIT Scheme, a certificate from an independent auditor that the RMC has entered into a binding purchase agreement on twenty five (25) percent down payment to the owner of the Real Estate;",
+      ">(n) in case of a Developmental REIT Scheme, preliminary engineering design for the development Project to be undertaken in execution of the REIT Scheme as approved by the Commission;",
+      ">(o) the names and registered addresses of the following parties, where applicable:",
+      ">>(i) Valuer;",
+      ">>(ii) Auditor of the REIT Scheme;",
+      ">>(iii) Unit Registrar of the REIT Scheme;",
+      ">>(iv) Legal Adviser of the REIT Scheme; and",
+      ">>(v) Concerned Regulatory authorities;",
+      ">(p) non-refundable application fee as specified in Schedule V;",
+      ">(q) an affidavit by the chief Executive of the RMC that it accepts responsibility for the information contained in the application as being accurate at the date of submission; and",
+      ">(r) any other document required by the Commission."
+     ]
+    },
+    {
+     "no": "9",
+     "title": "Registration of the REIT Scheme",
+     "page": 12,
+     "text": [
+      "The Commission may register the proposed REIT Scheme if it is satisfied that the conditions specified in these Regulations have been fulfilled:",
+      "Provided that the Commission may direct the RMC to make such amendments to the REIT Scheme as it considers appropriate and re-submit the application.",
+      "Provided further that the Commission may while registering the REIT Scheme impose such conditions as it deems appropriate."
+     ]
+    },
+    {
+     "no": "10",
+     "title": "Cancellation of registration of the REIT Scheme",
+     "page": 12,
+     "text": [
+      "The Commission may cancel the registration of a REIT Scheme after informing the Trustee and providing the RMC an opportunity of being heard if:",
+      ">(a) the Commission determines that such action shall be in the best interest of the Unit Holders;",
+      ">(b) the Unit Holders, through a special resolution, request the Commission on reasonable grounds to cancel the registration of the REIT Scheme; or",
+      ">(c) the Trustee satisfies the Commission, on reasonable grounds, that continuation of the REIT Scheme is not in the best interest of the Unit Holders."
+     ]
+    },
+    {
+     "no": "11",
+     "title": "Effect of cancellation of registration of the REIT Scheme",
+     "page": 12,
+     "text": [
+      "(1) Where the Commission cancels the registration of the REIT Scheme the Commission may move for the revocation of the trust in terms of the Trust Deed.",
+      "(2) The distribution of REIT Assets, upon the revocation of the trust, shall be made by the Trustee in accordance with the terms of the Trust Deed.",
+      "(3) The trust shall stand extinguished after disposal of all REIT Assets.",
+      "(4) The provisions of these Regulations shall not preclude the authority of the Commission to exercise any other powers under the Ordinance or any other law administered by the Commission."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter IV — Trustee",
+   "sections": [
+    {
+     "no": "12",
+     "title": "Appointment of Trustee",
+     "page": 13,
+     "text": [
+      "(1) The Trustee for the REIT Scheme shall be appointed by the RMC subject to the provisions of these Regulations.",
+      "(2) The RMC shall apply to the Commission for the approval of appointment of Trustee before it applies for the registration of the REIT Scheme under Regulation 8.",
+      "(3) The Commission shall, before giving approval for appointment of Trustee, consider the availability of appropriate systems, personnel, management of the Trustee and such other criteria, as may be specified by the Commission through circulars issued under the Ordinance."
+     ]
+    },
+    {
+     "no": "13",
+     "title": "Trustee and the RMC to be independent",
+     "page": 13,
+     "text": [
+      "A Trustee of the REIT Scheme shall not be a Connected Person, associated company or associated undertaking of the RMC."
+     ]
+    },
+    {
+     "no": "14",
+     "title": "Qualifications to act as Trustee",
+     "page": 13,
+     "text": [
+      "(1) The Trustee of a REIT Scheme shall be:",
+      ">(a) a scheduled bank licensed under the Banking Companies Ordinance, 1962 (LVII of 1962), or a Development Financial Institution (DFI) which has been assigned a long term minimum rating of “AA” by a credit rating company, and has been in operation for at least five (5) years;",
+      ">(b) a trust company which is a subsidiary of a scheduled bank referred to in clause (a);",
+      ">(c) a foreign bank operating as a scheduled bank in Pakistan for at least five (5) years which has been assigned a minimum investment grade rating by a credit rating company or operating as a trustee internationally for at least five (5) years;",
+      ">(d) a depository registered with the Commission pursuant to the Central Depository Companies (Establishment and Regulation) Rules, 1996; or",
+      ">(e) such other person as the Commission may specify through circular issued under the Ordinance;"
+     ]
+    },
+    {
+     "no": "15",
+     "title": "Obligations of Trustee",
+     "page": 14,
+     "text": [
+      "The Trustee shall:",
+      ">(a) exercise due diligence and vigilance in carrying out its functions and duties under the constitutive documents, these Regulations and all other applicable laws;",
+      ">(b) ensure that the REIT Assets are properly held by it on behalf of the Unit Holders in accordance with the provisions of the constitutive documents, these Regulations and all other applicable laws;",
+      ">(c) not legally or beneficially own any Units of the REIT Scheme in relation to which it is acting as a Trustee;",
+      ">(d) ensure that the title to all REIT Assets is lawfully vested in it;",
+      ">(e) deposit the money received by it in a scheduled bank which has a minimum “A” rating in the long term;",
+      ">(f) confirm to the Commission that the RMC has appointed a Valuer and a Quality Assurance Manager or a Property Manager;",
+      ">(g) confirm to the Commission that all insurance premiums have been paid by the RMC and the insurance policies are upto date;",
+      ">(h) not delegate any of its duties unless the Trust Deed allows for the delegation of the Trustee’s duties;",
+      ">(i) make payments to the delegate from its own account, if it has delegated any of its functions;",
+      ">(j) be liable for any negligent act or omission, on its part or on the part of any of its delegates;",
+      ">(k) carry out the instructions of the RMC in respect of investments and execution of the REIT Scheme, unless such instructions are in conflict with the constitutive documents, these Regulations, directions, guidelines, circulars or any other applicable laws;",
+      ">(l) carry out instructions of the RMC with respect to the Project payments after the bills are counter-signed by the Quality Assurance Manager in case of a Developmental REIT Scheme or by the Property Manager in case of a Rental REIT Scheme;",
+      ">(m) ensure that the borrowing and Customer Advance limits set out in these Regulations, the constitutive documents and the conditions of registration of the REIT Scheme are complied with;",
+      ">(n) issue a report to be included in the quarterly and the annual accounts of the REIT Scheme;",
+      ">(o) send the Commission a biannual report about the REIT Assets; and",
+      ">(p) immediately inform the Commission of any action of the RMC that contravenes the Ordinance, the Rules these Regulations, guidelines, codes, circulars, directives or any other applicable laws."
+     ]
+    },
+    {
+     "no": "16",
+     "title": "Retirement of Trustee",
+     "page": 15,
+     "text": [
+      "(1) The Trustee may, subject to the prior written approval of the Commission, retire from its office on the appointment of another Trustee proposed by the RMC and approved by the Commission, and the retirement shall take effect from the date of transfer of all REIT Assets to the newly appointed Trustee at the cost of the retiring Trustee.",
+      "(2) For the purpose of the appointment of a new Trustee under Regulation 16(1), the Trust Deed may be amended in accordance with provisions of the Trusts Act, 1882 (II of 1882)."
+     ]
+    },
+    {
+     "no": "17",
+     "title": "Removal of the Trustee",
+     "page": 15,
+     "text": [
+      "(1) The Trustee may be removed by the Commission after serving a written notice to the RMC and the Trustee in any of the following circumstances:",
+      ">(a) the Trustee goes into liquidation, becomes bankrupt or has a receiver or administrator appointed over its assets;",
+      ">(b) the Commission itself, or on an application by the RMC, after recording reasons in writing decides that a change of the Trustee is desirable in the interests of the Unit Holders; or",
+      ">(c) a special resolution is passed by the Unit Holders resolving that the Trustee should be removed.",
+      "Provided that no order shall be made under Regulation 17(b) or (c) unless the Trustee has been given an opportunity of being heard by the Commission.",
+      "(2) For purposes of Regulation 17(c) the Commission may call a meeting of the Unit Holders on the request of Unit Holders holding not less than twenty (20) percent of the Units, and the Connected Persons of the Trustee shall not vote at such meetings and their presence shall not be counted towards requisite voting for the special resolution.",
+      "(3) Where a Trustee has been removed under Regulation 17(1) the RMC shall, in accordance with the provisions of these Regulations, appoint another Trustee.",
+      "(4) All costs with respect to the change of Trustee will be borne by the REIT Scheme unless directed by the Commission otherwise."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter V — Valuer",
+   "sections": [
+    {
+     "no": "18",
+     "title": "Appointment and term of Valuer",
+     "page": 16,
+     "text": [
+      "(1) The RMC shall, before making an application under Regulation 8 for the registration of the REIT Scheme, appoint a Valuer for the REIT Scheme after the terms of reference for the Valuer have been approved by the Commission.",
+      "(2) The Valuer shall be appointed for a period of two (2) years and may not be re-appointed as a Valuer for the REIT Scheme until the lapse of two years from its last retirement.",
+      "(3) The RMC shall appoint a separate Valuer for every REIT Scheme managed by it.",
+      "(4) The RMC shall within two (2) working days of the appointment of the Valuer inform the Commission of such appointment and provide a copy of the contract entered into with the Valuer."
+     ]
+    },
+    {
+     "no": "19",
+     "title": "Conditions applicable to a Valuer",
+     "page": 16,
+     "text": [
+      "(1) No person shall be appointed as a Valuer unless it fulfils the following criteria:",
+      ">(a) it is incorporated as a company limited by shares under the Ordinance or gives the Commission an undertaking to convert into a company limited by share within six months of its appointment as a Valuer;",
+      ">(b) it is a member of the Pakistan Engineering Council or the Pakistan Council of Architects and Town Planners or has a minimum of three engineers or architects as full time employees registered with the Pakistan Engineering Council or the Pakistan Council of Architects and Town Planners;",
+      ">(c) it is on the list of approved valuers of Panel-I and Panel-II within the unlimited valuations category maintained by Pakistan Banks Association;",
+      ">(d) it has on its payroll a minimum of ten permanent employees comprising of surveyors, engineers and other professionals who are qualified to conduct the valuation of the Real Estate; and",
+      ">(e) the Valuer is independent and satisfies the following requirements: i. the RMC or the Trustee or any of their directors or Key Executives are not Connected Persons of the Valuer; ii. the Valuer does not have any financial, professional or other interests that could affect its ability to render unbiased professional services to the REIT Scheme; and iii. its promoters, directors, members or partners, as the case may be, have never been convicted of any offence involving moral turpitude.",
+      "(2) Notwithstanding anything contained in these Regulations a foreign Valuer of established international repute may be appointed by the RMC after the approval of the Commission and upon such conditions as the Commission may specify."
+     ]
+    },
+    {
+     "no": "20",
+     "title": "Obligations of the Valuer",
+     "page": 17,
+     "text": [
+      "The Valuer shall:",
+      ">(a) not hold Units of the REIT Scheme for which it has been appointed as a Valuer;",
+      ">(b) before the registration of the REIT Scheme and thereafter at least once every quarter value the Real Estate in accordance with Schedule IV and produce a Valuation Report on all Real Estate acquired or intended to be acquired, developed or sold by the RMC for the REIT Scheme;",
+      ">(c) ensure that the valuation methodology adopted by it is in line with the global best practices prevalent in the real estate industry;",
+      ">(d) ensure that its opinion and valuation is objective and independent of its business or commercial relationships; and",
+      ">(e) immediately inform the RMC and the Trustee of any circumstances or factors that come into the knowledge of the Valuer which can reasonably affect the accuracy of the last Valuation Report submitted by the Valuer."
+     ]
+    },
+    {
+     "no": "21",
+     "title": "Declaration by the Valuer",
+     "page": 17,
+     "text": [
+      "The Valuer, at the time of appointment and at the end of each quarter, shall furnish a declaration to the RMC and the Trustee, stating that it meets the requirements specified in Regulation 19."
+     ]
+    },
+    {
+     "no": "22",
+     "title": "Basis of valuation",
+     "page": 17,
+     "text": [
+      "(1) The Valuer shall value the Real Estate on the basis of market value.",
+      "(2) Any assumptions used in the valuation shall be clearly stated in the Valuation Report, and must be realistic, relevant and adequately substantiated by reference to physical, functional and market factors."
+     ]
+    },
+    {
+     "no": "23",
+     "title": "Annual fee of the Valuer",
+     "page": 17,
+     "text": [
+      "The Valuer shall be paid a predetermined amount of annual fee and such fee shall not be contingent upon the value of the Real Estate as determined by the Valuer."
+     ]
+    },
+    {
+     "no": "24",
+     "title": "Limitation of Approved valuation",
+     "page": 18,
+     "text": [
+      "(1) Acceptance by the Commission of any documents enumerating the valuation of Real Estate or REIT Assets or issuance of any approvals or permissions based on such documents shall not be construed as an endorsement of accuracy of such valuation by the Commission.",
+      "(2) The Valuer shall at all times perform its obligation with competence, honesty, integrity and professionalism, and shall remain impartial while rendering professional services."
+     ]
+    },
+    {
+     "no": "25",
+     "title": "Removal of the Valuer",
+     "page": 18,
+     "text": [
+      "(1) The Commission may remove the Valuer if:",
+      ">(a) the Valuer goes into liquidation, becomes bankrupt or if a receiver or administrator is appointed over its assets;",
+      ">(b) for reasonable cause, the RMC or the Trustee states in writing that a change in the Valuer is desirable in the interest of the Unit Holders;",
+      ">(c) the Unit Holders pass a resolution requiring the removal of the Valuer; or",
+      ">(d) the Valuer contravenes any provision of the Ordinance, the Rules, these Regulations, or any directives, code or guidelines issued by the Commission.",
+      "(2) For purposes of clause (c), (i) the Commission may call a meeting of the Unit Holders on a petition of twenty (20) percent Unit Holders; and",
+      ">>(ii) the Valuer shall be given the opportunity to be present in the meeting and defend himself.",
+      "(3) The Commission shall not remove the Valuer under Regulation 25 (b) or (d) unless it has provided the Valuer an opportunity of being heard.",
+      "(4) Upon retirement or removal of the Valuer, the RMC shall appoint a new Valuer that meets the criteria under these Regulations and inform the Commission of the appointment as required under Regulation 18(4)."
+     ]
+    },
+    {
+     "no": "26",
+     "title": "Power of the Commission to cause valuation",
+     "page": 18,
+     "text": [
+      "(1) The Commission, if it deems necessary, may cause another valuation of Real Estate or any REIT Assets by a Valuer appointed by the Commission.",
+      "(2) The valuation carried out under Regulation 26(1) shall be final and binding.",
+      "(3) Any fees and costs incurred in this respect shall at first instance be paid by the Commission and then may be claimed by the Commission from the REIT Scheme."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter VI — Investments, Borrowing And Dividend Policy",
+   "sections": [
+    {
+     "no": "27",
+     "title": "Investment policy",
+     "page": 19,
+     "text": [
+      "(1) The investment policy of a REIT Scheme shall be clearly stated by the RMC in the business plan.",
+      "(2) Notwithstanding Regulation 27(1), the REIT Scheme shall not invest in such assets which are specified by the Commission through a notification in the Official Gazette."
+     ]
+    },
+    {
+     "no": "28",
+     "title": "Policy for Customer Advances and borrowing",
+     "page": 19,
+     "text": [
+      "(1) In case of a Developmental REIT Scheme, the aggregate of (i) borrowings from financial institutions and capital markets and (ii) Customer Advances, shall not, at any time, exceed sixty (60) percent of the REIT Fund and shall be in accordance with the policy stated for this purpose in the constitutive documents.",
+      "(2) In case of a Rental REIT Scheme, an RMC may borrow from financial institutions and capital markets provided that the aggregate borrowing shall not at any time exceed thirty (30) percent of the REIT Fund.",
+      "(3) The policy for Customer Advances and borrowings by the RMC and maximum limits thereof, shall be disclosed by the RMC in the constitutive documents.",
+      "(4) All borrowing by the RMC shall be conducted on an arm’s length basis.",
+      "(5) Disclosure about Customer Advances, borrowings and liabilities of the REIT Scheme shall be made in the quarterly and the annual accounts of the REIT Scheme and shall include:",
+      ">(a) The total borrowing as a percentage of the REIT Fund, the terms of such borrowings and the collateral provided against such borrowing; and",
+      ">(b) Customer Advances as a percentage of REIT Fund and the terms of the agreement for receipt of Customer Advances."
+     ]
+    },
+    {
+     "no": "29",
+     "title": "Dividend policy",
+     "page": 20,
+     "text": [
+      "(1) The dividend policy of the REIT Scheme shall be clearly stated in its constitutive documents in consonance with the requirement that not less than ninety (90) percent of the profits arising out of the REIT Scheme shall be distributed to the Unit Holders as dividends in each financial year.",
+      "(2) Dividends shall be paid in cash, or through issuance of bonus Units if allowed by the Commission, on a reasonable request made by the RMC.."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter VII — Related Party Transactions",
+   "sections": [
+    {
+     "no": "30",
+     "title": "Related parties and related party transactions",
+     "page": 20,
+     "text": [
+      "(1) Subject to Regulation 30(2) the persons to be considered “related party” for the purpose of any transaction pertaining to the REIT Scheme shall include the following:",
+      ">(a) the RMC;",
+      ">(b) the Trustee;",
+      ">(c) the Valuer;",
+      ">(e) a Connected Person, associated company or associated undertaking, director or Key Executive of any of the entities in (a) to (c);",
+      ">(f) close relative(s) of the persons in (e); and",
+      ">(g) a Quality Assurance Manager or a Property Manager in relation to a Developmental REIT Scheme or a Rental REIT Scheme, as the case may be.",
+      "(2) The services provided by the RMC, the Trustee, Valuer, Quality Assurance Manager or Property Manager under these Regulations or the constitutive documents shall not be deemed related party transactions."
+     ]
+    },
+    {
+     "no": "31",
+     "title": "Disclosure of related party transactions",
+     "page": 20,
+     "text": [
+      "(1) The Offering Document, quarterly and annual accounts of the REIT Scheme, in relation to related party transactions, shall disclose the following:",
+      ">(a) beneficial interest of the related party with respect to the REIT Scheme and any changes therein;",
+      ">(b) potential conflicts of interest of the related party with respect to the REIT Scheme and the measures taken to address such conflicts; and",
+      ">(c) the amount involved in transactions in respect of each related party for the relevant period.",
+      "(2) Where the business of related party is in competition with the activities of the REIT Scheme, the Offering Document, quarterly and annual accounts of the REIT Scheme shall disclose the following description of the business of the related party and its management so as to enable the Unit Holders to assess the nature, scope and size of their business and the reasons why their business may adversely impact the business of the REIT Scheme;",
+      "(3) Where the REIT Scheme acquires Real Estate from or sells it to a related party, the Offering Document shall disclose the following:",
+      ">(a) Valuation Report for the Real Estate that the related party has agreed to sell or buy; and",
+      ">(b) the price to be deposited in or paid out of the REIT Assets and other terms of the transaction."
+     ]
+    },
+    {
+     "no": "32",
+     "title": "Prerequisites with regard to related party transactions",
+     "page": 21,
+     "text": [
+      "(1) All related party transactions in relation to a REIT Scheme shall be:",
+      ">(a) carried out on an arm’s length basis;",
+      ">(b) consistent with the investment objectives and strategy of the REIT Scheme;",
+      ">(c) in the interests of the Unit Holders; and",
+      ">(d) properly disclosed to the Unit Holders by the RMC.",
+      "(2) If cash is deposited with the Trustee or any other related party being an institution licensed to accept deposits, the return shall be paid on the deposit at a rate not lower than the prevalent market rate.",
+      "(3) All borrowing from a related party shall be done on strictly commercial terms and the interest or mark-up rate for such borrowing shall not exceed the rate payable in similar commercial transactions.",
+      "(4) The RMC, its delegates, the Valuer or any other related party shall not receive any benefit, monetary or otherwise, from a property agent, real estate developer or real estate builder in consideration for referring transactions involving the execution of the REIT Scheme to such property agent, real estate developer or real estate builder.",
+      "(5) Where a related party transaction has been undertaken a disclosure of the total value of such transactions and the nature and identity of the related party shall be made in the annual accounts of the REIT Scheme and where no such transaction is conducted during the financial year, an appropriate statement to that effect shall be made in the annual accounts."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter VIII — Miscellaneous",
+   "sections": [
+    {
+     "no": "33",
+     "title": "Application of the Ordinance to the activities of the REIT Scheme",
+     "page": 22,
+     "text": [
+      "(1) The provisions of the Ordinance governing matters relating to general meetings of a company, issue of right shares, allotment and transfer of shares, prospectus, accounts and audit of listed companies, declaration of dividend, shall as far as may be, mutatis mutandis apply to the general meetings of the Unit Holders, issue of right Units, allotment and transfer of Units, prospectus, accounts and audit of the REIT Scheme and declaration of dividend:",
+      "Provided that any Unit Holder who has a conflict of interest in the matter put up for approval shall abstain from voting at the general meeting of the REIT Scheme:",
+      "Provided further that the RMC on the requisition of not less than twenty (20) percent Unit Holders, shall call for a meeting of the Unit Holders.",
+      "(2) For the purpose of meetings of the Unit Holders the company secretary of the RMC shall act as if he is the company secretary of the REIT Scheme.",
+      "(3) The International Accounting Standards notified for listed companies shall apply to the REIT Scheme"
+     ]
+    },
+    {
+     "no": "34",
+     "title": "Offer of Units",
+     "page": 22,
+     "text": [
+      "(1) No Units shall be offered to the public by the RMC unless the Offering Document, as cleared by the stock exchange, has been approved by the Commission.",
+      "(2) The RMC shall, prior to making an application for approval of the Offering Document by the Commission, increase its paid up capital to at least Rupees 500 million or such other higher amount as specified in the business plan.",
+      "(3) The Offering Document submitted for the approval of the Commission shall have the approved Valuation Report of the Real Estate, approved business plan of the REIT Scheme, detailed engineering design along with the construction schedule indicating Project timelines.",
+      "(4) All material information regarding the acquisition of Real Estate in the case of a Developmental REIT Scheme, or execution of a purchase agreement in the case of a Rental REIT Scheme shall be disclosed in the Offering Document.",
+      "(5) The RMC shall make a public offering of at least twenty five (25) percent Units of the REIT Scheme.",
+      "(6) The maximum number of Units to be subscribed by an investor through IPO shall not exceed five (5) percent of the REIT Fund.",
+      "(7) The Units shall be offered to the public after the issue has been underwritten by a minimum of three underwriters appointed by the RMC, not being Connected Persons of the RMC, Trustee, Valuer, Quality Assurance Manager or one another:",
+      "Provided that where underwriting arrangements have been entered into, no single underwriter shall hold more than twenty (20) percent of the total Units of the REIT Scheme.",
+      "(8) The RMC shall not issue more than fifty five (55) percent Units of the proposed REIT Fund to pre-IPO investors and any such investor shall not hold more than ten (10) percent Units of the REIT Fund.",
+      "(9) The par value of the Units shall be Rupees ten (10)."
+     ]
+    },
+    {
+     "no": "35",
+     "title": "Issuance of Units and expenses incurred",
+     "page": 23,
+     "text": [
+      "(1) All expenses incurred in connection with the establishment and registration of the REIT Scheme as well as the offer for sale, allotment and issuance of the Units, including commission payable to the underwriter, shall be borne by the RMC and reimbursed after the first annual audit of the RMC and REIT Scheme to the RMC out of the REIT Fund in equal amounts paid annually over a period of five (5) years or the life of the REIT Scheme, whichever is shorter, and the same shall be clearly stated in the constitutive documents.",
+      "(2) Notwithstanding the generality of Regulation 35(1) the fees and charges payable from the REIT Scheme are specified in Schedule V."
+     ]
+    },
+    {
+     "no": "36",
+     "title": "Advertisements and invitations to invest",
+     "page": 23,
+     "text": [
+      "(1) Advertisements, marketing materials and other invitations to the public to invest in a REIT Scheme through sale of Units including public announcement, shall be submitted to the Commission for approval before issuance.",
+      "(2) All advertisements, marketing materials, invitations and announcements shall have proper risk warning statements, including a reference to the Offering Document for a detailed discussion of the risk factors of the REIT Scheme, and shall be in accordance with such guidelines as the Commission may specify."
+     ]
+    },
+    {
+     "no": "37",
+     "title": "Management fee payable to RMC",
+     "page": 24,
+     "text": [
+      "(1) The RMC, in case of a Developmental REIT Scheme, shall be entitled to an annual management fee not exceeding one (1) percent of the initial REIT Fund for the life of the REIT Scheme and the same shall be stated in the Offering Document.",
+      "(2) The RMC, in case of a Rental REIT Scheme, shall be entitled to an annual management fee not exceeding three (3) percent of the annual operating income of the REIT Scheme.",
+      "Explanation: Annual operating income means annual revenue minus operating cost.",
+      "(3) The annual fee payable under Regulation 37(1) or (2) shall be payable in arrears after the close of accounting year of the REIT Scheme and shall be chargeable as an expense to the said accounting year of the REIT Scheme."
+     ]
+    },
+    {
+     "no": "38",
+     "title": "Annual monitoring fee",
+     "page": 24,
+     "text": [
+      "(1) The monitoring fee, in case of a Developmental REIT Scheme shall be 0.20 percent and in the case of Rental REIT Scheme shall be 0.10 percent of the initial REIT Fund and paid annually to the Commission for the life of the REIT Scheme.",
+      "(2) The monitoring fee shall be paid as arrears within three months of the close of accounting year of REIT Scheme and shall be chargeable as an expense to the REIT Scheme."
+     ]
+    },
+    {
+     "no": "39",
+     "title": "Fee payable to Trustee",
+     "page": 24,
+     "text": [
+      "(1) A Trustee, in case of a Developmental REIT Scheme, shall be entitled to an annual fee not exceeding 0.20 percent of the initial REIT Fund.",
+      "(2) A Trustee, in case of a Rental REIT Scheme, shall be entitled to an annual fee not exceeding one-fifth of the fee charged by the RMC, payable in arrears on annual basis.",
+      "(3) The annual fee shall be paid as arrears after the close of accounting year of REIT Scheme and shall be chargeable as an expense to the REIT Scheme."
+     ]
+    },
+    {
+     "no": "40",
+     "title": "Fee payable to the Quality Assurance Manager or Property Manager",
+     "page": 25,
+     "text": [
+      "(1) The Quality Assurance Manager and Property Manager shall be entitled to a fee as negotiated by the RMC and the same shall be disclosed in the Offering Document.",
+      "(2) The fee payable to the Quality Assurance Manager and Property Manager shall be charged as an expense to the REIT Scheme."
+     ]
+    }
+   ]
+  }
+ ],
+ "schedules": [
+  {
+   "title": "Annexure A",
+   "page": 29
+  },
+  {
+   "title": "Annexure B",
+   "page": 31
+  }
+ ],
+ "replacedBy": "reit-regulations-2015",
+ "caution": "Repealed by the Real Estate Investment Trust Regulations, 2015 (S.R.O. 328(I)/2015). Kept for matters of earlier periods."
+}

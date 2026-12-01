@@ -290,6 +290,88 @@
    ]
   },
   {
+   "id": "baggage-rules-2006",
+   "title": "Baggage Rules, 2006",
+   "type": "rules",
+   "number": "S.R.O. 666(I)/2006",
+   "made": "2006-06-28",
+   "edition": "As made (S.R.O. 666(I)/2006, 28 June 2006); later amendments are listed on this page",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "69(I)/2012",
+     "date": "2012-01-30",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "689(I)/2019",
+     "date": "2019-07-01",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1864(I)/2022",
+     "date": "2022-10-10",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "2043(I)/2022",
+     "date": "2022-11-15",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "2201(I)/2022",
+     "date": "2022-12-12",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "customs-act-1969",
+   "aliases": []
+  },
+  {
    "id": "balloters-transfer-agent-rules-2015",
    "title": "Balloters and Transfer Agent Rules, 2015",
    "type": "rules",
@@ -1637,7 +1719,8 @@
    ],
    "parent": "",
    "aliases": [
-    "Clearing House Regulations 2016"
+    "Clearing House Regulations 2016",
+    "Clearing Houses Licensing and Operations Regulations 2017"
    ]
   },
   {
@@ -1897,6 +1980,61 @@
      "sources": [
       "notification"
      ]
+    },
+    {
+     "by": "S.R.O. 1195(I)/2019",
+     "date": "2019-10-03",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 602(I)/2022",
+     "date": "2022-05-14",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 239 I of 2024 Amendments in First Schedule Table F Aoa to the Companies A",
+     "date": "2024-02-16",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "Notification for Amendments in the Third Schedule to the Companies Act 2017",
+     "date": "2024-06-25",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 1278(I)/2024",
+     "date": "2024-08-15",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
     }
    ],
    "issues": [],
@@ -1951,17 +2089,6 @@
    ],
    "amendments": [
     {
-     "by": "S.R.O. 1195(I)/2019",
-     "date": "2019-10-03",
-     "kinds": [
-      "amended"
-     ],
-     "where": [],
-     "sources": [
-      "notification"
-     ]
-    },
-    {
      "by": "Companies (Amendment) Act, 2020",
      "date": "2020-08-26",
      "kinds": [
@@ -2015,50 +2142,6 @@
      ],
      "sources": [
       "in the text"
-     ]
-    },
-    {
-     "by": "S.R.O. 602(I)/2022",
-     "date": "2022-05-14",
-     "kinds": [
-      "amended"
-     ],
-     "where": [],
-     "sources": [
-      "notification"
-     ]
-    },
-    {
-     "by": "S.R.O. 239 I of 2024 Amendments in First Schedule Table F Aoa to the Companies A",
-     "date": "2024-02-16",
-     "kinds": [
-      "amended"
-     ],
-     "where": [],
-     "sources": [
-      "notification"
-     ]
-    },
-    {
-     "by": "Notification for Amendments in the Third Schedule to the Companies Act 2017",
-     "date": "2024-06-25",
-     "kinds": [
-      "amended"
-     ],
-     "where": [],
-     "sources": [
-      "notification"
-     ]
-    },
-    {
-     "by": "S.R.O. 1278(I)/2024",
-     "date": "2024-08-15",
-     "kinds": [
-      "amended"
-     ],
-     "where": [],
-     "sources": [
-      "notification"
      ]
     }
    ],
@@ -2511,7 +2594,76 @@
    ],
    "parent": "companies-act-2017",
    "aliases": [
-    "Easy Exit Regulations"
+    "Easy Exit Regulations",
+    "Companies Easy Exit Regulations 2016"
+   ]
+  },
+  {
+   "id": "companies-further-issue-of-shares-regulations-2018",
+   "title": "Companies (Further Issue of Shares) Regulations, 2018",
+   "type": "regulations",
+   "number": "S.R.O. 1399(I)/2018",
+   "made": "2018-11-14",
+   "edition": "SECP consolidated copy after amendment, May 2019",
+   "editionDate": "2019-05-23",
+   "status": "repealed",
+   "state": "repealed",
+   "replacedBy": "companies-further-issue-of-shares-regulations-2020",
+   "repealedBy": [
+    {
+     "by": "",
+     "text": "the Companies (Further Issue of Shares) Regulations, 2020",
+     "provision": "",
+     "partial": false,
+     "date": ""
+    }
+   ],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "S.R.O. 573(I)/2019",
+     "date": "2019-05-23",
+     "kinds": [
+      "amended",
+      "omitted"
+     ],
+     "where": [
+      "4"
+     ],
+     "sources": [
+      "in the text",
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 1194(I)/2019",
+     "date": "2019-10-04",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "later",
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "amendments-pending",
+     "text": "1 amending notification(s) newer than the text"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "corporate"
+   ],
+   "parent": "companies-act-2017",
+   "aliases": [
+    "Further Issue of Shares Regulations 2018"
    ]
   },
   {
@@ -2526,7 +2678,9 @@
    "state": "amended",
    "replacedBy": "",
    "repealedBy": [],
-   "replaces": [],
+   "replaces": [
+    "companies-further-issue-of-shares-regulations-2018"
+   ],
    "amendments": [
     {
      "by": "S.R.O. 1461(I)/2021",
@@ -3431,6 +3585,126 @@
    ]
   },
   {
+   "id": "companies-registration-offices-regulations-2003",
+   "title": "Companies (Registration Offices) Regulations, 2003",
+   "type": "regulations",
+   "number": "S.R.O. 891(I)/2003",
+   "made": "2003-09-05",
+   "edition": "SECP copy including amendments up to 13 June 2011",
+   "editionDate": "2011-06-13",
+   "status": "repealed",
+   "state": "repealed",
+   "replacedBy": "companies-registration-offices-regulations-2018",
+   "repealedBy": [
+    {
+     "by": "companies-registration-offices-regulations-2018",
+     "provision": "31",
+     "partial": false,
+     "date": ""
+    }
+   ],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "S.R.O. 891(I)/2003",
+     "date": "2003-09-05",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 609(I)/2010",
+     "date": "2010-07-07",
+     "kinds": [
+      "inserted"
+     ],
+     "where": [
+      "11",
+      "14",
+      "16",
+      "27"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 599(I)/2011",
+     "date": "2011-06-13",
+     "kinds": [
+      "inserted",
+      "omitted",
+      "renumbered",
+      "substituted"
+     ],
+     "where": [
+      "3",
+      "5",
+      "5A",
+      "6",
+      "7",
+      "8",
+      "9",
+      "11",
+      "13",
+      "15",
+      "15A",
+      "16",
+      "18",
+      "20",
+      "27"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 20(I)/2017",
+     "date": "2017-01-12",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "later",
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 12(I)/2015",
+     "date": "",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "amendments-pending",
+     "text": "1 amending notification(s) newer than the text"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "corporate"
+   ],
+   "parent": "",
+   "aliases": [
+    "Registration Offices Regulations 2003"
+   ]
+  },
+  {
    "id": "companies-registration-offices-regulations-2018",
    "title": "Companies Registration Offices (Establishment, Powers and Functions) Regulations, 2018",
    "type": "regulations",
@@ -3450,7 +3724,9 @@
      "date": "2025-07-22"
     }
    ],
-   "replaces": [],
+   "replaces": [
+    "companies-registration-offices-regulations-2003"
+   ],
    "amendments": [
     {
      "by": "S.R.O. 1374(I)/2022",
@@ -6001,6 +6277,1325 @@
    ]
   },
   {
+   "id": "customs-reward-rules-2012",
+   "title": "Customs Reward Rules, 2012",
+   "type": "rules",
+   "number": "S.R.O. 1386(I)/2012",
+   "made": "2012-11-27",
+   "edition": "As made (S.R.O. 1386(I)/2012, 27 November 2012); later amendments are listed on this page",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "638(I)/2019",
+     "date": "2019-06-20",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 1386(I)/2012",
+     "date": "2021-10-20",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "2326(I)/2022",
+     "date": "2022-12-28",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1885(I)/2023",
+     "date": "2023-12-26",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "576(I)/2025",
+     "date": "2025-04-07",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "customs-act-1969",
+   "aliases": []
+  },
+  {
+   "id": "customs-rules-2001",
+   "title": "Customs Rules, 2001",
+   "type": "rules",
+   "number": "S.R.O. 450(I)/2001",
+   "made": "",
+   "edition": "31 July 2026 (FBR consolidated edition)",
+   "editionDate": "2026-07-31",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "10(I)/2012",
+     "date": "2012-01-02",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "18(I)/2012",
+     "date": "2012-01-05",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "204(I)/2012",
+     "date": "2012-02-27",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "22(I)/2013",
+     "date": "2013-01-18",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "47(I)/2013",
+     "date": "2013-01-24",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "48(I)/2013",
+     "date": "2013-01-30",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "54(I)/2013",
+     "date": "2013-01-31",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "---(I)/2015",
+     "date": "2015-07-08",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "11(I)/2017",
+     "date": "2017-01-04",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "831(I)/2018",
+     "date": "2018-07-02",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1540(I)/2018",
+     "date": "2019-01-14",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "445(I)/2019",
+     "date": "2019-04-09",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "805(I)/2019",
+     "date": "2019-07-11",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "994(I)/2019",
+     "date": "2019-09-06",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "886(I)/2020",
+     "date": "2020-09-17",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1174(I)/2020",
+     "date": "2020-10-26",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "06(I)/2021",
+     "date": "2021-01-04",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "201(I)/2021",
+     "date": "2021-02-10",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "294(I)/2021",
+     "date": "2021-03-05",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "315(I)/2021",
+     "date": "2021-03-18",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "495(I)/2021",
+     "date": "2021-03-31",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "829(I)/2021",
+     "date": "2021-06-29",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "935(I)/2021",
+     "date": "2021-07-16",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "936(I)/2021",
+     "date": "2021-07-16",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1012(I)/2021",
+     "date": "2021-08-05",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1013(I)/2021",
+     "date": "2021-08-05",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1055(I)/2021",
+     "date": "2021-08-16",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1112(I)/2021",
+     "date": "2021-08-30",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1129(I)/2021",
+     "date": "2021-09-01",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1118(I)/2021",
+     "date": "2021-09-02",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1434(I)/2021",
+     "date": "2021-11-04",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1603(I)/2021",
+     "date": "2021-12-06",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1660(I)/2021",
+     "date": "2021-12-22",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1661(I)/2021",
+     "date": "2021-12-22",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "38(I)/2022",
+     "date": "2022-01-03",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "60(I)/2022",
+     "date": "2022-01-12",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "182(I)/2022",
+     "date": "2022-02-02",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "250(I)/2022",
+     "date": "2022-02-14",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "432(I)/2022",
+     "date": "2022-03-14",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "434(I)/2022",
+     "date": "2022-03-15",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "517(I)/2022",
+     "date": "2022-04-13",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "567(I)/2022",
+     "date": "2022-04-27",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "802(I)/2022",
+     "date": "2022-06-15",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "804(I)/2022",
+     "date": "2022-06-15",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "803(I)/2022",
+     "date": "2022-06-16",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1497(I)/2022",
+     "date": "2022-08-01",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1763(I)/2022",
+     "date": "2022-09-22",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1908(I)/2022",
+     "date": "2022-10-12",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "2039(I)/2022",
+     "date": "2022-11-04",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "2046(I)/2022",
+     "date": "2022-11-15",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "2202(I)/2022",
+     "date": "2022-12-07",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "2269(I)/2022",
+     "date": "2022-12-07",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "77(I)/2023",
+     "date": "2023-01-13",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "287(I)/2023",
+     "date": "2023-03-03",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "420(I)/2023",
+     "date": "2023-03-31",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "611(I)/2023",
+     "date": "2023-05-16",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "916(I)2023",
+     "date": "2023-07-12",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "917(I)2023",
+     "date": "2023-07-12",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "960(I)/2023",
+     "date": "2023-07-24",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1093(I)/2023",
+     "date": "2023-08-23",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1094(I)/2023",
+     "date": "2023-08-23",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1395(I)/2023",
+     "date": "2023-10-03",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1396(I)/2023",
+     "date": "2023-10-03",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1401(I)/2023",
+     "date": "2023-10-07",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1402(I)/2023",
+     "date": "2023-10-07",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1517(I)/2023",
+     "date": "2023-11-02",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 1402(I)/2023",
+     "date": "2023-11-27",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "30(I)/2024",
+     "date": "2024-01-10",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "31(I)/2024",
+     "date": "2024-01-10",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "456(I)/2024",
+     "date": "2024-03-28",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "568(I)/2024",
+     "date": "2024-04-02",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "677(I)/2024",
+     "date": "2024-05-13",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "685(I)/2024",
+     "date": "2024-05-14",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "702(I)/2024",
+     "date": "2024-05-23",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1006(I)/2024",
+     "date": "2024-06-28",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1042(I)/2024",
+     "date": "2024-07-18",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1069(I)/2024",
+     "date": "2024-07-25",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1281(I)/2024",
+     "date": "2024-08-20",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1645(I)/2024",
+     "date": "2024-10-23",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1913(I)/2024",
+     "date": "2024-11-20",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "82(I)/2025",
+     "date": "2025-01-30",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "140(I)/2025",
+     "date": "2025-02-07",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "204(I)/2025",
+     "date": "2025-02-25",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "225(I)/2025",
+     "date": "2025-02-26",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "301(1)/2025",
+     "date": "2025-03-07",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "357(I)/2025",
+     "date": "2025-03-12",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "591(I)/2025",
+     "date": "2025-04-11",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "592(I)/2025",
+     "date": "2025-04-12",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "610(I)/2025",
+     "date": "2025-04-16",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "814(I)/2025",
+     "date": "2025-05-16",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "817(I)2025",
+     "date": "2025-05-17",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "862(I)/2025",
+     "date": "2025-05-22",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "933(I)/2025",
+     "date": "2025-05-27",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1062(I)/2025",
+     "date": "2025-06-17",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1101(I)/2025",
+     "date": "2025-06-23",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1127(I)/2025",
+     "date": "2025-06-30",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1526(I)/2025",
+     "date": "2025-08-12",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "2404(I)/2025",
+     "date": "2025-12-02",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "520(I)/2026",
+     "date": "2026-03-18",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "528(I)/2026",
+     "date": "2026-03-19",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "736(I/2026",
+     "date": "2026-04-30",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "882(I)/2026",
+     "date": "2026-05-20",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "918(I)/2026",
+     "date": "2026-06-04",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 1082(I)/2026",
+     "date": "2026-07-07",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1630(I)/2026",
+     "date": "2026-09-18",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 1630(I)/2026",
+     "date": "2026-09-18",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "later"
+     ]
+    },
+    {
+     "by": "2088(I)/2026",
+     "date": "2026-11-03",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 2088(I)/2026",
+     "date": "2026-11-03",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "later"
+     ]
+    },
+    {
+     "by": "S.R.O. 2099(I)/2026",
+     "date": "2026-11-10",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "later"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "amendments-pending",
+     "text": "3 amending notification(s) newer than the text"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "customs-act-1969",
+   "aliases": [
+    "Customs Rules",
+    "Coastal Goods Rules, 2020",
+    "Transportation of Coastal Goods Rules",
+    "Tracking and Monitoring of Cargo Rules, 2023",
+    "Customs Agents Licensing Rules",
+    "Temporary Importation of Motor Vehicles Rules"
+   ]
+  },
+  {
    "id": "debt-securities-trustee-regulations-2012",
    "title": "Debt Securities Trustee Regulations, 2012",
    "type": "regulations",
@@ -6089,6 +7684,34 @@
    "parent": "",
    "aliases": [
     "DPC Act"
+   ]
+  },
+  {
+   "id": "dnfbps-regulatory-powers-functions-regulations-2020",
+   "title": "DNFBPs (Regulatory Powers and Functions) Regulations, 2020",
+   "type": "regulations",
+   "number": "S.R.O. 1319(I)/2020",
+   "made": "2020-12-10",
+   "edition": "As made (S.R.O. 1319(I)/2020, FBR)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "aml"
+   ],
+   "parent": "aml-act-2010",
+   "aliases": [
+    "DNFBP Regulations 2020"
    ]
   },
   {
@@ -6240,6 +7863,184 @@
    ],
    "parent": "",
    "aliases": []
+  },
+  {
+   "id": "eou-sme-rules-2008",
+   "title": "Export Oriented Units and Small and Medium Enterprises Rules, 2008",
+   "type": "rules",
+   "number": "S.R.O. 327(I)/2008",
+   "made": "2008-03-29",
+   "edition": "FBR up-to-date copy (posted 16 July 2014); later amendments are listed on this page",
+   "editionDate": "2014-07-16",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "400(I)/2019",
+     "date": "2019-03-21",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 400(I)/2019",
+     "date": "2019-03-21",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "later"
+     ]
+    },
+    {
+     "by": "747(I)/2019",
+     "date": "2019-07-09",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 747(I)/2019",
+     "date": "2019-07-09",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "later"
+     ]
+    },
+    {
+     "by": "1002(I)/2019",
+     "date": "2019-09-06",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 1002(I)/2019",
+     "date": "2019-09-06",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "later"
+     ]
+    },
+    {
+     "by": "684(I)/2020",
+     "date": "2020-08-05",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 684(I)/2020",
+     "date": "2020-08-05",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "later"
+     ]
+    },
+    {
+     "by": "181(I)/2021",
+     "date": "2021-02-10",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "372(I)/2021",
+     "date": "2021-03-24",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 372(I)/2021",
+     "date": "2021-03-24",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "later"
+     ]
+    },
+    {
+     "by": "848(I)/2021",
+     "date": "2021-06-30",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 848(I)/2021",
+     "date": "2021-06-30",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "later"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "amendments-pending",
+     "text": "6 amending notification(s) newer than the text"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "customs-act-1969",
+   "aliases": [
+    "EOU Rules 2008",
+    "Export Oriented Units and Medium Enterprises Rules, 2008",
+    "EOU and SME Rules 2008"
+   ]
   },
   {
    "id": "epza-building-by-laws",
@@ -8027,6 +9828,47 @@
    ],
    "parent": "",
    "aliases": []
+  },
+  {
+   "id": "ict-tax-on-services-ordinance-2001",
+   "title": "Islamabad Capital Territory (Tax on Services) Ordinance, 2001",
+   "type": "ordinance",
+   "number": "Ordinance No. XLII of 2001",
+   "made": "",
+   "edition": "30 June 2025 (FBR, as amended by the Finance Act, 2025)",
+   "editionDate": "2025-06-30",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "326(I)/2020",
+     "date": "2020-04-27",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": [
+    "ICT Ordinance 2001",
+    "ICT (Tax on Services) Ordinance"
+   ]
   },
   {
    "id": "income-tax-ordinance-2001",
@@ -12567,6 +14409,84 @@
    ]
   },
   {
+   "id": "inland-revenue-reward-rules-2016",
+   "title": "Inland Revenue Reward Rules, 2016",
+   "type": "rules",
+   "number": "S.R.O. 398(I)/2016",
+   "made": "2016-05-05",
+   "edition": "As made (S.R.O. 398(I)/2016)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "981(I)/2016",
+     "date": "2016-10-19",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "income-tax-ordinance-2001",
+   "aliases": []
+  },
+  {
+   "id": "inland-revenue-reward-rules-2021",
+   "title": "Inland Revenue Reward Rules, 2021",
+   "type": "rules",
+   "number": "",
+   "made": "",
+   "edition": "As made (FBR copy); later amendments are listed on this page",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "604(I)/2025",
+     "date": "2025-04-16",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "income-tax-ordinance-2001",
+   "aliases": [
+    "Reward Rules 2021"
+   ]
+  },
+  {
    "id": "insider-information-regulations-2016",
    "title": "Access to Insider Information Regulations, 2016",
    "type": "regulations",
@@ -12685,7 +14605,9 @@
    "state": "amended",
    "replacedBy": "",
    "repealedBy": [],
-   "replaces": [],
+   "replaces": [
+    "sec-insurance-rules-2002"
+   ],
    "amendments": [
     {
      "by": "S.R.O. 658(I)/2018",
@@ -13206,6 +15128,55 @@
    ]
   },
   {
+   "id": "listed-companies-ccg-regulations-2017",
+   "title": "Listed Companies (Code of Corporate Governance) Regulations, 2017",
+   "type": "regulations",
+   "number": "S.R.O. 1216(I)/2017",
+   "made": "2017-11-22",
+   "edition": "As made (S.R.O. 1216(I)/2017), SECP's copy",
+   "editionDate": "",
+   "status": "repealed",
+   "state": "repealed",
+   "replacedBy": "listed-companies-ccg-regulations-2019",
+   "repealedBy": [
+    {
+     "by": "listed-companies-ccg-regulations-2019",
+     "provision": "39",
+     "partial": false,
+     "date": "2019-09-25"
+    }
+   ],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "S.R.O. 1475(I)/2018",
+     "date": "2018-12-05",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "corporate"
+   ],
+   "parent": "companies-act-2017",
+   "aliases": [
+    "CCG Regulations 2017",
+    "Listed CCG Regulations 2017",
+    "Listed CCG Regulations2017"
+   ]
+  },
+  {
    "id": "listed-companies-ccg-regulations-2019",
    "title": "Listed Companies (Code of Corporate Governance) Regulations, 2019",
    "type": "regulations",
@@ -13217,7 +15188,9 @@
    "state": "amended",
    "replacedBy": "",
    "repealedBy": [],
-   "replaces": [],
+   "replaces": [
+    "listed-companies-ccg-regulations-2017"
+   ],
    "amendments": [
     {
      "by": "S.R.O. 906(I)/2023",
@@ -13276,6 +15249,69 @@
    ]
   },
   {
+   "id": "listed-companies-takeovers-regulations-2008",
+   "title": "Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Regulations, 2008",
+   "type": "regulations",
+   "number": "S.R.O. 906(I)/2008",
+   "made": "2008-08-29",
+   "edition": "As published on SECP's website",
+   "editionDate": "",
+   "status": "repealed",
+   "state": "repealed",
+   "replacedBy": "listed-companies-takeovers-regulations-2017",
+   "repealedBy": [
+    {
+     "by": "",
+     "text": "the Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Regulations, 2017 (S.R.O. 749(I)/2017)",
+     "provision": "",
+     "partial": false,
+     "date": ""
+    }
+   ],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "Amendments to the Listed Companies Substantial Acquisition of Voting Shares and ",
+     "date": "2009-06-23",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 445(I)/2009",
+     "date": "",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "corporate"
+   ],
+   "parent": "",
+   "aliases": [
+    "Takeovers Regulations 2008"
+   ]
+  },
+  {
    "id": "listed-companies-takeovers-regulations-2017",
    "title": "Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Regulations, 2017",
    "type": "regulations",
@@ -13287,7 +15323,9 @@
    "state": "amended",
    "replacedBy": "",
    "repealedBy": [],
-   "replaces": [],
+   "replaces": [
+    "listed-companies-takeovers-regulations-2008"
+   ],
    "amendments": [
     {
      "by": "S.R.O. 638(I)/2021",
@@ -15560,6 +17598,17 @@
    "replaces": [],
    "amendments": [
     {
+     "by": "S.R.O. 275(I)/2017",
+     "date": "2017-04-21",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
      "by": "S.R.O. 715(I)/2019",
      "date": "2019-07-01",
      "kinds": [
@@ -15579,7 +17628,8 @@
    "aliases": [
     "PSC Rules 2013",
     "Public Sector Companies Rules",
-    "Public Sector Companies Corporate Governance Rules"
+    "Public Sector Companies Corporate Governance Rules",
+    "Publice Sector Companies Corporate Governance Rules 2013"
    ]
   },
   {
@@ -15674,6 +17724,174 @@
    ]
   },
   {
+   "id": "reit-regulations-2008",
+   "title": "Real Estate Investment Trust Regulations, 2008",
+   "type": "regulations",
+   "number": "S.R.O. 94(I)/2008",
+   "made": "2008-01-31",
+   "edition": "As made (S.R.O. 94(I)/2008)",
+   "editionDate": "",
+   "status": "repealed",
+   "state": "repealed",
+   "replacedBy": "reit-regulations-2015",
+   "repealedBy": [
+    {
+     "by": "reit-regulations-2015",
+     "provision": "44",
+     "partial": false,
+     "date": "2015-04-16"
+    }
+   ],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "S.R.O. 686(I)/2010",
+     "date": "2010-07-27",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "corporate"
+   ],
+   "parent": "",
+   "aliases": [
+    "REIT Regulations 2008"
+   ]
+  },
+  {
+   "id": "reit-regulations-2015",
+   "title": "Real Estate Investment Trust Regulations, 2015",
+   "type": "regulations",
+   "number": "S.R.O. 328(I)/2015",
+   "made": "2015-04-16",
+   "edition": "SECP consolidated copy",
+   "editionDate": "",
+   "status": "repealed",
+   "state": "repealed",
+   "replacedBy": "reit-regulations-2022",
+   "repealedBy": [
+    {
+     "by": "reit-regulations-2022",
+     "provision": "42",
+     "partial": false,
+     "date": "2022-11-28"
+    }
+   ],
+   "replaces": [
+    "reit-regulations-2008"
+   ],
+   "amendments": [
+    {
+     "by": "S.R.O. 1473(I)/2018",
+     "date": "2018-12-04",
+     "kinds": [
+      "inserted",
+      "omitted"
+     ],
+     "where": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "14",
+      "15",
+      "18",
+      "25",
+      "29",
+      "30",
+      "33",
+      "36",
+      "37",
+      "39",
+      "40",
+      "43",
+      "45"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 724(I)/2021",
+     "date": "2021-06-07",
+     "kinds": [
+      "amended",
+      "inserted",
+      "omitted",
+      "substituted"
+     ],
+     "where": [
+      "2",
+      "3",
+      "3B",
+      "3C",
+      "4",
+      "5",
+      "5A",
+      "6",
+      "7",
+      "13",
+      "14",
+      "14A",
+      "15",
+      "15A",
+      "16",
+      "18",
+      "20",
+      "24",
+      "25",
+      "26",
+      "28",
+      "30",
+      "31",
+      "32",
+      "33",
+      "36",
+      "39",
+      "41",
+      "42",
+      "43A",
+      "43B"
+     ],
+     "sources": [
+      "in the text",
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "corporate"
+   ],
+   "parent": "",
+   "aliases": [
+    "REIT Regulations 2015",
+    "Reits Regulations 2015"
+   ]
+  },
+  {
    "id": "reit-regulations-2022",
    "title": "Real Estate Investment Trust Regulations, 2022",
    "type": "regulations",
@@ -15685,7 +17903,9 @@
    "state": "amended",
    "replacedBy": "",
    "repealedBy": [],
-   "replaces": [],
+   "replaces": [
+    "reit-regulations-2015"
+   ],
    "amendments": [
     {
      "by": "S.R.O. 2(I)/2026",
@@ -18950,7 +21170,393 @@
    "aliases": [
     "STR",
     "STR 2006",
-    "Sales Tax Rules"
+    "Sales Tax Rules",
+    "Sales Tax Registration Rules"
+   ]
+  },
+  {
+   "id": "sales-tax-special-procedure-withholding-rules-2007",
+   "title": "Sales Tax Special Procedure (Withholding) Rules, 2007",
+   "type": "rules",
+   "number": "",
+   "made": "",
+   "edition": "30 June 2015 (FBR edition, with S.R.O. 485(I)/2015)",
+   "editionDate": "2015-06-30",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "S.R.O. 77(I)/2008",
+     "date": "2008-01-23",
+     "kinds": [
+      "substituted"
+     ],
+     "where": [
+      "1",
+      "2",
+      "3",
+      "5"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 956(I)/2007",
+     "date": "2008-01-23",
+     "kinds": [
+      "substituted"
+     ],
+     "where": [
+      "5"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 603(I)/2009",
+     "date": "2009-06-25",
+     "kinds": [
+      "substituted"
+     ],
+     "where": [
+      "1",
+      "2"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 719(I)/2009",
+     "date": "2009-06-25",
+     "kinds": [
+      "substituted"
+     ],
+     "where": [
+      "1",
+      "2"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 704(I)/2009",
+     "date": "2013-02-14",
+     "kinds": [
+      "omitted"
+     ],
+     "where": [
+      "2"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 98(I)/2013",
+     "date": "2013-02-14",
+     "kinds": [
+      "added",
+      "omitted",
+      "substituted"
+     ],
+     "where": [
+      "1",
+      "2"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 505(I)/2013",
+     "date": "2013-10-04",
+     "kinds": [
+      "substituted"
+     ],
+     "where": [
+      "2"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 846(I)/2009",
+     "date": "2013-10-04",
+     "kinds": [
+      "substituted"
+     ],
+     "where": [
+      "2"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "S.R.O. 897(I)/2013",
+     "date": "2013-10-04",
+     "kinds": [
+      "added",
+      "inserted",
+      "omitted",
+      "substituted"
+     ],
+     "where": [
+      "2",
+      "5",
+      "6"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "485(I)/2015",
+     "date": "2015-06-30",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 485(I)/2015",
+     "date": "2015-06-30",
+     "kinds": [
+      "inserted",
+      "omitted",
+      "substituted"
+     ],
+     "where": [
+      "2",
+      "5",
+      "6"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "328(I)/2019",
+     "date": "2019-03-11",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 328(I)/2019",
+     "date": "2019-03-11",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "later"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "amendments-pending",
+     "text": "1 amending notification(s) newer than the text"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "sales-tax-act-1990",
+   "aliases": [
+    "Withholding Rules 2007"
+   ]
+  },
+  {
+   "id": "sales-tax-special-procedures-rules-2007",
+   "title": "Sales Tax Special Procedures Rules, 2007",
+   "type": "rules",
+   "number": "",
+   "made": "",
+   "edition": "30 June 2015 (FBR edition, with S.R.O. 484(I)/2015)",
+   "editionDate": "2015-06-30",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "S.R.O.482(I)2011",
+     "date": "2011-06-03",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1(I)/2012",
+     "date": "2012-01-02",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "592(I)/2012",
+     "date": "2012-06-01",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "801(I)/2012",
+     "date": "2012-06-30",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1486 (I)/2012",
+     "date": "2012-12-24",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "243(I)/2013",
+     "date": "2013-03-26",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "367(I)/2013",
+     "date": "2013-05-08",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "510(I)/2013",
+     "date": "2013-06-12",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "1028(I)/2014",
+     "date": "2014-11-14",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "484(I)/2015",
+     "date": "2015-06-30",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "583(I)/2017",
+     "date": "2017-07-01",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "61(I)/2018",
+     "date": "2018-01-25",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "775(I)/2018",
+     "date": "2018-06-21",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "sales-tax-act-1990",
+   "aliases": [
+    "Sales Tax Special Procedure Rules 2007"
    ]
   },
   {
@@ -19016,6 +21622,105 @@
    "parent": "",
    "aliases": [
     "SBP Banking Services Corporation"
+   ]
+  },
+  {
+   "id": "sec-insurance-rules-2002",
+   "title": "Securities and Exchange Commission (Insurance) Rules, 2002",
+   "type": "rules",
+   "number": "S.R.O. 938(I)/2002",
+   "made": "2002-12-12",
+   "edition": "As published on SECP's website",
+   "editionDate": "",
+   "status": "repealed",
+   "state": "repealed",
+   "replacedBy": "insurance-rules-2017",
+   "repealedBy": [
+    {
+     "by": "",
+     "text": "the Insurance Rules, 2017",
+     "provision": "",
+     "partial": false,
+     "date": ""
+    }
+   ],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "S.R.O. 224(I)/2009",
+     "date": "2009-03-05",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 1123(I)/2009",
+     "date": "2009-12-18",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 649(I)/2015",
+     "date": "2015-07-02",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 333(I)/2015",
+     "date": "",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 682(I)/2008",
+     "date": "",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "insurance"
+   ],
+   "parent": "insurance-ordinance-2000",
+   "aliases": [
+    "SEC (Insurance) Rules 2002",
+    "SECP Insurance Rules 2002",
+    "Insurance Rules 2002",
+    "Sec Insurance Rules 2002"
    ]
   },
   {
@@ -19098,8 +21803,21 @@
    "state": "amended",
    "replacedBy": "",
    "repealedBy": [],
-   "replaces": [],
+   "replaces": [
+    "secp-aml-cft-regulations-2018"
+   ],
    "amendments": [
+    {
+     "by": "S.R.O. 562(I)/2022",
+     "date": "2022-04-27",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
     {
      "by": "S.R.O. 1356(I)/2023",
      "date": "2023-09-21",
@@ -19146,7 +21864,63 @@
    "aliases": [
     "SECP AML Regulations",
     "AML CFT CPF Regulations",
-    "AML Regulations 2020"
+    "AML Regulations 2020",
+    "AML/CFT Regulations 2020",
+    "AMLCFT Regulations 2020",
+    "SECP AML/CFT Regulations 2020"
+   ]
+  },
+  {
+   "id": "secp-aml-cft-regulations-2018",
+   "title": "Securities and Exchange Commission of Pakistan (Anti Money Laundering and Countering Financing of Terrorism) Regulations, 2018",
+   "type": "regulations",
+   "number": "S.R.O. 770(I)/2018",
+   "made": "2018-06-13",
+   "edition": "SECP copy as amended (listed as \"-amended\", 3 January 2019)",
+   "editionDate": "",
+   "status": "repealed",
+   "state": "repealed",
+   "replacedBy": "secp-aml-cft-cpf-regulations-2020",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "S.R.O. 1170(I)/2018",
+     "date": "2018-10-01",
+     "kinds": [
+      "amended",
+      "inserted"
+     ],
+     "where": [
+      "2",
+      "6",
+      "12",
+      "14A",
+      "20"
+     ],
+     "sources": [
+      "in the text",
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "aml"
+   ],
+   "parent": "aml-act-2010",
+   "aliases": [
+    "AML Regulations 2018",
+    "SECP AML/CFT Regulations 2018"
    ]
   },
   {
@@ -20002,6 +22776,44 @@
     "SGR 2023",
     "Shariah Governance Regulations"
    ]
+  },
+  {
+   "id": "sharing-declaration-assets-civil-servants-rules-2023",
+   "title": "Sharing of Declaration of Assets of Civil Servants Rules, 2023",
+   "type": "rules",
+   "number": "S.R.O. 80(I)/2023",
+   "made": "2023-02-01",
+   "edition": "As made (S.R.O. 80(I)/2023, 1 February 2023)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [
+    {
+     "by": "1912(I)/2025",
+     "date": "2025-10-07",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "income-tax-ordinance-2001",
+   "aliases": []
   },
   {
    "id": "single-member-companies-rules-2003",
