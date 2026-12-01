@@ -454,3 +454,7 @@ button[aria-disabled='true'] { cursor: progress; opacity: .8; }
 .insp-tl time { color: var(--muted); font-size: .9em; font-variant-numeric: tabular-nums; }
 .t-src { font-size: .82em; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 0 6px; white-space: nowrap; }
 @media (max-width: 640px) { .insp-tl > li { grid-template-columns: 1fr; gap: 2px; } }
+
+/* WCAG 2.2 target size: links inside the register tables (the "Screenshot" link sat 70px from a neighbour on 2 Dec 2026, axe target-size) */
+.sources-table td a { display: inline-block; min-height: 24px; min-width: 24px; line-height: 24px; text-align: center; }
+.sources-table td .small a, .sources-table td.small a { min-height: 24px; line-height: 24px; }

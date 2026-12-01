@@ -116,10 +116,19 @@ test('build writes pages, search index and offline cache', () => {
   assert.match(caPage, /Checked on regulator website/);
   const s199 = caPage.slice(caPage.indexOf('id="s-199"'), caPage.indexOf('id="s-200"'));
   assert.match(s199, /prov-related[\s\S]*Investment in Associated Companies/, 'section 199 lists its regulations');
+  // the Content-Security-Policy (_headers) lets inline scripts run only by hash, so no page may carry an inline event handler such as onclick=
+  for (const f of ['index.html', 'contents.html', 'search.html', 'acts/companies-act-2017/index.html']) assert.doesNotMatch(fs.readFileSync(path.join(outDir, f), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''), /\son(click|change|submit|load|error|input|keydown)=/, `${f} has an inline event handler`);
+  const headers = fs.readFileSync(path.join(outDir, '_headers'), 'utf8');
+  assert.doesNotMatch(headers.match(/script-src[^;]*/)[0], /unsafe-inline/);
+  assert.match(headers, /script-src 'self' 'sha256-/);
   const sw = fs.readFileSync(path.join(outDir, 'sw.js'), 'utf8');
   assert.doesNotMatch(sw, /search-notes\.json/, 'the notes index is cached on first use, not precached');
   assert.doesNotMatch(sw, /__VERSION__|__PRECACHE__/);
   assert.match(sw, /"\.\/search-index\.json"/);
+  // cache.addAll() rejects the whole list on a duplicate or a missing file, and the service worker then never installs (found 2 Dec 2026: notices.html listed twice)
+  const pre = JSON.parse(sw.match(/PRECACHE = (\[.*?\]);/)[1]);
+  assert.equal(new Set(pre).size, pre.length, 'the offline cache list has a duplicate');
+  for (const f of pre) assert.ok(fs.existsSync(path.join(outDir, f)), `offline cache lists a missing file ${f}`);
   fs.rmSync(outDir, { recursive: true, force: true });
 });
 

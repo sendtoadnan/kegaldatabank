@@ -223,7 +223,7 @@ ${body}
   <p><strong>Disclaimer.</strong> Reference text is provided for convenience. Always confirm against the official Gazette or the issuing authority before relying on it in advice, pleadings or filings. Each instrument shows its verification status.</p>
   <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a> · <a href="${base}sources.html">Sources and checks</a></p>
   <div class="read-progress" aria-hidden="true"></div>
-  <a class="fab-top" href="#" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">↑</a>
+  <a class="fab-top" href="#" aria-label="Back to top">↑</a>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="${base}assets/app.js" defer></script>
@@ -1750,7 +1750,7 @@ ${body}
   }
 
   // ---------- screenshots of hand checks (served as /evidence/<file>) ----------
-  for (const f of fs.readdirSync(EVIDENCE_DIR)) if (/\.(png|jpe?g)$/i.test(f)) write(`evidence/${f}`, fs.readFileSync(path.join(EVIDENCE_DIR, f)));
+  for (const f of fs.readdirSync(EVIDENCE_DIR)) if (/\.(png|jpe?g|webp)$/i.test(f)) write(`evidence/${f}`, fs.readFileSync(path.join(EVIDENCE_DIR, f)));
 
   // ---------- static assets ----------
   const assetsDir = path.join(ROOT, 'src', 'assets');
@@ -1807,10 +1807,24 @@ ${body}
 
   // The service worker precaches the app shell and search index; instrument pages and PDFs
   // are cached as they are opened, so everything a reader has used stays available offline.
-  const precache = written.filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && !f.startsWith('assets/ai/') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && !f.startsWith('notifications/') && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
+  const precache = [...new Set(written)].filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && !f.startsWith('assets/ai/') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && !f.startsWith('notifications/') && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
   const version = crypto.createHash('sha256').update(precache.map((f) => f + fs.statSync(path.join(outDir, f)).size).join('|')).update(JSON.stringify(index)).digest('hex').slice(0, 12);
   const sw = fs.readFileSync(path.join(ROOT, 'src', 'sw.template.js'), 'utf8').replace('__VERSION__', version).replace('__PRECACHE__', JSON.stringify(precache.map((f) => `./${f}`)));
   write('sw.js', sw);
+
+  // Content-Security-Policy: scripts run only from this site or by the hash of each inline script on a page (no 'unsafe-inline' for scripts),
+  // so an injected script cannot run. Netlify reads `_headers` from the published folder; the hashes follow the pages automatically.
+  const inlineHashes = new Set();
+  for (const f of written) {
+    if (!f.endsWith('.html')) continue;
+    const html = fs.readFileSync(path.join(outDir, f), 'utf8');
+    for (const m of html.matchAll(/<script(?![^>]*\ssrc=)([^>]*)>([\s\S]*?)<\/script>/g)) {
+      if (/type="(application\/(ld\+)?json|importmap)"/.test(m[1])) continue;
+      inlineHashes.add(`'sha256-${crypto.createHash('sha256').update(m[2]).digest('base64')}'`);
+    }
+  }
+  const csp = `default-src 'self'; script-src 'self' ${[...inlineHashes].sort().join(' ')} 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'`;
+  fs.writeFileSync(path.join(outDir, '_headers'), `/*\n  Content-Security-Policy: ${csp}\n`);
 
   return { outDir, files: written, index, aiMissing };
 }

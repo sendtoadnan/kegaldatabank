@@ -998,6 +998,14 @@
     }
   }
 
+  // ---------- back to top (no inline handler: the Content-Security-Policy allows scripts only from this site) ----------
+  document.addEventListener('click', function (ev) {
+    var t = ev.target.closest && ev.target.closest('.fab-top');
+    if (!t) return;
+    ev.preventDefault();
+    window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+
   // ---------- offline ----------
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     window.addEventListener('load', function () {

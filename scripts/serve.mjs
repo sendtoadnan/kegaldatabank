@@ -13,6 +13,10 @@ try {
   const block = toml.split('[[headers]]').find((b) => /for\s*=\s*"\/\*"/.test(b)) || '';
   for (const m of block.matchAll(/^\s*([A-Za-z-]+)\s*=\s*"(.*)"\s*$/gm)) if (m[1] !== 'for') GLOBAL_HEADERS[m[1]] = m[2];
 } catch (_) { /* no netlify.toml */ }
+try {   // the policy with the inline-script hashes, written by the build
+  const h = fs.readFileSync(path.join(DIST, '_headers'), 'utf8');
+  for (const m of h.matchAll(/^\s+([A-Za-z-]+):\s*(.*)$/gm)) GLOBAL_HEADERS[m[1]] = m[2];
+} catch (_) { /* no _headers */ }
 const TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
@@ -20,6 +24,15 @@ const TYPES = {
   '.json': 'application/json; charset=utf-8',
   '.webmanifest': 'application/manifest+json',
   '.svg': 'image/svg+xml',
+  '.webp': 'image/webp',
+  '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.pdf': 'application/pdf',
+  '.ico': 'image/x-icon',
+  '.woff2': 'font/woff2',
   '.mjs': 'text/javascript; charset=utf-8',
   '.wasm': 'application/wasm',
   '.onnx': 'application/octet-stream',
@@ -32,6 +45,9 @@ http
     if (rel.endsWith('/')) rel += 'index.html';
     const file = path.join(DIST, path.normalize(rel));
     if (!file.startsWith(DIST) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
+      // like Netlify: the site's own 404.html with status 404
+      const nf = path.join(DIST, '404.html');
+      if (fs.existsSync(nf)) { res.writeHead(404, { ...GLOBAL_HEADERS, 'content-type': 'text/html; charset=utf-8' }); return fs.createReadStream(nf).pipe(res); }
       res.writeHead(404, { 'content-type': 'text/plain' });
       return res.end('Not found');
     }

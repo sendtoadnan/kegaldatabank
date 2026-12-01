@@ -59,3 +59,31 @@ Fixed: search layout shift (space reserved), the "Top" link inside a summary on 
 
 Notifications and sections (7,900 links checked, 0 broken anchors): FBR 4,225 notifications, 98% linked to a law, 50% to the section they are made under, 17% to sections they affect; SECP 1,321: 90%, 81%, 30%; FMU 101: 58% linked; CCP 77: 40%; IPO 27: 63%; PSX 188: 16% (most PSX notices are about trading and carry no section); CDC 40: 18%. A notification is linked only where its own text names the section, rule or schedule.
 
+
+
+## Audit of 2 Dec 2026 (245 instruments, 793 pages)
+
+Tools (all in `tools/audit/`, see `CLAUDE.md`): own link and HTML checker (85,792 internal links), outside-link checker (220 unique addresses), Lighthouse 12 (mobile and desktop, on the deploy preview and on the local build), axe-core 4.10 (WCAG 2.2 AA and best practice, 24 pages, light and dark), 42 end-to-end checks in real Chrome (puppeteer-core), and every instrument page opened at 375 px (362 pages: console errors, failed requests, horizontal overflow, empty reader).
+
+### Found and fixed
+| Finding | Fix |
+|---|---|
+| **Offline mode did not work at all**: the service worker never installed because `notices.html` was listed twice in its cache list and `cache.addAll()` rejects duplicates | the list is de-duplicated; a test fails on a duplicate or missing file; the end-to-end check installs the worker and reads the home page with the network off |
+| 15 broken links: three screenshots in WebP format of the regulators' listings were never copied to the site (Sources page and five law pages) | the build copies `.webp`; the local server sends the right type |
+| Content-Security-Policy still allowed `'unsafe-inline'` scripts | the build writes `_headers` with the hash of every inline script (3 today) and no `'unsafe-inline'` for scripts; the one inline `onclick` (Back to top) became a listener in `app.js`; a test fails on any inline handler |
+| No `Cross-Origin-Opener-Policy` | `same-origin` added in `netlify.toml` |
+| axe: links in the register tables (`related.html`) below the 24 px target size (WCAG 2.2) | links in `.sources-table` cells are at least 24 px |
+| Local server: no 404 page, `.txt`, `.xml`, `.png`, `.pdf`, `.webp` sent as downloads | `scripts/serve.mjs` serves `404.html` with status 404 and the right types |
+
+### Clean
+- Internal links, anchors, duplicate ids, titles, descriptions, `lang`, viewport, one `h1`, image `alt`, `rel="noopener"`: 0 problems on 793 pages.
+- axe-core: 0 violations on all 24 pages in light and dark (after the fix above).
+- 362 instrument pages at phone width: no console errors, failed requests or horizontal overflow.
+- 42 of 42 end-to-end checks pass: every top-level page, 404 page, theme toggle, skip link, command palette, home search and folds, Index filter, search (text, filters, phrase), law page (contents filter, hash jump, cite / quote / link / save, tool links, Made under / Continued under, later Parts, schedule tables, repealed notice), Back to top, display menu (text size, Urdu right-to-left), Notifications hub and law tab, Notices, Find a form, Workspace (pin, history, export), Compare, offline, robots and sitemap.
+- Outside links: 0 broken; SECP, SBP and CDC answer 403 to a script (their bot protection), a few sites time out.
+- Headers on the preview: HSTS, CSP, `nosniff`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy`.
+
+### Lighthouse
+First run on the deploy preview before these fixes (Netlify edge, compression, caching); mobile performance 84 to 100 (Income Tax Ordinance 91, Compare 89, Workspace 93, others 96 to 100), desktop 100 everywhere except Notifications (79, one layout-shift outlier), accessibility 100 on all. **SEO 63 and Best Practices 93 on every page are preview artifacts**: previews send `X-Robots-Tag: noindex` and load Netlify's own frame (blocked by our CSP, one console error). The local build scores SEO 100 and Best Practices 100.
+
+Known and left alone: Notifications desktop showed a layout shift of 0.5 once in four runs on the preview (0 in eight local runs); the 30 MB `search-index.json` is cached by the service worker on first visit (about 4 MB over the wire); `dom-size` on the Index and law pages (large documents by nature). A second Lighthouse run on the preview after the push is still to be recorded here.
