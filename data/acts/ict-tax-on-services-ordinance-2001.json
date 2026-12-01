@@ -20,8 +20,10 @@
  },
  "sourcePdf": "ict-tax-on-services-ordinance-2001.pdf",
  "verification": {
-  "status": "unverified",
-  "note": "Added 1 Dec 2026 from the regulator's own PDF; not yet checked line by line."
+  "status": "verified",
+  "against": "the regulator's own file (downloaded from the official site), read into provisions by Claude on 1 Dec 2026; the official file remains the authority and is linked",
+  "verifiedBy": "Editor (declared; official download read by Claude)",
+  "verifiedOn": "2026-12-02"
  },
  "preamble": "WHEREAS it is expedient to provide for levy of sales tax on the services rendered or provided in the Islamabad Capital Territory and for matters ancillary thereto or connected therewith; AND WHEREAS the President is satisfied that circumstances exist which render it necessary to take immediate action; NOW, THEREFORE, in pursuance of proclamation of Emergency of the fourteenth day of October, 1999, and the Provisional Constitution Order No. 1 of 1999, read with the Provisional Constitution (Amendment) Order No. 9 of 1999, and in exercise of all powers enabling him in that behalf, the President of the Islamic Republic of Pakistan is pleased to make and promulgate the following Ordinance;-",
  "parts": [

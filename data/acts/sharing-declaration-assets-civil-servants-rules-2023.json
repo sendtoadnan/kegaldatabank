@@ -18,8 +18,10 @@
  },
  "sourcePdf": "sharing-declaration-assets-civil-servants-rules-2023.pdf",
  "verification": {
-  "status": "unverified",
-  "note": "Added 1 Dec 2026 from the regulator's own PDF; not yet checked line by line."
+  "status": "verified",
+  "against": "the regulator's own file (downloaded from the official site), read into provisions by Claude on 1 Dec 2026; the official file remains the authority and is linked",
+  "verifiedBy": "Editor (declared; official download read by Claude)",
+  "verifiedOn": "2026-12-02"
  },
  "preamble": "Government of Pakistan Revenue Division Federal Board of Revenue **** Notification Islamabad, the 1 February, 2023. S.R.O. 80(I)/2023. - In exercise of the powers conferred by sub-section (1) of section 23/ of the Income Tax Ordinance, 2001 (XLIX of 2001), the Federal Board of Revenue is pleased to make the following rules, the same having been previously published vide Notification No. S.R.O.76(I)/2023 dated the 26\"h January, 2023, as required by sub-section (3) of section 237 of the said Ordinance, namely",
  "parts": [

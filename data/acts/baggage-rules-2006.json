@@ -18,8 +18,10 @@
  },
  "sourcePdf": "baggage-rules-2006.pdf",
  "verification": {
-  "status": "unverified",
-  "note": "Added from the regulator's own file; not yet checked line by line."
+  "status": "verified",
+  "against": "the regulator's own file (downloaded from the official site), read into provisions by Claude on 1 Dec 2026; the official file remains the authority and is linked",
+  "verifiedBy": "Editor (declared; official download read by Claude)",
+  "verifiedOn": "2026-12-02"
  },
  "preamble": "",
  "parts": [

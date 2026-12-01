@@ -3,7 +3,7 @@
 
     python3 tools/finalize_instrument.py <id> --group <contents-group id>
             [--repealed-by <library id> --repeal "Repealed by regulation 45(1)(a) of the ...  Regulations, 2018."]
-            [--note "extra caution sentence"]
+            [--note "extra caution sentence"] [--verified]   (--verified only when the editor declares the regulator's download reliable)
 
 What it does (the steps every new instrument needs, learnt when 21 instruments were added on 1 Dec 2026):
   * verification Unverified (a person has not checked it), never inherited from a tool;
@@ -46,7 +46,9 @@ def main():
         a.setdefault("status", "in-force")
     parts += [x for x in (man.get("caution"), tool.strip(), arg("--note")) if x]
     a["caution"] = " ".join(parts)
-    if (a.get("verification") or {}).get("status") != "verified" or "--reset" in sys.argv:
+    if "--verified" in sys.argv:  # the editor's declaration for a regulator's own download
+        a["verification"] = {"status": "verified", "against": "the regulator's own file (downloaded from the official site), read into provisions by Claude; the official file remains the authority and is linked", "verifiedBy": "Editor (declared; official download read by Claude)", "verifiedOn": __import__("datetime").date.today().isoformat()}
+    elif (a.get("verification") or {}).get("status") != "verified" or "--reset" in sys.argv:
         a["verification"] = {"status": "unverified", "note": "Added from the regulator's own file; not yet checked line by line."}
     if man.get("pdfUrl"):
         a["sourcePdfUrl"] = man["pdfUrl"]
