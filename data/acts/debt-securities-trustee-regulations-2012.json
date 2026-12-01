@@ -9,7 +9,7 @@
  ],
  "aliases": [],
  "amendedUpToLabel": "As published on SECP's website",
- "status": "in-force",
+ "status": "repealed",
  "source": {
   "name": "Securities and Exchange Commission of Pakistan",
   "url": "https://www.secp.gov.pk/document/debt-securities-trustee-regulations-2012/"
@@ -276,7 +276,7 @@
    ]
   }
  ],
- "caution": "Made under the repealed Companies Ordinance 1984; later Debt Securities Trustee provisions are under the Securities Act 2015. Whether these still apply is to be confirmed. Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form. SECP's notifications amend a later 'Debt Securities Trustees Regulations, 2017' made under section 169 of the Securities Act, 2015 (S.R.O. 1283(I)/2019, S.R.O. 1384(I)/2020), which may have replaced these Regulations: to confirm once the 2017 text is held.",
+ "caution": "Repealed by regulation 17(1) of the Debt Securities Trustees Regulations, 2017 (S.R.O. 15(I)/2017 of 11 January 2017), immediately on their coming into force. Kept for matters of earlier periods. Made under the repealed Companies Ordinance 1984. Forms and schedules added on 29 Nov 2026 from the official PDF's text; their layout (tables, boxes) is simplified: use the PDF for the exact form.",
  "schedules": [
   {
    "title": "Annexure-I",
@@ -514,5 +514,7 @@
    ],
    "name": "Code of conduct"
   }
- ]
+ ],
+ "replacedBy": "debt-securities-trustees-regulations-2017",
+ "parent": "companies-ordinance-1984"
 }

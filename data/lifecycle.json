@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "instruments": [
   {
    "id": "aml-act-2010",
@@ -7,6 +7,7 @@
    "type": "act",
    "number": "Act No. VII of 2010",
    "made": "2010-03-26",
+   "madeHow": "",
    "edition": "September 2020",
    "editionDate": "2020-09-30",
    "status": "in-force",
@@ -45,7 +46,8 @@
    "title": "AML/CFT Sanctions Rules, 2020",
    "type": "rules",
    "number": "S.R.O. 950(I)/2020",
-   "made": "",
+   "made": "2020",
+   "madeHow": "year from its number",
    "edition": "As published on the FMU's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -58,7 +60,7 @@
    "categories": [
     "aml"
    ],
-   "parent": "",
+   "parent": "aml-act-2010",
    "aliases": []
   },
   {
@@ -66,7 +68,8 @@
    "title": "Anti-Money Laundering Rules, 2008",
    "type": "rules",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "2008",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -84,7 +87,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "aml-act-2010",
    "aliases": []
   },
   {
@@ -92,7 +95,8 @@
    "title": "Anti-Terrorism Act, 1997",
    "type": "act",
    "number": "Financial Monitoring Unit, Government of Pakistan",
-   "made": "",
+   "made": "1997",
+   "madeHow": "year in its title",
    "edition": "As published on the FMU's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -113,7 +117,8 @@
    "title": "Asset Backed Securitization Regulations, 2022",
    "type": "regulations",
    "number": "S.R.O. 2135(I)/2022",
-   "made": "",
+   "made": "2022",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -131,7 +136,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-act-2017",
    "aliases": []
   },
   {
@@ -139,7 +144,8 @@
    "title": "Associations with Charitable and Not-for-Profit Objects Regulations, 2018",
    "type": "regulations",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "2018",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -209,7 +215,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-act-2017",
    "aliases": []
   },
   {
@@ -218,6 +224,7 @@
    "type": "regulations",
    "number": "S.R.O. 558(I)/2018",
    "made": "2018-04-26",
+   "madeHow": "",
    "edition": "4 December 2025 (SECP consolidated PDF amended till 1 April 2024, with S.R.O. 2393(I)/2025 worked in from the official notification)",
    "editionDate": "2025-12-04",
    "status": "in-force",
@@ -295,6 +302,7 @@
    "type": "rules",
    "number": "S.R.O. 666(I)/2006",
    "made": "2006-06-28",
+   "madeHow": "",
    "edition": "As made (S.R.O. 666(I)/2006, 28 June 2006); later amendments are listed on this page",
    "editionDate": "",
    "status": "in-force",
@@ -359,12 +367,7 @@
      ]
     }
    ],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "tax"
    ],
@@ -376,7 +379,8 @@
    "title": "Balloters and Transfer Agent Rules, 2015",
    "type": "rules",
    "number": "S.R.O. 272(I)/2015",
-   "made": "",
+   "made": "2015",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -394,7 +398,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-and-exchange-ordinance-1969",
    "aliases": []
   },
   {
@@ -402,7 +406,8 @@
    "title": "Banking Companies Ordinance, 1962",
    "type": "act",
    "number": "Ordinance No. LVII of 1962",
-   "made": "",
+   "made": "1962",
+   "madeHow": "year from its number",
    "edition": "Edition date not stated on the State Bank's copy",
    "editionDate": "",
    "status": "in-force",
@@ -886,6 +891,7 @@
    "type": "act",
    "number": "Act No. XIX of 1974",
    "made": "1974-03-07",
+   "madeHow": "",
    "edition": "Edition date not stated on the State Bank's copy",
    "editionDate": "",
    "status": "in-force",
@@ -1077,6 +1083,7 @@
    "type": "act",
    "number": "Act No. V of 2017",
    "made": "2017-02-14",
+   "madeHow": "",
    "edition": "",
    "editionDate": "",
    "status": "in-force",
@@ -1108,6 +1115,7 @@
    "type": "rules",
    "number": "S.R.O. 1064(I)/2017",
    "made": "2017-10-18",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -1120,7 +1128,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Bond Pricing Agency Rules"
    ]
@@ -1130,7 +1138,8 @@
    "title": "Book Building Regulations, 2015",
    "type": "regulations",
    "number": "S.R.O. 636(I)/2015",
-   "made": "",
+   "made": "2015",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -1155,7 +1164,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "secp-act-1997",
    "aliases": []
   },
   {
@@ -1163,7 +1172,8 @@
    "title": "Brokers and Agents Registration Rules, 2001",
    "type": "rules",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "2001",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -1189,7 +1199,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-and-exchange-ordinance-1969",
    "aliases": []
   },
   {
@@ -1198,6 +1208,7 @@
    "type": "regulations",
    "number": "State Bank of Pakistan, Banking Policy & Regulations Department",
    "made": "",
+   "madeHow": "",
    "edition": "As on the State Bank's page",
    "editionDate": "",
    "status": "in-force",
@@ -1215,7 +1226,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "banking-companies-ordinance-1962",
    "aliases": []
   },
   {
@@ -1224,6 +1235,7 @@
    "type": "rules",
    "number": "S.R.O. 107(K.E.)/96",
    "made": "1996-10-07",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -1247,6 +1259,7 @@
    "type": "regulations",
    "number": "CDC Regulations (master copy)",
    "made": "",
+   "madeHow": "",
    "edition": "CDC master copy, updated October 2025 (as saved by the editor)",
    "editionDate": "",
    "status": "in-force",
@@ -1264,7 +1277,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "central-depositories-act-1997",
    "aliases": [
     "CDC Regulations",
     "CDS Regulations",
@@ -1278,6 +1291,7 @@
    "type": "act",
    "number": "Act No. XIX of 1997",
    "made": "1997-06-10",
+   "madeHow": "",
    "edition": "As enacted (Gazette, 10 June 1997)",
    "editionDate": "1997-06-10",
    "status": "in-force",
@@ -1303,6 +1317,7 @@
    "type": "regulations",
    "number": "S.R.O. 120(I)/2016",
    "made": "2016-02-15",
+   "madeHow": "",
    "edition": "16 June 2026",
    "editionDate": "2026-06-16",
    "status": "in-force",
@@ -1479,7 +1494,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "CD Regulations 2016",
     "Central Depositories Regulations"
@@ -1491,6 +1506,7 @@
    "type": "regulations",
    "number": "S.R.O. 301(I)/2017",
    "made": "2017-04-28",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -1517,7 +1533,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "CCPCF Regulations"
    ]
@@ -1528,6 +1544,7 @@
    "type": "rules",
    "number": "S.R.O. 298(I)/2017",
    "made": "2017-04-28",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -1540,7 +1557,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "KYC Organization Rules",
     "CKO Rules"
@@ -1552,6 +1569,7 @@
    "type": "regulations",
    "number": "S.R.O. 733(I)/2016",
    "made": "2016-08-09",
+   "madeHow": "",
    "edition": "16 June 2026",
    "editionDate": "2026-06-16",
    "status": "in-force",
@@ -1717,7 +1735,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Clearing House Regulations 2016",
     "Clearing Houses Licensing and Operations Regulations 2017"
@@ -1729,6 +1747,7 @@
    "type": "rules",
    "number": "S.R.O. 504(I)/2005",
    "made": "2005-06-01",
+   "madeHow": "",
    "edition": "As made (1 June 2005)",
    "editionDate": "2005-06-01",
    "status": "in-force",
@@ -1753,6 +1772,7 @@
    "type": "regulations",
    "number": "S.R.O. 302(I)/2017",
    "made": "2017-05-02",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -1770,7 +1790,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "CMC Regulations 2017"
    ]
@@ -1781,6 +1801,7 @@
    "type": "regulations",
    "number": "S.R.O. 890(I)/2019",
    "made": "2019-07-31",
+   "madeHow": "",
    "edition": "SECP consolidated PDF, updated till 30 November 2022; no later amendment recorded to 20 June 2026",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -1850,7 +1871,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-act-2017",
    "aliases": [
     "Collateral Management Regulations"
    ]
@@ -1861,6 +1882,7 @@
    "type": "regulations",
    "number": "S.R.O. 1036(I)/2013",
    "made": "2013-12-04",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -1885,7 +1907,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "Commercial Paper Regulations"
    ]
@@ -1895,7 +1917,8 @@
    "title": "Commodity Exchange and Futures Contracts Rules, 2005",
    "type": "rules",
    "number": "S.R.O. 279(I)/2005",
-   "made": "",
+   "made": "2005",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -1920,7 +1943,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-and-exchange-ordinance-1969",
    "aliases": []
   },
   {
@@ -1929,6 +1952,7 @@
    "type": "act",
    "number": "Act No. VII of 1913",
    "made": "1913-03-27",
+   "madeHow": "",
    "edition": "As published on the Nasir Law Site (page dated 6 July 2017); amendments incorporated not stated",
    "editionDate": "2017-07-06",
    "status": "repealed",
@@ -1961,7 +1985,8 @@
    "title": "Seventh Schedule to the Companies Act, 2017 (Table of Fees)",
    "type": "schedule",
    "number": "Updated to 10 November 2025",
-   "made": "",
+   "made": "2017",
+   "madeHow": "year in its title",
    "edition": "10 November 2025",
    "editionDate": "2025-11-10",
    "status": "in-force",
@@ -2053,7 +2078,8 @@
    "title": "Third Schedule to the Companies Act, 2017 (Classification of Companies)",
    "type": "schedule",
    "number": "Updated to 29 December 2025",
-   "made": "",
+   "made": "2017",
+   "madeHow": "year in its title",
    "edition": "29 December 2025",
    "editionDate": "2025-12-29",
    "status": "in-force",
@@ -2077,7 +2103,8 @@
    "title": "Companies Act, 2017",
    "type": "act",
    "number": "Act No. XIX of 2017",
-   "made": "",
+   "made": "2017",
+   "madeHow": "year from its number",
    "edition": "18 August 2022",
    "editionDate": "2022-08-18",
    "status": "in-force",
@@ -2162,7 +2189,8 @@
    "title": "Companies (Appointment of Legal Advisers) Act, 1974",
    "type": "act",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "1974",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -2188,7 +2216,8 @@
    "title": "Companies (Appointment of Trustees) Rules, 1973",
    "type": "rules",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "1973",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -2214,7 +2243,8 @@
    "title": "Companies (Asset Backed Securitization) Rules, 1999",
    "type": "rules",
    "number": "S.R.O. 520(I)/2022",
-   "made": "",
+   "made": "1999",
+   "madeHow": "year in its title",
    "edition": "Amended to 14 April 2022 (SECP)",
    "editionDate": "2022-04-14",
    "status": "in-force",
@@ -2227,7 +2257,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-act-2017",
    "aliases": []
   },
   {
@@ -2235,7 +2265,8 @@
    "title": "Companies (Audit of Cost Accounts) Rules, 1998",
    "type": "rules",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "1998",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -2261,7 +2292,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": []
   },
   {
@@ -2270,6 +2301,7 @@
    "type": "rules",
    "number": "S.R.O. 1337(I)/99",
    "made": "1999-12-14",
+   "madeHow": "",
    "edition": "As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -2278,16 +2310,11 @@
    "repealedBy": [],
    "replaces": [],
    "amendments": [],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "Buy-back Rules 1999"
    ]
@@ -2298,6 +2325,7 @@
    "type": "regulations",
    "number": "S.R.O. 1336(I)/2020",
    "made": "2020-12-14",
+   "madeHow": "",
    "edition": "14 December 2020 (S.R.O. 1336(I)/2020, as made)",
    "editionDate": "2020-12-14",
    "status": "in-force",
@@ -2324,6 +2352,7 @@
    "type": "rules",
    "number": "S.R.O. 187(I)/97",
    "made": "1997-03-26",
+   "madeHow": "",
    "edition": "26 March 1997 (S.R.O. 187(I)/97, as made)",
    "editionDate": "1997-03-26",
    "status": "in-force",
@@ -2349,6 +2378,7 @@
    "type": "rules",
    "number": "S.R.O. 778(I)/1987",
    "made": "1987-09-26",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -2398,7 +2428,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "Deposit Rules 1987"
    ]
@@ -2409,6 +2439,7 @@
    "type": "regulations",
    "number": "S.R.O. 1145(I)/2017",
    "made": "2017-11-06",
+   "madeHow": "",
    "edition": "16 June 2022 (S.R.O. 809(I)/2022)",
    "editionDate": "2022-06-16",
    "status": "in-force",
@@ -2503,7 +2534,8 @@
    "title": "Companies (E-Voting) Regulations, 2016",
    "type": "regulations",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "2016",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -2540,7 +2572,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": []
   },
   {
@@ -2549,6 +2581,7 @@
    "type": "regulations",
    "number": "S.R.O. 1083(I)/2014",
    "made": "2014-12-02",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "repealed",
@@ -2604,6 +2637,7 @@
    "type": "regulations",
    "number": "S.R.O. 1399(I)/2018",
    "made": "2018-11-14",
+   "madeHow": "",
    "edition": "SECP consolidated copy after amendment, May 2019",
    "editionDate": "2019-05-23",
    "status": "repealed",
@@ -2652,10 +2686,6 @@
     {
      "code": "amendments-pending",
      "text": "1 amending notification(s) newer than the text"
-    },
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
     }
    ],
    "categories": [
@@ -2672,6 +2702,7 @@
    "type": "regulations",
    "number": "S.R.O. 231(I)/2020",
    "made": "2020-03-16",
+   "madeHow": "",
    "edition": "13 January 2026",
    "editionDate": "2026-01-13",
    "status": "in-force",
@@ -2808,7 +2839,8 @@
    "title": "Companies (General Provisions and Forms) Regulations, 2018",
    "type": "regulations",
    "number": "S.R.O. 1225(I)/2018",
-   "made": "",
+   "made": "2018-10-08",
+   "madeHow": "date of its notification held in Notifications",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -2869,7 +2901,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-act-2017",
    "aliases": []
   },
   {
@@ -2878,6 +2910,7 @@
    "type": "rules",
    "number": "S.R.O. 1235(I)/85",
    "made": "1985-12-14",
+   "madeHow": "",
    "edition": "SECP's Word file, as amended up to 30 May 2016",
    "editionDate": "2016-05-30",
    "status": "repealed",
@@ -3024,16 +3057,11 @@
      ]
     }
    ],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "Companies General Provisions and Forms Rules 1985",
     "Companies General Provision and Forms Rules 1985",
@@ -3047,6 +3075,7 @@
    "type": "regulations",
    "number": "S.R.O. 704(I)/2017",
    "made": "2017-07-26",
+   "madeHow": "",
    "edition": "SECP consolidated PDF, updated 3 May 2023 (regulations repealed 12 February 2024)",
    "editionDate": "2023-05-03",
    "status": "repealed",
@@ -3147,7 +3176,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-act-2017",
    "aliases": []
   },
   {
@@ -3156,6 +3185,7 @@
    "type": "regulations",
    "number": "S.R.O. 556(I)/2018",
    "made": "2018-04-26",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -3180,6 +3210,7 @@
    "type": "regulations",
    "number": "S.R.O. 1240(I)/2017",
    "made": "2017-12-06",
+   "madeHow": "",
    "edition": "6 December 2017 (S.R.O. 1240(I)/2017, as made)",
    "editionDate": "2017-12-06",
    "status": "in-force",
@@ -3204,6 +3235,7 @@
    "type": "rules",
    "number": "S.R.O. 110(I)/96",
    "made": "1996-02-08",
+   "madeHow": "",
    "edition": "Amended by S.R.O. 34(I)/2016 (19 January 2016)",
    "editionDate": "2016-01-19",
    "status": "in-force",
@@ -3242,7 +3274,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "Issue of Capital Rules",
     "Issue of Capital Rules 1996"
@@ -3254,6 +3286,7 @@
    "type": "rules",
    "number": "S.R.O. 373(I)/1975",
    "made": "1975-04-02",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -3278,7 +3311,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-appointment-of-legal-advisers-act-1974",
    "aliases": [
     "Legal Adviser Rules"
    ]
@@ -3289,6 +3322,7 @@
    "type": "rules",
    "number": "S.R.O. 1083(I)/1993",
    "made": "1993-11-08",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -3301,7 +3335,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "Management by Administrator Rules"
    ]
@@ -3312,6 +3346,7 @@
    "type": "regulations",
    "number": "S.R.O. 227(I)/2018",
    "made": "2018-02-09",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -3335,6 +3370,7 @@
    "type": "ordinance",
    "number": "Ordinance No. XLVII of 1984",
    "made": "1984-07-05",
+   "madeHow": "",
    "edition": "As at 26 December 2018",
    "editionDate": "2018-12-26",
    "status": "repealed",
@@ -3647,6 +3683,7 @@
    "type": "regulations",
    "number": "S.R.O. 254(I)/2018",
    "made": "2018-02-22",
+   "madeHow": "",
    "edition": "20 March 2025",
    "editionDate": "2025-03-20",
    "status": "in-force",
@@ -3711,7 +3748,8 @@
    "title": "Companies Profits (Workers' Participation) Rules, 1971",
    "type": "rules",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "1971",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -3738,6 +3776,7 @@
    "type": "regulations",
    "number": "S.R.O. 1976(I)/2026",
    "made": "2026-10-21",
+   "madeHow": "",
    "edition": "As made (21 October 2026)",
    "editionDate": "2026-10-21",
    "status": "in-force",
@@ -3761,6 +3800,7 @@
    "type": "regulations",
    "number": "S.R.O. 891(I)/2003",
    "made": "2003-09-05",
+   "madeHow": "",
    "edition": "SECP copy including amendments up to 13 June 2011",
    "editionDate": "2011-06-13",
    "status": "repealed",
@@ -3861,16 +3901,12 @@
     {
      "code": "amendments-pending",
      "text": "1 amending notification(s) newer than the text"
-    },
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
     }
    ],
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "Registration Offices Regulations 2003"
    ]
@@ -3880,7 +3916,8 @@
    "title": "Companies Registration Offices (Establishment, Powers and Functions) Regulations, 2018",
    "type": "regulations",
    "number": "S.R.O. 76(I)/2018",
-   "made": "",
+   "made": "2018",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -3931,7 +3968,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-act-2017",
    "aliases": []
   },
   {
@@ -3940,6 +3977,7 @@
    "type": "regulations",
    "number": "S.R.O. 201(I)/2024",
    "made": "2024-02-12",
+   "madeHow": "",
    "edition": "26 October 2026 (S.R.O. 1974(I)/2026; forms A and 9 as published by SECP on 7 August 2026)",
    "editionDate": "2026-10-26",
    "status": "in-force",
@@ -4114,6 +4152,7 @@
    "type": "rules",
    "number": "S.R.O. 897(I)/2012",
    "made": "1999-08-03",
+   "madeHow": "",
    "edition": "As on SECP's website (Rehabilitation of Sick Industrial Units Rules, 1999)",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -4126,7 +4165,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": []
   },
   {
@@ -4135,6 +4174,7 @@
    "type": "regulations",
    "number": "S.R.O. 1194(I)/2018",
    "made": "2018-10-02",
+   "madeHow": "",
    "edition": "2 October 2018 (S.R.O. 1194(I)/2018, as made)",
    "editionDate": "2018-10-02",
    "status": "in-force",
@@ -4159,7 +4199,8 @@
    "title": "Companies (Share Capital Variation in Rights and Privileges) Rules, 2000",
    "type": "rules",
    "number": "S.R.O. 599(I)/2000",
-   "made": "",
+   "made": "2000",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -4177,7 +4218,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": []
   },
   {
@@ -4186,6 +4227,7 @@
    "type": "act",
    "number": "Act No. XIX of 2010",
    "made": "2010-10-06",
+   "madeHow": "",
    "edition": "As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -4209,6 +4251,7 @@
    "type": "rules",
    "number": "S.R.O. 749(I)/2015",
    "made": "2015-07-31",
+   "madeHow": "",
    "edition": "As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -4221,7 +4264,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "competition-act-2010",
    "aliases": []
   },
   {
@@ -4230,6 +4273,7 @@
    "type": "rules",
    "number": "S.R.O. 399(I)/2008",
    "made": "2008-04-24",
+   "madeHow": "",
    "edition": "As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -4242,7 +4286,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "competition-act-2010",
    "aliases": []
   },
   {
@@ -4251,6 +4295,7 @@
    "type": "regulations",
    "number": "S.R.O. 1191(I)/2007",
    "made": "2007-11-20",
+   "madeHow": "",
    "edition": "As published on the Competition Commission's website (23 Nov 2026), including S.R.O. 1200(I)/2016",
    "editionDate": "2016-12-31",
    "status": "in-force",
@@ -4295,7 +4340,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "competition-act-2010",
    "aliases": []
   },
   {
@@ -4304,6 +4349,7 @@
    "type": "rules",
    "number": "S.R.O. 401(I)/2008",
    "made": "2008-04-24",
+   "madeHow": "",
    "edition": "20 June 2026 (no later change recorded)",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -4316,7 +4362,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "competition-act-2010",
    "aliases": []
   },
   {
@@ -4325,6 +4371,7 @@
    "type": "regulations",
    "number": "S.R.O. 1189(I)/2007",
    "made": "2007-11-20",
+   "madeHow": "",
    "edition": "Revised to 26 November 2016, as published on the Competition Commission's website (23 Nov 2026)",
    "editionDate": "2016-11-26",
    "status": "in-force",
@@ -4403,7 +4450,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "competition-act-2010",
    "aliases": []
   },
   {
@@ -4412,6 +4459,7 @@
    "type": "rules",
    "number": "S.R.O. 400(I)/2008",
    "made": "2008-04-24",
+   "madeHow": "",
    "edition": "20 June 2026 (no later change recorded)",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -4424,7 +4472,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "competition-act-2010",
    "aliases": []
   },
   {
@@ -4433,6 +4481,7 @@
    "type": "regulations",
    "number": "S.R.O. 1193(I)/2007",
    "made": "2007-11-20",
+   "madeHow": "",
    "edition": "As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -4445,7 +4494,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "competition-act-2010",
    "aliases": []
   },
   {
@@ -4454,6 +4503,7 @@
    "type": "regulations",
    "number": "S.R.O. 406(I)/2014",
    "made": "2014-05-23",
+   "madeHow": "",
    "edition": "20 June 2026 (no later change recorded)",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -4466,7 +4516,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "competition-act-2010",
    "aliases": []
   },
   {
@@ -4474,7 +4524,8 @@
    "title": "Competition (Exemption) Regulations, 2020",
    "type": "regulations",
    "number": "S.R.O. 362/2020",
-   "made": "",
+   "made": "2020",
+   "madeHow": "year from its number",
    "edition": "As published on the Competition Commission's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -4504,7 +4555,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "competition-act-2010",
    "aliases": []
   },
   {
@@ -4512,7 +4563,8 @@
    "title": "Competition (Leniency) Regulations, 2019",
    "type": "regulations",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "2019",
+   "madeHow": "year in its title",
    "edition": "As published on the Competition Commission's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -4525,7 +4577,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "competition-act-2010",
    "aliases": []
   },
   {
@@ -4534,6 +4586,7 @@
    "type": "regulations",
    "number": "S.R.O. 1176(I)/2016",
    "made": "2016-12-28",
+   "madeHow": "",
    "edition": "As published on the Competition Commission's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -4573,7 +4626,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "competition-act-2010",
    "aliases": []
   },
   {
@@ -4582,6 +4635,7 @@
    "type": "regulations",
    "number": "S.R.O. 1767(I)/2022",
    "made": "2022-09-21",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -4594,7 +4648,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-act-2017",
    "aliases": [
     "Convertible Debt Securities Regulations"
    ]
@@ -4604,7 +4658,8 @@
    "title": "Copyright Ordinance, 1962",
    "type": "act",
    "number": "Intellectual Property Organization of Pakistan",
-   "made": "",
+   "made": "1962",
+   "madeHow": "year in its title",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -4625,7 +4680,8 @@
    "title": "Copyright Rules, 1967",
    "type": "rules",
    "number": "Intellectual Property Organization of Pakistan",
-   "made": "",
+   "made": "1967",
+   "madeHow": "year in its title",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -4638,7 +4694,7 @@
    "categories": [
     "ip"
    ],
-   "parent": "",
+   "parent": "copyright-ordinance-1962",
    "aliases": []
   },
   {
@@ -4646,7 +4702,8 @@
    "title": "Corporate Rehabilitation Act, 2018",
    "type": "act",
    "number": "Act No. IX of 2018",
-   "made": "",
+   "made": "2018",
+   "madeHow": "year from its number",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -4671,6 +4728,7 @@
    "type": "regulations",
    "number": "S.R.O. 1415(I)/2019",
    "made": "2019-11-19",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -4693,7 +4751,8 @@
    "title": "Corporate Restructuring Companies Act, 2016",
    "type": "act",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "2016",
+   "madeHow": "year in its title",
    "edition": "Updated till 7 July 2022 (SECP)",
    "editionDate": "2022-07-07",
    "status": "in-force",
@@ -4740,6 +4799,7 @@
    "type": "rules",
    "number": "S.R.O. 1306(I)/2019",
    "made": "2019-11-01",
+   "madeHow": "",
    "edition": "Updated till 20 February 2024",
    "editionDate": "2024-02-20",
    "status": "in-force",
@@ -4764,7 +4824,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "corporate-restructuring-companies-act-2016",
    "aliases": [
     "CRC Rules 2019"
    ]
@@ -4774,7 +4834,8 @@
    "title": "Counter-measures for High Risk Jurisdictions Rules, 2020",
    "type": "rules",
    "number": "S.R.O. 951(I)/2020",
-   "made": "",
+   "made": "2020",
+   "madeHow": "year from its number",
    "edition": "As published on the FMU's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -4787,7 +4848,7 @@
    "categories": [
     "aml"
    ],
-   "parent": "",
+   "parent": "aml-act-2010",
    "aliases": []
   },
   {
@@ -4796,6 +4857,7 @@
    "type": "regulations",
    "number": "State Bank of Pakistan, notification (listed 24 Aug 2016)",
    "made": "2016-08-24",
+   "madeHow": "",
    "edition": "As listed by the State Bank (24 Aug 2016)",
    "editionDate": "2016-08-24",
    "status": "in-force",
@@ -4808,7 +4870,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "credit-bureaus-act-2015",
    "aliases": []
   },
   {
@@ -4817,6 +4879,7 @@
    "type": "rules",
    "number": "State Bank of Pakistan (listed 8 Apr 2016)",
    "made": "2016-04-08",
+   "madeHow": "",
    "edition": "As listed by the State Bank (8 Apr 2016)",
    "editionDate": "2016-04-08",
    "status": "in-force",
@@ -4829,7 +4892,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "credit-bureaus-act-2015",
    "aliases": []
   },
   {
@@ -4838,6 +4901,7 @@
    "type": "act",
    "number": "Act of 2015",
    "made": "2015-01-01",
+   "madeHow": "",
    "edition": "As amended up to 29 July 2016",
    "editionDate": "2016-07-29",
    "status": "in-force",
@@ -4877,6 +4941,7 @@
    "type": "regulations",
    "number": "S.R.O. 729(I)/2016",
    "made": "2016-08-05",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -4891,7 +4956,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Credit Rating Regulations"
    ]
@@ -4901,7 +4966,8 @@
    "title": "Credit Rating Companies Rules, 1995",
    "type": "rules",
    "number": "S.R.O. 319(I)/2002",
-   "made": "",
+   "made": "1995",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -4926,7 +4992,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-and-exchange-ordinance-1969",
    "aliases": []
   },
   {
@@ -4935,6 +5001,7 @@
    "type": "rules",
    "number": "S.R.O. 696(I)/2018",
    "made": "2018-06-01",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -4959,7 +5026,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "insurance-ordinance-2000",
    "aliases": [
     "Credit and Suretyship Rules"
    ]
@@ -4970,6 +5037,7 @@
    "type": "rules",
    "number": "S.R.O. 299(I)/2017",
    "made": "2017-04-28",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -4982,7 +5050,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Customer Compensation Fund Rules"
    ]
@@ -4992,7 +5060,8 @@
    "title": "Customs Act, 1969",
    "type": "act",
    "number": "Act No. IV of 1969",
-   "made": "",
+   "made": "1969",
+   "madeHow": "year from its number",
    "edition": "30 June 2026",
    "editionDate": "2026-06-30",
    "status": "in-force",
@@ -6427,7 +6496,8 @@
    "title": "Customs Export Processing Zones Rules, 1981",
    "type": "rules",
    "number": "S.R.O. 249(1)/81",
-   "made": "",
+   "made": "1981",
+   "madeHow": "year from its number",
    "edition": "As published on the Authority's website (29 Nov 2026)",
    "editionDate": "2026-11-29",
    "status": "in-force",
@@ -6453,6 +6523,7 @@
    "type": "rules",
    "number": "S.R.O. 1386(I)/2012",
    "made": "2012-11-27",
+   "madeHow": "",
    "edition": "As made (S.R.O. 1386(I)/2012, 27 November 2012); later amendments are listed on this page",
    "editionDate": "",
    "status": "in-force",
@@ -6517,12 +6588,7 @@
      ]
     }
    ],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "tax"
    ],
@@ -6534,7 +6600,8 @@
    "title": "Customs Rules, 2001",
    "type": "rules",
    "number": "S.R.O. 450(I)/2001",
-   "made": "",
+   "made": "2001",
+   "madeHow": "year from its number",
    "edition": "31 July 2026 (FBR consolidated edition)",
    "editionDate": "2026-07-31",
    "status": "in-force",
@@ -7749,10 +7816,6 @@
     {
      "code": "amendments-pending",
      "text": "3 amending notification(s) newer than the text"
-    },
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
     }
    ],
    "categories": [
@@ -7773,13 +7836,22 @@
    "title": "Debt Securities Trustee Regulations, 2012",
    "type": "regulations",
    "number": "S.R.O. 339(I)/2012",
-   "made": "",
+   "made": "2012",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
-   "status": "in-force",
-   "state": "no amendment recorded",
-   "replacedBy": "",
-   "repealedBy": [],
+   "status": "repealed",
+   "state": "repealed",
+   "replacedBy": "debt-securities-trustees-regulations-2017",
+   "repealedBy": [
+    {
+     "by": "",
+     "text": "regulation 17(1) of the Debt Securities Trustees Regulations, 2017 (S.R.O. 15(I)/2017",
+     "provision": "",
+     "partial": false,
+     "date": "2017-01-11"
+    }
+   ],
    "replaces": [],
    "amendments": [],
    "issues": [
@@ -7791,8 +7863,58 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": []
+  },
+  {
+   "id": "debt-securities-trustees-regulations-2017",
+   "title": "Debt Securities Trustees Regulations, 2017",
+   "type": "regulations",
+   "number": "S.R.O. 15(I)/2017",
+   "made": "2017-01-11",
+   "madeHow": "",
+   "edition": "As notified on 11 January 2017 (S.R.O. 15(I)/2017); later amendments are listed on the page",
+   "editionDate": "2017-01-11",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [
+    "debt-securities-trustee-regulations-2012"
+   ],
+   "amendments": [
+    {
+     "by": "S.R.O. 1283(I)/2019",
+     "date": "2019-10-28",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    },
+    {
+     "by": "S.R.O. 1384(I)/2020",
+     "date": "2020-12-23",
+     "kinds": [
+      "amended"
+     ],
+     "where": [],
+     "sources": [
+      "notification"
+     ]
+    }
+   ],
+   "issues": [],
+   "categories": [
+    "corporate"
+   ],
+   "parent": "securities-act-2015",
+   "aliases": [
+    "Debt Securities Trustees Regulations 2017",
+    "DST Regulations 2017"
+   ]
   },
   {
    "id": "deposit-protection-corporation-act-2016",
@@ -7800,6 +7922,7 @@
    "type": "act",
    "number": "Act No. XXXVII of 2016",
    "made": "2016-01-01",
+   "madeHow": "",
    "edition": "Edition date not stated on the State Bank's copy",
    "editionDate": "",
    "status": "in-force",
@@ -7865,6 +7988,7 @@
    "type": "regulations",
    "number": "S.R.O. 1319(I)/2020",
    "made": "2020-12-10",
+   "madeHow": "",
    "edition": "As made (S.R.O. 1319(I)/2020, FBR)",
    "editionDate": "",
    "status": "in-force",
@@ -7873,12 +7997,7 @@
    "repealedBy": [],
    "replaces": [],
    "amendments": [],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "aml"
    ],
@@ -7893,6 +8012,7 @@
    "type": "act",
    "number": "Ordinance No. LI of 2002",
    "made": "2002-01-01",
+   "madeHow": "",
    "edition": "Edition date not stated on the State Bank's copy",
    "editionDate": "",
    "status": "in-force",
@@ -7921,6 +8041,7 @@
    "type": "regulations",
    "number": "S.R.O. 731(I)/2018",
    "made": "2018-06-06",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -7988,7 +8109,8 @@
    "title": "Employees Provident Fund (Investment in Listed Securities) Rules, 1996",
    "type": "rules",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "1996",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -8034,7 +8156,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": []
   },
   {
@@ -8043,6 +8165,7 @@
    "type": "rules",
    "number": "S.R.O. 327(I)/2008",
    "made": "2008-03-29",
+   "madeHow": "",
    "edition": "FBR up-to-date copy (posted 16 July 2014); later amendments are listed on this page",
    "editionDate": "2014-07-16",
    "status": "in-force",
@@ -8199,10 +8322,6 @@
     {
      "code": "amendments-pending",
      "text": "6 amending notification(s) newer than the text"
-    },
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
     }
    ],
    "categories": [
@@ -8221,6 +8340,7 @@
    "type": "regulations",
    "number": "By-laws of the Authority",
    "made": "",
+   "madeHow": "",
    "edition": "As published on the Authority's website (29 Nov 2026)",
    "editionDate": "2026-11-29",
    "status": "in-force",
@@ -8244,7 +8364,8 @@
    "title": "Export Processing Zones Authority Ordinance, 1980",
    "type": "ordinance",
    "number": "Ordinance No. IV of 1980",
-   "made": "",
+   "made": "1980",
+   "madeHow": "year from its number",
    "edition": "As published on the Authority's website (29 Nov 2026)",
    "editionDate": "2026-11-29",
    "status": "in-force",
@@ -8269,7 +8390,8 @@
    "title": "Export Processing Zones Authority Rules, 1981",
    "type": "rules",
    "number": "S.R.O. 1058(1)/81",
-   "made": "",
+   "made": "1981",
+   "madeHow": "year from its number",
    "edition": "As published on the Authority's website (29 Nov 2026)",
    "editionDate": "2026-11-29",
    "status": "in-force",
@@ -8295,6 +8417,7 @@
    "type": "notification",
    "number": "Compilation published by the Authority",
    "made": "",
+   "madeHow": "",
    "edition": "As published on the Authority's website (29 Nov 2026)",
    "editionDate": "2026-11-29",
    "status": "in-force",
@@ -8319,7 +8442,8 @@
    "title": "Federal Excise Act, 2005",
    "type": "act",
    "number": "",
-   "made": "",
+   "made": "2005",
+   "madeHow": "year in its title",
    "edition": "30 June 2026 (Finance Act, 2026)",
    "editionDate": "2026-06-30",
    "status": "in-force",
@@ -8924,7 +9048,8 @@
    "title": "Federal Excise Rules, 2005",
    "type": "rules",
    "number": "S.R.O. 534(I)/2005",
-   "made": "",
+   "made": "2005",
+   "madeHow": "year from its number",
    "edition": "16 September 2026",
    "editionDate": "2026-09-16",
    "status": "in-force",
@@ -9390,7 +9515,8 @@
    "title": "Financial Institutions (Secured Transactions) Registry Rules, 2019",
    "type": "rules",
    "number": "S.R.O. 41(I)/2020",
-   "made": "",
+   "made": "2020",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -9408,7 +9534,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "financial-institutions-secured-transactions-act-2016",
    "aliases": []
   },
   {
@@ -9417,6 +9543,7 @@
    "type": "act",
    "number": "Ordinance No. XLVI of 2001",
    "made": "2001-08-30",
+   "madeHow": "",
    "edition": "Pakistan Code edition (Ministry of Law and Justice)",
    "editionDate": "",
    "status": "in-force",
@@ -9442,7 +9569,8 @@
    "title": "Financial Institutions (Secured Transactions) Act, 2016",
    "type": "act",
    "number": "State Bank of Pakistan (legal page)",
-   "made": "",
+   "made": "2016",
+   "madeHow": "year in its title",
    "edition": "Edition date not stated (listed by the State Bank under 2016)",
    "editionDate": "",
    "status": "in-force",
@@ -9468,7 +9596,8 @@
    "title": "Anti-Money Laundering Regulations, 2015 (Financial Monitoring Unit)",
    "type": "regulations",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "2015",
+   "madeHow": "year in its title",
    "edition": "As published on the FMU's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -9481,7 +9610,7 @@
    "categories": [
     "aml"
    ],
-   "parent": "",
+   "parent": "aml-act-2010",
    "aliases": []
   },
   {
@@ -9490,6 +9619,7 @@
    "type": "regulations",
    "number": "S.R.O. 1224(I)/2018",
    "made": "2018-10-05",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "repealed",
@@ -9546,6 +9676,7 @@
    "type": "regulations",
    "number": "State Bank of Pakistan, Exchange Policy Department",
    "made": "",
+   "madeHow": "",
    "edition": "Chapters as on the State Bank's website, downloaded 23 Nov 2026 (the cover still reads 'updated upto March 14, 2020', but the chapters cite amendments dated up to 12 August 2025)",
    "editionDate": "2025-08-12",
    "status": "in-force",
@@ -9570,6 +9701,7 @@
    "type": "act",
    "number": "Act No. VII of 1947",
    "made": "1947-03-11",
+   "madeHow": "",
    "edition": "As published by the State Bank of Pakistan with the Foreign Exchange Manual updated to 14 March 2020",
    "editionDate": "2020-03-14",
    "status": "in-force",
@@ -9594,6 +9726,7 @@
    "type": "regulations",
    "number": "S.R.O. 1164(I)/2018",
    "made": "2018-09-25",
+   "madeHow": "",
    "edition": "SECP consolidated PDF (file name says Dec 2023; text incorporates S.R.O. 2445(I)/2025 of 12 December 2025)",
    "editionDate": "2025-12-12",
    "status": "in-force",
@@ -9724,7 +9857,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "futures-market-act-2016",
    "aliases": [
     "Futures Brokers Regulations"
    ]
@@ -9735,6 +9868,7 @@
    "type": "regulations",
    "number": "S.R.O. 510(I)/2017",
    "made": "2017-06-22",
+   "madeHow": "",
    "edition": "SECP consolidated PDF, updated till 7 February 2025",
    "editionDate": "2025-02-07",
    "status": "in-force",
@@ -9846,7 +9980,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "futures-market-act-2016",
    "aliases": [
     "Futures Exchanges Regulations"
    ]
@@ -9857,6 +9991,7 @@
    "type": "act",
    "number": "Act No. XIV of 2016",
    "made": "2016-04-09",
+   "madeHow": "",
    "edition": "Pakistan Code edition (no amendment date stated)",
    "editionDate": "2016-04-09",
    "status": "in-force",
@@ -9883,7 +10018,8 @@
    "title": "General Takaful Accounting Regulations, 2019",
    "type": "regulations",
    "number": "S.R.O. 1416(I)/2019",
-   "made": "",
+   "made": "2019-11-20",
+   "madeHow": "date of its notification held in Notifications",
    "edition": "Updated as of 3 March 2025 (SECP)",
    "editionDate": "2025-03-03",
    "status": "in-force",
@@ -9908,7 +10044,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "insurance-ordinance-2000",
    "aliases": []
   },
   {
@@ -9916,7 +10052,8 @@
    "title": "Geographical Indications (Registration and Protection) Act, 2020",
    "type": "act",
    "number": "Intellectual Property Organization of Pakistan",
-   "made": "",
+   "made": "2020",
+   "madeHow": "year in its title",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -9937,7 +10074,8 @@
    "title": "Geographical Indications of Goods (Registration and Protection) Rules, 2020",
    "type": "rules",
    "number": "Intellectual Property Organization of Pakistan",
-   "made": "",
+   "made": "2020",
+   "madeHow": "year in its title",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -9950,7 +10088,7 @@
    "categories": [
     "ip"
    ],
-   "parent": "",
+   "parent": "geographical-indications-act-2020",
    "aliases": []
   },
   {
@@ -9959,6 +10097,7 @@
    "type": "regulations",
    "number": "S.R.O. 1307(I)/2008",
    "made": "2008-12-31",
+   "madeHow": "",
    "edition": "As at December 2021 (54th/115th update of the source); repealed by S.R.O. 201(I)/2024 (12 February 2024), the only later change recorded",
    "editionDate": "2021-12-31",
    "status": "repealed",
@@ -10001,7 +10140,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": []
   },
   {
@@ -10009,7 +10148,8 @@
    "title": "Islamabad Capital Territory (Tax on Services) Ordinance, 2001",
    "type": "ordinance",
    "number": "Ordinance No. XLII of 2001",
-   "made": "",
+   "made": "2001",
+   "madeHow": "year from its number",
    "edition": "30 June 2025 (FBR, as amended by the Finance Act, 2025)",
    "editionDate": "2025-06-30",
    "status": "in-force",
@@ -10109,12 +10249,7 @@
      ]
     }
    ],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "tax"
    ],
@@ -10130,6 +10265,7 @@
    "type": "ordinance",
    "number": "Ordinance No. XLIX of 2001",
    "made": "2001-09-13",
+   "madeHow": "",
    "edition": "30 June 2026",
    "editionDate": "2026-06-30",
    "status": "in-force",
@@ -12437,6 +12573,7 @@
    "type": "rules",
    "number": "S.R.O. 428(I)/2002",
    "made": "2002-07-01",
+   "madeHow": "",
    "edition": "15 September 2026",
    "editionDate": "2026-09-15",
    "status": "in-force",
@@ -14668,6 +14805,7 @@
    "type": "rules",
    "number": "S.R.O. 398(I)/2016",
    "made": "2016-05-05",
+   "madeHow": "",
    "edition": "As made (S.R.O. 398(I)/2016)",
    "editionDate": "",
    "status": "in-force",
@@ -14688,12 +14826,7 @@
      ]
     }
    ],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "tax"
    ],
@@ -14705,7 +14838,8 @@
    "title": "Inland Revenue Reward Rules, 2021",
    "type": "rules",
    "number": "",
-   "made": "",
+   "made": "2021",
+   "madeHow": "year in its title",
    "edition": "As made (FBR copy); later amendments are listed on this page",
    "editionDate": "",
    "status": "in-force",
@@ -14726,12 +14860,7 @@
      ]
     }
    ],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "tax"
    ],
@@ -14746,6 +14875,7 @@
    "type": "regulations",
    "number": "S.R.O. 457(I)/2016",
    "made": "2016-05-27",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -14758,7 +14888,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Insider Information Regulations"
    ]
@@ -14768,7 +14898,8 @@
    "title": "Insurance Accounting Regulations, 2017",
    "type": "regulations",
    "number": "S.R.O. 88(I)/2017",
-   "made": "",
+   "made": "2017",
+   "madeHow": "year from its number",
    "edition": "Updated as of 3 March 2025 (SECP)",
    "editionDate": "2025-03-03",
    "status": "in-force",
@@ -14795,7 +14926,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "insurance-ordinance-2000",
    "aliases": []
   },
   {
@@ -14803,7 +14934,8 @@
    "title": "Insurance Ordinance, 2000",
    "type": "ordinance",
    "number": "Ordinance No. XXXIX of 2000",
-   "made": "",
+   "made": "2000",
+   "madeHow": "year from its number",
    "edition": "November 2011",
    "editionDate": "2011-11-30",
    "status": "in-force",
@@ -14853,6 +14985,7 @@
    "type": "rules",
    "number": "S.R.O. 89(I)/2017",
    "made": "2017-02-09",
+   "madeHow": "",
    "edition": "3 March 2025",
    "editionDate": "2025-03-03",
    "status": "in-force",
@@ -15052,7 +15185,8 @@
    "title": "Insurance Companies (Sound and Prudent Management) Regulations, 2012",
    "type": "regulations",
    "number": "S.R.O. 15(I)/2012",
-   "made": "",
+   "made": "2012",
+   "madeHow": "year from its number",
    "edition": "Updated 5 July 2022 (SECP)",
    "editionDate": "2022-07-05",
    "status": "in-force",
@@ -15100,7 +15234,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "insurance-ordinance-2000",
    "aliases": []
   },
   {
@@ -15109,6 +15243,7 @@
    "type": "regulations",
    "number": "S.R.O. 705(I)/2017",
    "made": "2017-07-26",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2021-12-31",
    "status": "repealed",
@@ -15140,7 +15275,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-act-2017",
    "aliases": []
   },
   {
@@ -15148,7 +15283,8 @@
    "title": "Intellectual Property Organization of Pakistan Act, 2012",
    "type": "act",
    "number": "Act No. XXII of 2012",
-   "made": "",
+   "made": "2012",
+   "madeHow": "year from its number",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -15169,7 +15305,8 @@
    "title": "IPO-Pakistan (Financial) Rules, 2022",
    "type": "rules",
    "number": "Intellectual Property Organization of Pakistan",
-   "made": "",
+   "made": "2022",
+   "madeHow": "year in its title",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -15182,7 +15319,7 @@
    "categories": [
     "ip"
    ],
-   "parent": "",
+   "parent": "ipo-pakistan-act-2012",
    "aliases": []
   },
   {
@@ -15190,7 +15327,8 @@
    "title": "IPO-Pakistan (Service) Rules, 2022",
    "type": "rules",
    "number": "Intellectual Property Organization of Pakistan",
-   "made": "",
+   "made": "2022",
+   "madeHow": "year in its title",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -15203,7 +15341,7 @@
    "categories": [
     "ip"
    ],
-   "parent": "",
+   "parent": "ipo-pakistan-act-2012",
    "aliases": []
   },
   {
@@ -15212,6 +15350,7 @@
    "type": "regulations",
    "number": "S.R.O. 1020(I)/2015",
    "made": "2015-10-15",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -15224,7 +15363,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Joint Inspection Regulations"
    ]
@@ -15234,7 +15373,8 @@
    "title": "Registered Layout-Designs of Integrated Circuits Ordinance, 2000",
    "type": "act",
    "number": "Ordinance No. XLIX of 2000",
-   "made": "",
+   "made": "2000",
+   "madeHow": "year from its number",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -15255,7 +15395,8 @@
    "title": "Regulations for Lender of Last Resort (LOLR) Facility under Section 17G of the State Bank of Pakistan Act, 1956",
    "type": "regulations",
    "number": "State Bank of Pakistan",
-   "made": "",
+   "made": "1956",
+   "madeHow": "year in its title",
    "edition": "As on the State Bank's page",
    "editionDate": "",
    "status": "in-force",
@@ -15273,7 +15414,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "state-bank-of-pakistan-act-1956",
    "aliases": []
   },
   {
@@ -15282,6 +15423,7 @@
    "type": "rules",
    "number": "S.R.O. 128(I)/2011",
    "made": "2011-02-18",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -15294,7 +15436,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-and-exchange-ordinance-1969",
    "aliases": [
     "Leveraged Markets Rules",
     "Margin Financing Rules"
@@ -15305,7 +15447,8 @@
    "title": "Listed Companies (Buy-back of Shares) Regulations, 2019",
    "type": "regulations",
    "number": "",
-   "made": "",
+   "made": "2019",
+   "madeHow": "year in its title",
    "edition": "SECP consolidated PDF, updated 15 September 2022",
    "editionDate": "2022-09-15",
    "status": "in-force",
@@ -15387,6 +15530,7 @@
    "type": "regulations",
    "number": "S.R.O. 1216(I)/2017",
    "made": "2017-11-22",
+   "madeHow": "",
    "edition": "As made (S.R.O. 1216(I)/2017), SECP's copy",
    "editionDate": "",
    "status": "repealed",
@@ -15414,12 +15558,7 @@
      ]
     }
    ],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "corporate"
    ],
@@ -15436,6 +15575,7 @@
    "type": "regulations",
    "number": "S.R.O. 1163(I)/2019",
    "made": "2019-09-25",
+   "madeHow": "",
    "edition": "20 March 2025",
    "editionDate": "2025-03-20",
    "status": "in-force",
@@ -15508,6 +15648,7 @@
    "type": "regulations",
    "number": "S.R.O. 906(I)/2008",
    "made": "2008-08-29",
+   "madeHow": "",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -15551,10 +15692,6 @@
     {
      "code": "edition-date-unknown",
      "text": "The date this text is up to is not recorded"
-    },
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
     }
    ],
    "categories": [
@@ -15571,6 +15708,7 @@
    "type": "regulations",
    "number": "S.R.O. 749(I)/2017",
    "made": "2017-08-01",
+   "madeHow": "",
    "edition": "SECP consolidated PDF, updated 24 January 2024",
    "editionDate": "2024-01-24",
    "status": "in-force",
@@ -15654,7 +15792,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Takeover Regulations 2017",
     "Takeovers Regulations"
@@ -15665,7 +15803,8 @@
    "title": "Limited Liability Partnership Act, 2017",
    "type": "act",
    "number": "Act No. XV of 2017",
-   "made": "",
+   "made": "2017",
+   "madeHow": "year from its number",
    "edition": "15 October 2021",
    "editionDate": "2021-10-15",
    "status": "in-force",
@@ -15704,6 +15843,7 @@
    "type": "regulations",
    "number": "S.R.O. 601(I)/2018",
    "made": "2018-05-10",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -15728,7 +15868,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "llp-act-2017",
    "aliases": [
     "LLP Regulations"
    ]
@@ -15739,6 +15879,7 @@
    "type": "act",
    "number": "Ordinance No. LV of 2001",
    "made": "2001-01-01",
+   "madeHow": "",
    "edition": "As amended up to 1 July 2007",
    "editionDate": "2007-07-01",
    "status": "in-force",
@@ -15778,6 +15919,7 @@
    "type": "rules",
    "number": "S.R.O. 83(I)/1981",
    "made": "1981-01-26",
+   "madeHow": "",
    "edition": "Updated up to 15 February 2024",
    "editionDate": "2024-02-15",
    "status": "in-force",
@@ -15853,7 +15995,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "modaraba-ordinance-1980",
    "aliases": [
     "Modaraba Rules 1981"
    ]
@@ -15863,7 +16005,8 @@
    "title": "Modaraba Companies and Modaraba (Floatation and Control) Ordinance, 1980",
    "type": "ordinance",
    "number": "Ordinance No. XXXI of 1980",
-   "made": "",
+   "made": "1980",
+   "madeHow": "year from its number",
    "edition": "2012 (as stated on the saved copy)",
    "editionDate": "2012-12-31",
    "status": "in-force",
@@ -15908,7 +16051,8 @@
    "title": "Modaraba Regulations, 2021",
    "type": "regulations",
    "number": "S.R.O. 284(I)/2021",
-   "made": "",
+   "made": "2021",
+   "madeHow": "year from its number",
    "edition": "Updated till 24 January 2024 (SECP; S.R.O. 67(I)/2024)",
    "editionDate": "2024-01-24",
    "status": "in-force",
@@ -15961,7 +16105,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "modaraba-ordinance-1980",
    "aliases": []
   },
   {
@@ -15970,6 +16114,7 @@
    "type": "act",
    "number": "Ordinance No. XVIII of 1999",
    "made": "1999-01-01",
+   "madeHow": "",
    "edition": "As modified on 26 March 2010",
    "editionDate": "2010-03-26",
    "status": "in-force",
@@ -15993,6 +16138,7 @@
    "type": "regulations",
    "number": "S.R.O. 1203(I)/2008",
    "made": "2008-11-21",
+   "madeHow": "",
    "edition": "15 January 2026",
    "editionDate": "2026-01-15",
    "status": "in-force",
@@ -16566,7 +16712,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "NBFC Regulations 2008",
     "NBFC and NE Regulations",
@@ -16582,6 +16728,7 @@
    "type": "rules",
    "number": "S.R.O. 310(I)/2003",
    "made": "2003-04-01",
+   "madeHow": "",
    "edition": "14 September 2023",
    "editionDate": "2023-09-14",
    "status": "in-force",
@@ -16678,7 +16825,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "NBFC Rules",
     "NBFC Rules 2003"
@@ -16690,6 +16837,7 @@
    "type": "act",
    "number": "Act No. XXVI of 1881",
    "made": "1881-12-09",
+   "madeHow": "",
    "edition": "Edition date not stated on the State Bank's copy",
    "editionDate": "",
    "status": "in-force",
@@ -16720,6 +16868,7 @@
    "type": "regulations",
    "number": "S.R.O. 315(I)/2016",
    "made": "2016-04-06",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -16732,7 +16881,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "SECP Opportunity of Hearing Regulations"
    ]
@@ -16743,6 +16892,7 @@
    "type": "regulations",
    "number": "S.R.O. 919(I)/2020",
    "made": "2020-09-28",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -16755,7 +16905,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "aml-act-2010",
    "aliases": [
     "Oversight Regulations 2020"
    ]
@@ -16766,6 +16916,7 @@
    "type": "act",
    "number": "Act No. III of 1906",
    "made": "1906-03-02",
+   "madeHow": "",
    "edition": "Edition date not stated on the State Bank's copy",
    "editionDate": "",
    "status": "in-force",
@@ -16794,6 +16945,7 @@
    "type": "regulations",
    "number": "S.R.O. 1352(I)/2019",
    "made": "2019-11-11",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -16817,7 +16969,8 @@
    "title": "Patents Ordinance, 2000",
    "type": "act",
    "number": "Ordinance No. LXI of 2000",
-   "made": "",
+   "made": "2000",
+   "madeHow": "year from its number",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -16838,7 +16991,8 @@
    "title": "Patents Rules, 2003",
    "type": "rules",
    "number": "Intellectual Property Organization of Pakistan",
-   "made": "",
+   "made": "2003",
+   "madeHow": "year in its title",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -16851,7 +17005,7 @@
    "categories": [
     "ip"
    ],
-   "parent": "",
+   "parent": "patents-ordinance-2000",
    "aliases": []
   },
   {
@@ -16860,6 +17014,7 @@
    "type": "act",
    "number": "Act of 2007",
    "made": "2007-01-01",
+   "madeHow": "",
    "edition": "Edition date not stated on the State Bank's copy",
    "editionDate": "",
    "status": "in-force",
@@ -16888,7 +17043,8 @@
    "title": "Private Equity and Venture Capital Fund Regulations, 2008",
    "type": "regulations",
    "number": "S.R.O. 867(I)/2008",
-   "made": "",
+   "made": "2008",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -16913,7 +17069,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": []
   },
   {
@@ -16922,6 +17078,7 @@
    "type": "regulations",
    "number": "S.R.O. 1159(I)/2015",
    "made": "2015-11-25",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -16974,7 +17131,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "Private Funds Regulations"
    ]
@@ -16985,6 +17142,7 @@
    "type": "rules",
    "number": "S.R.O. 297(I)/2017",
    "made": "2017-04-28",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -16997,7 +17155,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Private Placement Rules"
    ]
@@ -17007,7 +17165,8 @@
    "title": "Private and Public Participated Export Processing Zones Rules, 2023",
    "type": "rules",
    "number": "S.R.O. 349(I)/2024",
-   "made": "",
+   "made": "2024",
+   "madeHow": "year from its number",
    "edition": "As published on the Authority's website (29 Nov 2026)",
    "editionDate": "2026-11-29",
    "status": "in-force",
@@ -17033,6 +17192,7 @@
    "type": "regulations",
    "number": "S.R.O. 913(I)/2020",
    "made": "2020-09-23",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -17045,7 +17205,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Professional Clearing Members Regulations"
    ]
@@ -17056,6 +17216,7 @@
    "type": "act",
    "number": "Act No. XII of 1992",
    "made": "1992-07-23",
+   "madeHow": "",
    "edition": "As published in the Gazette of 28 July 1992",
    "editionDate": "1992-07-28",
    "status": "in-force",
@@ -17097,6 +17258,7 @@
    "type": "regulations",
    "number": "State Bank of Pakistan, Agriculture Credit & Financial Inclusion Department",
    "made": "",
+   "madeHow": "",
    "edition": "12 February 2024",
    "editionDate": "2024-02-12",
    "status": "in-force",
@@ -17109,7 +17271,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "banking-companies-ordinance-1962",
    "aliases": [
     "Agriculture Prudential Regulations",
     "Agri financing"
@@ -17121,6 +17283,7 @@
    "type": "regulations",
    "number": "Circular No. 1 of 2006",
    "made": "2006-01-09",
+   "madeHow": "",
    "edition": "As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -17138,7 +17301,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "Prudential Regulations for Consumer Financing"
    ]
@@ -17149,6 +17312,7 @@
    "type": "regulations",
    "number": "State Bank of Pakistan, Banking Policy & Regulations Department",
    "made": "",
+   "madeHow": "",
    "edition": "3 August 2016",
    "editionDate": "2016-08-03",
    "status": "in-force",
@@ -17161,7 +17325,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "banking-companies-ordinance-1962",
    "aliases": [
     "Consumer Financing Prudential Regulations",
     "Auto loans",
@@ -17175,6 +17339,7 @@
    "type": "regulations",
    "number": "State Bank of Pakistan, Banking Policy & Regulations Department",
    "made": "",
+   "madeHow": "",
    "edition": "June 2024",
    "editionDate": "2024-06-01",
    "status": "in-force",
@@ -17187,7 +17352,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "banking-companies-ordinance-1962",
    "aliases": [
     "Corporate Banking Prudential Regulations",
     "Commercial Banking"
@@ -17199,6 +17364,7 @@
    "type": "regulations",
    "number": "State Bank of Pakistan, Infrastructure, Housing & SME Finance Department",
    "made": "",
+   "madeHow": "",
    "edition": "18 April 2017",
    "editionDate": "2017-04-18",
    "status": "in-force",
@@ -17211,7 +17377,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "banking-companies-ordinance-1962",
    "aliases": [
     "Housing Finance",
     "House building finance"
@@ -17223,6 +17389,7 @@
    "type": "regulations",
    "number": "State Bank of Pakistan, Infrastructure, Housing & SME Finance Department",
    "made": "",
+   "madeHow": "",
    "edition": "30 January 2016 (date as listed by the State Bank)",
    "editionDate": "2016-01-30",
    "status": "in-force",
@@ -17235,7 +17402,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "banking-companies-ordinance-1962",
    "aliases": [
     "IPF Prudential Regulations"
    ]
@@ -17246,6 +17413,7 @@
    "type": "regulations",
    "number": "State Bank of Pakistan, Agriculture Credit & Financial Inclusion Department",
    "made": "",
+   "madeHow": "",
    "edition": "16 May 2025",
    "editionDate": "2025-05-16",
    "status": "in-force",
@@ -17258,7 +17426,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "microfinance-institutions-ordinance-2001",
    "aliases": [
     "MFB Prudential Regulations",
     "Microfinance Banks"
@@ -17270,6 +17438,7 @@
    "type": "regulations",
    "number": "Circular No. 2 of 2004",
    "made": "2004-01-21",
+   "madeHow": "",
    "edition": "As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -17287,7 +17456,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "Prudential Regulations for NBFCs"
    ]
@@ -17298,6 +17467,7 @@
    "type": "regulations",
    "number": "State Bank of Pakistan, SME, Housing & Sustainable Finance Department",
    "made": "",
+   "madeHow": "",
    "edition": "16 July 2026",
    "editionDate": "2026-07-16",
    "status": "in-force",
@@ -17310,7 +17480,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "banking-companies-ordinance-1962",
    "aliases": [
     "SME Prudential Regulations",
     "SME Financing"
@@ -17322,6 +17492,7 @@
    "type": "rules",
    "number": "Pakistan Stock Exchange Limited",
    "made": "",
+   "madeHow": "",
    "edition": "27 August 2025 (PSX website)",
    "editionDate": "2025-08-27",
    "status": "in-force",
@@ -17334,7 +17505,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": []
   },
   {
@@ -17342,7 +17513,8 @@
    "title": "Public Companies (Employees Stock Option Scheme) Rules, 2001",
    "type": "rules",
    "number": "S.R.O. 300(I)/2001",
-   "made": "",
+   "made": "2001",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -17360,7 +17532,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": []
   },
   {
@@ -17369,6 +17541,7 @@
    "type": "regulations",
    "number": "S.R.O. 295(I)/2017",
    "made": "2017-05-02",
+   "madeHow": "",
    "edition": "SECP consolidated PDF, updated 6 August 2025",
    "editionDate": "2025-08-06",
    "status": "in-force",
@@ -17627,7 +17800,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Regulated Securities Licensing Regulations"
    ]
@@ -17638,6 +17811,7 @@
    "type": "regulations",
    "number": "S.R.O. 296(I)/2017",
    "made": "2017-05-02",
+   "madeHow": "",
    "edition": "25 May 2026",
    "editionDate": "2026-05-25",
    "status": "in-force",
@@ -17831,7 +18005,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Public Offering Regulations",
     "PO Regulations 2017"
@@ -17843,6 +18017,7 @@
    "type": "rules",
    "number": "S.R.O. 180(I)/2013",
    "made": "2013-03-08",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -17891,7 +18066,8 @@
    "title": "Registered Designs Ordinance, 2000",
    "type": "act",
    "number": "Ordinance No. XLV of 2000",
-   "made": "",
+   "made": "2000",
+   "madeHow": "year from its number",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -17912,7 +18088,8 @@
    "title": "Registered Designs Rules, 2023",
    "type": "rules",
    "number": "Intellectual Property Organization of Pakistan",
-   "made": "",
+   "made": "2023",
+   "madeHow": "year in its title",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -17925,7 +18102,7 @@
    "categories": [
     "ip"
    ],
-   "parent": "",
+   "parent": "registered-designs-ordinance-2000",
    "aliases": []
   },
   {
@@ -17934,6 +18111,7 @@
    "type": "regulations",
    "number": "State Bank of Pakistan, Exchange Policy Department",
    "made": "",
+   "madeHow": "",
    "edition": "As on the State Bank's page (listed Dec 2025)",
    "editionDate": "",
    "status": "in-force",
@@ -17951,7 +18129,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "foreign-exchange-regulation-act-1947",
    "aliases": []
   },
   {
@@ -17960,6 +18138,7 @@
    "type": "regulations",
    "number": "S.R.O. 281(I)/2021",
    "made": "2021-03-04",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -17972,7 +18151,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "insurance-ordinance-2000",
    "aliases": [
     "Reinsurance Brokers Regulations"
    ]
@@ -17983,6 +18162,7 @@
    "type": "regulations",
    "number": "S.R.O. 94(I)/2008",
    "made": "2008-01-31",
+   "madeHow": "",
    "edition": "As made (S.R.O. 94(I)/2008)",
    "editionDate": "",
    "status": "repealed",
@@ -18010,16 +18190,11 @@
      ]
     }
    ],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "REIT Regulations 2008"
    ]
@@ -18030,6 +18205,7 @@
    "type": "regulations",
    "number": "S.R.O. 328(I)/2015",
    "made": "2015-04-16",
+   "madeHow": "",
    "edition": "SECP consolidated copy",
    "editionDate": "",
    "status": "repealed",
@@ -18130,16 +18306,12 @@
     {
      "code": "edition-date-unknown",
      "text": "The date this text is up to is not recorded"
-    },
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
     }
    ],
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "REIT Regulations 2015",
     "Reits Regulations 2015"
@@ -18151,6 +18323,7 @@
    "type": "regulations",
    "number": "S.R.O. 2067(I)/2022",
    "made": "2022-11-28",
+   "madeHow": "",
    "edition": "1 January 2026",
    "editionDate": "2026-01-01",
    "status": "in-force",
@@ -18202,7 +18375,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "REIT Regulations 2022",
     "REIT Regulations"
@@ -18214,6 +18387,7 @@
    "type": "regulations",
    "number": "S.R.O. 1032(I)/2015",
    "made": "2015-10-19",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -18226,7 +18400,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Reporting and Disclosure Regulations"
    ]
@@ -18237,6 +18411,7 @@
    "type": "regulations",
    "number": "S.R.O. 709(I)/2015",
    "made": "2015-07-27",
+   "madeHow": "",
    "edition": "2 January 2026",
    "editionDate": "2026-01-02",
    "status": "in-force",
@@ -18289,7 +18464,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Research Analyst Regulations"
    ]
@@ -18299,7 +18474,8 @@
    "title": "Sales Tax Act, 1990",
    "type": "act",
    "number": "Act No. VII of 1990",
-   "made": "",
+   "made": "1990",
+   "madeHow": "year from its number",
    "edition": "30 June 2026 (Finance Act, 2026)",
    "editionDate": "2026-06-30",
    "status": "in-force",
@@ -19769,7 +19945,8 @@
    "title": "Sales Tax Rules, 2006",
    "type": "rules",
    "number": "S.R.O. 555(I)/2006",
-   "made": "",
+   "made": "2006",
+   "madeHow": "year from its number",
    "edition": "31 July 2026",
    "editionDate": "2026-07-31",
    "status": "in-force",
@@ -21433,7 +21610,8 @@
    "title": "Sales Tax Special Procedure (Withholding) Rules, 2007",
    "type": "rules",
    "number": "",
-   "made": "",
+   "made": "2007",
+   "madeHow": "year in its title",
    "edition": "30 June 2015 (FBR edition, with S.R.O. 485(I)/2015)",
    "editionDate": "2015-06-30",
    "status": "in-force",
@@ -21627,10 +21805,6 @@
     {
      "code": "amendments-pending",
      "text": "1 amending notification(s) newer than the text"
-    },
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
     }
    ],
    "categories": [
@@ -21646,7 +21820,8 @@
    "title": "Sales Tax Special Procedures Rules, 2007",
    "type": "rules",
    "number": "",
-   "made": "",
+   "made": "2007",
+   "madeHow": "year in its title",
    "edition": "30 June 2015 (FBR edition, with S.R.O. 484(I)/2015)",
    "editionDate": "2015-06-30",
    "status": "in-force",
@@ -21799,12 +21974,7 @@
      ]
     }
    ],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "tax"
    ],
@@ -21819,6 +21989,7 @@
    "type": "regulations",
    "number": "State Bank of Pakistan (listed 28 Nov 2022)",
    "made": "2022-11-28",
+   "madeHow": "",
    "edition": "As listed by the State Bank (28 Nov 2022)",
    "editionDate": "2022-11-28",
    "status": "in-force",
@@ -21831,7 +22002,7 @@
    "categories": [
     "banking"
    ],
-   "parent": "",
+   "parent": "aml-act-2010",
    "aliases": []
   },
   {
@@ -21840,6 +22011,7 @@
    "type": "act",
    "number": "Ordinance No. XLVI of 2001",
    "made": "2001-01-01",
+   "madeHow": "",
    "edition": "As amended up to 1 December 2021",
    "editionDate": "2021-12-01",
    "status": "in-force",
@@ -21884,6 +22056,7 @@
    "type": "rules",
    "number": "S.R.O. 938(I)/2002",
    "made": "2002-12-12",
+   "madeHow": "",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -21960,10 +22133,6 @@
     {
      "code": "edition-date-unknown",
      "text": "The date this text is up to is not recorded"
-    },
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
     }
    ],
    "categories": [
@@ -21982,7 +22151,8 @@
    "title": "Securities and Exchange Commission of Pakistan Act, 1997",
    "type": "act",
    "number": "Act No. XLII of 1997",
-   "made": "",
+   "made": "1997",
+   "madeHow": "year from its number",
    "edition": "2016 (as stated on the saved copy)",
    "editionDate": "2016-12-31",
    "status": "in-force",
@@ -22051,6 +22221,7 @@
    "type": "regulations",
    "number": "S.R.O. 921(I)/2020",
    "made": "2020-09-28",
+   "madeHow": "",
    "edition": "3 July 2026 (S.R.O. 1079(I)/2026)",
    "editionDate": "2026-07-03",
    "status": "in-force",
@@ -22130,6 +22301,7 @@
    "type": "regulations",
    "number": "S.R.O. 770(I)/2018",
    "made": "2018-06-13",
+   "madeHow": "",
    "edition": "SECP copy as amended (listed as \"-amended\", 3 January 2019)",
    "editionDate": "",
    "status": "repealed",
@@ -22162,10 +22334,6 @@
     {
      "code": "edition-date-unknown",
      "text": "The date this text is up to is not recorded"
-    },
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
     }
    ],
    "categories": [
@@ -22183,6 +22351,7 @@
    "type": "rules",
    "number": "S.R.O. 734(I)/2003",
    "made": "2003-07-25",
+   "madeHow": "",
    "edition": "As on SECP's website (Appellate Bench Procedure Rules, 2003)",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -22195,7 +22364,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "secp-act-1997",
    "aliases": [
     "Appellate Bench Procedure Rules"
    ]
@@ -22206,6 +22375,7 @@
    "type": "rules",
    "number": "S.R.O. 713(I)/2019",
    "made": "2019-07-01",
+   "madeHow": "",
    "edition": "As made (1 July 2019)",
    "editionDate": "2019-07-01",
    "status": "in-force",
@@ -22230,6 +22400,7 @@
    "type": "regulations",
    "number": "S.R.O. 348(I)/2020",
    "made": "2020-04-30",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -22242,7 +22413,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "financial-institutions-secured-transactions-act-2016",
    "aliases": [
     "Secured Transactions Registry Regulations"
    ]
@@ -22253,6 +22424,7 @@
    "type": "act",
    "number": "Act No. III of 2015",
    "made": "2015-05-13",
+   "madeHow": "",
    "edition": "As enacted (Gazette, 18 May 2015)",
    "editionDate": "2015-05-18",
    "status": "in-force",
@@ -22278,6 +22450,7 @@
    "type": "act",
    "number": "Ordinance No. XVII of 1969",
    "made": "1969-06-28",
+   "madeHow": "",
    "edition": "As amended up to date till 2012 (SECP)",
    "editionDate": "",
    "status": "repealed",
@@ -22311,6 +22484,7 @@
    "type": "regulations",
    "number": "S.R.O. 569(I)/2016",
    "made": "2016-06-24",
+   "madeHow": "",
    "edition": "8 April 2024",
    "editionDate": "2024-04-08",
    "status": "in-force",
@@ -22639,7 +22813,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Securities Brokers Regulations 2016",
     "Brokers Regulations"
@@ -22651,6 +22825,7 @@
    "type": "rules",
    "number": "S.R.O. 92(I)/71",
    "made": "1971-03-19",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "repealed",
@@ -22667,16 +22842,11 @@
    ],
    "replaces": [],
    "amendments": [],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-and-exchange-ordinance-1969",
    "aliases": [
     "SE Rules 1971"
    ]
@@ -22686,7 +22856,8 @@
    "title": "Securities Exchanges (Licensing and Operations) Regulations, 2016",
    "type": "regulations",
    "number": "S.R.O. 1303(I)/2019",
-   "made": "",
+   "made": "2016",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -22803,7 +22974,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": []
   },
   {
@@ -22812,6 +22983,7 @@
    "type": "regulations",
    "number": "S.R.O. 274(I)/2017",
    "made": "2017-04-21",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -22858,7 +23030,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Securities Advisers Regulations"
    ]
@@ -22869,6 +23041,7 @@
    "type": "regulations",
    "number": "S.R.O. 1805(I)/2024",
    "made": "2024-11-06",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -22881,7 +23054,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Securities Managers Regulations"
    ]
@@ -22891,7 +23064,8 @@
    "title": "Self Regulatory Organizations (Registration) Regulations, 2022",
    "type": "regulations",
    "number": "S.R.O. 1016(I)/2022",
-   "made": "",
+   "made": "2022",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -22909,7 +23083,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "secp-act-1997",
    "aliases": []
   },
   {
@@ -22918,6 +23092,7 @@
    "type": "regulations",
    "number": "S.R.O. 16(I)/2017",
    "made": "2017-01-11",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -22942,7 +23117,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Share Registrars Regulations",
     "Share Registrars and Ballotters Regulations"
@@ -22954,6 +23129,7 @@
    "type": "regulations",
    "number": "S.R.O. 1190(I)/2017",
    "made": "2017-11-15",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2021-12-31",
    "status": "repealed",
@@ -22973,7 +23149,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-act-2017",
    "aliases": []
   },
   {
@@ -22982,6 +23158,7 @@
    "type": "regulations",
    "number": "S.R.O. 1318(I)/2018",
    "made": "2018-11-02",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2021-12-31",
    "status": "repealed",
@@ -23001,7 +23178,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-act-2017",
    "aliases": []
   },
   {
@@ -23010,6 +23187,7 @@
    "type": "regulations",
    "number": "S.R.O. 1314(I)/2023",
    "made": "2023-09-14",
+   "madeHow": "",
    "edition": "14 September 2023 (S.R.O. 1314(I)/2023, as made)",
    "editionDate": "2023-09-14",
    "status": "in-force",
@@ -23037,6 +23215,7 @@
    "type": "rules",
    "number": "S.R.O. 80(I)/2023",
    "made": "2023-02-01",
+   "madeHow": "",
    "edition": "As made (S.R.O. 80(I)/2023, 1 February 2023)",
    "editionDate": "",
    "status": "in-force",
@@ -23057,12 +23236,7 @@
      ]
     }
    ],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "tax"
    ],
@@ -23074,7 +23248,8 @@
    "title": "Single Member Companies (Registration and Regulation) Rules, 2003",
    "type": "rules",
    "number": "S.R.O. 1086(I)/2003",
-   "made": "",
+   "made": "2003",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -23092,7 +23267,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": []
   },
   {
@@ -23101,6 +23276,7 @@
    "type": "notification",
    "number": "S.R.O. 1300(I)/2018",
    "made": "2018-10-25",
+   "madeHow": "",
    "edition": "25 October 2018",
    "editionDate": "2018-10-25",
    "status": "in-force",
@@ -23125,6 +23301,7 @@
    "type": "notification",
    "number": "S.R.O. 239(I)/2024",
    "made": "2024-02-16",
+   "madeHow": "",
    "edition": "",
    "editionDate": "",
    "status": "in-force",
@@ -23154,6 +23331,7 @@
    "type": "notification",
    "number": "S.R.O. 464(I)/2024",
    "made": "2024-03-15",
+   "madeHow": "",
    "edition": "15 March 2024",
    "editionDate": "2024-03-15",
    "status": "in-force",
@@ -23179,6 +23357,7 @@
    "type": "act",
    "number": "Act No. XXXIII of 1956",
    "made": "1956-01-01",
+   "madeHow": "",
    "edition": "As amended up to 28 January 2022",
    "editionDate": "2022-01-28",
    "status": "in-force",
@@ -23422,7 +23601,8 @@
    "title": "Members, Agents and Traders Eligibility Standards Rules, 2001",
    "type": "rules",
    "number": "S.R.O. 150(I)/2001",
-   "made": "",
+   "made": "2001",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -23447,7 +23627,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-and-exchange-ordinance-1969",
    "aliases": []
   },
   {
@@ -23455,7 +23635,8 @@
    "title": "Stock Exchange Members (Inspection of Books and Record) Rules, 2001",
    "type": "rules",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "2001",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -23480,7 +23661,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-and-exchange-ordinance-1969",
    "aliases": []
   },
   {
@@ -23488,7 +23669,8 @@
    "title": "Stock Exchanges (Corporatization, Demutualization and Integration) Act, 2012",
    "type": "act",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "2012",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -23517,6 +23699,7 @@
    "type": "regulations",
    "number": "S.R.O. 750(I)/2012",
    "made": "2012-06-18",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -23663,7 +23846,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "stock-exchanges-demutualization-act-2012",
    "aliases": [
     "Demutualization Regulations",
     "SE Demutualization Regulations",
@@ -23676,6 +23859,7 @@
    "type": "regulations",
    "number": "S.R.O. 15(I)/2017",
    "made": "2017-01-11",
+   "madeHow": "",
    "edition": "As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument",
    "editionDate": "2021-12-31",
    "status": "in-force",
@@ -23688,7 +23872,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Debt Securities Regulations"
    ]
@@ -23699,6 +23883,7 @@
    "type": "regulations",
    "number": "S.R.O. 836(I)/2017",
    "made": "2017-08-21",
+   "madeHow": "",
    "edition": "20 June 2026 (no later amendment recorded)",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -23711,7 +23896,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-act-2017",
    "aliases": [
     "Sukuk Regulations"
    ]
@@ -23722,6 +23907,7 @@
    "type": "regulations",
    "number": "Securities and Exchange Commission of Pakistan",
    "made": "2025-11-06",
+   "madeHow": "",
    "edition": "As published on the FMU's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -23734,7 +23920,7 @@
    "categories": [
     "aml"
    ],
-   "parent": "",
+   "parent": "aml-act-2010",
    "aliases": []
   },
   {
@@ -23743,6 +23929,7 @@
    "type": "rules",
    "number": "S.R.O. 877(I)/2012",
    "made": "2012-07-16",
+   "madeHow": "",
    "edition": "22 October 2015",
    "editionDate": "2015-10-22",
    "status": "in-force",
@@ -23779,7 +23966,8 @@
    "title": "Third Party Administrators for Health Insurance Regulations, 2014",
    "type": "regulations",
    "number": "Securities and Exchange Commission of Pakistan",
-   "made": "",
+   "made": "2014",
+   "madeHow": "year in its title",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "in-force",
@@ -23797,7 +23985,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "secp-act-1997",
    "aliases": []
   },
   {
@@ -23806,6 +23994,7 @@
    "type": "rules",
    "number": "S.R.O. 413(I)/2012",
    "made": "2012-04-25",
+   "madeHow": "",
    "edition": "As made (S.R.O. 413(I)/2012, 25 April 2012), from FBR's Word file",
    "editionDate": "",
    "status": "repealed",
@@ -23867,12 +24056,7 @@
      ]
     }
    ],
-   "issues": [
-    {
-     "code": "unverified",
-     "text": "Text not verified against an official copy"
-    }
-   ],
+   "issues": [],
    "categories": [
     "tax"
    ],
@@ -23886,7 +24070,8 @@
    "title": "Trade Marks (Amendment) Act, 2023",
    "type": "act",
    "number": "Intellectual Property Organization of Pakistan",
-   "made": "",
+   "made": "2023",
+   "madeHow": "year in its title",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -23919,7 +24104,8 @@
    "title": "Trade Marks Ordinance, 2001",
    "type": "act",
    "number": "Intellectual Property Organization of Pakistan",
-   "made": "",
+   "made": "2001",
+   "madeHow": "year in its title",
    "edition": "As amended in 2023 (IPO Pakistan)",
    "editionDate": "",
    "status": "in-force",
@@ -24029,7 +24215,8 @@
    "title": "Trade Marks Rules, 2004",
    "type": "rules",
    "number": "Intellectual Property Organization of Pakistan",
-   "made": "",
+   "made": "2004",
+   "madeHow": "year in its title",
    "edition": "As published on IPO Pakistan's website (23 Nov 2026)",
    "editionDate": "2026-11-23",
    "status": "in-force",
@@ -24042,7 +24229,7 @@
    "categories": [
     "ip"
    ],
-   "parent": "",
+   "parent": "trade-marks-ordinance-2001",
    "aliases": []
   },
   {
@@ -24051,6 +24238,7 @@
    "type": "regulations",
    "number": "S.R.O. 1013(I)/2017",
    "made": "2017-10-06",
+   "madeHow": "",
    "edition": "6 October 2017 (S.R.O. 1013(I)/2017, as made)",
    "editionDate": "2017-10-06",
    "status": "in-force",
@@ -24074,7 +24262,8 @@
    "title": "Underwriters Rules, 2015",
    "type": "rules",
    "number": "S.R.O. 271(I)/2015",
-   "made": "",
+   "made": "2015",
+   "madeHow": "year from its number",
    "edition": "As published on SECP's website",
    "editionDate": "",
    "status": "repealed",
@@ -24099,7 +24288,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-and-exchange-ordinance-1969",
    "aliases": []
   },
   {
@@ -24107,7 +24296,8 @@
    "title": "Unit Linked Products Fund Rules, 2015",
    "type": "rules",
    "number": "S.R.O. 343(I)/2015",
-   "made": "",
+   "made": "2015",
+   "madeHow": "year from its number",
    "edition": "Updated 5 July 2022 (SECP)",
    "editionDate": "2022-07-05",
    "status": "in-force",
@@ -24143,7 +24333,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "insurance-ordinance-2000",
    "aliases": []
   },
   {
@@ -24152,6 +24342,7 @@
    "type": "regulations",
    "number": "S.R.O. 1441(I)/2023",
    "made": "2023-10-12",
+   "madeHow": "",
    "edition": "12 October 2023 (S.R.O. 1441(I)/2023, as made)",
    "editionDate": "2023-10-12",
    "status": "repealed",
@@ -24181,7 +24372,8 @@
    "title": "Voluntary Pension System Rules, 2005",
    "type": "rules",
    "number": "S.R.O. 975(I)/2004",
-   "made": "",
+   "made": "2004",
+   "madeHow": "year from its number",
    "edition": "Updated as of 22 February 2024 (SECP)",
    "editionDate": "2024-02-22",
    "status": "in-force",
@@ -24217,7 +24409,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "companies-ordinance-1984",
    "aliases": [
     "VPS Rules"
    ]
@@ -24228,6 +24420,7 @@
    "type": "regulations",
    "number": "S.R.O. 316(I)/2016",
    "made": "2016-04-06",
+   "madeHow": "",
    "edition": "20 June 2026",
    "editionDate": "2026-06-20",
    "status": "in-force",
@@ -24240,7 +24433,7 @@
    "categories": [
     "corporate"
    ],
-   "parent": "",
+   "parent": "securities-act-2015",
    "aliases": [
     "Voluntary Winding-up Regulations"
    ]

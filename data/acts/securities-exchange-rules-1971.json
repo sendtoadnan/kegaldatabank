@@ -20,8 +20,10 @@
     "url": "https://www.secp.gov.pk/laws/regulations/"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to 20 June 2026 and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "the SECP's own PDF 'Securities and Exchange Rules, 1971' (S.R.O. 92(I)/71, downloaded from secp.gov.pk on 2 Dec 2026): 99.7% of our words found in it, and the four text-recognition slips corrected from it (editor-declared, not line by line)",
+    "verifiedBy": "Editor (declared; word comparison with the official PDF)",
+    "verifiedOn": "2026-12-02"
   },
   "preamble": "SRO 92(I)/71.- In exercise of the powers conferred by section 33 of the Securities and Exchange Ordinance, 1969 (XVII of 1969), read with the Ministry of Finance Notification No. S.R.O. 261(I)/70, dated the 26th October, 1970, the Securities and Exchange [Commission] of Pakistan is pleased to make the following rules, namely:-",
   "parts": [
@@ -64,7 +66,7 @@
             "Provided that the regulations of a stock exchange may authorise the governing body thereof to waive compliance with the foregoing condition relating to experience in the business of securities if such person is, in respect of means, integrity and background, considered by the governing body to be otherwise qualified for membership; [(b) A member shall, at all times, maintain a net capital balance of an amount which is,-",
             ">(i) in the case of a stock exchange which in the previous calendar year had on the cash counter a turnover of securities exceeding fifteen billion, Rs. 2.5 million;",
             ">(ii) in the case of a stock exchange which in the previous calendar year had on the cash counter a turnover of securities exceeding 7.5 billion rupees but not exceeding fifteen billion, Rs. 1.5 million; and -",
-            ">(iii) in the case of a stock exchange which in the previous calendar year had on the casiı counter a turnover of securities not exceeding 7.5 billion, Rs. 0.75 million;",
+            ">(iii) in the case of a stock exchange which in the previous calendar year had on the cash counter a turnover of securities not exceeding 7.5 billion, Rs. 0.75 million;",
             "Provided that a member who is also the member of any Provided that a member who is also the member of any other stock exchange shall maintain a net capital balance upto aggregate net capital balance requirement of all such exchanges put together:",
             "Provided further that, in the case of partnership firm, the amount of the net capital balance to be maintained shall be the amount obtained by multiplying the net capital balance required for each member of such exchange or exchanges, as the case may be, by the number of such partners of the firm as are members of the stock exchange;]",
             ">(c) A member shall cease to be a member if, at any time, (i) he ceases to be a citizen of Pakistan;",
@@ -113,7 +115,7 @@
           "no": "6",
           "title": "Form of application for registration",
           "text": [
-            "An applicction for the registration of a stock exchange under section 5 shall be made to the [Commission] in Form I."
+            "An application for the registration of a stock exchange under section 5 shall be made to the [Commission] in Form I."
           ]
         },
         {
@@ -185,7 +187,7 @@
           "no": "16",
           "title": "Mode of filing or submission of returns, etc",
           "text": [
-            "Any person required by the Ordinance or any ofthese rules to furnish any document, statement, return or report to the [Conumission] shall furnish it, either in person or through an agent, to the [Commission] at its headquarters at Islamabad or send it to the [Commission] by registered post."
+            "Any person required by the Ordinance or any of these rules to furnish any document, statement, return or report to the [Commission] shall furnish it, either in person or through an agent, to the [Commission] at its headquarters at Islamabad or send it to the [Commission] by registered post."
           ]
         }
       ]
@@ -364,5 +366,7 @@
   ],
   "frontNotes": [],
   "schedulesNote": "Schedules, annexures and forms are given as text read from the printed edition; the layout of tables and blanks is simplified, so consult the printed form where its layout matters. Unverified.",
-  "replacedBy": "securities-brokers-licensing-operations-regulations-2016"
+  "replacedBy": "securities-brokers-licensing-operations-regulations-2016",
+  "sourcePdfUrl": "https://www.secp.gov.pk/document/securities-and-exchange-rules-1971/",
+  "parent": "securities-and-exchange-ordinance-1969"
 }

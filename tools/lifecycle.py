@@ -112,6 +112,37 @@ def provisions(a):
     w({k: v for k, v in a.items() if k != "schedules"})
     return out
 
+ROMAN_YEAR = re.compile(r"\bof\s+((?:18|19|20)\d\d)\b")
+
+def made_of(a, notes):
+    """(date or year, how) an instrument was made. Never guessed: its own `enacted` date; else the date of the notification held in
+    Notifications that carries its S.R.O. number and names it (a word overlap check keeps another regulator's identical number out);
+    else only the year, from its number ("S.R.O. 950(I)/2020", "Act No. XIX of 2017") or, last, from its title."""
+    if a.get("enacted"): return a["enacted"], ""
+    num = a.get("number") or ""
+    m = SRO.search(num)
+    if m:
+        n, y = m.group(1), m.group(2); y = y if len(y) == 4 else ("19" if int(y) > 30 else "20") + y
+        ty = year(a["title"])
+        if ty and abs(int(ty) - int(y)) > 1: return ty, "year in its title"   # the number held is an amending notification's
+        want = set(norm(core(a["title"])).split()) - {"the", "of", "and", "rules", "regulations"}
+        best = None
+        for r in notes:
+            t = r.get("title") or ""
+            if re.search(r"draft", t, re.I): continue
+            mm = SRO.search(t)
+            if not mm or mm.group(1) != n: continue
+            yy = mm.group(2); yy = yy if len(yy) == 4 else ("19" if int(yy) > 30 else "20") + yy
+            if yy != y or not r.get("date") or not (0 <= int(r["date"][:4]) - int(y) <= 1): continue
+            have = set(norm(t).split())
+            if want and len(want & have) / len(want) >= 0.6: best = r["date"]; break
+        if best: return best, "date of its notification held in Notifications"
+        return y, "year from its number"
+    m = ROMAN_YEAR.search(num)
+    if m: return m.group(1), "year from its number"
+    y = year(a["title"])
+    return (y, "year in its title") if y else ("", "")
+
 def main():
     acts = {p.stem: json.loads(p.read_text()) for p in sorted((ROOT / "data/acts").glob("*.json"))}
     keys = {k: (core(a["title"]), year(a["title"])) for k, a in acts.items()}
@@ -211,7 +242,7 @@ def main():
         if (a.get("verification") or {}).get("status") != "verified":
             issues.append({"code": "unverified", "text": "Text not verified against an official copy"})
         replaces = sorted({r_k for r_k, lst in repealed_by.items() for r in lst if r["by"] == k and not r["partial"]} | {j for j, b in acts.items() if b.get("replacedBy") == k})
-        out[k] = {"id": k, "title": a["title"], "type": a.get("type", ""), "number": a.get("number", ""), "made": a.get("enacted") or "",
+        out[k] = {"id": k, "title": a["title"], "type": a.get("type", ""), "number": a.get("number", ""), "made": made_of(a, notes)[0], "madeHow": made_of(a, notes)[1],
                   "edition": a.get("amendedUpToLabel") or "", "editionDate": a.get("lastAmended") or "", "status": status, "state": state,
                   "replacedBy": a.get("replacedBy") or "", "repealedBy": rep, "replaces": replaces, "amendments": amend, "issues": issues,
                   "categories": a.get("categories") or [], "parent": a.get("parent") or "", "aliases": a.get("aliases") or []}

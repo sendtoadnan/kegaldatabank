@@ -2,6 +2,12 @@
   "_about": "What changed in the library, newest first. Shown on the Workspace page and the home page. Each entry: date (YYYY-MM-DD), kind (New | Updated | Checked | Forms), text, optional act (instrument id) to link to.",
   "entries": [
     {
+      "date": "2026-12-02",
+      "kind": "New",
+      "text": "Debt Securities Trustees Regulations 2017 (S.R.O. 15(I)/2017, from SECP's own file; it repealed the 2012 Regulations, now marked repealed). Every rule and regulation is now listed under the law it is made under (132 grouped on the library page and shown as \"Made under\"). Securities and Exchange Rules 1971 and Buy-back of Shares Rules 1999 checked against SECP's PDFs. The Inspector shows when each law was made (its date, or at least its year) and search finds \"S.R.O. 1350\" written with or without dots.",
+      "act": "debt-securities-trustees-regulations-2017"
+    },
+    {
       "date": "2026-12-01",
       "kind": "New",
       "text": "21 more laws, rules and regulations: the Customs Rules 2001 (FBR, to 31 July 2026), the ICT (Tax on Services) Ordinance 2001 with its Schedule tables, the Sales Tax Special Procedure Rules 2007, Baggage Rules 2006, the Customs and Inland Revenue Reward Rules, the EOU and SME Rules 2008, the DNFBPs Regulations 2020, the Sharing of Declaration of Assets of Civil Servants Rules 2023, and, kept for earlier periods, the Tracking and Monitoring of Cargo Rules 2012 and nine repealed SECP instruments (Companies (General Provisions and Forms) Rules 1985, Takeovers 2008, REIT 2008 and 2015, SEC (Insurance) Rules 2002, Registration Offices 2003, Further Issue of Shares 2018, CCG 2017, AML/CFT 2018). Not yet checked line by line."

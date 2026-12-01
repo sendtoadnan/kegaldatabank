@@ -1136,7 +1136,7 @@ ${body}
       const [sl, sc] = STATE[v.state] || [v.state, ''];
       const serious = v.issues.filter((i) => SERIOUS.has(i.code));
       const events = [];
-      events.push(`<li class="t-made"><time>${e(fmt(v.made) || 'Date not recorded')}</time><span><strong>Made</strong>${v.number ? ` — ${e(v.number)}` : ''}</span></li>`);
+      events.push(`<li class="t-made"><time>${e(fmt(v.made) || 'Date not recorded')}</time><span><strong>Made</strong>${v.number ? ` — ${e(v.number)}` : ''}${v.madeHow ? ` <span class="muted small">(${e(v.madeHow)})</span>` : ''}</span></li>`);
       for (const x of v.amendments) {
         if (x.sources.includes('later')) continue;
         const what = x.kinds.filter((k) => k !== 'amended').join(', ') || 'amended';

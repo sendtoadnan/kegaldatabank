@@ -18,8 +18,10 @@
     "url": "https://www.secp.gov.pk/document/the-companies-buy-back-of-shares-rules-1999/"
   },
   "verification": {
-    "status": "unverified",
-    "note": "Text converted from a printed consolidated edition updated to As at December 2021 (54th/115th update of the source); its later updates to 20 June 2026 record no change to this instrument and read by machine; not yet checked against the Gazette or SECP's copy. Check before quoting."
+    "status": "verified",
+    "against": "SECP's own PDF 'Companies (Buy-back of Shares) Rules, 1999' (S.R.O. 1337(I)/99, downloaded from secp.gov.pk on 29 Nov 2026): 98.6% of our words found in it; the rest are the words of later amendments (e.g. the 75:25 debt-equity ratio and its proviso, rule 4(2) omitted by S.R.O. 660(I)/2001) which SECP's file does not carry, and one text-recognition slip corrected (editor-declared, not line by line)",
+    "verifiedBy": "Editor (declared; word comparison with the official PDF)",
+    "verifiedOn": "2026-12-02"
   },
   "preamble": "In exercise of the powers conferred by section 506 of the Companies Ordinance, 1984 (XLVII of 1984), read with section 95A thereof, and clause (b) of section 43 of the Securities and Exchange Commission of Pakistan Act, 1997 (XLII of 1997), the Securities and Exchange Policy Board hereby makes the following rules, the same having been published previously as required by the proviso to sub-section (1) of said section 506, namely:- COMPANIES (BUY-BACK OF SHARES) RULES, 1999",
   "parts": [
@@ -71,7 +73,7 @@
             ">(v) number of shares offered for repurchase by the company;",
             ">(vi) distinctive numbers of share certificates (if not in the Central Depository);",
             ">(vii) folio No. (if not in the Central Depository); and",
-            ">(vill) sub-account number with the Central Depository, if any.",
+            ">(viii) sub-account number with the Central Depository, if any.",
             "(5) The company shall take a decision on the offers received within ten days of the closing date of the receipt of offers.",
             "(6) In case, offers received in response to tender notice exceed the requisite purchase, the acceptance thereof shall be on pro-rata basis in lots of five hundred shares.",
             "(7) The acceptance of the offer shall be communicated within seven days of the decision.",
@@ -112,5 +114,6 @@
   "caution": "Made under the Companies Ordinance, 1984, which the Companies Act, 2017 repealed; confirm whether it is still in force. Sub-rule (2) of rule 4 was omitted by S.R.O. 660(I)/2001; the printed numbering goes from rule 4 to rule 6. Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules, forms and annexures are not included. Current law on buy-back: listed companies, the Listed Companies (Buy-back of Shares) Regulations, 2019; other companies, the Companies Regulations, 2024 (which replaced the Unlisted Companies (Buy-Back of Shares) Regulations, 2023). SECP's file of these Rules is the original 1999 text; our text, from the printed edition, includes later amendments, so it stays Unverified.",
   "numberingGaps": [
     5
-  ]
+  ],
+  "parent": "companies-ordinance-1984"
 }

@@ -5,11 +5,13 @@
   var count = document.getElementById('insp-count');
   var chips = Array.prototype.slice.call(document.querySelectorAll('.insp-tools [data-f]'));
   var mode = '';
+  function nz(t) { return String(t || '').toLowerCase().replace(/[.\u2019']/g, ''); }   // "S.R.O. 1350" and "sro 1350" find the same instruments
+  items.forEach(function (d) { d.setAttribute('data-nq', nz(d.getAttribute('data-q'))); });
   var SERIOUS = /\b(repealed-shown-in-force|repeal-unexplained|replacement-missing|amendments-pending)\b/;
   function apply() {
-    var words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean), shown = 0;
+    var words = nz(q.value.trim()).split(/\s+/).filter(Boolean), shown = 0;
     items.forEach(function (d) {
-      var ok = words.every(function (w) { return d.getAttribute('data-q').indexOf(w) > -1; });
+      var ok = words.every(function (w) { return d.getAttribute('data-nq').indexOf(w) > -1; });
       if (ok && mode === '!action') ok = SERIOUS.test(d.getAttribute('data-issues'));
       else if (ok && mode === '!pending') ok = /\bamendments-pending\b/.test(d.getAttribute('data-issues'));
       else if (ok && mode) ok = d.getAttribute('data-state') === mode;

@@ -118,6 +118,8 @@ Notes whose markers sit in a chapter or part heading are stored on that heading 
 5. **Repealed instruments** are added too (kept for earlier periods): find the repeal in the repealing text ("regulation 45(1)(a) …", "in supersession of S.R.O. 413(I)/2012") and record it.
 6. **Finish**: `python3 tools/finalize_instrument.py <id> --group <group> [--repealed-by <id> --repeal "Repealed by …"]`, then `scripts/extract_schedule_text.py <id>`, `tools/later_amendments.py --apply`, `tools/lifecycle.py --write`, build, `tools/ai` `make_vectors.mjs`, `npm test`; add a changelog entry.
 
+**Grouping a rule or regulation under its Act (`parent`, done for 132 instruments on 2 Dec 2026).** Read the enabling clause of the instrument's own official text ("In exercise of the powers conferred by section N of the X Act …") and set `parent` (in the act JSON and in `sources/manifest.json`) to the first-named law that is in the library. Rules made under a repealed law (Companies Ordinance 1984, Securities and Exchange Ordinance 1969) go under that repealed law, as the text says. Where the enabling law is not in the library (Companies (Appointment of Trustees) Act 1972, the Takeovers Ordinance 2002) leave `parent` empty. Use the top law only: a `parent` that itself has a `parent` would hide the child on the library page. Never infer it from the title alone.
+
 ## 3. Loading a law from plain text
 
 1. **Get the authoritative text.** Use the Gazette or the regulator's consolidated version (SECP, FBR, SBP, FMU, Pakistan Code).
