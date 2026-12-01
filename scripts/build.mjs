@@ -996,8 +996,8 @@ ${body}
   {
     const ROMAN = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8, IX: 9, X: 10, XI: 11, XII: 12, XIII: 13, XIV: 14, XV: 15, XVI: 16, XVII: 17, XVIII: 18, XIX: 19, XX: 20 };
     const ORD = { FIRST: 1, SECOND: 2, THIRD: 3, FOURTH: 4, FIFTH: 5, SIXTH: 6, SEVENTH: 7, EIGHTH: 8, NINTH: 9, TENTH: 10, ELEVENTH: 11, TWELFTH: 12 };
-    const SCH = /^\s*\[?\s*(?:THE\s+)?(?:(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|ELEVENTH|TWELFTH)\s+SCHEDULE|(FORM|ANNEXURE|ANNEX|APPENDIX|SCHEDULE)[\s\-–:.]*(?:NO\.?\s*)?([A-Z]{1,3}\s?[-–]\s?[0-9IVXl]{1,4}|[0-9]{1,3}[A-Z]?(?:[-–.][0-9]+)?|[IVXl]{1,5}|[A-Z]))(?![A-Za-z0-9])/i;
-    const KIND = { FORM: 'Form', ANNEXURE: 'Annexure', ANNEX: 'Annexure', APPENDIX: 'Appendix', SCHEDULE: 'Schedule' };
+    const SCH = /^\s*\[?\s*(?:THE\s+)?(?:(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|ELEVENTH|TWELFTH)\s+SCHEDULE|(FORM|ANNEXURE|ANNEX|APPENDIX|SCHEDULE|APP)[\s\-–:.]*(?:NO\.?\s*)?([A-Z]{1,3}\s?[-–]\s?[0-9IVXl]{1,4}|[0-9]{1,3}[A-Z]?(?:[-–.][0-9]+)?|[IVXl]{1,5}|[A-Z]))(?![A-Za-z0-9])/i;
+    const KIND = { FORM: 'Form', ANNEXURE: 'Annexure', ANNEX: 'Annexure', APPENDIX: 'Appendix', SCHEDULE: 'Schedule', APP: 'Form' };   // APP-4: the Companies Regulations 2024 application formats
     // "IX", "9", "EE-II", "EE-2" all become one comparable key
     const nkey = (x) => {
       const u = String(x).replace(/l/g, 'I').toUpperCase().replace(/[\s\-–.]/g, '');
@@ -1015,7 +1015,7 @@ ${body}
       (a.schedules || []).forEach((x, k) => {
         const m = SCH.exec(x.title || '');
         const ty = m ? (m[1] ? 'Schedule' : KIND[m[2].toUpperCase()]) : 'Schedule';
-        const no = m ? (m[1] ? String(ORD[m[1].toUpperCase()]) : m[3].replace(/\s+/g, '').replace(/^([A-Za-z]+)[-–]/, '$1-')) : '';
+        const no = m ? (m[1] ? String(ORD[m[1].toUpperCase()]) : (m[2].toUpperCase() === 'APP' ? 'App-' : '') + m[3].replace(/\s+/g, '').replace(/^([A-Za-z]+)[-–]/, '$1-')) : '';
         const f = formFile(a.id, x, k);
         // a short title ("Form 9") gets what the form is for, from the first lines of its text
         // the form's printed name, from its first lines: skip fee notes, letterheads, serial-number and place/date lines and
