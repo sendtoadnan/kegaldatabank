@@ -11,7 +11,8 @@
  "aliases": [
   "STR",
   "STR 2006",
-  "Sales Tax Rules"
+  "Sales Tax Rules",
+  "Sales Tax Registration Rules"
  ],
  "lastAmended": "2026-07-31",
  "amendedUpToLabel": "31 July 2026",
@@ -6331,6 +6332,50 @@
   {
    "n": "18-15",
    "text": "Substituted for the word “Central” by Notification No. S.R.O. 307(I)/2008, dated 24th March, 2008, reported as PTCL 2008 St. 1822(ii)."
+  }
+ ],
+ "laterAmendments": [
+  {
+   "no": "S.R.O. 1498(I)/2026",
+   "date": "2026-09-04",
+   "title": "Amendments in Rule 29 and 39F of the Sales Tax Rules, 2006",
+   "id": "fbr-sro-202694139545556sro1498"
+  },
+  {
+   "no": "S.R.O. 1666(I)/2026",
+   "date": "2026-09-29",
+   "title": "Amendments in Sales Tax Rules, 2006",
+   "id": "fbr-sro-202693089244653sro1666dated29-09-2026"
+  },
+  {
+   "no": "S.R.O. 1663(I)/2026",
+   "date": "2026-09-29",
+   "title": "Amendments in the Sales Tax Rules, 2006 Chapter - VIAC (Faceless Audit and Assessment)",
+   "id": "fbr-sro-20269301395115613sro1663dated29-09-2026"
+  },
+  {
+   "no": "S.R.O. 2009(I)/2026",
+   "date": "2026-11-03",
+   "title": "Amendments in Chapter XIV-B, Sales Tax Rules, 2006",
+   "id": "fbr-sro-202611316115247857sro2009"
+  },
+  {
+   "no": "S.R.O. 2063(I)/2026",
+   "date": "2026-11-05",
+   "title": "Amendments in the Sales Tax Rules, 2006 - Accounting for Advance Payments against Supplies",
+   "id": "fbr-sro-202611512115850979sro2063dated5-11-2026"
+  },
+  {
+   "no": "S.R.O. 2085(I)/2026",
+   "date": "2026-11-05",
+   "title": "Amendments in Chapter VI-AC of Sales Tax Rules, 2006",
+   "id": "fbr-sro-202611517114337827sro2085"
+  },
+  {
+   "no": "S.R.O. 2134(I)/2026",
+   "date": "2026-11-18",
+   "title": "Amendments in Sales Tax Rules, 2006 (Faceless Appeals)",
+   "id": "fbr-sro-2026111817111726191sro2134"
   }
  ]
 }

@@ -717,7 +717,7 @@
    ]
   }
  ],
- "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables.Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes of the Gazette are not separated. Read into its regulations from the official PDF's text layer on 1 Dec 2026 (the words are unchanged; earlier shown page by page).",
+ "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes of the Gazette are not separated. Read into its regulations from the official PDF's text layer on 1 Dec 2026 (the words are unchanged; earlier shown page by page).",
  "sourcePdfUrl": "https://www.sbp.org.pk/assets/documents/laws_regulations/PRs-Microfinance-Banks-2025.pdf",
  "schedules": [
   {
@@ -1320,5 +1320,6 @@
    "name": "Guidelines for classification and provisioning of general loans"
   }
  ],
- "numbering": "codes"
+ "numbering": "codes",
+ "parent": "microfinance-institutions-ordinance-2001"
 }

@@ -94,8 +94,13 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
   // Each schedule, annexure and form shown as a PDF link also has its own PDF and Word file (tools/forms_export.py).
   const formsDir = path.join(ROOT, 'sources', 'forms');
   const formsIndex = fs.existsSync(path.join(formsDir, 'index.json')) ? JSON.parse(fs.readFileSync(path.join(formsDir, 'index.json'), 'utf8')) : {};
+  // the cut-out PDF/Word of a schedule, matched by its title (files are named "NN-<slug of the title>"), never by position alone:
+  // splitting or reordering an instrument's schedules would otherwise give a form another form's file (Companies Regulations 2024, 1 Dec 2026)
+  const formSlug = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || 'form';
+  const formFile = (id, x, k) => { const all = formsIndex[id] || {}; const want = formSlug(x.title); const byPos = all[String(k + 1)]; const base = (f) => String(f.pdf).split('/').pop().replace(/\.pdf$/, '').replace(/^\d+-/, ''); if (byPos && base(byPos) === want) return byPos; return Object.values(all).find((f) => base(f) === want) || null; };
   const byId = new Map(acts.map((a) => [a.id, a]));
-  const children = (id) => acts.filter((a) => a.parent === id);
+  // rules and regulations made under an Act (`parent`), and those a later Act continued as its own (`alsoUnder`, e.g. rules made under the repealed Companies Ordinance 1984 continue under s.509(2)(b) of the Companies Act 2017)
+  const children = (id) => acts.filter((a) => a.parent === id || (a.alsoUnder || []).includes(id));
   // the subject group of each instrument on the Index (our own arrangement): a law page lists its neighbours there
   const subjectGroups = JSON.parse(fs.readFileSync(path.join(dataDir || path.join(ROOT, 'data'), 'contents-groups.json'), 'utf8')).groups;
   const groupOf = new Map();
@@ -218,7 +223,7 @@ ${body}
   <p><strong>Disclaimer.</strong> Reference text is provided for convenience. Always confirm against the official Gazette or the issuing authority before relying on it in advice, pleadings or filings. Each instrument shows its verification status.</p>
   <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a> · <a href="${base}sources.html">Sources and checks</a></p>
   <div class="read-progress" aria-hidden="true"></div>
-  <a class="fab-top" href="#" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">↑</a>
+  <a class="fab-top" href="#" aria-label="Back to top">↑</a>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="${base}assets/app.js" defer></script>
@@ -444,6 +449,7 @@ ${body}
   for (const act of acts) {
     const base = '../../';
     const parent = act.parent ? byId.get(act.parent) : null;
+    const alsoParents = (act.alsoUnder || []).map((id) => byId.get(id)).filter(Boolean);
     const kids = children(act.id);
     const pdf = act.sourcePdf ? pdfHref(act, base) : null;
     const register = registerFor(act.id);
@@ -553,6 +559,7 @@ ${body}
       act.enacted ? ['Enacted / notified', e(act.enacted)] : null,
       ['Amended up to', act.amendedUpToLabel ? e(act.amendedUpToLabel) : 'Not stated'],
       parent ? ['Made under', `<a href="../${parent.id}/index.html">${e(parent.title)}</a>`] : null,
+      alsoParents.length ? ['Continued under', alsoParents.map((p2) => `<a href="../${p2.id}/index.html">${e(p2.title)}</a>`).join(', ')] : null,
       searchTermsFor(act).length ? ['Also found by', `${searchTermsFor(act).map(e).join(' · ')} <a class="small" href="../../search-guide.html">Search guide</a>`] : null,
       ['Source', `<a href="${e(act.source.url)}" rel="noopener" target="_blank">${e(act.source.name)}</a>`],
       pdf ? ['Official PDF', `<a href="${pdf}" target="_blank" rel="noopener">Open the source PDF</a>`] : null,
@@ -570,11 +577,15 @@ ${body}
         ? `<div class="notice ok"><strong>Verified</strong> against ${e(act.verification.against)} by ${e(act.verification.verifiedBy)} on ${e(act.verification.verifiedOn)}.</div>`
         : `<div class="notice warn"><strong>Unverified text.</strong> ${e(act.verification.note || 'This text has not yet been checked against an official source.')}</div>`;
     const caution = act.caution ? `<div class="notice warn"><strong>Note on this edition.</strong> ${e(act.caution)}</div>` : '';
+    // amending notifications newer than this text (tools/later_amendments.py): shown, linked, never worked in silently
+    const later = act.laterAmendments?.length
+      ? `<div class="notice warn later-amendments"><strong>Later amendments not yet worked into this text.</strong> The text on this page is the edition of ${e(act.amendedUpToLabel || act.lastAmended || 'the date shown')}; these notifications amend it and are in Notifications:<ul>${act.laterAmendments.map((x) => `<li><a href="${base}notifications.html?q=${encodeURIComponent(x.no || x.title)}">${e(x.no || 'Notification')}</a> (${e(x.date)}): ${e(x.title)}</li>`).join('')}</ul></div>`
+      : '';
     const sourceNotes = act.sourceNotes ? `<p class="muted small source-notes">${e(act.sourceNotes)}</p>` : '';
 
     const schedules = act.schedules?.length
       ? `<section class="schedules"><details class="part fold sched-group" id="schedules"><summary class="part-sum"><h2 class="part-heading">Schedules, annexures and forms</h2><span class="part-count">${act.schedules.length} item${act.schedules.length === 1 ? '' : 's'}</span></summary>${pdfScheds.length ? `<p class="muted small">Schedules are mostly tables, so they are shown as published in the official PDF.</p><ul class="act-list">${act.schedules
-          .map((x, k) => (x.text ? '' : `<li class="act-row" data-sched="${k}"><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${x.page}" target="_blank" rel="noopener"><span class="act-title">${e(x.title)}</span><span class="act-meta">Official PDF, page ${x.page}</span></a>${(() => { const f = formsIndex[act.id]?.[String(k + 1)]; return f ? `<span class="form-dl" role="group" aria-label="Download ${e(x.title)}"><a class="dl" href="${base}forms/${f.pdf}" download title="This form only, cut from the official PDF (${f.pages} page${f.pages === 1 ? '' : 's'})">PDF</a>${f.docx ? `<a class="dl" href="${base}forms/${f.docx}" download title="${f.docxNote === 'ocr' ? 'Word copy: text read by OCR from a scanned page, check it against the PDF' : 'Word copy made from the PDF; layout may differ slightly'}">Word${f.docxNote === 'ocr' ? ' (OCR)' : ''}</a>` : ''}</span>` : ''; })()}${Array.isArray(x.pageLinks) && x.pageLinks.length ? `<details class="page-links"><summary>${x.pageLinks.length} forms and parts, each opened at its page of the official PDF</summary><ul>${x.pageLinks.map((l) => `<li><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${l.page}" target="_blank" rel="noopener">${e(l.title)}</a> <span class="muted small">PDF p.${l.page}${l.to ? `–${l.to}` : ''}</span></li>`).join('')}</ul></details>` : ''}</li>`))
+          .map((x, k) => (x.text ? '' : `<li class="act-row" data-sched="${k}"><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${x.page}" target="_blank" rel="noopener"><span class="act-title">${e(x.title)}</span><span class="act-meta">Official PDF, page ${x.page}</span></a>${(() => { const f = formFile(act.id, x, k); return f ? `<span class="form-dl" role="group" aria-label="Download ${e(x.title)}"><a class="dl" href="${base}forms/${f.pdf}" download title="This form only, cut from the official PDF (${f.pages} page${f.pages === 1 ? '' : 's'})">PDF</a>${f.docx ? `<a class="dl" href="${base}forms/${f.docx}" download title="${f.docxNote === 'ocr' ? 'Word copy: text read by OCR from a scanned page, check it against the PDF' : 'Word copy made from the PDF; layout may differ slightly'}">Word${f.docxNote === 'ocr' ? ' (OCR)' : ''}</a>` : ''}</span>` : ''; })()}${Array.isArray(x.pageLinks) && x.pageLinks.length ? `<details class="page-links"><summary>${x.pageLinks.length} forms and parts, each opened at its page of the official PDF</summary><ul>${x.pageLinks.map((l) => `<li><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${l.page}" target="_blank" rel="noopener">${e(l.title)}</a> <span class="muted small">PDF p.${l.page}${l.to ? `–${l.to}` : ''}</span></li>`).join('')}</ul></details>` : ''}</li>`))
           .join('')}</ul>` : ''}${inlineScheds.length && act.schedulesNote ? `<p class="muted small">${e(act.schedulesNote)}</p>` : ''}${inlineScheds
           .map(([x, k]) => {
             const paras = renderParas(x.text, (t) => e(t));
@@ -608,11 +619,11 @@ ${body}
       <p><a class="btn" href="${pdf}" target="_blank" rel="noopener">${act.sourcePdfUrl ? "Open the PDF on the regulator's website" : 'Open the PDF in a new tab'}</a></p>`
       : '';
 
-    const nForms = Object.keys(formsIndex[act.id] || {}).length;
+    const nForms = (act.schedules || []).filter((x, k) => formFile(act.id, x, k)).length;
     const relPanel = `<aside class="rel-panel" id="related" aria-label="Related material">
       ${byLaw.has(act.id) ? '<section id="nf-panel"><h2>Notifications on this section</h2><p class="muted small" id="nf-panel-sec">Scroll to a section to see the notifications that act under or affect it.</p><div id="nf-panel-list"></div><p class="small"><a href="notifications.html">All notifications on this law</a></p></section>' : ''}
       ${(() => { const g = groupOf.get(act.id); if (!g) return ''; const sib = g.items.filter((id) => id !== act.id && byId.has(id) && !kids.some((k) => k.id === id) && !(parent && parent.id === id)); if (!sib.length) return ''; const li = (id) => `<li><a href="../${id}/index.html">${e(byId.get(id).title)}</a></li>`; return `<section class="rel-subject"><h2>More in ${e(g.name)}</h2><ul>${sib.slice(0, 8).map(li).join('')}</ul>${sib.length > 8 ? `<details class="rel-more"><summary>${sib.length - 8} more</summary><ul>${sib.slice(8).map(li).join('')}</ul></details>` : ''}<p class="small"><a href="../../contents.html#${g.id}">The whole subject on the Index</a></p></section>`; })()}
-      ${parent || kids.length ? `<section><h2>Related instruments</h2><ul>${parent ? `<li><span class="muted small">Made under</span><br><a href="../${parent.id}/index.html">${e(parent.title)}</a></li>` : ''}${kids.slice(0, 8).map((k) => `<li><a href="../${k.id}/index.html">${e(k.title)}</a></li>`).join('')}${kids.length > 8 ? `<li class="muted small">and ${kids.length - 8} more below</li>` : ''}</ul></section>` : ''}
+      ${parent || kids.length || alsoParents.length ? `<section><h2>Related instruments</h2><ul>${parent ? `<li><span class="muted small">Made under</span><br><a href="../${parent.id}/index.html">${e(parent.title)}</a></li>` : ''}${alsoParents.map((p2) => `<li><span class="muted small">Continued under</span><br><a href="../${p2.id}/index.html">${e(p2.title)}</a></li>`).join('')}${kids.slice(0, 8).map((k) => `<li><a href="../${k.id}/index.html">${e(k.title)}</a></li>`).join('')}${kids.length > 8 ? `<li class="muted small">and ${kids.length - 8} more below</li>` : ''}</ul></section>` : ''}
       ${register ? '<section><h2>Rules by section</h2><p class="small"><a href="related.html">Every rule, regulation and notification under this Act, section by section</a></p></section>' : ''}
       ${cmp ? `<section><h2>Earlier law</h2><p class="small"><a href="${cmp.otherId}.html">${e(cmp.otherTitle)}: matching sections</a><br><a href="${base}compare.html?a=${act.id}&amp;b=${cmp.otherId}">Open both side by side</a></p></section>` : ''}
       ${nForms ? `<section><h2>Forms</h2><p class="small"><a href="#schedules">${nForms} schedule${nForms === 1 ? '' : 's'}, annexure${nForms === 1 ? '' : 's'} and forms to download as PDF or Word</a></p></section>` : ''}
@@ -649,6 +660,8 @@ ${body}
       <details class="meta-wrap" id="about" open><summary>Details of this instrument</summary><dl class="meta">${meta}</dl></details>
       ${verification}
       ${caution}
+      ${later}
+      <p class="small insp-link"><a href="${base}inspector.html#i-${act.id}">Its history: when it was made, every amendment found, and repeal</a></p>
       ${sourceNotes}
       ${pdfOnly}
       ${act.parts.length ? `<div class="act-actions"><button type="button" class="btn" data-print>Print</button>${hasNotes(act) ? `
@@ -934,6 +947,7 @@ ${body}
       <a href="contents.html">All laws</a>
       <a href="notices.html">Notices</a>
       <a href="forms.html">Find a form</a>
+      <a href="inspector.html">Inspector</a>
       <a href="#changes">What changed</a>
       <h2 class="ws-side-h">My collections</h2>
       <ul class="ws-side-list" id="side-cols"></ul>
@@ -951,6 +965,7 @@ ${body}
       <ul class="tool-list">
         <li><a href="compare.html"><strong>Split reader and compare</strong><span>Two laws side by side, synchronised scrolling, inspector and highlighted differences</span></a></li>
         <li><a href="compare.html?a=companies-act-2017&amp;b=companies-ordinance-1984"><strong>Act 2017 against Ordinance 1984</strong><span>Each section beside the section it replaced</span></a></li>
+        <li><a href="inspector.html"><strong>Inspector</strong><span>The life of every law, rule and regulation: made, each amendment, repeal, and what needs action</span></a></li>
         <li><a href="forms.html"><strong>Find a form</strong><span>Every form, annexure, schedule and appendix of every law: type "Form 9" and choose</span></a></li>
         <li><a href="search.html"><strong>Search by meaning</strong><span>Describe it in your own words; runs on your device</span></a></li>
         <li><a href="notifications.html"><strong>Notifications</strong><span>${(notifRows.length || nNotices).toLocaleString('en')} S.R.O.s, circulars and notices, linked to the sections they act under</span></a></li>
@@ -984,8 +999,8 @@ ${body}
   {
     const ROMAN = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8, IX: 9, X: 10, XI: 11, XII: 12, XIII: 13, XIV: 14, XV: 15, XVI: 16, XVII: 17, XVIII: 18, XIX: 19, XX: 20 };
     const ORD = { FIRST: 1, SECOND: 2, THIRD: 3, FOURTH: 4, FIFTH: 5, SIXTH: 6, SEVENTH: 7, EIGHTH: 8, NINTH: 9, TENTH: 10, ELEVENTH: 11, TWELFTH: 12 };
-    const SCH = /^\s*\[?\s*(?:THE\s+)?(?:(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|ELEVENTH|TWELFTH)\s+SCHEDULE|(FORM|ANNEXURE|ANNEX|APPENDIX|SCHEDULE)[\s\-–:.]*(?:NO\.?\s*)?([A-Z]{1,3}\s?[-–]\s?[0-9IVXl]{1,4}|[0-9]{1,3}[A-Z]?(?:[-–.][0-9]+)?|[IVXl]{1,5}|[A-Z]))(?![A-Za-z0-9])/i;
-    const KIND = { FORM: 'Form', ANNEXURE: 'Annexure', ANNEX: 'Annexure', APPENDIX: 'Appendix', SCHEDULE: 'Schedule' };
+    const SCH = /^\s*\[?\s*(?:THE\s+)?(?:(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|ELEVENTH|TWELFTH)\s+SCHEDULE|(FORM|ANNEXURE|ANNEX|APPENDIX|SCHEDULE|APP)[\s\-–:.]*(?:NO\.?\s*)?([A-Z]{1,3}\s?[-–]\s?[0-9IVXl]{1,4}|[0-9]{1,3}[A-Z]?(?:[-–.][0-9]+)?|[IVXl]{1,5}|[A-Z]))(?![A-Za-z0-9])/i;
+    const KIND = { FORM: 'Form', ANNEXURE: 'Annexure', ANNEX: 'Annexure', APPENDIX: 'Appendix', SCHEDULE: 'Schedule', APP: 'Form' };   // APP-4: the Companies Regulations 2024 application formats
     // "IX", "9", "EE-II", "EE-2" all become one comparable key
     const nkey = (x) => {
       const u = String(x).replace(/l/g, 'I').toUpperCase().replace(/[\s\-–.]/g, '');
@@ -1003,8 +1018,8 @@ ${body}
       (a.schedules || []).forEach((x, k) => {
         const m = SCH.exec(x.title || '');
         const ty = m ? (m[1] ? 'Schedule' : KIND[m[2].toUpperCase()]) : 'Schedule';
-        const no = m ? (m[1] ? String(ORD[m[1].toUpperCase()]) : m[3].replace(/\s+/g, '').replace(/^([A-Za-z]+)[-–]/, '$1-')) : '';
-        const f = formsIndex[a.id]?.[String(k + 1)];
+        const no = m ? (m[1] ? String(ORD[m[1].toUpperCase()]) : (m[2].toUpperCase() === 'APP' ? 'App-' : '') + m[3].replace(/\s+/g, '').replace(/^([A-Za-z]+)[-–]/, '$1-')) : '';
+        const f = formFile(a.id, x, k);
         // a short title ("Form 9") gets what the form is for, from the first lines of its text
         // the form's printed name, from its first lines: skip fee notes, letterheads, serial-number and place/date lines and
         // bracketed references; take the heading (a run of capitals lines, or a line that opens like a form's name)
@@ -1083,6 +1098,7 @@ ${body}
       <a href="contents.html">All laws</a>
       <a href="notices.html">Notices</a>
       <a href="forms.html" aria-current="page">Find a form</a>
+      <a href="inspector.html">Inspector</a>
       <a href="workspace.html#changes">What changed</a>
     </nav>
     <section class="ws ws-main forms-page" aria-label="Find a form">
@@ -1104,6 +1120,76 @@ ${body}
   <script src="assets/forms.js" defer></script>`,
       })
     );
+  }
+
+  // ---------- Inspector: the life of every instrument (made → amended → repealed), from data/lifecycle.json ----------
+  {
+    const lcPath = path.join(dataDir || path.join(ROOT, 'data'), 'lifecycle.json');
+    const lc = fs.existsSync(lcPath) ? JSON.parse(fs.readFileSync(lcPath, 'utf8')) : { instruments: [] };
+    const byIdLc = new Map(lc.instruments.map((v) => [v.id, v]));
+    const lawBase = (a) => `acts/${a.id}/index.html`;
+    const title = (id) => (byId.get(id) ? byId.get(id).title : id);
+    const link = (id) => (byId.get(id) ? `<a href="${lawBase(byId.get(id))}">${e(title(id))}</a>` : e(id));
+    const fmt = (d) => { if (!d) return ''; const [y, m, dd] = d.split('-'); return dd ? `${+dd} ${['January','February','March','April','May','June','July','August','September','October','November','December'][+m - 1]} ${y}` : y; };
+    const STATE = { repealed: ['Repealed', 'bad'], amended: ['Amended', 'warn'], 'no amendment recorded': ['No amendment recorded', 'ok'] };
+    const SERIOUS = new Set(['repealed-shown-in-force', 'repeal-unexplained', 'replacement-missing', 'amendments-pending']);
+    const items = lc.instruments.filter((v) => byId.get(v.id)).sort((a, b) => a.title.localeCompare(b.title));
+    const cnt = (f) => items.filter(f).length;
+    const row = (v) => {
+      const [sl, sc] = STATE[v.state] || [v.state, ''];
+      const serious = v.issues.filter((i) => SERIOUS.has(i.code));
+      const events = [];
+      events.push(`<li class="t-made"><time>${e(fmt(v.made) || 'Date not recorded')}</time><span><strong>Made</strong>${v.number ? ` — ${e(v.number)}` : ''}${v.madeHow ? ` <span class="muted small">(${e(v.madeHow)})</span>` : ''}</span></li>`);
+      for (const x of v.amendments) {
+        if (x.sources.includes('later')) continue;
+        const what = x.kinds.filter((k) => k !== 'amended').join(', ') || 'amended';
+        const where = x.where.length ? ` · ${e(x.where.slice(0, 8).join(', '))}${x.where.length > 8 ? ` and ${x.where.length - 8} more` : ''}` : '';
+        const src = x.sources.map((s) => (s === 'in the text' ? 'noted in the text' : s === 'notification' ? 'notification held' : s)).join(', ');
+        events.push(`<li class="t-amend"><time>${e(fmt(x.date) || 'date not stated')}</time><span><strong>Amended by ${e(x.by)}</strong> <span class="muted">(${e(what)}${where})</span> <span class="t-src">${e(src)}</span></span></li>`);
+      }
+      events.push(`<li class="t-edition"><time>${e(fmt(v.editionDate) || '')}</time><span><strong>Text on this site</strong> — ${e(v.edition || 'edition not stated')}</span></li>`);
+      for (const x of v.amendments.filter((x) => x.sources.includes('later'))) events.push(`<li class="t-later"><time>${e(fmt(x.date))}</time><span><strong>Amended by ${e(x.by)}</strong> — not yet worked into the text on this site <a href="notifications.html?q=${encodeURIComponent(x.by)}">in Notifications</a></span></li>`);
+      for (const r of v.repealedBy.filter((r) => r.partial)) events.push(`<li class="t-amend"><time>${e(fmt(r.date))}</time><span><strong>Partly repealed</strong> by ${link(r.by)} (${e((byId.get(r.by)?.unit || 'section').toLowerCase())} ${e(r.provision)})</span></li>`);
+      if (v.status === 'repealed') {
+        const full = v.repealedBy.filter((r) => !r.partial);
+        events.push(`<li class="t-repeal"><time>${e(fmt(full[0]?.date || ''))}</time><span><strong>Repealed</strong>${full.length ? ` by ${full.map((r) => (r.by ? `${link(r.by)} (${e((byId.get(r.by)?.unit || 'section').toLowerCase())} ${e(r.provision)})` : e(r.text || ''))).join('; ')}` : ''}${v.replacedBy ? ` · replaced by ${link(v.replacedBy)}` : ''}</span></li>`);
+      }
+      const q = [v.title, v.number, v.id, ...v.amendments.map((x) => x.by)].join(' ').toLowerCase();
+      return `<details class="fold insp-item" id="i-${e(v.id)}" data-fold="closed" data-state="${e(v.state)}" data-issues="${e(v.issues.map((i) => i.code).join(' '))}" data-q="${e(q)}"><summary class="sched-sum"><span class="insp-sum"><span class="insp-t">${e(v.title)}</span> <span class="badge ${sc}">${sl}</span>${v.amendments.length ? ` <span class="muted small">${v.amendments.length} amending instrument${v.amendments.length === 1 ? '' : 's'}</span>` : ''}${serious.length ? ` <span class="badge bad">Needs action</span>` : ''}</span></summary>
+        <div class="insp-body">${serious.length ? `<ul class="insp-issues">${serious.map((i) => `<li>${e(i.text)}</li>`).join('')}</ul>` : ''}<ol class="insp-tl">${events.join('')}</ol>${v.replaces.length ? `<p class="small"><strong>Replaced or repealed:</strong> ${v.replaces.map(link).join(', ')}</p>` : ''}${v.issues.filter((i) => !SERIOUS.has(i.code)).length ? `<p class="muted small">${v.issues.filter((i) => !SERIOUS.has(i.code)).map((i) => e(i.text)).join(' · ')}</p>` : ''}<p class="small"><a href="${lawBase(byId.get(v.id))}">Read it</a></p></div></details>`;
+    };
+    write(
+      'inspector.html',
+      layout({
+        title: `Inspector — ${site.name}`,
+        description: 'The life of every law, rule and regulation in the library: when it was made, every amending instrument, and its repeal, with the evidence for each.',
+        base: '',
+        page: 'inspector',
+        body: `
+  <div class="ws-shell" id="ws">
+    <nav class="ws-side" aria-label="Workspace">
+      <a href="workspace.html">Dashboard</a>
+      <a href="compare.html">Split reader and compare</a>
+      <a href="contents.html">All laws</a>
+      <a href="notices.html">Notices</a>
+      <a href="forms.html">Find a form</a>
+      <a href="inspector.html" aria-current="page">Inspector</a>
+      <a href="workspace.html#changes">What changed</a>
+    </nav>
+    <section class="ws ws-main insp-page" aria-label="Inspector">
+      <header class="ws-head"><div><h1>Inspector</h1><p class="muted">The life of each of the ${items.length} laws, rules and regulations: when it was made, every amending instrument found, where the text on this site stands, amendments not yet worked in, and repeal. The evidence for each step is shown: an amendment note printed in the official text, an amending notification held in Notifications, or the repeal provision of another law. “No amendment recorded” means none was found in these sources, not that none exists. Checked ${e(fmt(lc.generated || ''))}.</p></div></header>
+      <ul class="stat-tiles stat-tiles-sm"><li><strong>${cnt((v) => v.status !== 'repealed')}</strong><span>in force</span></li><li><strong>${cnt((v) => v.state === 'amended')}</strong><span>amended</span></li><li><strong>${cnt((v) => v.state === 'no amendment recorded')}</strong><span>no amendment recorded</span></li><li><strong>${cnt((v) => v.state === 'repealed')}</strong><span>repealed</span></li><li><strong>${cnt((v) => v.issues.some((i) => SERIOUS.has(i.code)))}</strong><span>need action</span></li></ul>
+      <div class="insp-tools"><label class="sr-only" for="insp-q">Filter by name, number or amending instrument</label><input id="insp-q" class="idx-filter" type="search" placeholder="Filter by name, number or amending instrument (e.g. S.R.O. 1350)" autocomplete="off">
+        <div class="ff-types" role="group" aria-label="Show"><button type="button" class="chip" data-f="" aria-pressed="true">All</button><button type="button" class="chip" data-f="amended" aria-pressed="false">Amended</button><button type="button" class="chip" data-f="no amendment recorded" aria-pressed="false">No amendment recorded</button><button type="button" class="chip" data-f="repealed" aria-pressed="false">Repealed</button><button type="button" class="chip" data-f="!action" aria-pressed="false">Needs action</button><button type="button" class="chip" data-f="!pending" aria-pressed="false">Amendments not yet in the text</button></div>
+        <p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button> <span class="muted" id="insp-count" aria-live="polite"></span></p></div>
+      <div class="insp-list">${items.map(row).join('')}</div>
+      <p class="muted small">Made by <code>tools/lifecycle.py</code>; the full report with every instrument is in the repository (<code>docs/LIFECYCLE_REPORT.md</code>).</p>
+    </section>
+  </div>
+  <script src="assets/inspector.js" defer></script>`,
+      })
+    );
+    globalThis.__lifecycle = byIdLc;
   }
 
   // ---------- compare: two laws side by side ----------
@@ -1664,7 +1750,7 @@ ${body}
   }
 
   // ---------- screenshots of hand checks (served as /evidence/<file>) ----------
-  for (const f of fs.readdirSync(EVIDENCE_DIR)) if (/\.(png|jpe?g)$/i.test(f)) write(`evidence/${f}`, fs.readFileSync(path.join(EVIDENCE_DIR, f)));
+  for (const f of fs.readdirSync(EVIDENCE_DIR)) if (/\.(png|jpe?g|webp)$/i.test(f)) write(`evidence/${f}`, fs.readFileSync(path.join(EVIDENCE_DIR, f)));
 
   // ---------- static assets ----------
   const assetsDir = path.join(ROOT, 'src', 'assets');
@@ -1721,10 +1807,24 @@ ${body}
 
   // The service worker precaches the app shell and search index; instrument pages and PDFs
   // are cached as they are opened, so everything a reader has used stays available offline.
-  const precache = written.filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && !f.startsWith('assets/ai/') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && !f.startsWith('notifications/') && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
+  const precache = [...new Set(written)].filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && !f.startsWith('assets/ai/') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && !f.startsWith('notifications/') && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
   const version = crypto.createHash('sha256').update(precache.map((f) => f + fs.statSync(path.join(outDir, f)).size).join('|')).update(JSON.stringify(index)).digest('hex').slice(0, 12);
   const sw = fs.readFileSync(path.join(ROOT, 'src', 'sw.template.js'), 'utf8').replace('__VERSION__', version).replace('__PRECACHE__', JSON.stringify(precache.map((f) => `./${f}`)));
   write('sw.js', sw);
+
+  // Content-Security-Policy: scripts run only from this site or by the hash of each inline script on a page (no 'unsafe-inline' for scripts),
+  // so an injected script cannot run. Netlify reads `_headers` from the published folder; the hashes follow the pages automatically.
+  const inlineHashes = new Set();
+  for (const f of written) {
+    if (!f.endsWith('.html')) continue;
+    const html = fs.readFileSync(path.join(outDir, f), 'utf8');
+    for (const m of html.matchAll(/<script(?![^>]*\ssrc=)([^>]*)>([\s\S]*?)<\/script>/g)) {
+      if (/type="(application\/(ld\+)?json|importmap)"/.test(m[1])) continue;
+      inlineHashes.add(`'sha256-${crypto.createHash('sha256').update(m[2]).digest('base64')}'`);
+    }
+  }
+  const csp = `default-src 'self'; script-src 'self' ${[...inlineHashes].sort().join(' ')} 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'`;
+  fs.writeFileSync(path.join(outDir, '_headers'), `/*\n  Content-Security-Policy: ${csp}\n`);
 
   return { outDir, files: written, index, aiMissing };
 }

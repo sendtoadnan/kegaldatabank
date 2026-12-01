@@ -155,6 +155,7 @@ window.LDB_UR = {
   'Futures market': 'فیوچرز مارکیٹ',
   'Expand all parts': 'تمام حصے کھولیں',
   'Expand all': 'سب کھولیں',
+  'Inspector': 'جانچ',
   'Collapse all parts': 'تمام حصے بند کریں',
   'Contents': 'فہرست',
   'On this section': 'اس دفعہ پر',

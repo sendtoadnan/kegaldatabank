@@ -1,205 +1,232 @@
 {
- "_about": "What changed in the library, newest first. Shown on the Workspace page and the home page. Each entry: date (YYYY-MM-DD), kind (New | Updated | Checked | Forms), text, optional act (instrument id) to link to.",
- "entries": [
-  {
-   "date": "2026-12-01",
-   "kind": "Updated",
-   "text": "On every law page the schedules, annexures and forms now fold like the parts: Expand all and Collapse all open and close them, each one can be opened on its own, and laws with many forms (such as the Trade Marks Rules) show a short list of titles with their printed names. A link to a form from Find a form opens it directly. Expand all and Collapse all are now on every law page that has more than one section to fold, and on the Search guide."
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "Updated",
-   "text": "The State Bank's Prudential Regulations for SME Financing and for Microfinance Banks are now shown regulation by regulation (R-1, G-1, O-1 \u2026) instead of page by page. Find a form: the duplicate Trade Marks forms O-2 and O-3 are merged and 41 more Foreign Exchange Manual forms show their printed names. SECP Circular 7 of 2024 (overdue general meetings, section 147) now carries its number in Notifications, so the Companies Act register links to it. The Companies Act 2017 and NBFC Rules pages note the later changes SECP publishes separately."
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "Updated",
-   "text": "Five notices in Notifications opened a 'page not found' instead of their PDF (a Competition Commission notification, the EPZA eligibility criteria, the FMU AML Regulations 2015 and the AML/CFT Sanction Rules 2020): their PDFs are now on the site."
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "Updated",
-   "text": "Expand all / Collapse all now also open and close the parts in the Contents list beside the text, and the lists of rules under each law on the home page; the buttons keep working on parts that load later. On the published site a fault in the reader's tabs stopped these buttons (and the folding of long laws) on every law page with a Notifications tab; fixed."
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "Checked",
-   "text": "Every form, annexure, schedule and appendix name in Find a form was checked against its official PDF page (758 of 791 match word for word; the rest reviewed). 72 forms of the Foreign Exchange Manual's Appendix V, Copyright Board Forms A to I, 12 Geographical Indications forms and others now show their printed names; Form 89 of Appendix V was listed as Form 8. Items with no printed name show what they are used for, from the rule or section that sets them up."
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "Forms",
-   "text": "Find a form: 58 more schedules, annexures and appendices show the heading printed on their page (for example Anti-terrorism Act Third Schedule \u2014 Scheduled offences; Companies Act Third Schedule \u2014 Classification of companies; Companies Regulations, 2024 Annexure-O \u2014 Certificate of registration as an intermediary), and 40 names read earlier were corrected (words split in the PDF, letterheads, misread scans). Part letters such as SCHEDULE-II (B) now show in the list."
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "Forms",
-   "text": "Find a form: 61 more forms show their printed names, read from the official PDF pages (all the Patents Rules forms, most Trade Marks forms, the broker registration forms, sales tax return STR-28 and others). The Companies Regulations, 2024 and the regulations it repealed now cite S.R.O. 201(I)/2024, as printed in the official PDF."
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "Forms",
-   "text": "Companies Regulations, 2024: Form A and Forms 1 to 27 are now each on the page under their printed names (Form 9 is particulars of directors and officers). Thirteen instruments that later regulations repealed are now marked repealed, among them the Companies (General Provisions and Forms) Regulations, 2018, whose Form 29 is replaced by Form 9 of 2024. Find a form shows forms in use first, marks repealed forms with the form that replaced them, and gives 470 more forms their printed names",
-   "act": "companies-regulations-2024"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "Updated",
-   "text": "Search shows that it is working: download progress for the search index and the AI model, a spinner and placeholder rows while results load, the number of results and the time taken, a spelling suggestion and next steps when nothing matches, and a retry when the connection fails"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "Updated",
-   "text": "Section lists of the Companies Act now show every notice the Notifications hub links to the section (made under it or affecting it) with kind, number, date, draft/amended/withdrawn status and PDF; every law page lists the other instruments of its subject; four broken notice links fixed"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "Updated",
-   "text": "Companies Act 2017 sections no longer say \"not in library\" about circulars, directions and S.R.O.s that are in Notifications: the register now links to the library or to the Notifications record and PDF (131 entries: 27 library, 55 Notifications, 22 repealed, 27 still to find)"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "Forms",
-   "text": "Last forms audit items settled: Patents Rules forms P-1 to P-xx, buy-back schedules, unclaimed shares forms, demutualization forms, REIT and securitization schedules and a share registrars form added from the official PDFs; all other items checked and explained in docs/FORMS_AUDIT.md"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "New",
-   "text": "Find a form (in the Workspace): one box lists every form, annexure, schedule and appendix of every law; type Form 9, EE-2 or change of registered office and choose from the list"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Forms",
-   "text": "Forms and annexures that the official PDFs print but the site lacked are now on the site (Easy Exit Forms EE-II to EE-IV and forms of about 35 other regulations and rules); audit in docs/FORMS_AUDIT.md"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "New",
-   "text": "Export Processing Zones Authority added: the Ordinance 1980, Rules 1981, Customs EPZ Rules 1981, Private and Public Participated EPZ Rules 2023, the Authority's SROs and building by-laws, and its notifications linked to the sections they act under"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Updated",
-   "text": "Search by meaning now runs entirely from this site (no outside host); Compare opens faster; Ctrl/Cmd+F searches a whole long law; Income Tax Rules Part II return forms listed by PDF page"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Updated",
-   "text": "PSX Rule Book and CDC Regulations read into chapters and clauses; site audit: Lighthouse, axe and link checks, search layout shift fixed, Top link no longer inside a summary"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "New",
-   "text": "Every PDF-only law now has a reading version: the Prudential Regulations, SBP AML/CFT Regulations, Credit Bureau Regulations, SBP and PSX frameworks and short notifications are read page by page; Banking Companies Ordinance links to SBP's current file"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "New",
-   "text": "20 more PDF-only laws and rules now have a full section-by-section reading version read from the official PDF (Trade Marks Rules, Negotiable Instruments Act, Securities and Exchange Ordinance, Anti-Terrorism Act and others); the regulator's PDF stays linked"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Updated",
-   "text": "Workspace redesigned as a dashboard; IPO Pakistan's PDFs link to ipo.gov.pk and five IPO laws and rules now have a full section-by-section reading version; SECP laws page retired; Sources moved to the footer"
-  },
-  {
-   "date": "2026-11-29",
-   "text": "Competition Commission Appeal Rules, Investment Regulations and Public Sector Companies Rules 2013 verified (209 of 214); slips corrected from the official wording",
-   "kind": "Verified"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Updated",
-   "text": "Large laws open much faster: each later Part loads when opened; fonts served from this site; content security policy in force"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Updated",
-   "text": "FMU, CDC and IPO Pakistan notifications open on the regulator's own file and are linked to the sections they act under"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Checked",
-   "text": "Eight more laws and rules marked Verified (Court Rules 1997, CDC Regulations, Legal Advisers, Credit and Suretyship, Reporting and Disclosure, Independent Directors, CDC Establishment Rules, Oversight Regulations), and a Compare link on each section that replaced an earlier one",
-   "act": "companies-court-rules-1997"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Updated",
-   "text": "Every notification links to the regulator's own site; withdrawn and amended status; tariff codes searchable"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "New",
-   "text": "Notifications hub: 5,764 S.R.O.s, circulars and notices of FBR, SECP, PSX, CDC, FMU, the Competition Commission and IPO Pakistan, each linked to the section it was made under and the sections it affects; a Notifications tab on 89 laws and a panel beside each section"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Checked",
-   "text": "20 more laws and rules marked Verified against their official SECP or Competition Commission PDFs (word comparison; editor-declared), including the Competition Act 2010 and the Credit Rating Companies Regulations",
-   "act": "competition-act-2010"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Updated",
-   "text": "Long laws now open one part at a time, with a contents panel, position marker and a phone-friendly contents sheet; Workspace is now a dashboard with a split reader and compare tool"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "New",
-   "text": "Urdu interface (right to left), text size setting, saved searches, and offline copies for the Compare page"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "New",
-   "text": "CDC Regulations (master copy, October 2025) added as an official PDF",
-   "act": "cdc-regulations"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Checked",
-   "text": "Indian Companies Act, 1913 marked checked (editor confirmed it against an official PDF)",
-   "act": "companies-act-1913"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Forms",
-   "text": "Companies (Court) Rules, 1997: Appendix I now has all 146 pages (Forms 1 to 115) as PDF and Word",
-   "act": "companies-court-rules-1997"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "Updated",
-   "text": "Seven more schedules shown as text: AML Act, Modaraba Rules, Banking Companies Ordinance, ESOS Rules, Trade Marks Ordinance",
-   "act": "trade-marks-ordinance-2001"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "Forms",
-   "text": "Every schedule, annexure and form can be downloaded as PDF and Word"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "New",
-   "text": "Foreign Exchange Manual: Appendix III (36 State Bank notifications)",
-   "act": "foreign-exchange-manual"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "Updated",
-   "text": "Schedules with tables shown as real tables, words checked against the official PDF"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "New",
-   "text": "State Bank laws: Banking Companies Ordinance 1962, SBP Act 1956 and eleven more",
-   "act": "banking-companies-ordinance-1962"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "New",
-   "text": "Indian Companies Act, 1913 and the Companies Ordinance 1984 comparison",
-   "act": "companies-ordinance-1984"
-  }
- ]
+  "_about": "What changed in the library, newest first. Shown on the Workspace page and the home page. Each entry: date (YYYY-MM-DD), kind (New | Updated | Checked | Forms), text, optional act (instrument id) to link to.",
+  "entries": [
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "text": "Three parent laws added from Pakistan Code: the Companies (Appointment of Trustees) Act 1972, the Companies Profits (Workers Participation) Act 1968 and the Listed Companies Takeovers Ordinance 2002 (repealed by the Securities Act 2015), each with its rules grouped under it. A rule that a later Act continued as its own is now also listed under that Act (\"Continued under\"), for example the Companies Ordinance rules still in force under the Companies Act 2017.",
+      "act": "listed-companies-takeovers-ordinance-2002"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "New",
+      "text": "Debt Securities Trustees Regulations 2017 (S.R.O. 15(I)/2017, from SECP's own file; it repealed the 2012 Regulations, now marked repealed). Every rule and regulation is now listed under the law it is made under (132 grouped on the library page and shown as \"Made under\"). Securities and Exchange Rules 1971 and Buy-back of Shares Rules 1999 checked against SECP's PDFs. The Inspector shows when each law was made (its date, or at least its year) and search finds \"S.R.O. 1350\" written with or without dots.",
+      "act": "debt-securities-trustees-regulations-2017"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "New",
+      "text": "21 more laws, rules and regulations: the Customs Rules 2001 (FBR, to 31 July 2026), the ICT (Tax on Services) Ordinance 2001 with its Schedule tables, the Sales Tax Special Procedure Rules 2007, Baggage Rules 2006, the Customs and Inland Revenue Reward Rules, the EOU and SME Rules 2008, the DNFBPs Regulations 2020, the Sharing of Declaration of Assets of Civil Servants Rules 2023, and, kept for earlier periods, the Tracking and Monitoring of Cargo Rules 2012 and nine repealed SECP instruments (Companies (General Provisions and Forms) Rules 1985, Takeovers 2008, REIT 2008 and 2015, SEC (Insurance) Rules 2002, Registration Offices 2003, Further Issue of Shares 2018, CCG 2017, AML/CFT 2018). Not yet checked line by line."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "New",
+      "text": "Inspector (Workspace → Inspector): the life of each of the 220 laws, rules and regulations as a timeline — when it was made, every amending instrument found (with the provisions it touched and where the evidence is), where the text on this site stands, amendments not yet worked in, and its repeal and replacement. Every law page links to its history. The check found two instruments shown as in force although another law repeals them (the Underwriters Rules, 2015 and the Securities and Exchange Ordinance, 1969): both corrected."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "Updated",
+      "text": "Forms and amendments brought up to date. Companies Regulations, 2024: Form A and Form 9 in the new formats SECP published on 7 August 2026 (head-office address, WhatsApp number, turnover, employees by gender); the application formats App-1 to App-6 with their appendices added, including App-4 Appendix-C, the auditors' certificate now used for easy exit; amendments of 22 July 2025 (S.R.O. 1350(I)/2025) and 26 October 2026 (S.R.O. 1974(I)/2026) worked in. The Companies (Easy Exit) Regulations, 2014 and the Companies (Registration Offices) Regulations, 2018 are marked repealed; the 2014 Easy Exit forms show the 2015 amendment (S.R.O. 846(I)/2015). Modaraba Regulations, 2021 updated to SECP's edition of 24 January 2024; Auditors (Reporting Obligations) Regulations, 2018 to 4 December 2025. Income Tax Rules, Sales Tax Rules and Federal Excise Rules pages list the FBR notifications issued after their latest consolidated editions. Every SECP list (1,159 notifications, 121 circulars, 51 directives, 52 guidelines) was checked against the library: 7 missing documents added."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "Updated",
+      "text": "On every law page the schedules, annexures and forms now fold like the parts: Expand all and Collapse all open and close them, each one can be opened on its own, and laws with many forms (such as the Trade Marks Rules) show a short list of titles with their printed names. A link to a form from Find a form opens it directly. Expand all and Collapse all are now on every law page that has more than one section to fold, and on the Search guide."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "Updated",
+      "text": "The State Bank's Prudential Regulations for SME Financing and for Microfinance Banks are now shown regulation by regulation (R-1, G-1, O-1 …) instead of page by page. Find a form: the duplicate Trade Marks forms O-2 and O-3 are merged and 41 more Foreign Exchange Manual forms show their printed names. SECP Circular 7 of 2024 (overdue general meetings, section 147) now carries its number in Notifications, so the Companies Act register links to it. The Companies Act 2017 and NBFC Rules pages note the later changes SECP publishes separately."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "Updated",
+      "text": "Five notices in Notifications opened a 'page not found' instead of their PDF (a Competition Commission notification, the EPZA eligibility criteria, the FMU AML Regulations 2015 and the AML/CFT Sanction Rules 2020): their PDFs are now on the site."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "Updated",
+      "text": "Expand all / Collapse all now also open and close the parts in the Contents list beside the text, and the lists of rules under each law on the home page; the buttons keep working on parts that load later. On the published site a fault in the reader's tabs stopped these buttons (and the folding of long laws) on every law page with a Notifications tab; fixed."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "Checked",
+      "text": "Every form, annexure, schedule and appendix name in Find a form was checked against its official PDF page (758 of 791 match word for word; the rest reviewed). 72 forms of the Foreign Exchange Manual's Appendix V, Copyright Board Forms A to I, 12 Geographical Indications forms and others now show their printed names; Form 89 of Appendix V was listed as Form 8. Items with no printed name show what they are used for, from the rule or section that sets them up."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "Forms",
+      "text": "Find a form: 58 more schedules, annexures and appendices show the heading printed on their page (for example Anti-terrorism Act Third Schedule — Scheduled offences; Companies Act Third Schedule — Classification of companies; Companies Regulations, 2024 Annexure-O — Certificate of registration as an intermediary), and 40 names read earlier were corrected (words split in the PDF, letterheads, misread scans). Part letters such as SCHEDULE-II (B) now show in the list."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "Forms",
+      "text": "Find a form: 61 more forms show their printed names, read from the official PDF pages (all the Patents Rules forms, most Trade Marks forms, the broker registration forms, sales tax return STR-28 and others). The Companies Regulations, 2024 and the regulations it repealed now cite S.R.O. 201(I)/2024, as printed in the official PDF."
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "Forms",
+      "text": "Companies Regulations, 2024: Form A and Forms 1 to 27 are now each on the page under their printed names (Form 9 is particulars of directors and officers). Thirteen instruments that later regulations repealed are now marked repealed, among them the Companies (General Provisions and Forms) Regulations, 2018, whose Form 29 is replaced by Form 9 of 2024. Find a form shows forms in use first, marks repealed forms with the form that replaced them, and gives 470 more forms their printed names",
+      "act": "companies-regulations-2024"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "Updated",
+      "text": "Search shows that it is working: download progress for the search index and the AI model, a spinner and placeholder rows while results load, the number of results and the time taken, a spelling suggestion and next steps when nothing matches, and a retry when the connection fails"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "Updated",
+      "text": "Section lists of the Companies Act now show every notice the Notifications hub links to the section (made under it or affecting it) with kind, number, date, draft/amended/withdrawn status and PDF; every law page lists the other instruments of its subject; four broken notice links fixed"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "Updated",
+      "text": "Companies Act 2017 sections no longer say \"not in library\" about circulars, directions and S.R.O.s that are in Notifications: the register now links to the library or to the Notifications record and PDF (131 entries: 27 library, 55 Notifications, 22 repealed, 27 still to find)"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "Forms",
+      "text": "Last forms audit items settled: Patents Rules forms P-1 to P-xx, buy-back schedules, unclaimed shares forms, demutualization forms, REIT and securitization schedules and a share registrars form added from the official PDFs; all other items checked and explained in docs/FORMS_AUDIT.md"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "New",
+      "text": "Find a form (in the Workspace): one box lists every form, annexure, schedule and appendix of every law; type Form 9, EE-2 or change of registered office and choose from the list"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Forms",
+      "text": "Forms and annexures that the official PDFs print but the site lacked are now on the site (Easy Exit Forms EE-II to EE-IV and forms of about 35 other regulations and rules); audit in docs/FORMS_AUDIT.md"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "New",
+      "text": "Export Processing Zones Authority added: the Ordinance 1980, Rules 1981, Customs EPZ Rules 1981, Private and Public Participated EPZ Rules 2023, the Authority's SROs and building by-laws, and its notifications linked to the sections they act under"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Updated",
+      "text": "Search by meaning now runs entirely from this site (no outside host); Compare opens faster; Ctrl/Cmd+F searches a whole long law; Income Tax Rules Part II return forms listed by PDF page"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Updated",
+      "text": "PSX Rule Book and CDC Regulations read into chapters and clauses; site audit: Lighthouse, axe and link checks, search layout shift fixed, Top link no longer inside a summary"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "New",
+      "text": "Every PDF-only law now has a reading version: the Prudential Regulations, SBP AML/CFT Regulations, Credit Bureau Regulations, SBP and PSX frameworks and short notifications are read page by page; Banking Companies Ordinance links to SBP's current file"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "New",
+      "text": "20 more PDF-only laws and rules now have a full section-by-section reading version read from the official PDF (Trade Marks Rules, Negotiable Instruments Act, Securities and Exchange Ordinance, Anti-Terrorism Act and others); the regulator's PDF stays linked"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Updated",
+      "text": "Workspace redesigned as a dashboard; IPO Pakistan's PDFs link to ipo.gov.pk and five IPO laws and rules now have a full section-by-section reading version; SECP laws page retired; Sources moved to the footer"
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Competition Commission Appeal Rules, Investment Regulations and Public Sector Companies Rules 2013 verified (209 of 214); slips corrected from the official wording",
+      "kind": "Verified"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Updated",
+      "text": "Large laws open much faster: each later Part loads when opened; fonts served from this site; content security policy in force"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Updated",
+      "text": "FMU, CDC and IPO Pakistan notifications open on the regulator's own file and are linked to the sections they act under"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Checked",
+      "text": "Eight more laws and rules marked Verified (Court Rules 1997, CDC Regulations, Legal Advisers, Credit and Suretyship, Reporting and Disclosure, Independent Directors, CDC Establishment Rules, Oversight Regulations), and a Compare link on each section that replaced an earlier one",
+      "act": "companies-court-rules-1997"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Updated",
+      "text": "Every notification links to the regulator's own site; withdrawn and amended status; tariff codes searchable"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "New",
+      "text": "Notifications hub: 5,764 S.R.O.s, circulars and notices of FBR, SECP, PSX, CDC, FMU, the Competition Commission and IPO Pakistan, each linked to the section it was made under and the sections it affects; a Notifications tab on 89 laws and a panel beside each section"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Checked",
+      "text": "20 more laws and rules marked Verified against their official SECP or Competition Commission PDFs (word comparison; editor-declared), including the Competition Act 2010 and the Credit Rating Companies Regulations",
+      "act": "competition-act-2010"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Updated",
+      "text": "Long laws now open one part at a time, with a contents panel, position marker and a phone-friendly contents sheet; Workspace is now a dashboard with a split reader and compare tool"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "New",
+      "text": "Urdu interface (right to left), text size setting, saved searches, and offline copies for the Compare page"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "New",
+      "text": "CDC Regulations (master copy, October 2025) added as an official PDF",
+      "act": "cdc-regulations"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Checked",
+      "text": "Indian Companies Act, 1913 marked checked (editor confirmed it against an official PDF)",
+      "act": "companies-act-1913"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Forms",
+      "text": "Companies (Court) Rules, 1997: Appendix I now has all 146 pages (Forms 1 to 115) as PDF and Word",
+      "act": "companies-court-rules-1997"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "Updated",
+      "text": "Seven more schedules shown as text: AML Act, Modaraba Rules, Banking Companies Ordinance, ESOS Rules, Trade Marks Ordinance",
+      "act": "trade-marks-ordinance-2001"
+    },
+    {
+      "date": "2026-11-28",
+      "kind": "Forms",
+      "text": "Every schedule, annexure and form can be downloaded as PDF and Word"
+    },
+    {
+      "date": "2026-11-27",
+      "kind": "New",
+      "text": "Foreign Exchange Manual: Appendix III (36 State Bank notifications)",
+      "act": "foreign-exchange-manual"
+    },
+    {
+      "date": "2026-11-27",
+      "kind": "Updated",
+      "text": "Schedules with tables shown as real tables, words checked against the official PDF"
+    },
+    {
+      "date": "2026-11-23",
+      "kind": "New",
+      "text": "State Bank laws: Banking Companies Ordinance 1962, SBP Act 1956 and eleven more",
+      "act": "banking-companies-ordinance-1962"
+    },
+    {
+      "date": "2026-11-22",
+      "kind": "New",
+      "text": "Indian Companies Act, 1913 and the Companies Ordinance 1984 comparison",
+      "act": "companies-ordinance-1984"
+    }
+  ]
 }

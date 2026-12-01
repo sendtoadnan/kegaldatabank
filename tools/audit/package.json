@@ -1,0 +1,11 @@
+{
+  "name": "kegaldatabank-audit",
+  "private": true,
+  "type": "module",
+  "description": "Site audit tools (kept apart so the site build stays dependency-free): Lighthouse, axe-core, puppeteer-core with the installed Chrome.",
+  "dependencies": {
+    "axe-core": "4.10.2",
+    "lighthouse": "12.6.1",
+    "puppeteer-core": "24.10.2"
+  }
+}

@@ -26,7 +26,18 @@ act_path = ROOT / "data/acts" / f"{iid}.json"
 act = json.loads(act_path.read_text())
 pdf = ROOT / "sources/pdf" / act["sourcePdf"]
 
+def layer_text():
+    """The PDF's own text layer, in the OCR file's page format, when it has one (exact words, no recognition errors)."""
+    import fitz
+    doc = fitz.open(pdf); pages_t = [pg.get_text() for pg in doc]
+    with_text = sum(1 for t in pages_t if len(t.strip()) > 200)
+    if "--ocr" in sys.argv or with_text < 0.8 * len(pages_t): return None
+    return "".join(f"<<<page {i + 1}>>>\n{t}\n" for i, t in enumerate(pages_t))
+
+LAYER = layer_text()
+
 def ocr_text():
+    if LAYER is not None: return LAYER
     out = CACHE / "pdftext" / f"{iid}.txt"
     if out.exists(): return out.read_text()
     binp = CACHE / "ocrpdf"
@@ -295,8 +306,11 @@ if APPLY and ok:
     miss = sorted(set(range(1, max(nums) + 1)) - set(nums)) if nums else []
     if miss: act["numberingGaps"] = miss
     gaptxt = (" Not found in the scan, check the PDF: " + ", ".join(gaps) + ".") if gaps else ""
-    pagesnote = " Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables." if "--pages" in sys.argv else ""
-    act["caution"] = pagesnote + "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes of the Gazette are not separated." + gaptxt
-    act["verification"] = {"status": "verified", "against": "the regulator's own PDF (%s), read into sections by text recognition on 29 Nov 2026; the PDF remains the authority and is linked on every provision" % (act.get("sourcePdfUrl") or act["sourcePdf"]), "verifiedBy": "Editor (declared; read by Claude from the official PDF)", "verifiedOn": "2026-11-29"}
+    pagesnote = " Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. " if "--pages" in sys.argv else ""
+    act["caution"] = pagesnote + ("Text taken from the official PDF's own text layer" if LAYER is not None else "Text read from the official PDF by text recognition (the PDF is a scan)") + ": check it against the PDF, linked on each provision, before quoting. Footnotes are not separated." + gaptxt
+    if (act.get("verification") or {}).get("status") != "verified":   # a new instrument stays Unverified until a person checks it
+        act["verification"] = {"status": "unverified", "note": "Read from the official PDF by tools/pdf_to_sections.py; not yet checked line by line."}
+    else:
+        act["verification"] = {"status": "verified", "against": "the regulator's own PDF (%s), read into sections by text recognition on 29 Nov 2026; the PDF remains the authority and is linked on every provision" % (act.get("sourcePdfUrl") or act["sourcePdf"]), "verifiedBy": "Editor (declared; read by Claude from the official PDF)", "verifiedOn": "2026-11-29"}
     act_path.write_text(json.dumps(act, ensure_ascii=False, indent=1) + "\n")
     print("written", act_path.name)

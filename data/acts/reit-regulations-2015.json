@@ -1,0 +1,1708 @@
+{
+ "id": "reit-regulations-2015",
+ "title": "Real Estate Investment Trust Regulations, 2015",
+ "number": "S.R.O. 328(I)/2015",
+ "type": "regulations",
+ "unit": "Regulation",
+ "categories": [
+  "corporate"
+ ],
+ "aliases": [
+  "REIT Regulations 2015",
+  "Reits Regulations 2015"
+ ],
+ "enacted": "2015-04-16",
+ "amendedUpToLabel": "SECP consolidated copy",
+ "status": "repealed",
+ "source": {
+  "name": "Securities and Exchange Commission of Pakistan",
+  "url": "https://www.secp.gov.pk"
+ },
+ "sourcePdf": "reit-regulations-2015.pdf",
+ "verification": {
+  "status": "verified",
+  "against": "the regulator's own file (downloaded from the official site), read into provisions by Claude on 1 Dec 2026; the official file remains the authority and is linked",
+  "verifiedBy": "Editor (declared; official download read by Claude)",
+  "verifiedOn": "2026-12-02"
+ },
+ "preamble": "",
+ "parts": [
+  {
+   "heading": "Chapter I",
+   "sections": [
+    {
+     "no": "1",
+     "title": "Short title and commencement",
+     "page": 1,
+     "text": [
+      "(1) These Regulations shall be called the Real Estate Investment Trust Regulations, 2015.",
+      "(2) They shall come into force at once."
+     ]
+    },
+    {
+     "no": "2",
+     "title": "Definitions",
+     "page": 1,
+     "text": [
+      "(1) In these Regulations, unless there is anything repugnant in the subject or context,-",
+      ">(ia) “Act” means the Companies Act, 2017(XIX of 2017);",
+      ">(ib) “Borrowing” for the purpose of these Regulations, means funds received from financial institutions with an obligation to pay back these funds;",
+      ">>{fn:1-1}[(i) “Business Plan” as required in the case of Non-PPP REITs, includes, -",
+      ">(a) a document containing the value of the Real Estate as determined by the Valuers applying all the approaches as defined in Schedule VI to these Regulations;",
+      ">(b) set of detailed workings (principally driven by the project specific cash flows) determining the viability parameters, business, financial, legal aspects, arrangement of capital for implementation of the plan, possible eventualities defining critical stages, risks and exit strategies; and",
+      ">(c) basis for computing settlement values at various stages of project development and highlighting the percentage of construction cost to be financed through Customer Advances, the amount of Customer Advances, mode of sale or partial sale of property including its timeline along with sales collection, installment plan which also highlights the amount of the last installment payable at the time of giving possession;]",
+      ">>(ii) “Commission” means the Securities and Exchange Commission of Pakistan established under section 3 of the Securities and Exchange Commission of Pakistan Act, 1997 (XLII of 19h97);",
+      ">{fn:2-1}[(iia) “Central Depository” means a central depository as defined in the Securities Act, 2015;]",
+      ">{fn:2-2}[(iib) “Commercial Operations Date” shall, in the case of each PPP REIT Scheme, be determined in accordance with the Concession Agreement;]",
+      ">{fn:2-3}[(iic) Concession Agreement” means an agreement entered into between the Implementing Agency and the PPP REIT Scheme for a PPP Project by whatsoever name called or referred in the applicable PPP laws;]",
+      ">>{fn:2-4}[(iii) “Customer Advances” means the value to be received by the REIT Scheme in advance against sale/transfer of the Real Estate or Infrastructure, as the case maybe, or a part thereof or any interest therein;]",
+      ">>{fn:2-5}[(iv) “Developmental REIT Scheme” means a Non-PPP REIT Scheme established for investment in one or more Non-PPP Projects with the object of development, construction, refurbishment, rehabilitation, management and/or operation of such Real Estate for industrial, commercial, residential purpose or a combination thereof;]",
+      ">>(v) “Development Advisor” means a single entity or a consortium of entities (duly registered or licensed with their respective professional body/association/council, etc.) that can undertake the planning, design, costing, scheduling, contract preparation, coordination and supervision of a Developmental REIT Scheme;",
+      ">{fn:2-6}[(va) “Financial Close” means: (i) for the purpose of a Non-PPP REIT Scheme, the stage when all investment and financing arrangements have been made and funds have been received as per the Business Plan; and (ii) in the case of a PPP REIT Scheme, means the stage at which all investment and financing arrangements have been executed and all conditions precedent for initial disbursement of funds have been satisfied/waived/deferred and funding for the PPP Project can immediately be disbursed to the PPP REIT Scheme on agreed terms and conditions;]",
+      ">{fn:2-7}(vb) Omitted",
+      ">>{fn:2-8}(vi) Omitted {fn:3-1}[(vii) “Fit and Proper Criteria” means the criteria as provided in Schedule VIII to these Regulations for promoters, directors and Key Executives of an RMC as specified by the Commission from time to time;]",
+      "(viii) “Form” means forms annexed to these Regulations;",
+      ">>{fn:3-2}[(ix) “Hybrid REIT Scheme” means a Non-PPP REIT Scheme, which has a developmental component as well as a rental component;]",
+      ">(ixa) “Information Memorandum “means a document containing minimum information as specified in Schedule IV-A;",
+      "{fn:3-3}[(ixaa) “Implementing Agency” means any of the line ministries, divisions, attached departments, executive departments, sub-ordinate offices, body corporate, autonomous body of the Federal Government or Provincial Government, or any organization or corporation owned or controlled by the Federal Government or Provincial Government;]",
+      ">{fn:3-4}[(ixb) “Independent Consultant” means an independent auditor, independent engineer (duly registered or licensed with their respective professional body/association/council, etc.) or such other consultant(s) by whatsoever named called as envisaged in a Concession Agreement or if not provided for in a Concession Agreement, a consultant(s), hired by an RMC for a PPP REIT Scheme;]",
+      ">{fn:3-5}[(ixc) “Infrastructure” includes physical infrastructure having permanent structures, such as bridges, tunnels, roadbeds, railroad tracks, transmission lines, pipelines, storage structures, ports, airports etc. or interest or part of an interest in infrastructure;]",
+      ">>(x) “IPO” means initial public offering of {fn:3-6}[Units] of a REIT Scheme;",
+      ">>(xi) “Key Executives” includes the chief executive officer, chief operating officer, chief financial officer, chief accounting officer, company secretary, internal auditor and the compliance officer irrespective of their designations;",
+      ">>(xii) “Listed” in relation to securities or Units means securities or Units which have been allowed to be traded on a registered stock exchange in Pakistan;",
+      "(xiii) “NAV of a Unit” means the Net Assets of {fn:3-7}[a] REIT Scheme divided by the number of [outstanding Units] at any given date;",
+      ">>(xiv) “NBFC” means a non-banking finance company incorporated and licensed by the Commission;",
+      "{fn:4-1}[(xiva) “Non-PPP Project” means a project relating to development, construction, rehabilitation, refurbishment, maintenance and/or operation of any Real Estate situated on a single or multiple site involving exclusive ownership, lease, utilities, and easement rights in accordance with law but excludes any projects undertaken or proposed to be undertaken in the public-private partnership mode pursuant to the PPP Laws;]",
+      "{fn:4-2}[(xivb) “Non-PPP REIT Scheme” means a closed end trust fund registered under these Regulations for investment in Non-PPP Projects either directly or through Special Purpose Vehicles (but excludes any REIT Scheme set up or proposed to be set up for carrying on a PPP Project;]",
+      ">>(xv) “Net Assets” means difference between {fn:4-3}[the] value of assets and liabilities of a REIT Scheme as given in the balance sheet at any given date;",
+      ">>(xvi) “Offering Document” means a document containing information specified in these Regulations, in order to invite the public to buy Units;",
+      "{fn:4-4}[(xvii) “Ordinance” means the Companies Ordinance, 1984 (XLVII of 1984);]",
+      "{fn:4-5}[(xviii) “PPP Laws” means the Public Private Partnership Authority Act, 2017, the Punjab Public Private Partnership Act, 2019, the Sindh Public Private Partnership Act, 2010, the Khyber Pakhtunkhwa Public Private Partnership Act, 2020, and the Balochistan Public Private Partnership Act, 2018, including any rules or Regulations issued thereunder, and the Naya Pakistan Housing and Development Authority (Public Private Partnership) Regulations, 2020, as may be amended or replaced from time to time including any re-enactments thereof;]",
+      "{fn:4-6} [(xix) “PPP Project” means a project relating to development, construction, rehabilitation, refurbishment, maintenance and/or operation of Infrastructure undertaken under the public-private partnership mode pursuant to, and in accordance with, the applicable PPP Laws and excludes a Non-PPP Project;]",
+      "{fn:4-7}[(xixa) “PPP Project Agreements” means agreements between the PPP REIT Scheme and other entity or entities for the development, construction, refurbishment, rehabilitation, maintenance and/or operation of the PPP Project and excludes a Non-PPP Project;]",
+      ">{fn:4-8}[(xib) “PPP REIT Scheme” means a closed-end trust fund set up under the applicable trust laws and registered under these Regulations for undertaking a PPP Project;]",
+      ">{fn:5-1}[(xic) “PPP Sponsor(s)” means sponsor(s) that submit the bid for a PPP Project;]",
+      ">>{fn:5-2}[(xx) “Pre-IPO Investors” for the purpose of these Regulations means:",
+      ">(a) financial institutions as defined in the Companies Act, 2017 (XIX of 2017);",
+      ">(b) securities broker as defined in the Securities Act, 2015 (III of 2015);",
+      ">(c) individuals investing an amount not less than Rupees three (3) million; and/or",
+      ">(d) companies whose memorandum allow such investment.”]",
+      ">{fn:5-3}[(xxa) “Private Investor\", for the purpose of these Regulations, means a person excluding charitable trusts, societies and not-for-profit organizations, which alone offers a minimum of twenty (20) million rupees for investment in a REIT Scheme and furnishes a declaration to the RMC that it completely understands all the risks of investment in a REIT Scheme;]",
+      ">{fn:5-4}[(xxb) “Property Manager” means (in the case of a Rental REIT Scheme or rental portion of a Hybrid REIT Scheme) a person appointed by the RMC to manage and maintain the Real Estate;]",
+      ">>(xxi) “Real Estate” means land and includes; anything fixed, immovable, or permanently attached to it such as buildings, walls, fixtures, improvements, roads, trees, shrubs, fences, sewers, structures, and utility systems, etc. and all rights and interests therein, whether the interests are freehold or leasehold, as specified by the RMC;",
+      "(xxia) “REIT Accountant” means an accounting firm appointed by the Trustee, in a Developmental REIT Scheme;",
+      "(xxii) “Register” means the register of Unit Holders;",
+      "(xxiii) “Regulations” means the Real Estate Investment Trust Regulations, 2015;",
+      "{fn:5-5}[(xxiv) “REIT Assets” means,-",
+      ">>(i) in the case of a Non-PPP REIT Scheme, all Real Estate and other assets moveable or immoveable of the REIT Scheme, which include investment in SPV acquired in the name of the Trustee of a REIT scheme; and",
+      ">>(ii) in the case of a PPP REIT Scheme means interest in or right over moveable and/or immoveable assets acquired and/or developed in the name of or by a PPP REIT Scheme;]",
+      ">>{fn:6-1}[(xxv) “REIT Fund” means,-",
+      ">(a) in the case of Rental REIT Scheme, the monetary value of a REIT Scheme, which shall be equal to the value of Real Estate together with all taxes and charges attached with the transfer of such Real Estate plus all preliminary expenses incurred in the process of establishing and registering the REIT Scheme;",
+      ">(b) in the case of Developmental REIT Scheme, the monetary value of a REIT Scheme, which shall be comprising of the Real Estate together with all taxes and charges attached with the transfer of such Real Estate plus all preliminary expenses incurred in the process of establishing and registering the REIT Scheme and a percentage of construction costs as determined by RMC and disclosed in the Business Plan;",
+      ">(c) in the case of a PPP REIT Scheme, the monetary value of a PPP REIT Scheme, together with all preliminary expenses incurred in the process of establishing and registering the PPP REIT Scheme as well as all costs and expenses relating to development, construction, rehabilitation, refurbishment, maintenance and/or operation of the PPP Project as disclosed in the Concession Agreement, Information Memorandum and/or Offering Document;]",
+      "(xxvi) “REIT Management Services” means services provided by an RMC for the management of a REIT Scheme in accordance with these Regulations;",
+      "{fn:6-2}[(xxvii) “REIT Scheme” means a Non-PPP REIT Scheme and a PPP REIT Scheme;]",
+      "{fn:6-3}[(xxviii) “Retail Investor” means any investor who participates in a public offering of Units other than the RMC, any Strategic investor, Private Investor or Pre-IPO Investor;]",
+      "(xxix) “Rental REIT Scheme” means a {fn:6-4}[Non-PPP] REIT Scheme established with the object of making investment in industrial, commercial or residential Real Estate with the purpose of generating rental income from it;",
+      ">(xxx) “RMC” means a duly incorporated public limited company which has been licensed by the Commission under the Rules to undertake REIT Management Services;",
+      "(xxxi) “Rules” mean the Non-Banking Finance Companies (Establishment and Regulation) Rules, 2003;",
+      "(xxxii) “Schedule” means the Schedules annexed to these Regulations;",
+      "{fn:6-5}[(xxxiia) “Shariah Advisor” means a shariah advisor as defined in the Shariah Advisors Regulations, 2017 issued by the Commission;]",
+      "{fn:7-1}[(xxxiib) “Special Purpose Vehicle” or “SPV” means a limited liability company that a Non-PPP REIT Scheme may invest in or set up in accordance with and subject to the limitations set forth in these Regulations;]",
+      "{fn:7-2}[(xxxiic) “Special Resolution” has the meaning given to the term in the Act;]",
+      "{fn:7-3}[(xxxiid) “SPV Management Services Agreement” means an agreement to be entered into between a Special Purpose Vehicle and the RMC for the provision of REIT Management Services by the RMC to the Special Purpose Vehicle in terms of these Regulations;]",
+      "{fn:7-4}[(xxxiii) “Strategic Investor” includes a person or a group of persons (which may include the RMC) who undertake(s) to hold investment, free of encumbrances in a REIT Scheme as specified in these Regulations, till its winding up or transfer of Unit holding to any other strategic investor with prior approval of the Commission;]",
+      "{fn:7-5} [(xxxiiia) “Transaction Advisor” means the financial, technical, legal and other consultants required to be appointed by the RMC for a PPP REIT Scheme;]",
+      "(xxxiv) “Trustee” means a company appointed as Trustee of a REIT Scheme in accordance with these Regulations;",
+      "{fn:7-6}[(xxxva) “Trust Deed” means the deed of trust executed between an RMC and a Trustee with respect to a REIT Scheme in accordance with provisions of the applicable trust laws and these Regulations;]",
+      "{fn:7-7}[“(xxxvi) “Units” means the instrument of ownership of a REIT Scheme signifying the beneficial interest of the Unit Holders in such REIT Scheme;]",
+      "(xxxvii) “Unit Holder” means a person who is the legal owner of one or more Units and whose name appears in the Register of [{fn:7-8}Omitted] ;",
+      "(xxxviii) “Valuation Report” means the report prepared by the Valuer in accordance with Schedule VI annexed to these Regulations; and",
+      "(xxxix) “Valuer” means a person appointed to determine the value of the Real Estate under these Regulations and also includes foreign Valuer as approved by the Commission.",
+      "[(2) Words and expressions used but not defined in these Regulations shall have the same meaning as assigned to them in the Act or any administered legislation and the rules and regulations made thereunder.]"
+     ],
+     "fn": [
+      {
+       "n": "1-1",
+       "text": "Substituted vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "2-1",
+       "text": "Inserted vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "2-2",
+       "text": "Inserted vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "2-3",
+       "text": "Inserted vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "2-7",
+       "text": "Omitted vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "2-8",
+       "text": "Omitted vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "3-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "3-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "3-5",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "3-7",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "4-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "4-2",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "4-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "4-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "4-5",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "4-6",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "4-7",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "4-8",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "5-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "5-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "5-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "6-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "6-5",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "7-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "7-2",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "7-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "7-5",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "7-8",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "3-1",
+       "text": "Inserted vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "3-2",
+       "text": "Inserted vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "5-2",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "5-5",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "6-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "6-2",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "6-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "7-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "7-6",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "7-7",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter II",
+   "sections": [
+    {
+     "no": "3",
+     "title": "Eligibility",
+     "page": 8,
+     "text": [
+      "{fn:8-2}[(1) The promoters, directors and Key Executives of an RMC shall comply with the Fit and Proper Criteria as specified in Schedule VIII annexed to these Regulations.",
+      "(2) An RMC intending to undertake REIT Management Services shall have paid–up capital of not less than fifty (50) million rupees prior to applying for license and submit evidence that it has equity of at least fifty (50) million rupees before seeking approval of the Commission for the Offering Document or Information Memorandum of the REIT Scheme, as the case may be.]",
+      "{fn:8-3}[(3A). Appointment of a Special Purpose Vehicle by RMC. (1) An RMC may appoint a Special Purpose Vehicle for provision of REIT Management Services by execution of an SPV Management Services Agreement setting out the terms set forth in Schedule IX.",
+      "(2) A draft of the SPV Management Services Agreement shall be submitted by the NonPPP REIT Scheme to the Commission after the consent of the Trustee, at least fifteen (15) days prior to investment in the Special Purpose Vehicle).",
+      "(3) If the Commission is satisfied that the contents of the SPV Management Services Agreement are lawful and none of its objects are inappropriate or deceptive and that all requirements of these Regulations have been complied with, the Commission shall accord its consent:",
+      "Provided that no amendments including any modification, alteration and additions/deletions shall be made in the SPV Management Services Agreement without consent of the Trustee, prior approval of the Commission and prior notice of at least seven days to the Unit Holders.]",
+      "Chapter-IIA Appointment of Trustee"
+     ],
+     "fn": [
+      {
+       "n": "8-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "8-2",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "3B",
+     "title": "Eligibility and Appointment of Trustee",
+     "page": 8,
+     "text": [
+      "{fn:8-4}[ (1) The following persons shall be eligible to be considered for appointment as Trustee of a REIT scheme, -",
+      ">>(i) a Scheduled Bank, or development financial institution licensed or notified under the Banking Companies Ordinance, 1962 (LVII of 1962) which has minimum AArating from a credit rating agency registered with the Commission;",
+      ">>(ii) a central depository company registered with the Commission; or",
+      ">>(iii) any other entity as the Commission may from time to time specify through a circular.",
+      "(2) The Trustee for the REIT Scheme shall be appointed by the RMC subject to the provisions of these Regulations.]"
+     ],
+     "fn": [
+      {
+       "n": "8-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "3C",
+     "title": "Trust Deed",
+     "page": 9,
+     "text": [
+      "RMC shall file the draft Trust Deed with the Commission and if the Commission is satisfied that the purpose of REIT Scheme is lawful and none of its objects are inappropriate or deceptive and that all requirements of the applicable laws, rules and regulations have been complied with, the Commission shall accord its consent {fn:9-1}[:",
+      "Provided that no amendments including any modification, alteration and additions/deletions shall be made in the Trust Deed without consent of the Trustee, prior approval of the Commission and prior notice of at least seven days to the Unit Holders.]"
+     ],
+     "fn": [
+      {
+       "n": "9-1",
+       "text": "Substitution of semi-colon and Insertion of proviso Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter III",
+   "sections": [
+    {
+     "no": "4",
+     "title": "Territorial Limits",
+     "page": 9,
+     "text": [
+      "{fn:9-3}[(1) A Non-PPP REIT Scheme shall be within the territorial limits of any city within Pakistan.",
+      "(2) A PPP Project may be implemented anywhere within the territorial limits of Pakistan subject to the relevant PPP Laws."
+     ],
+     "fn": [
+      {
+       "n": "9-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "4A",
+     "title": "Transfer of Real Estate",
+     "page": 9,
+     "text": [
+      "(1) An RMC shall, in the case of a Non-PPP REIT Scheme, submit to the Trustee-",
+      ">>(i) documents which show exact location, area along with dimensions of the Real Estate;",
+      ">>(ii) confirmation that the RMC has issued public notice in one issue each of daily newspaper in English and Urdu language having circulation all over Pakistan and specifically in the jurisdiction where the Real Estate is located, seeking objections to the proposed transfer of the Real Estate, and objections received, if any, have been carefully evaluated;",
+      ">>(iii) its due diligence findings dealing with matters connected with title of Real Estate (including encumbrances and encroachment), capacity and authority of sellers to enter into transaction documents, material litigation in connection with the Real Estate and restrictions on transfer of Real Estate, as applicable;",
+      ">>(iv) for lease hold Real Estate, documentary proof confirming that the remaining validity of the lease period is not less than 15 years over and above the life of the proposed REIT Scheme and where life of the REIT Scheme has not been proposed, the remaining lease period shall not less than 30 years:",
+      "Provided that the Commission may, on an application made by the RMC, relax the requirement of remaining lease period.",
+      ">>(v) an undertaking confirming that-",
+      ">(a) there is no litigation and encroachment related to the Real Estate:",
+      ">(b) no injunctions have been passed against the proposed Real Estate issued by the concerned authorities; and",
+      ">(c) to use the full outstanding debt against the Real Estate only for the purpose of REIT Scheme.",
+      ">>(vi) details of charges created by financial institution(s) against Real Estate along with loan repayment schedule as agreed with the lender(s);",
+      ">>(vii) copies of title documents; and in the case of Rental REIT Scheme, if completion certificate is not available, a certificate/report from National Engineering Services Pakistan (NESPAK) and a consulting engineer duly registered with the Pakistan Engineering Council, confirming structural integrity and rentability of the building/ Real Estate:",
+      "Provided that non-availability of completion certificate by the Land Authority in case of Rental REIT Scheme, shall be clearly disclosed in the Offering Document and the Information Memorandum;",
+      "(viii) Business Plan; provided that the Business Plan shall be updated whenever there is any material change in underlying assumptions and workings;",
+      ">>(ix) Valuation Report of the proposed Real Estate, prepared by two separate Valuers, appointed by RMC in consultation with the Trustee:",
+      "Provided that the requirement of valuation by two separate Valuers is only applicable at the time of acquisition of Real Estate by the REIT Scheme, either directly or through SPV;",
+      ">>(x) the value (along with the rationale) at which the Real Estate shall be transferred to the REIT Scheme; and",
+      ">>(xi) such other documents or information as may be requested by the Trustee.",
+      "(2) The Trustee shall, in the case of a Development REIT Scheme seek confirmation from the RMC that-",
+      ">>(i) all requisite approvals and NOCs, from the concerned authorities to effect transfer of the Real Estate to the Non-PPP REIT Scheme, have been procured;",
+      ">>(ii) there are no environmental laws that prohibit the transfer of the Real Estate for the purpose of the Non-PPP Project:",
+      "provided that the Non-PPP Project specific approvals maybe procured after transfer of Real Estate; and",
+      ">>(iii) in case the Real Estate is protected as a special and heritage property, an NOC for transfer or proposed use of such Real Estate from the concerned competent authority is duly procured.",
+      "(3) The Trustee shall, in the case of a Rental REIT Scheme, seek confirmation that:",
+      ">>(i) the Real Estate, if vacant, has not been illegally possessed or sieged, and does not have any structural defects;",
+      ">>(ii) if the Real Estate has occupancy, -",
+      ">(a) the tenancies are backed by signed lease agreements, the record of which is verifiable from a bank statement and books of accounts wherever applicable; and",
+      ">(b) relevant documents including tenant lease agreements are provided.",
+      ">>(iii) for vacant or partially occupied Real Estate, proper rationale for existing vacancies and future occupancy plan is stated in the Business Plan.",
+      "(4) If the RMC intends to convert a Developmental REIT Scheme into a Rental REIT Scheme, the RMC shall submit revised Business Plan duly approved by the Unit Holders through a Special Resolution.",
+      "(5) An RMC, through utilization of surplus funds, right issue or borrowing may acquire additional Real Estate in an existing Non-PPP REIT Scheme:",
+      "Provided that RMC must ensure that:",
+      ">>(i) prior approval is obtained through Special Resolution from Unit Holders and the Special Resolution also allows for consequent amendments in the Business Plan, Trust Deed, Offering Document and Information Memorandum;",
+      ">>(ii) the risk profile of the REIT Scheme should not be adversely altered/affected with respect to what is enunciated in its Offering Document;",
+      ">>(iii) for Developmental REIT Scheme additional acquisition may be undertaken as per disclosure in the Offering Document;",
+      ">>(iv) all requirements for the additional real estate as stipulated under this regulation are fulfilled; and",
+      ">>(v) fulfilment of any other requirements as may be specified by the Commission from time to time.]",
+      "(6) The RMC shall, following submission of requisite documents and confirmations set forth in this Chapter, acquire/transfer the Real Estate only in the name of the Trustee free from all encumbrances except encumbrances resulting from Borrowing as mentioned in the Business Plan, Information Memorandum or the Offering Document.]"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter IV",
+   "sections": [
+    {
+     "no": "5",
+     "title": "Registration and Listing of a REIT Scheme",
+     "page": 11,
+     "text": [
+      "{fn:11-2}[(1) An RMC shall submit following documents to the Commission for registration of a REIT Scheme:",
+      ">>(i) application along with copy of the registered Trust Deed (where applicable) containing information as provided in Schedule I;",
+      ">>(ii) an affidavit stating that no funds or investments, except Borrowing, have been received from any person on account of the proposed REIT Scheme;",
+      ">>(iii) fee as per Schedule III;",
+      ">>(iv) an undertaking that the RMC, in the case of a Non-PPP REIT Scheme, shall comply with the requirements relating to identification, acquisition and transfer of Real Estate to such REIT Scheme, as specified in these Regulations;",
+      ">>(v) latest audited balance sheet and profit and loss statement of the RMC, wherever applicable, or an auditor certificate verifying equity of the RMC;",
+      ">>(vi) an undertaking that the RMC itself and/or the Strategic Investor(s) shall hold minimum number of Units of REIT Scheme as specified in these Regulations;",
+      ">>(vii) an affidavit by the Board of Directors of the RMC that they accept responsibility for all submissions to the Commission as being accurate:",
+      "Provided that in case of a PPP REIT Scheme, the Board of Directors of the RMC and majority Sponsors of the PPP REIT Scheme (in terms of value) shall submit an affidavit that they accept responsibility for all submissions to the Commission as being accurate; and",
+      "(viii) any other document as may be required by the Commission.",
+      "(2) The Commission may, if satisfied, register the REIT scheme with or without any conditions:",
+      "Provided further that the Commission may, on its own motion, on application by the RMC, or where the RMC fails to launch or make substantial progress regarding launch of the REIT Scheme within two (2) years of the date of approval of registration of the REIT Scheme, cancel the registration of the REIT Scheme after providing an opportunity of hearing to the RMC:",
+      "Provided further that in case of a PPP REIT Scheme, registration shall be deemed cancelled if RMC fails to achieve Financial Close as per the terms and conditions of the Concession Agreement.",
+      "(3) A Non-PPP REIT Scheme shall be listed on stock exchange within a maximum period of three (3) years from the date of Financial Close.",
+      "(4) A PPP REIT Scheme shall be listed on the stock exchange no later than the first anniversary of the Commercial Operations Date. A PPP REIT Scheme may be listed prior to the Commercial Operations Date in accordance with and to the extent provided in the Concession Agreement.",
+      "(5) The number of Private Investors shall not exceed fifty (50) before listing of any REIT Scheme on the stock exchange.",
+      "(6) Acceptance of any document, information, valuation or projection or any approvals or any permissions granted based on such documents, information, valuation or projection shall not be construed as an endorsement by the Commission of the accuracy of such document, information, valuation or projection.]"
+     ],
+     "fn": [
+      {
+       "n": "11-2",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter IV — A",
+   "sections": [
+    {
+     "no": "5A",
+     "title": "Offer of Units",
+     "page": 13,
+     "text": [
+      "{fn:13-1}[ (1) In the case of any Non-PPP REIT Scheme, before accepting funds from any Private Investor or Pre-IPO Investor, the RMC shall,-",
+      ">>(i) submit copy of the Information Memorandum to the Commission fifteen (15) days before such offer; and",
+      ">>(ii) share with the Private Investor or the Pre-IPO Investor (as the case maybe) a copy of the Business Plan, Information Memorandum, and the Valuation Report where applicable and available as per Schedule VI annexed to these Regulations.",
+      "(2) In the case of any PPP REIT Scheme, before accepting funds from any Private Investor or Pre-IPO Investor, the RMC shall,-",
+      ">>(i) submit copy of the Information Memorandum to the Commission; and",
+      ">>(ii) share with the Private Investor or the Pre-IPO Investor (as the case maybe) a copy of the Concession Agreement and the Valuation Report where applicable and available as per Schedule VI annexed to these Regulations.",
+      "(3) The RMC may not accept funds from Pre IPO investors or Private Investors before registration of the REIT Scheme.",
+      "(4) An RMC shall not offer Units of a REIT Scheme for subscription to the public unless the Offering Document has been approved by the Commission and the Commission may approve the Offering Document, with or without any conditions:",
+      "Provided that no amendments including any modification, alteration and additions/deletions shall be made in the Offering Document without consent of the Trustee, prior approval of the Commission and prior notice of at least seven (7) days to the Unit Holders.",
+      "(5) An RMC shall disclose all material information in the Offering Document or Information Memorandum as specified in Schedule IV or Schedule IVA respectively, including, values of the Real Estate in the case of a Non-PPP REIT Scheme and copy of Concession Agreement in the case of a PPP REIT Scheme.",
+      "(6) At the time of listing of the Units of a REIT Scheme, the RMC shall ensure that the size of the REIT Fund and public offer of Units are in line with the requirements prescribed in the listing regulations of the stock exchange unless otherwise exempted in accordance with applicable laws.",
+      "(7) Each of a unit of a REIT scheme shall have such par value as may be determined by the RMC.",
+      "(8) The Units shall be issued against cash except those issued in lieu of Real Estate, share of SPV or Infrastructure, as applicable.",
+      "(9) An RMC shall keep subscription money received from IPO, Pre-IPO or Private Investors in an account in the name of the Trustee.",
+      "(10) Where, in the case of any Non-PPP REIT Scheme, the transfer of Real Estate to such Non-PPP REIT Scheme does not take place for any reason within one hundred and twenty (120) days after the Financial Close, the Trustee shall return the subscription money to the investors along with profit, if any:",
+      "Provided that the one hundred and twenty (120) time period may be extended by the Commission up to a maximum of two hundred and forty (240) days, on the written request of the RMC.",
+      "(11) Where the Trustee determines that the PPP REIT Scheme has failed to achieve Financial Close as per the Concession Agreement, the money received from investors shall be returned in accordance with the Offering Document/ Information Memorandum.",
+      "(12) In case the transfer of Real Estate (in the case of Non-PPP REIT Scheme), or Financial Close (in case of a PPP REIT Scheme), does not take place as referred in sub-regulation (10) or (11), the costs incurred so far shall not be borne by any Retail Investors.]"
+     ],
+     "fn": [
+      {
+       "n": "13-1",
+       "text": "Substitution of semi-colon and Insertion of proviso Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter V",
+   "sections": [
+    {
+     "no": "6",
+     "title": "Minimum Holding by RMC and Strategic Investor",
+     "page": 14,
+     "text": [
+      "{fn:14-2}[(1) In the case of Non-PPP REIT Scheme, RMC shall hold or arrange through Strategic Investor, minimum twenty five (25) per cent Units of the initial size of the REIT Fund, or in the case of a PPP REIT Scheme, any other percentage of Units as may be specified in the Concession Agreement, to be kept in an account marked as blocked throughout the life of the REIT Scheme till its winding up and these Units shall not be sold, transferred or encumbered, provided that the same may be transferred subject to conditions, as specified in these Regulations, or in the case of a PPP REIT Scheme, as provided in the Concession Agreement.",
+      "(2) In case, there is more than one Strategic Investor, each one of them shall hold not less than five percent (5%) Units of the REIT Scheme at all times:",
+      "Provided that the Strategic Investor and/or the RMC may, transfer 10% of their holding of the REIT Scheme to another Strategic Investor with the approval of the Commission.",
+      "Provided further that the Strategic Investor and the RMC may, after three (3) years of listing of REIT Scheme in the case of a Rental REIT Scheme and after completion of project for a Developmental REIT Scheme (unless otherwise provided in the Concession Agreement, in the case of a PPP REIT Scheme), sell/transfer fifteen percent (15%) of their holding of the REIT Scheme with the approval of the Commission.]"
+     ],
+     "fn": [
+      {
+       "n": "14-2",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "7",
+     "title": "[Omitted]",
+     "page": 14,
+     "text": [
+      "{fn:14-3}[ Omitted]"
+     ],
+     "fn": [
+      {
+       "n": "14-3",
+       "text": "Omitted vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "8",
+     "title": "[Omitted]",
+     "page": 14,
+     "text": [
+      "{fn:14-4}[ Omitted]"
+     ],
+     "fn": [
+      {
+       "n": "14-4",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "9",
+     "title": "[Omitted]",
+     "page": 14,
+     "text": [
+      "{fn:14-5}[ Omitted]"
+     ],
+     "fn": [
+      {
+       "n": "14-5",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "10",
+     "title": "[Omitted]",
+     "page": 15,
+     "text": [
+      "{fn:15-1}[ Omitted]"
+     ],
+     "fn": [
+      {
+       "n": "15-1",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "11",
+     "title": "[Omitted]",
+     "page": 15,
+     "text": [
+      "{fn:15-2}[ Omitted]"
+     ],
+     "fn": [
+      {
+       "n": "15-2",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "12",
+     "title": "[Omitted]",
+     "page": 15,
+     "text": [
+      "{fn:15-3}[ Omitted]"
+     ],
+     "fn": [
+      {
+       "n": "15-3",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "13",
+     "title": "Recovery of initial expenses",
+     "page": 15,
+     "text": [
+      "(1) Expenses to be incurred in connection with the establishment and registration of the REIT Scheme as well as the offer for sale, allotment and issuance of Units including commission payable to underwriters, if not included in the public offer, shall be borne by an RMC, and shall be reimbursed to the RMC out of REIT Assets after annual audit of the REIT Scheme in equal instalments paid annually over a period of five (5) years or life of a REIT Scheme, whichever is shorter, and the same shall be stated in {fn:15-4}[the Information Memorandum and the Offering Document.]",
+      "(2) Fees and costs which can be charged to the REIT Scheme are specified in Schedule II annexed to these Regulations."
+     ],
+     "fn": [
+      {
+       "n": "15-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter VIII",
+   "sections": [
+    {
+     "no": "14",
+     "title": "Obligations of an RMC in case of a Non-PPP REIT Scheme.",
+     "page": 15,
+     "text": [
+      "{fn:15-6}{fn:15-5}[ [In the case of a Non-PPP REIT Scheme, an RMC shall]:",
+      ">>(i) conduct due diligence to certify and ensure that the title to the Real Estate to be acquired for the purposes of the REIT Scheme is free from all defects, encroachments and encumbrances except encumbrances resulting from borrowing as provided in regulation 26 [{fn:15-7}Omitted], etc. except to the extent specified in these Regulations;",
+      ">>(ii) ensure that the REIT assets are vested in the name of Trustee for the benefit of Unit Holders {fn:15-8}[Omitted];",
+      ">>{fn:15-9}[(iii) ensure that the Real Estate transferred to the Non-PPP REIT Scheme or held by a Special Purpose Vehicle meets the requirements specified in these Regulations;]",
+      "{fn:15-10}[(iiia) following submission of requisite documents and confirmations set forth in Chapter IV of these Regulations, arrange transfer of the Real Estate in the name of Trustee or a Special Purpose Vehicle, as the case maybe;]",
+      ">>{fn:15-11}[(iv) ensure that all material contracts, including agreement for purchase of Real Estate, rental agreements, service providers’ agreements entered into for furtherance of the objects of the Non-PPP REIT Scheme are legitimate, valid, binding and enforceable by or on behalf of the Trustee or the Special Purpose Vehicle (as the case maybe) in accordance with the stipulated terms of such contracts and agreements;]",
+      ">>{fn:16-1}[(v) Omitted]",
+      ">>{fn:16-2}[(vi) manage the Non-PPP REIT Scheme in the best interest of Unit Holders, in accordance with the Trust Deed and all applicable laws, rules, Regulations including notifications, circulars, guidelines and directives issued thereunder;]",
+      ">>(vii) with the consent of the Trustee, appoint a Development Advisor in the case Developmental REIT and a Property Manager in the case of Rental REIT {fn:16-3}[Scheme];",
+      "{fn:16-4}[(viii) ensure that the Non-PPP REIT Scheme is dissolved only after the disposal of the Real Estate, or in case of investment in SPV after disposal of shares or winding up of SPV;]",
+      ">>{fn:16-5}[(ix) ensure that the Trust Deed is in accordance with Schedule I;]",
+      ">>{fn:16-6}[(x) ensure that profits arising out of the Non-PPP REIT Scheme and the Special Purpose Vehicle are distributed to the Unit Holders as dividends in accordance with Regulation 27;]",
+      ">>{fn:16-7}[(xi) ensure that Units are listed in accordance with the listing Regulations of the stock exchange;]",
+      ">>(xii) ensure that running bills in respect of payments made on account of the {fn:16-8}[NonPPP] are countersigned by the Development Advisor or the Property Manager, as the case may be;",
+      "(xiii) carry out all transactions involving the {fn:16-9}[Non-PPP] REIT Scheme managed by it on an arm’s length basis;",
+      ">>{fn:16-10}[(xiv) ensure that Customer Advances are received in the name of the Trustee or in case of Special Purpose Vehicle in an account operated by Special Purpose Vehicle (as the case maybe);]",
+      ">>(xv) maintain proper record of Customer Advances received for the purposes of the {fn:16-11}[Non-PPP] REIT Scheme;",
+      ">>(xvi) arrange insurance / Takaful coverage in relation to the Real Estate and comply with all requirements of the Commission in this behalf;",
+      "{fn:17-1}[(xvii) be responsible for development, construction, rehabilitation, refurbishment, maintenance, operation, sale and or renting of the Real Estate, as applicable, according to the Business Plan;]",
+      "(xviii) obtain written approval of the Commission before issuing {fn:17-2}[Units] and making a public offer of the Units;",
+      ">>{fn:17-3}[(xix) issue Units of the REIT Fund under these Regulations;]",
+      ">>{fn:17-4}[(xx) ensure that the issue and transfer of the Units is carried out, after registration of the Non-PPP REIT Scheme, in accordance with provisions of the Trust Deed, Information Memorandum, and Offering Document and as per any directions, guidelines and circulars issued by the Commission;]",
+      ">>{fn:17-5}[(xxi) ensure that the Offering Document and Information Memorandum contain summary information of the Valuation Report where applicable, along with the Business Plan;]",
+      "{fn:17-6}[(xxii) maintain the Register or appoint an agent for the purpose and comply with Schedule V;]",
+      "{fn:17-7}[(xxiii) obtain the written approval of the Commission before delegating one or more of its functions in relation to the Non-PPP REIT Scheme and comply with Schedule V;]",
+      "(xxiv) ensure that in cases where the RMC delegates any of its functions, the delegated person has sufficient experience and financial resources to carry out the delegated function and comply with Schedule V;",
+      ">>(xxv) be responsible for the {fn:17-8}[remuneration,] acts, omissions, defaults and negligence of all persons, along with resultant losses, to whom it delegates any of its functions;",
+      "{fn:17-9}[(xxvi) maintain at its registered office proper books of account and record of the activities undertaken in connection with the Non-PPP REIT Scheme in order to enable a true and fair view to be formed of the,-:",
+      ">(a) REIT Assets and liabilities;",
+      ">(b) profit and loss accruing on account of operation of the Non-PPP REIT Scheme;",
+      ">(c) transactions undertaken with respect to the Non-PPP REIT Scheme;",
+      ">(d) amounts received in respect of issue of Units;",
+      ">(e) client wise detail of Customer Advances; and",
+      ">(f) pay-outs, if any, by way of distributions to the Unit Holders;]",
+      "{fn:18-1}[(xxvii) within one hundred and twenty days (120) of close of the financial year prepare, and transmit or make available on its website to the Unit Holders, the Trustee, the Commission, and the securities exchange(s) on which the Units of the Non-PPP REIT Scheme are listed, the balance sheet, profit and loss statement, cash flow statement and statement of the movement in NAV along with the report of the Trustee, the report of the auditor, report of Shariah Adviser (wherever relevant), the Valuation Report and any other document as specified by the Commission and make the printed copy of the said accounts available to any Unit Holder, free of cost, as and when requested;]",
+      "(xxviii) prepare and transmit to the Unit Holders, the Trustee, the Commission and the securities exchange(s) on which the Units are listed, within thirty (30) days of the close of the first and third quarter and two (2) months of the close of second quarter of the financial year of the REIT Scheme, a balance sheet of the {fn:18-2}[Non-PPP] REIT Scheme as at the end of that quarter along with profit and loss statement, a cash flow statement and a statement of changes in NAV:",
+      "Provided that the RMCs may transmit or make available the said quarterly accounts to the Unit Holders by placing them on its website and the RMC shall make the printed copy of the said accounts available to any {fn:18-3}[Unit Holders], free of cost, as and when requested;]",
+      "{fn:18-4}[(xxix) preserve books of account of the Non-PPP REIT Scheme for at least ten (10) years after the extinguishment or revocation of the REIT Scheme;]",
+      ">{fn:18-5}[(xxx) with the consent of the Trustee appoint an auditor for the Non-PPP REIT Scheme; or the Special Purpose Vehicle (as the case maybe);]",
+      "{fn:18-6}[(xxxi) obtain rating for itself and for the Non-PPP REIT Scheme as per the rating criteria of a rating company and such rating shall be updated annually, or at such other time as may be specified by the Commission;]",
+      "{fn:18-7}[(xxxii) publish rating of RMC and the Non-PPP REIT Scheme in the annual and quarterly accounts and in all advertising and marketing materials of the Non-PPP REIT Scheme;]",
+      "{fn:18-8}[(xxxiii) furnish in respect of the Non-PPP REIT Scheme, to the Commission and the stock exchange(s) on which the Units are listed, such information within such time as the Commission may specify;]",
+      "(xxxiv) ensure that a director immediately vacates his position if he becomes disqualified as per the Fit and Proper Criteria and inform the Commission of such compliance;",
+      "{fn:19-1}[(xxxv) before making any major change in the Business Plan ensure that it has:",
+      "a. informed the Commission in writing; and",
+      "b. obtained approval of the Unit Holders through a Special Resolution, if directed by the Commission;”;]",
+      "(xxxvi) cause to happen a determination of the NAV of the REIT Assets on [six monthly] basis;",
+      "{fn:19-2}[(xxxvii) ensure that it conforms to the provisions of Listed Companies (Code of Corporate Governance) Regulations, 2019.]",
+      "(xxxviii) maintain adequate financial, technical, organizational and human resources, and employ appropriate systems, procedures, processes and personnel to provide REIT Management Services in a proper and efficient manner on an on-going basis;",
+      "(xxxix) maintain satisfactory controls and written compliance procedures which address all applicable regulatory requirements;",
+      ">(xl) pay or arrange to pay such non-refundable application fees as specified in the relevant Schedule III;",
+      ">{fn:19-3}[(xli) where applicable hold Units acquired as strategic investment as specified in these Regulations or such higher per cent of Units, as the Commission may specify, and such Units shall be held with the Central Depository in an account marked as blocked and shall not be sold, transferred or encumbered throughout the life of the Non-PPP REIT Scheme without prior written approval of the Commission;]",
+      "{fn:19-4}[(xlii) appoint Valuer in consultation with the Trustee and inform the Commission within two (2) working days of such appointment;]",
+      "{fn:19-5}[Omitted]",
+      "{fn:19-6}[(xliv) arrange transfer of real estate to the REIT Scheme or the SPV (as the case may be) as per binding purchase agreement;]",
+      ">{fn:19-7}[(xlv) in case of a shariah compliant Non-PPP REIT Scheme, obtain clearance from the Shariah Advisor in respect of all documents, investments, borrowing, Trust Deed, sub-lease deed, binding purchase agreement, tenancy agreements, etc.;]",
+      "{fn:19-8}[(xlvi) solicit all monies only in the name of Trustee; and]",
+      "(xlvii) issue Units for cash consideration only except for the Units issued in lieu of the Real Estate;",
+      "(xlviii) comply with listing regulations of the stock exchange where the Units of the REIT Scheme are listed.",
+      "(xlix) not obtain, acquire or takeover the management of another {fn:20-1}[Non-PPP] REIT Scheme, without prior written approval of the Commission;",
+      ">(xlx) not solicit Customer Advances before transfer of REITs Assets in the name of Trustee {fn:20-2}[and",
+      ">(li) make sufficient arrangements for ensuring prevention of money laundering and terrorist financing, and comply with all laws, directives and circulars as may be issued by the Federal Government or the Commission to safeguard the RMC against involvement in money laundering and terrorist financing activities, including the SECP (Anti-Money Laundering and Countering Financing of Terrorism) Regulations, 2018 and the guidelines issued thereunder.]",
+      ">{fn:20-3}[(lii) ensure preparation and transmission to the Unit Holders, the Trustee, and the securities exchange(s) on which the Units of a REIT Scheme are listed, within one hundred and twenty days of close of each financial year of the SPV, the balance sheet of the SPV, profit and loss statement, cash flow statement, the report of the auditor, the valuation report of the Real Estate of the SPV and any other document as specified by the Commission:",
+      "Provided that the RMC may transmit or make available the said accounts to the Unit Holders by placing them on its website and the RMC shall make the printed copy of the said accounts available to any Unit Holder, free of cost, as and when requested;]",
+      "{fn:20-4}(liii) ensure preparation and transmission to the Unit Holders, the Trustee and the securities exchange(s) on which the Units are listed, within thirty (30) days of the close of the first and third quarter and two (2) months of the close of second quarter of the financial year of the SPV, a balance sheet of the SPV as at the end of that quarter along with profit and loss statement, a cash flow statement and a statement of changes in NAV:",
+      "Provided that the RMC may transmit or make available the said quarterly accounts to the Unit Holders by placing them on its website and the RMC shall make the printed copy of the said accounts available to any Unit Holder, free of cost, as and when requested; and",
+      ">{fn:20-5}(liv) immediately inform the Commission, of any action of the SPV that contravenes the provisions of the Act, the Rules, these Regulations, guidelines, codes, circulars, directives or any other applicable laws.;]",
+      "{fn:20-6}[Omitted]"
+     ],
+     "fn": [
+      {
+       "n": "15-7",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "15-8",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "15-10",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "16-1",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "16-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "16-8",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "16-9",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "16-11",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "17-8",
+       "text": "Inserted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "18-2",
+       "text": "Inserted vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "19-5",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "20-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "20-2",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "20-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "20-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "20-5",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "20-6",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "15-6",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "15-5",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "16-2",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "16-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "16-5",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "16-6",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "16-7",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "16-10",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "17-1",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "17-2",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "17-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "17-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "17-5",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "17-6",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "17-7",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "17-9",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "18-1",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "18-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "18-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "18-5",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "18-6",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "18-7",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "18-8",
+       "text": "Inserted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "19-1",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "19-2",
+       "text": "Inserted vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "19-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "19-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "19-6",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "19-7",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "19-8",
+       "text": "Inserted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "14A",
+     "title": "Obligations of RMC in case of a PPP REIT Scheme",
+     "page": 20,
+     "text": [
+      "{fn:20-7}[In the case of a PPP REIT Scheme, an RMC shall,-",
+      ">>(i) ensure that the PPP Project is carried out in the name of the PPP REIT Scheme and for the benefit of the Unit Holders;",
+      ">>(ii) ensure that all material contracts, including the Concession Agreement, PPP Project Agreements (if any), service providers’ agreements entered into for furtherance of the objectives of the PPP REIT Scheme are legitimate, valid, binding and enforceable by or on behalf of the PPP REIT Scheme in accordance with the stipulated terms of such contracts and agreements;",
+      ">>(iii) take all reasonable steps to ensure that the Concession Agreement is executed between the Trustee and the Implementing Agency and all the conditions in the Concession Agreement are either met to the satisfaction of the Implementing Agency or waived by the Implementing Agency, as may be applicable.",
+      ">>(iv) manage the PPP REIT Scheme in the best interest of Unit Holders, in accordance with the Trust Deed and all applicable laws, rules, Regulations, notifications, circulars, guidelines and directives issued thereunder;",
+      ">>(v) ensure that it appoints the Independent Consultant(s) for the purposes provided for in the Concession Agreement and these Regulations and if not provided for in the Concession Agreement, to approve payments to be made by the PPP REIT Scheme and to manage and oversee the activities of the contractors under the PPP Project Agreements;",
+      ">>(vi) ensure that the PPP REIT Scheme complies with the terms of the Concession Agreement, enters into the PPP Project Agreements on an arms-length basis and makes payments for the development, construction, rehabilitation, refurbishment, maintenance and/or operations and of the Infrastructure after approval of such payments by the Independent Consultant;",
+      ">>(vii) ensure that the PPP REIT Scheme is dissolved only after disposal of all assets of the PPP REIT Scheme;",
+      "(viii) ensure that the Trust Deed (where applicable) is in accordance with Schedule I;",
+      ">>(ix) ensure that profits arising out of the PPP REIT Scheme are distributed to the Unit Holders as dividends in accordance with Regulation 25;",
+      ">>(x) ensure that Units are listed in accordance with the listing Regulations of the stock exchange;",
+      ">>(xi) ensure that running bills in respect of payments made on account of a PPP REIT Scheme are countersigned by the relevant Independent Consultant;",
+      ">>(xii) carry out all transactions involving PPP REIT Scheme managed by it on an arm’s length basis;",
+      "(xiii) arrange or ensure that the PPP REIT Scheme arranges insurance/Takaful coverage in relation to the Infrastructure;",
+      ">>(xiv) obtain written approval of the Commission before issuing Units and making a public offer of the Units;",
+      ">>(xv) issue Units of the PPP REIT Scheme under these Regulations;",
+      ">>(xvi) ensure that the issue and transfer of the Units is carried out, after registration of the PPP REIT Scheme, in accordance with provisions of the Trust Deed and Information Memorandum/Offering Document and as per any directions, guidelines and circulars issued by the Commission;",
+      "(xvii) ensure that the Offering Document and Information Memorandum contains summary information of the Concession Agreement and the PPP Project;",
+      "(xviii) maintain the Register or appoint an agent for the purpose and comply with Schedule V;",
+      ">>(xix) obtain the written approval of the Commission before delegating one or more of its functions in relation to the PPP REIT Scheme and comply with Schedule V;",
+      ">>(xx) ensure that in cases where the RMC delegates any of its functions, the delegated person has sufficient experience and financial resources to carry out the delegated function and comply with Schedule V;",
+      ">>(xxi) be responsible for the acts, omissions, defaults and negligence of all persons, along with resultant losses, to whom it delegates any of its functions;",
+      "(xxii) maintain at its registered office proper books of account and record of the activities undertaken in connection with the PPP REIT Scheme in order to enable a true and fair view to be formed of the:",
+      ">(a) PPP REIT Scheme assets and liabilities;",
+      ">(b) profit and loss accruing on account of operation of the PPP REIT Scheme;",
+      ">(c) Transactions undertaken with respect to the PPP REIT Scheme;",
+      ">(d) Amounts received in respect of issue of Units;",
+      ">(e) pay-outs, if any, by way of distributions to the Unit Holders.",
+      "(xxiii) within one hundred and twenty (120) days of close of the financial year prepare, and transmit or make available on its website to the Unit Holders, the Trustee, the Commission and the stock exchange(s) on which the Units of a PPP REIT Scheme are listed, the balance sheet, profit and loss statement, cash flow statement and statement of the movement in NAV along with the report of the Trustee, the report of the auditor, report of Shariah Adviser (wherever relevant), and any other document as specified by the Commission and make the printed copy of the said accounts available to any Unit Holder, free of cost, as and when requested;",
+      "(xxiv) prepare and transmit to the Unit Holders, the Trustee, the Commission and the stock exchange(s) on which the Units are listed, within thirty (30) days of the close of the first and third quarter and two (2) months of the close of second quarter of the financial year of the PPP REIT Scheme, a balance sheet of the PPP REIT Scheme as at the end of that quarter along with profit and loss statement, a cash flow statement and a statement of changes in NAV:",
+      "Provided that the RMC may transmit or make available the said quarterly accounts to the Unit Holders by placing them on its website and the RMC shall make the printed copy of the said accounts available to any Unit Holder, free of cost, as and when requested;",
+      ">>(xxv) preserve books of account of the PPP REIT Scheme for at least ten (10) year after the extinguishment or revocation of the PPP REIT Scheme;",
+      "(xxvi) with the consent of the Trustee, appoint an auditor for the PPP REIT Scheme;",
+      "(xxvii) obtain rating for itself and for the PPP REIT Scheme as per the rating criteria of a rating company and such rating shall be updated annually, or at such other time as may be specified by the Commission;",
+      "(xxviii) publish rating of the RMC and PPP REIT Scheme in the annual and quarterly accounts and in all advertising and marketing materials of the PPP REIT Scheme;",
+      "(xxix) furnish in respect of a PPP REIT Scheme, to the Commission and the stock exchange(s) on which the Units are listed, such information within such time as the Commission may specify;",
+      ">(xxx) ensure that a director immediately vacates his position if he becomes disqualified as per the Fit and Proper Criteria and inform the Commission of such compliance;",
+      "(xxxi) cause to happen a determination of the NAV of the PPP REIT Scheme on six (6) monthly basis;",
+      "(xxxii) ensure that it conforms to the provisions of Listed Companies (Code of Corporate Governance) Regulations, 2019;",
+      "(xxxiii) maintain adequate financial, technical, organizational and human resources, and employ appropriate systems, procedures, processes and personnel to provide REIT Management Services in a proper and efficient manner on an ongoing basis;",
+      "(xxxiv) maintain satisfactory controls and written compliance procedures which address all applicable regulatory requirements;",
+      "(xxxv) pay or arrange to pay such non-refundable application fees as specified in the relevant Schedule III;",
+      "(xxxvi) where applicable, hold Units acquired as strategic investment as specified in these Regulations or such higher per cent of Units of a PPP REIT Scheme, as the Concession Agreement may specify, and such Units shall be held with the Central Depository in an account marked as blocked and shall not be sold, transferred or encumbered throughout the life of the PPP REIT Scheme without prior written approval of the Commission and in violation of the provisions of the Concession Agreement;",
+      "(xxxvii) appoint the Transaction Advisor of the PPP REIT Scheme and inform the Commission of such appointment;",
+      "(xxxviii) in case of a shariah compliant PPP REIT Scheme, obtain clearance from the Shariah Advisor in respect of all documents, investments, borrowing, Trust Deed, REIT Management Services Agreement, sub-lease deed, binding purchase agreement, etc.;",
+      "(xxxix) solicit all monies only in the name of the Trustee;",
+      ">(xl) issue Units only for consideration in cash or infrastructure, as applicable;",
+      ">(xli) comply with the listing Regulations of the stock exchange where the Units are listed;",
+      "(xlii) not obtain, acquire or takeover the management of another PPP REIT Scheme, without prior written approval of the Commission;",
+      "(xliii) make sufficient arrangements for ensuring prevention of money laundering and terrorist financing, and ensure compliance with all laws, directives and circulars as may be issued by the Federal Government or the Commission to safeguard the RMC against involvement in money laundering and terrorist financing activities, including the SECP (AntiMoney Laundering and Countering Financing of Terrorism) Regulations, 2018 and the guidelines issued thereunder;",
+      "(xliv) appoint Independent Consultant(s) of the PPP REIT Scheme and inform the Commission of such appointment; and",
+      ">(xlv) appoint Valuer in consultation with the Trustee and inform the Commission within two (2) working days of such appointment.]"
+     ],
+     "fn": [
+      {
+       "n": "20-7",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "15",
+     "title": "[Obligations of Trustee in case of a Non-PPP REIT Scheme.]",
+     "page": 24,
+     "text": [
+      "{fn:24-1}(1) {fn:24-2}[The Trustee, in case of a Non-PPP REIT Scheme, shall:]",
+      ">>{fn:24-3}[(i) exercise due diligence and vigilance in carrying out its functions and duties under the Trust Deed and these Regulations and all other applicable laws;]",
+      ">>(ii) ensure that the REIT Assets are held by it on behalf of the Unit Holders;",
+      ">>{fn:24-4}[(iii) either directly or indirectly, acquire/own any Units of a REIT Scheme, on such terms and conditions as determined by the Commission on a case to case basis;]",
+      ">>(iv) ensure that the title to all REIT Assets is lawfully vested in it;",
+      ">>(v) deposit the money received by it in a scheduled bank which has a minimum long term ‘AA-’ rating;",
+      ">>(vi) confirm to the Commission that the RMC has appointed a Development Advisor or a Property Manager, as the case may be;",
+      ">>(vii) confirm to the Commission that all insurance premiums have been paid by the {fn:24-5}[Non-PPP REIT Scheme] and the insurance policies are up to date;",
+      "(viii) not delegate any of its duties unless the Trust Deed allows for the delegation;",
+      ">>(ix) make payments to the delegatee from its own account, if it has delegated any of its functions;",
+      ">>(x) be liable for any negligent act or omission, on its part or on the part of any of its delegates;",
+      ">>{fn:25-1}[(xi) carry out the instructions of the RMC unless such instructions are in conflict with the Trust Deed, Information Memorandum, Offering Document, these Regulations, directions, guidelines, circulars or any other applicable laws;]",
+      ">>(xii) carry out instructions of the RMC with respect to the payments of bills countersigned by RMC and verified by the {fn:25-2}[Project Accountants] in case of a Developmental REIT Scheme;] {fn:25-3}[(xiii) ensure that the provisions relating to use of the Customer Advances, as set out in these Regulations, the Trust Deed, the Information Memorandum, the Offering Document and the conditions of registration of a REIT Scheme, are complied with;]",
+      ">>{fn:25-4}[(xiv) issue a report indicating the level of compliance and the extent of violations, in comparison to Business Plan, which shall be included in quarterly and annual accounts of the Non-PPP REIT Scheme;]",
+      ">>{fn:25-5}[(xv) immediately inform the Commission, of any action of the RMC related to the REIT Scheme, reasonably expected to be in the knowledge of the Trustee, that contravenes the Act, the Ordinance, the Rules, these Regulations, guidelines, codes, circulars, directives or any other applicable laws;]",
+      ">>(xvi) verify the {fn:25-6}[Offering Document] for correctness and authenticity with regard to acquisition of the REIT Assets and agreements; (xvii) ensure that the Valuer {fn:25-7}[Omitted], prepares and submits {fn:25-8}[Valuation Reports] as per Regulations.",
+      "(xviii) Ensure that the real estate proposed by an RMC for a REIT scheme meets the requirements of these Regulations."
+     ],
+     "fn": [
+      {
+       "n": "25-7",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "24-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "24-2",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "24-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "24-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "24-5",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "25-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "25-2",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "25-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "25-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "25-5",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "25-6",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "25-8",
+       "text": "Inserted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "15A",
+     "title": "Obligations of Trustee in case of PPP REIT Scheme",
+     "page": 25,
+     "text": [
+      "{fn:25-9}[In case of a PPP REIT Scheme, the Trustee (where applicable) shall:",
+      ">>(i) exercise due diligence and vigilance in carrying out its functions and duties under the Trust Deed, these Regulations and all other applicable laws;",
+      ">>(ii) ensure that the PPP Project or the interest therein is held by it on behalf of the Unit Holders;",
+      ">>(iii) not legally or beneficially own, either directly or indirectly, any Units in relation to which it is acting as a Trustee;",
+      ">>(iv) deposit the money received by it in a scheduled bank;",
+      ">>(v) confirm to the Commission that the RMC has appointed a Transaction Advisor and an Independent Consultant, as the case may be;",
+      ">>(vi) confirm to the Commission that all insurance premiums have been paid by the PPP REIT Scheme as applicable and the insurance policies are up to date;",
+      ">>(vii) not delegate any of its duties unless the Trust Deed allows for the delegation;",
+      "(viii) make payments to the delegatee from its own account, if it has delegated any of its functions;",
+      ">>(ix) be liable for any negligent act or omission, on its part or on the part of any of its delegatees;",
+      ">>(x) carry out the instructions of the RMC unless such instructions are in conflict with the Trust Deed, Information Memorandum, Offering Document, these Regulations, directions, guidelines, circulars or any other applicable laws;",
+      ">>(xi) carry out instructions of the RMC with respect to the payment of bills countersigned by the relevant Independent Consultant;",
+      ">>(xii) verify the Information Memorandum/Offering Document for correctness and authenticity with regard to the PPP Project and the Concession Agreement;",
+      "(xiii) comply with the terms of the Concession Agreement and any financing documents for any financing raised by the PPP REIT Scheme for the PPP Project including obligations relating to Unit Holder transfer restrictions;",
+      ">>(xiv) enter into sponsor support agreements or such other financing documents as required pursuant to the Concession Agreement or as otherwise may be required by the lenders for a PPP REIT Scheme;",
+      ">>(xv) ensure that the Valuer prepares and submits Valuation Reports as per Regulations; and",
+      ">>(xvi) immediately inform the Commission, of any action of the RMC related to the REIT Scheme, reasonably expected to be in the knowledge of the Trustee that contravenes the provisions of the Act, the Rules, these Regulations, guidelines, codes, circulars, directives or any other applicable laws.]"
+     ],
+     "fn": [
+      {
+       "n": "25-9",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter VIII — A",
+   "sections": [
+    {
+     "no": "15B",
+     "title": "Qualification of a Valuer",
+     "page": 26,
+     "text": [
+      "The Valuer shall meet the following criteria:",
+      ">>(i) it is incorporated as a company limited by shares under the Act;",
+      ">>(ii) it has employed at least three (3) engineers and/or architects who are registered with the Pakistan Engineering Council or the Pakistan Council of Architects and Town Planners, as the case may be, for the purpose of conducting the valuation of the Real Estate;",
+      ">>(iii) it is on the list of approved Valuers of Panel-I or Panel-II within the unlimited valuations category maintained by Pakistan Banks Association, until such time that specialized panel of Valuers is approved by the Commission; and",
+      ">>(iv) its promoters, directors, or members, shall have never been convicted of any offence involving moral turpitude, or financial embezzlement or any other conditions specified by the Commission."
+     ]
+    },
+    {
+     "no": "15C",
+     "title": "Appointment and term of a Valuer",
+     "page": 27,
+     "text": [
+      "(1) The RMC shall, with the consent of Trustee, appoint a Valuer for preparation of Valuation Report in the format prescribed in Schedule VI annexed to these Regulations.",
+      "(2) The RMC, within two (2) working days of appointment of the Valuer shall provide a copy of the contract entered into between the Valuer and the RMC to Trustee and the Commission.",
+      "(3) The Valuer shall be appointed for a period of three (3) years and shall not be re-appointed as a Valuer for that REIT Scheme until lapse of two (2) years from its last retirement.]"
+     ]
+    },
+    {
+     "no": "16",
+     "title": "Obligations of the Valuer",
+     "page": 27,
+     "text": [
+      "{fn:27-1}[(1) An RMC shall ensure that Valuer shall, -",
+      ">>(i) at least once in every half year, value the Real Estate (whether held directly or through a Special Purpose Vehicle) in accordance with Schedule VI and produce a Valuation Report on Real Estate belonging to the REIT Scheme:",
+      "Provided that in case of a PPP REIT Scheme, valuation of the REIT Assets shall be done at least once in every financial year;",
+      ">>(ii) ensure that, in the case of Non-PPP REIT Schemes, the valuation methodology adopted by it is in line with best practices prevalent in the real estate industry and in the case of PPP REIT Schemes, the valuation methodology adopted by it is in line with best practices prevalent in the context of PPP Projects;",
+      ">>(iii) ensure the valuation is carried objectively and independent of its business or commercial relationships;",
+      ">>(iv) immediately inform the RMC and the Trustee of any circumstances or factors that come into the knowledge of the Valuer which can reasonably affect the accuracy of the last Valuation Report submitted by the Valuer;",
+      ">>(v) remain impartial while rendering professional services;",
+      ">>(vi) at all times perform its obligation with competence, integrity and professionalism;",
+      ">>(vii) report immediately if any conflict of interest arises; and",
+      "(viii) conform to the valuation standards prescribed by International Valuation Standards Council (IVSC) to the extent possible and shall certify the same in the Valuation Report and any departure from said standards shall be fully explained in the Valuation Report.",
+      "(2) The RMC shall ensure that all values determined by Valuer are, where applicable, disclosed in the Information Memorandum and/or the Offering Document.",
+      "(3) With reference to a PPP REIT Scheme, the RMC shall also ensure that the valuation methodology is documented and disclosed in the Offering Document/ Information Memorandum where applicable, specifying how the PPP REIT Scheme is valued and its Units priced.",
+      "(4) The RMC shall ensure that the investment of the REIT Scheme is fairly valued on a regular basis and the frequency of such valuation shall be clearly disclosed in the Offering Document/Information Memorandum and the PPP REIT Scheme is valued at least once in every financial year by a Valuer appointed with the consent of the Trustee.]"
+     ],
+     "fn": [
+      {
+       "n": "27-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "17",
+     "title": "Declaration by the Valuer",
+     "page": 28,
+     "text": [
+      "The RMC shall require a Valuer to furnish a declaration to the RMC stating that it meets the requirements specified in these Regulations, at the time of initial appointment and at the end of each year."
+     ]
+    },
+    {
+     "no": "18",
+     "title": "Basis and Assumptions for Valuation",
+     "page": 28,
+     "text": [
+      "{fn:28-1}[Without prejudice to its obligations under Regulation 16, in the case of a Non-PPP REIT Scheme, the Valuer shall:",
+      ">>(i) determine the value of Real Estate by using all valuation approaches as indicated in the Schedule VI of these Regulations; and",
+      ">>(ii) clearly state the assumptions used in the valuation in the Valuation Report, which shall be realistic, relevant and adequately substantiated by reference to physical, functional and market factors.]",
+      "{fn:28-2}[Omitted]"
+     ],
+     "fn": [
+      {
+       "n": "28-2",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "28-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ],
+   "fn": [
+    {
+     "n": "26-1",
+     "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+    }
+   ]
+  },
+  {
+   "heading": "Chapter IX",
+   "sections": [
+    {
+     "no": "20",
+     "title": "Appointment of REIT Accountant",
+     "page": 28,
+     "text": [
+      "{fn:28-3}[The Trustee shall appoint a REIT Accountant within one (1) month of the Financial Close and confirm the same to the Commission.]"
+     ],
+     "fn": [
+      {
+       "n": "28-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "21",
+     "title": "Obligations of REIT Accountant",
+     "page": 28,
+     "text": [
+      "(1) The REIT Accountant shall be responsible for authorizing and monitoring all payments including countersigning interim payment certificates and reporting variances to the Trustee after comparing them with the project milestones.",
+      "(2) The REIT Accountant may hire any technical/ professional resource necessary for performance of his duties."
+     ]
+    },
+    {
+     "no": "22",
+     "title": "Removal of [REIT Accountant]",
+     "page": 28,
+     "text": [
+      "The Trustee may remove the REIT Accountant if the Trustee is not satisfied with the performance of the REIT Accountant."
+     ]
+    },
+    {
+     "no": "23",
+     "title": "Declaration by Trustee",
+     "page": 28,
+     "text": [
+      "The Trustee shall incorporate a declaration in its report stating that it has appointed a REIT Accountant."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter X",
+   "sections": [
+    {
+     "no": "24",
+     "title": "Investment Policy",
+     "page": 29,
+     "text": [
+      "{fn:29-1}[A Non-PPP REIT Scheme shall primarily invest in Real Estate and may invest any surplus funds in government securities or keep such funds as deposit with scheduled commercial banks having not less than ‘AA (double A)’ Long term rating with stable outlook or money market fund, either directly or by taking investment advice on nondiscretionary basis from an investment advisor duly licensed by the Commission.",
+      "Provided that the RMC and the investment advisor shall be independent of each other.",
+      "(2) The PPP REIT Scheme shall invest in Infrastructure and such other activities pertaining to and incidental to PPP Projects.",
+      "(3) A Non-PPP REIT Scheme may make an investment in Real Estate by way of direct ownership or through a shareholding in a Special Purpose Vehicle. Investment through shareholding in a Special Purpose Vehicle may be undertaken subject to fulfilment of the following:",
+      ">>(i) the Special Purpose Vehicle is controlled by the Non-PPP REIT Scheme, provided that, the Non-PPP REIT Scheme, shall invest not less than seventy-five per cent of the total issued share capital of the Special Purpose Vehicle, with the Special Resolution of the Unit Holders;",
+      ">>(ii) eighty per cent (80%) of all assets of the Special Purpose Vehicle are used/engaged for the purposes of holding, developing, refurbishing, rehabilitating, managing and/or operating Real Estate and any other activity incidental thereto;",
+      ">>(iii) once a Non-PPP REIT Scheme has invested in a Special Vehicle in terms of this regulation the Special Purpose Vehicle shall only acquire any additional Real Estate, subject to compliance with inter alia Chapters III (Territorial Limits of a REIT Scheme and Transfer of Real Estate) of these Regulations;",
+      ">>(iv) no shareholder of the Special Purpose Vehicle shall exercise any rights that prevents the Non-PPP REIT Scheme or the RMC from complying with the provisions of these Regulations and an agreement is entered into with such shareholders to that effect prior to investment in the Special Purpose Vehicle:",
+      "Provided that the shareholders’ agreement shall provide for an appropriate mechanism for resolution of disputes between the Non-PPP REIT Scheme and the other shareholders in the Special Purpose Vehicle:",
+      "Provided further that the provisions of these Regulations shall prevail in case of inconsistencies between such agreement(s) and the obligations cast upon a Non-PPP REIT Scheme or the RMC under these Regulations.",
+      ">>(v) the RMC, in consultation with the Trustee, shall appoint at least such number of nominees on the board of directors of such SPVs, as applicable, which are in proportion to the shareholding or holding interest of the Non-PPP REIT Scheme in the SPV;",
+      ">>(vi) The Special Purpose Vehicle has been engaged by the RMC for the purposes of REIT Management Services in connection with the holding, developing, refurbishment, rehabilitation, management and/or operation of Real Estate held by the SPV, by execution of a Commission approved SPV Management Services Agreement;",
+      ">>(vii) both the REIT Scheme and the Special Purpose Vehicle shall appoint the same accountant and auditor and adopt the same accounting principles and policies.",
+      "(4) The following shall be complied with by a Non-PPP REIT Scheme for the purpose of investment in a Special Purpose Vehicle:",
+      ">>(i) a report made by an auditor shall be prepared on:",
+      ">(a) the profit and loss of the Special Purpose Vehicle in respect of each of the two financial years (or such shorter period as applicable if the Special Purpose Vehicle has been in operation for less than two years) immediately preceding the transaction; and",
+      ">(b) the assets and liabilities of the special purpose vehicle as at the last date (which cannot be more than six (6) months old from the date of the report) to which the accounts of the Special Purpose Vehicle were made up.",
+      ">>(i) the report required under (a) shall indicate how the profits and losses of the Special Purpose Vehicle would, in respect of the shares to be acquired, have concerned the scheme, if the Non-PPP REIT Scheme had at all material times held the shares to be acquired.",
+      ">>(ii) a Valuation Report in respect of the Special Purpose Vehicle’s interest in Real Estate shall be prepared, and such report shall comply with the requirements set out in these Regulations.]"
+     ],
+     "fn": [
+      {
+       "n": "29-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "25",
+     "title": "Distribution policy",
+     "page": 30,
+     "text": [
+      "{fn:30-1}] - (1) An RMC shall devise {fn:30-2}[distribution] policy in the best interest of {fn:30-3}[Unit Holders].",
+      "(2) The {fn:30-4}[distribution] policy shall be in consonance with the provision of applicable tax law.",
+      "{fn:30-5}[(3) The distribution policy shall be stated in the, Information Memorandum and Offering Documents of a REIT Scheme.]",
+      "{fn:30-6}[(4) Dividends shall be paid in such manner as disclosed in the Information Memorandum and Offering Document.]"
+     ],
+     "fn": [
+      {
+       "n": "30-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "30-2",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "30-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "30-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "30-5",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "30-6",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "26",
+     "title": "Borrowing",
+     "page": 30,
+     "text": [
+      "{fn:30-7}[(1) An RMC shall not receive any funds before registration of a REIT Scheme except Borrowing that has already been obtained against the Real Estate.",
+      "(2) An RMC shall clearly state policy for Borrowing in the Business Plan, Information Memorandum, and the Offering Document.",
+      "(3) An RMC may arrange Borrowing with the approval of its board of directors and consent of the Trustee or the board of directors of the Special Purpose Vehicle, as the case maybe.",
+      "(4) An RMC shall, in the case of Non-PPP REIT Scheme, utilize the Borrowing for the purpose of capital expenditure on construction, development, renovation, rehabilitation, refurbishment, acquisition of Real Estate subject to the fulfilment of requirements stipulated in Regulation 8 of these Regulations, any other project related expenses or to meet the shortfall arising out of cost overruns or to increase earning capacity of the Non-PPP REIT Scheme:",
+      "Provided that in case of SPV, the RMC shall ensure that the Borrowing is obtained for the purpose of capital expenditure on construction, development, renovation, rehabilitation, refurbishment, acquisition of Real Estate subject to the fulfilment of requirements stipulated in Regulation 8 of these Regulations, any other project related expenses or to meet the shortfall arising out of cost overruns or to increase earning capacity of the Non-PPP REIT Scheme.",
+      "(5) At the time of obtaining Borrowing, in the case of Non-PPP REIT Scheme, the RMC shall obtain prior approval of the Unit Holders by way of a Special Resolution for any Borrowing that exceeds twenty-five percent (25%) of the reported total assets of the REIT Scheme.",
+      "(6) RMC may arrange unsecured borrowing for a REIT Scheme, if needed.",
+      "(7) In case of a PPP REIT Scheme, Borrowing shall be allowed as per the Concession Agreement."
+     ],
+     "fn": [
+      {
+       "n": "30-7",
+       "text": "Omitted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "26A",
+     "title": "Customer Advances",
+     "page": 31,
+     "text": [
+      "(1) An RMC shall clearly state policy for Customer Advances in the Business plan, the Offering Document, and the Information Memorandum.",
+      "(2) An RMC may seek Customer Advances with the approval of its board of directors.",
+      "(3) An RMC shall, in the case of a Non-PPP REIT Scheme, utilize Customer Advances to finance the project related costs as disclosed in the Business Plan, Information Memorandum and Offering Document:",
+      "Provided that RMC shall disclose the amount of Customer Advances vis-a-vis completion milestones in the Business Plan, Offering Document and the Information Memorandum.",
+      "(4) An RMC shall ensure that all marketing material, advertisements and invitations soliciting Customer Advances by whatever name called must contain the name of Non-PPP REIT Scheme, name of developer, name of concerned development authority, proposed date of completion and shall clearly state that payments are to be made through banking channels in the name of Trustee only.",
+      "(5) An RMC shall obtain consent of the Trustee for all marketing material, advertisements and invitations soliciting Customer Advances and shall only accept Customer Advances after obtaining the consent from the Trustee and ensuring compliance with the minimum disclosures as mentioned in sub-regulation (4) and the Trustee shall ensure that such material is not misleading, fictitious or deceptive.",
+      "(6) In the case of a PPP REIT Scheme, the RMC shall seek Customer Advances and utilize such Customer Advances in the manner and as authorized under the Concession Agreement.]"
+     ]
+    },
+    {
+     "no": "27",
+     "title": "Disclosure of Customer Advances and Liabilities",
+     "page": 32,
+     "text": [
+      "An RMC shall disclose customer advances and any other liabilities of a REIT Scheme in quarterly and annual accounts of a REIT Scheme."
+     ]
+    },
+    {
+     "no": "28",
+     "title": "Right issue policy",
+     "page": 32,
+     "text": [
+      "{fn:32-1}[REIT scheme may issue right Units with the prior approval of the Unit Holders obtained by way of a Special Resolution.]"
+     ],
+     "fn": [
+      {
+       "n": "32-1",
+       "text": "Substituted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter XI",
+   "sections": [
+    {
+     "no": "29",
+     "title": "Related parties and related party transactions",
+     "page": 32,
+     "text": [
+      "{fn:32-2}[(1) Subject to sub regulation (2) of this Regulation, the persons to be considered “related party” for the purpose of any transaction pertaining to a REIT Scheme shall include the following:",
+      ">>(i) RMC;",
+      ">>(ii) Trustee;",
+      ">>(iii) Valuer;",
+      ">>(iv) Promoter of RMC;",
+      ">>(v) PPP Sponsors;",
+      ">>(vi) Special Purpose Vehicle",
+      ">>(vii) Connected Person, associated company or associated undertaking, director or Key Executive of any of the entities stated at (i) to (vi) including their close relatives; and",
+      "(viii) Development Advisor or Property Manager, as the case may be, in relation to a REIT Scheme;",
+      ">>(ix) REIT Accountant;",
+      ">>(x) Transaction Advisor; and",
+      ">>(xi) minority shareholders of a Special Purpose Vehicle in which a Non-PPP REIT Scheme has invested in.",
+      "(2) The services provided, under these Regulations, the Trust Deed, Offering Document or Information Memorandum, by the RMC, Trustee, Valuers, Development Advisor or Property Manager shall not be deemed related party transaction.]"
+     ],
+     "fn": [
+      {
+       "n": "32-2",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "30",
+     "title": "Disclosure of related party transactions",
+     "page": 33,
+     "text": [
+      "(1) An RMC shall disclose related party transaction in the Offering Document and subsequently in annual as well as quarterly accounts of a REIT Scheme, highlighting the following:",
+      ">>(i) potential conflict of interest of the related party with respect to the REIT Scheme and the measures taken to address such conflicts;",
+      ">>(ii) beneficial interest of related party in a REIT Scheme and any changes therein; and",
+      ">>(iii) the amount involved in transactions in respect of each related party for the relevant period.",
+      "(2) Where the business of a related party is in competition with the activities of a REIT Scheme, the Offering Document, quarterly and annual accounts of the REIT Scheme shall disclose the business of the related party and its management so as to enable the Unit Holders to assess the nature of their business and the reasons why their business may adversely impact the business of the REIT Scheme.",
+      "(3) Where a REIT Scheme acquires, {fn:33-1}[in case of Non-PPP REIT Scheme], Real Estate from or sells it to a related party, the Offering Document shall disclose the following:",
+      ">>(i) Valuation report for the Real Estate that the related party has agreed to sell or buy; and",
+      ">>(ii) the price to be deposited in or paid out of the REIT Assets or the {fn:33-2}[Units] issued or to be issued out of the REIT Assets as consideration and other terms of the transaction."
+     ],
+     "fn": [
+      {
+       "n": "33-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "33-2",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "31",
+     "title": "Prerequisites with regard to related party transactions",
+     "page": 33,
+     "text": [
+      "(1) An RMC shall, in relation to a REIT scheme, carry out related party transactions with the prior approval of Trustee:",
+      ">>(i) on arm’s length basis;",
+      ">>(ii) consistent with investment objectives and strategy of a REIT Scheme;",
+      ">>(iii) in the interest of Unit Holders; and",
+      ">>(iv) with proper disclosure to Unit Holders.",
+      "{fn:33-3}[(2) The RMC, its delegates, the Valuer or any other related parties shall not receive any benefit, monetary or otherwise, from a property agent, Real Estate developer or Real Estate builder in consideration for referring any transaction involving a REIT Scheme to such property agent, Real Estate developer or Real Estate builder.]",
+      "(3) Total value and nature of related party transaction and identity of the related party shall be disclosed in the accounts of a REIT Scheme and where no such transaction is conducted during the financial year, an appropriate statement to that effect shall be made in the annual accounts.",
+      "(4) If cash is deposited with the Trustee, being a scheduled commercial bank eligible to accept deposits under these Regulations, the return shall be paid to the REIT Scheme on the deposit at a rate not lower than the rate offered by a comparable bank."
+     ],
+     "fn": [
+      {
+       "n": "33-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "32",
+     "title": "RMC, Trustee and the Valuer to be independent",
+     "page": 34,
+     "text": [
+      "{fn:34-1}[The Valuer, Independent Consultant(s), the RMC, the Trustee, and where applicable, the Transaction Advisors, shall not be related to each other in any manner.]"
+     ],
+     "fn": [
+      {
+       "n": "34-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter XII",
+   "sections": [
+    {
+     "no": "33",
+     "title": "Management fee payable to RMC",
+     "page": 34,
+     "text": [
+      "[1. Omitted.]",
+      "{fn:34-3}[2. Omitted.]",
+      "(3) The management fee shall be payable to RMC quarterly in arrears and shall be chargeable as an expense to the REIT Scheme.",
+      "{fn:34-4}[(4) RMC or its nominee shall be entitled to performance fee computed and paid to the RMC or its nominee as per the mechanism disclosed in the Offering Document, Information Memorandum and the Business Plan.]",
+      "(5) An RMC shall be entitled to a management fee which shall be clearly stated in the Offering Document and Information Memorandum along with the basis and quantum of fee to be charged to a REIT scheme and certificate from the auditor of REIT Scheme confirming the management fee has been charged in accordance with Offering Document and Information Memorandum."
+     ],
+     "fn": [
+      {
+       "n": "34-3",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "34-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "34",
+     "title": "Monitoring fee payable to Commission",
+     "page": 34,
+     "text": [
+      "(1) Monitoring fee shall be paid annually to the Commission during the life of a REIT Scheme as per Schedule III annexed to these Regulations.",
+      "(2) The monitoring fee shall be paid as arrears within four (4) months of the close of accounting year of a REIT Scheme and shall be chargeable as an expense to the REIT Scheme."
+     ]
+    },
+    {
+     "no": "35",
+     "title": "Fee payable to Trustee",
+     "page": 34,
+     "text": [
+      "(1) A Trustee shall be entitled to an annual fee as per relevant Schedule annexed to these Regulations.",
+      "(2) The fee payable to Trustee shall be paid as arrears quarterly and shall be chargeable as an expense to the REIT Scheme."
+     ]
+    },
+    {
+     "no": "36",
+     "title": "Other Fee",
+     "page": 34,
+     "text": [
+      "(1) The Valuer shall be paid a predetermined amount of fee as determined at the time of his appointment and such fee shall not be contingent upon the value of the Real Estate as determined by the Valuer.",
+      "{fn:35-1}[(2) The fee payable to Development Advisor, and Property Manager and Independent Consultant, whichever may be applicable, shall be disclosed in the Offering Document, Information Memorandum and in the annual accounts.]",
+      "(3) The fee payable to Valuer, Development Advisor, Project Accountant and Property Manager shall be charged as an expense to a REIT Scheme."
+     ],
+     "fn": [
+      {
+       "n": "34-2",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      },
+      {
+       "n": "35-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter XIII",
+   "sections": [
+    {
+     "no": "37",
+     "title": "Transfer of Management Rights of REIT Scheme",
+     "page": 35,
+     "text": [
+      "(1) The management rights of the REIT Scheme may be transferred to another RMC upon the occurrence of any of the following events,-",
+      ">>(i) the RMC goes into liquidation, becomes bankrupt or has a liquidator appointed over its assets, or its license has been cancelled or does not hold valid license; or",
+      ">>{fn:35-2}[(ii) where the Unit Holders pass a Special Resolution and fulfil the conditions specified therein to pass such a resolution:",
+      "Provided that the RMC shall not vote at such meetings and their presence shall not be counted towards requisite voting for Special Resolution;]",
+      ">>(iii) if in the opinion of the Commission further management of REIT Scheme by the existing RMC is detrimental to the interest of the Unit Holders or for any other reason to be recorded in writing:",
+      "Provided that the RMC managing the REIT scheme shall be given opportunity of hearing before any action is taken against it under this regulation. However, the Commission shall not be restricted from taking any interim measures in the interest of Unit Holders.",
+      "(2) For the purpose of transfer of management right an RMC shall execute a supplemental Trust Deed subject to the approval of the Commission."
+     ],
+     "fn": [
+      {
+       "n": "35-2",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "38",
+     "title": "Retirement or removal of Trustee",
+     "page": 35,
+     "text": [
+      "(1) The Commission shall remove the Trustee if it goes into liquidation, becomes bankrupt or if a receiver, liquidator or administrator is appointed over its assets and appoint a new Trustee.",
+      "(2) The liquidator shall be bound to follow the instructions of the Commission and hand over all necessary records, transfer assets and give effect to the Commission’s decision in favour of the new Trustee within three working days.",
+      "(3) A Trustee may, subject to prior approval of the Commission, retire from his office on appointment of a new Trustee and the retirement shall take effect at the same time as the new Trustee is appointed with the approval of the Commission or from the date of assumption of assets of the REIT Scheme by the newly appointed Trustee, whichever is later.",
+      "(4) An RMC may by giving reasons in writing apply to the Commission for change of the Trustee and propose a new Trustee. The Commission, if satisfied by the reasons given by the RMC and after providing an opportunity of hearing to the Trustee, approve the removal of the existing and the appointment of a new Trustee.",
+      "(5) The Commission, after providing a reasonable opportunity of representation to the Trustee, may remove the Trustee; if in the opinion of the Commission,-",
+      ">>(i) Trustee has been in violation of these Regulations or the Trust Deed or any directives, code or guidelines issued by the Commission or is found guilty of misconduct or failed to discharge its obligation under these Regulations or the Trust Deed; or",
+      ">>(ii) Trustee is guilty of insider trading or fraud or a criminal offence;"
+     ]
+    },
+    {
+     "no": "39",
+     "title": "Removal of the Valuer",
+     "page": 36,
+     "text": [
+      "(1) The Commission may direct the RMC to remove the Valuer if:",
+      ">>(i) the Valuer goes into liquidation, becomes bankrupt or if a receiver, liquidator or administrator is appointed over its assets; or",
+      ">>(ii) for reasonable cause, the RMC or the Trustee states, in writing, that a change in the Valuer is desirable in the interest of the Unitholders; or",
+      ">>(iii) the Unit Holders pass a resolution requiring removal of the Valuer; or",
+      ">>(iv) the Valuer contravenes any provision of the Ordinance, the Rules, these Regulations, or any directives, code or guidelines issued by the Commission {fn:36-1}[or Pakistan Banks Association:]",
+      "Provided that the Valuer shall be given an opportunity to defend itself.",
+      "(2) Upon retirement or removal of the Valuer (s), the RMC in consultation with the Trustee shall appoint new Valuer (s) that meet (s) the criteria under these Regulations at least {fn:36-2}[thirty (30)] days before the next due valuation date.]"
+     ],
+     "fn": [
+      {
+       "n": "36-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      },
+      {
+       "n": "36-2",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter XIV",
+   "sections": [
+    {
+     "no": "40",
+     "title": "Extinguishment/Revocation of REIT Scheme",
+     "page": 36,
+     "text": [
+      "{fn:36-3}[A REIT Scheme may be extinguished by the occurrence of any one or combination of the following events, -",
+      ">>(i) The REIT Scheme has reached end of its life as specified in the Trust Deed;",
+      ">>(ii) where the Unit Holders pass a Special Resolution demanding revocation of the Trust;",
+      ">>(iii) where the RMC goes into liquidation, becomes bankrupt or has a liquidator appointed over its assets, or its license has been cancelled or does not hold valid license unless the management rights have been transferred in conformity with these Regulations; or",
+      ">>(iv) in the opinion of the RMC the REIT Scheme is not commercially viable or the purpose of the scheme cannot be accomplished or its objective cannot be achieved and the Unitholders have consented to such an action through a Special Resolution:",
+      "Provided that the RMC shall not vote at such meetings and their presence shall not be counted towards requisite voting for Special Resolution;",
+      ">>(v) where applicable, in the opinion of Trustee and on occurrence of any event or circumstances which, as per Trust Deed, triggers conditions that require the REIT Scheme to be revoked;",
+      ">>(vi) in case of a PPP REIT Scheme, the Concession Agreement is not executed within one (1) year of registration of the PPP REIT Scheme under these Regulations;",
+      ">>(vii) the Concession Agreement, in the case of a PPP REIT Scheme, has expired or has been terminated;",
+      "(viii) where, in the case of a Non-PPP REIT Scheme, the Commission deems it necessary to revoke such Non-PPP REIT Scheme and directs so to the Trustee or the RMC in the interest of Unit Holders; or",
+      ">>(ix) in case the transfer of Real Estate, in the case of Non-PPP REIT Scheme, and Financial Close, in the case of PPP REIT Scheme, does not take place for any reason within the time specified under these Regulations.]"
+     ],
+     "fn": [
+      {
+       "n": "36-3",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "41",
+     "title": "Procedure and manner of Revocation of REIT Scheme",
+     "page": 37,
+     "text": [
+      "{fn:37-1}[ (1) Where a REIT scheme is to be revoked, the Trustee shall immediately apply to the Commission and upon approval by Commission shall give notice to the RMC and shall publish such notice in one issue each of daily newspaper in English and Urdu language having circulation all over Pakistan disclosing the circumstances leading to the revocation of the REIT Scheme.",
+      "Provided that the requirement of seeking approval from the Commission shall not apply in case of Regulation 40(i), 40(vi) and 40(viii) above.]",
+      "(2) On the date of publication of the notice under sub-regulation (1) of this regulation the affairs of and all information relating to the REIT Scheme shall be transferred to the Trustee till the completion of the final settlement of the affairs of the REIT Scheme.",
+      "(3) From the date of publication of the notice the Units of the REIT Scheme shall be delisted, with approval of the Commission, from the relevant Stock Exchange and REIT Scheme shall seize to carry on its business, except so far as may be required for the beneficial revocation thereof.",
+      "(4) The RMC, Trustee or any other party as deemed appropriate by the Commission shall be authorized to dispose off the assets of the REIT Scheme in the best interest of the Unit Holders and any sale, settlement or arrangement executed by the Trustee in pursuance of revocation of the REIT Scheme shall be binding on the RMC and Unit Holders of the REIT Scheme.",
+      "(5) The Trustee upon the commencement of revocation process shall also submit, in addition to specified statutory reports, quarterly reports to the Commission providing details of the various steps taken by it to finalize settlement of the affairs of the trust.",
+      "(6) The proceeds from the sale of the Asset of the REIT Scheme shall be first utilized towards discharge of such liabilities as are due and payable by the REIT Scheme and after making appropriate provision for meeting the expenses connected with such revocation and the balance amount shall be paid to the Unit Holders in proportion to their respective interest in the assets of the REIT Scheme.",
+      "(7) On the completion of the revocation process the Trustee shall forward to the Commission and the Unit Holders a report on the revocation process containing particulars such as circumstances leading to the revocation, the steps taken for disposal of assets of the REIT Scheme before revocation, expenses of the fund for revocation, net assets available for distribution to the Unit Holders and a certificate from the auditors of the REIT Scheme.",
+      "(8) After the receipt of revocation report by the Trustee, if the Commission is satisfied that all measures for revocation of the REIT Scheme have been complied with, the Commission shall cancel the registration of an REIT Scheme and the REIT Scheme shall cease to exist and Trust shall be extinguished as per applicable laws."
+     ],
+     "fn": [
+      {
+       "n": "37-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter XV",
+   "sections": [
+    {
+     "no": "42",
+     "title": "Meeting of the Unit Holders",
+     "page": 38,
+     "text": [
+      "(1) The meeting of the Unit Holders shall be held in accordance with the procedure prescribed in Schedule VII to these Regulations for the following purposes:",
+      ">>(i) Transfer of management rights of REIT Scheme",
+      ">>(ii) Extinguishment or revocation of REIT Scheme",
+      ">>(iii) Removal of Valuer",
+      "(2) For the purpose of this regulation, the meeting can be called by:-",
+      ">>(i) RMC or",
+      ">>(ii) Trustee or",
+      ">>(iii) Commission",
+      ">(a) on its own motion in the interest of REIT Scheme or;",
+      ">(b) at the request of Unit Holders having at least {fn:39-1}[twenty-five percent] (25%) Units in value of the total outstanding Units of the REIT Scheme present either in person or through proxy or represented by Trustee in such meeting;"
+     ],
+     "fn": [
+      {
+       "n": "39-1",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter XVI",
+   "sections": [
+    {
+     "no": "43",
+     "title": "Application of the Ordinance to a REIT Scheme",
+     "page": 39,
+     "text": [
+      "{fn:39-2} [(1) The provisions of the Act governing matters relating to general meetings of a company, notice for meeting to shareholders, issue of right shares, allotment and transfer of shares, prospectus, accounts and audit of listed companies, declaration of dividend, shall as far as may be, mutatis mutandis apply unless specified otherwise in these Regulations to the meetings of the Unit Holders, notice for meeting to Unit Holders, issue of right or bonus Units, allotment and transfer of Units, declaration and payment of dividends, prospectus, accounts and audit of the REIT Scheme.]",
+      "(2) International Accounting Standards notified by the Commission for listed companies shall also apply to a REIT Scheme, where relevant."
+     ],
+     "fn": [
+      {
+       "n": "39-2",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    },
+    {
+     "no": "43A",
+     "title": "Relaxation/ Exemption from Regulations",
+     "page": 39,
+     "text": [
+      "{fn:39-3}[(1) The Commission may, upon receipt of application and for reasons to be recorded in writing, relax or exempt a REIT Scheme from any provision of these Regulations as it deems fit in the interest of the public and/or to remove any practical difficulties under these Regulations and the PPP Laws.",
+      "(2) The Commission may, while granting any relaxation or exemption to the Regulations, impose any other condition as it may deem necessary in the public interest.]"
+     ],
+     "fn": [
+      {
+       "n": "39-3",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    },
+    {
+     "no": "43B",
+     "title": "Relaxation/ Exemption from Regulations for Green Infrastructure/ Building/ Project",
+     "page": 39,
+     "text": [
+      "{fn:39-4}[",
+      "(1) The Commission may, upon receipt of application and for reasons to be recorded in writing, grant specific or general relaxation or exemption for green infrastructure/ building/ project, from any provision of these Regulations as it deems fit and/or to remove any practical difficulties under these Regulations.",
+      "(2) The Commission may, while granting any relaxation or exemption to the Regulations, impose any other condition as it may deem necessary.]"
+     ],
+     "fn": [
+      {
+       "n": "39-4",
+       "text": "Inserted Vide SRO 724 (I)/2021 dated June 7, 2021"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter XVII",
+   "sections": [
+    {
+     "no": "44",
+     "title": "[Repeal.]",
+     "page": 39,
+     "text": [
+      "{fn:39-5}The Real Estate Investment Trust Regulations, 2008 are hereby repealed."
+     ]
+    },
+    {
+     "no": "45",
+     "title": "[Savings]",
+     "page": 39,
+     "text": [
+      "{fn:39-6}Save as otherwise specifically provided, nothing in these Regulations shall affect or be deemed to affect anything done, action taken, investigation or proceedings commenced, order, relaxation granted unless withdrawn, appointment, conveyance, mortgage deed, document or agreement made, fee paid or accrued, resolution passed, direction given, proceedings taken or instrument executed or issued, under the repealed Real Estate Investment Trust Regulations, 2008 and any such thing, action, investigation, proceedings, order, appointment, conveyance, mortgage deed, document, agreement, fee, resolution, direction, proceedings or instrument shall if in force at the coming into force of these Regulations and not inconsistent with any of the provisions of these Regulations, continue to be in force, and have effect as if it were respectively done, taken, commenced, made, directed, passed, given, executed or issued under these Regulations.",
+      "{fn:40-1}[Omitted]"
+     ],
+     "fn": [
+      {
+       "n": "40-1",
+       "text": "Omitted Vide SRO 1473 (I)/2018 dated December 4, 2018"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "schedules": [
+  {
+   "title": "Annexure-A",
+   "page": 64
+  },
+  {
+   "title": "Annexure-B",
+   "page": 65
+  },
+  {
+   "title": "Annexure A",
+   "page": 71
+  },
+  {
+   "title": "Annexure B",
+   "page": 73
+  }
+ ],
+ "replacedBy": "reit-regulations-2022",
+ "caution": "Repealed by the Real Estate Investment Trust Regulations, 2022. Kept for matters of earlier periods.",
+ "numberingGaps": [
+  19
+ ],
+ "parent": "companies-ordinance-1984"
+}

@@ -356,7 +356,8 @@
   "aliases": [
    "STR",
    "STR 2006",
-   "Sales Tax Rules"
+   "Sales Tax Rules",
+   "Sales Tax Registration Rules"
   ],
   "amendedUpTo": "2026-07-31",
   "amendedUpToLabel": "31 July 2026",
@@ -1620,7 +1621,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "nbfc-rules-2003",
@@ -1652,7 +1654,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
-  }
+  },
+  "parent": "companies-ordinance-1984"
  },
  {
   "id": "clearing-houses-rules-2005",
@@ -1736,7 +1739,11 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
-  }
+  },
+  "parent": "companies-ordinance-1984",
+  "alsoUnder": [
+   "companies-act-2017"
+  ]
  },
  {
   "id": "public-offering-regulations-2017",
@@ -1819,7 +1826,8 @@
     "title": "Fourteenth Schedule",
     "page": 127
    }
-  ]
+  ],
+  "parent": "securities-act-2015"
  },
  {
   "id": "companies-ordinance-1984",
@@ -2109,7 +2117,8 @@
    "corporate"
   ],
   "aliases": [
-   "Easy Exit Regulations"
+   "Easy Exit Regulations",
+   "Companies Easy Exit Regulations 2016"
   ],
   "enacted": "2014-12-02",
   "textFrom": "printed-edition",
@@ -2199,7 +2208,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "auditors-reporting-obligations-regulations-2018",
@@ -2251,7 +2261,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "listed-companies-takeovers-regulations-2017.pdf"
+  "file": "listed-companies-takeovers-regulations-2017.pdf",
+  "parent": "securities-act-2015"
  },
  {
   "id": "sukuk-privately-placed-regulations-2017",
@@ -2276,7 +2287,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "sukuk-privately-placed-regulations-2017.pdf"
+  "file": "sukuk-privately-placed-regulations-2017.pdf",
+  "parent": "companies-act-2017"
  },
  {
   "id": "companies-deposit-rules-1987",
@@ -2302,7 +2314,11 @@
    "manual": true
   },
   "parenNumbers": true,
-  "file": "companies-deposit-rules-1987.pdf"
+  "file": "companies-deposit-rules-1987.pdf",
+  "parent": "companies-ordinance-1984",
+  "alsoUnder": [
+   "companies-act-2017"
+  ]
  },
  {
   "id": "companies-legal-adviser-rules-1975",
@@ -2328,7 +2344,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "companies-appointment-of-legal-advisers-act-1974"
  },
  {
   "id": "companies-management-by-administrator-rules-1993",
@@ -2353,7 +2370,11 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "companies-management-by-administrator-rules-1993.pdf"
+  "file": "companies-management-by-administrator-rules-1993.pdf",
+  "parent": "companies-ordinance-1984",
+  "alsoUnder": [
+   "companies-act-2017"
+  ]
  },
  {
   "id": "opportunity-of-hearing-regulations-2016",
@@ -2378,7 +2399,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "voluntary-winding-up-obligations-regulations-2016",
@@ -2403,7 +2425,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "convertible-debt-right-offer-regulations-2022",
@@ -2428,7 +2451,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "companies-act-2017"
  },
  {
   "id": "reporting-disclosure-regulations-2015",
@@ -2453,7 +2477,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "insider-information-regulations-2016",
@@ -2478,7 +2503,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "private-placement-rules-2017",
@@ -2503,7 +2529,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "centralized-kyc-organization-rules-2017",
@@ -2529,7 +2556,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "customer-compensation-fund-rules-2017",
@@ -2554,7 +2582,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "centralized-customer-protection-compensation-fund-regulations-2017",
@@ -2579,7 +2608,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "centralized-customer-protection-compensation-fund-regulations-2017.pdf"
+  "file": "centralized-customer-protection-compensation-fund-regulations-2017.pdf",
+  "parent": "securities-act-2015"
  },
  {
   "id": "cmc-regulations-2017",
@@ -2604,7 +2634,11 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "companies-ordinance-1984",
+  "alsoUnder": [
+   "companies-act-2017"
+  ]
  },
  {
   "id": "llp-regulations-2018",
@@ -2629,7 +2663,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "llp-regulations-2018.pdf"
+  "file": "llp-regulations-2018.pdf",
+  "parent": "llp-act-2017"
  },
  {
   "id": "credit-suretyship-rules-2018",
@@ -2654,7 +2689,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "insurance-ordinance-2000"
  },
  {
   "id": "oversight-regulations-accountants-2020",
@@ -2679,7 +2715,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "aml-act-2010"
  },
  {
   "id": "reinsurance-brokers-regulations-2021",
@@ -2704,7 +2741,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "insurance-ordinance-2000"
  },
  {
   "id": "secured-transactions-registry-regulations-2020",
@@ -2729,7 +2767,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "secured-transactions-registry-regulations-2020.pdf"
+  "file": "secured-transactions-registry-regulations-2020.pdf",
+  "parent": "financial-institutions-secured-transactions-act-2016"
  },
  {
   "id": "credit-rating-companies-regulations-2016",
@@ -2754,7 +2793,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "securities-futures-advisers-regulations-2017",
@@ -2779,7 +2819,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "futures-exchanges-regulations-2017",
@@ -2804,7 +2845,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "futures-exchanges-regulations-2017.pdf"
+  "file": "futures-exchanges-regulations-2017.pdf",
+  "parent": "futures-market-act-2016"
  },
  {
   "id": "bond-pricing-agency-rules-2017",
@@ -2829,7 +2871,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "bond-pricing-agency-rules-2017.pdf"
+  "file": "bond-pricing-agency-rules-2017.pdf",
+  "parent": "securities-act-2015"
  },
  {
   "id": "futures-brokers-regulations-2018",
@@ -2854,7 +2897,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "futures-brokers-regulations-2018.pdf"
+  "file": "futures-brokers-regulations-2018.pdf",
+  "parent": "futures-market-act-2016"
  },
  {
   "id": "joint-inspection-regulations-2015",
@@ -2879,7 +2923,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "securities-managers-regulations-2024",
@@ -2904,7 +2949,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "professional-clearing-members-regulations-2020",
@@ -2929,7 +2975,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "professional-clearing-members-regulations-2020.pdf"
+  "file": "professional-clearing-members-regulations-2020.pdf",
+  "parent": "securities-act-2015"
  },
  {
   "id": "research-analyst-regulations-2015",
@@ -2954,7 +3001,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "research-analyst-regulations-2015.pdf"
+  "file": "research-analyst-regulations-2015.pdf",
+  "parent": "securities-act-2015"
  },
  {
   "id": "corporate-rehabilitation-act-2018",
@@ -3005,7 +3053,11 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "leveraged-markets-pledging-rules-2011.pdf"
+  "file": "leveraged-markets-pledging-rules-2011.pdf",
+  "parent": "securities-and-exchange-ordinance-1969",
+  "alsoUnder": [
+   "securities-act-2015"
+  ]
  },
  {
   "id": "public-offering-regulated-securities-licensing-regulations-2017",
@@ -3030,7 +3082,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "public-offering-regulated-securities-licensing-regulations-2017.pdf"
+  "file": "public-offering-regulated-securities-licensing-regulations-2017.pdf",
+  "parent": "securities-act-2015"
  },
  {
   "id": "commercial-papers-regulations-2013",
@@ -3056,7 +3109,11 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "companies-ordinance-1984",
+  "alsoUnder": [
+   "companies-act-2017"
+  ]
  },
  {
   "id": "cdc-establishment-regulation-rules-1996",
@@ -3109,7 +3166,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-and-exchange-ordinance-1969"
  },
  {
   "id": "corporate-restructuring-companies-rules-2019",
@@ -3134,7 +3192,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "corporate-restructuring-companies-rules-2019.pdf"
+  "file": "corporate-restructuring-companies-rules-2019.pdf",
+  "parent": "corporate-restructuring-companies-act-2016"
  },
  {
   "id": "private-funds-regulations-2015",
@@ -3160,7 +3219,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "private-funds-regulations-2015.pdf"
+  "file": "private-funds-regulations-2015.pdf",
+  "parent": "companies-ordinance-1984"
  },
  {
   "id": "structuring-debt-securities-regulations-2020",
@@ -3197,7 +3257,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "collateral-management-companies-regulations-2019",
@@ -3226,7 +3287,8 @@
    "manual": true
   },
   "sourceNotes": "SECP's consolidated edition prints regulation 22 and then regulation 24; it prints no regulation numbered 23.",
-  "file": "collateral-management-companies-regulations-2019.pdf"
+  "file": "collateral-management-companies-regulations-2019.pdf",
+  "parent": "companies-act-2017"
  },
  {
   "id": "stock-exchanges-demutualization-regulations-2012",
@@ -3251,7 +3313,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "file": "stock-exchanges-demutualization-regulations-2012.pdf"
+  "file": "stock-exchanges-demutualization-regulations-2012.pdf",
+  "parent": "stock-exchanges-demutualization-act-2012"
  },
  {
   "id": "competition-act-2010",
@@ -3301,7 +3364,8 @@
   },
   "enacted": "2007-11-20",
   "file": "competition-commission-conduct-of-business-regulations-2007.pdf",
-  "noteMaxSize": 10
+  "noteMaxSize": 10,
+  "parent": "competition-act-2010"
  },
  {
   "id": "competition-commission-investment-expenditure-regulations-2007",
@@ -3325,7 +3389,8 @@
    "manual": true
   },
   "enacted": "2007-11-20",
-  "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules and forms are not included. The text as printed refers to the Competition Ordinance, 2007."
+  "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules and forms are not included. The text as printed refers to the Competition Ordinance, 2007. Made under the Competition Ordinance, 2007 (Ordinance No. LII of 2007), which the Competition Act, 2010 replaced; its own text is not on Pakistan Code or the National Assembly, Senate or Commission sites, so it is not in this library. Section 62 of the Competition Act, 2010 validates instruments made under the Ordinance from 2 October 2007, so this instrument is listed under that Act.",
+  "parent": "competition-act-2010"
  },
  {
   "id": "competition-commission-general-enforcement-regulations-2007",
@@ -3348,7 +3413,7 @@
    "manual": true
   },
   "enacted": "2007-11-20",
-  "caution": "The text as published still refers to the Competition Ordinance, 2007 in places.",
+  "caution": "The text as published still refers to the Competition Ordinance, 2007 in places. Made under the Competition Ordinance, 2007 (Ordinance No. LII of 2007), which the Competition Act, 2010 replaced; its own text is not on Pakistan Code or the National Assembly, Senate or Commission sites, so it is not in this library. Section 62 of the Competition Act, 2010 validates instruments made under the Ordinance from 2 October 2007, so this instrument is listed under that Act.",
   "file": "competition-commission-general-enforcement-regulations-2007.pdf",
   "noteMaxSize": 10,
   "plainNumberProvisions": [
@@ -3356,7 +3421,8 @@
    "58",
    "59",
    "60"
-  ]
+  ],
+  "parent": "competition-act-2010"
  },
  {
   "id": "competition-commission-reward-payment-informants-regulations-2014",
@@ -3379,7 +3445,8 @@
    "manual": true
   },
   "enacted": "2014-05-23",
-  "file": "competition-commission-reward-payment-informants-regulations-2014.pdf"
+  "file": "competition-commission-reward-payment-informants-regulations-2014.pdf",
+  "parent": "competition-act-2010"
  },
  {
   "id": "competition-commission-appeal-rules-2007",
@@ -3403,7 +3470,8 @@
    "manual": true
   },
   "enacted": "2008-04-24",
-  "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules and forms are not included. The text as printed refers to the Competition Ordinance, 2007."
+  "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules and forms are not included. The text as printed refers to the Competition Ordinance, 2007. Made under the Competition Ordinance, 2007 (Ordinance No. LII of 2007), which the Competition Act, 2010 replaced; its own text is not on Pakistan Code or the National Assembly, Senate or Commission sites, so it is not in this library. Section 62 of the Competition Act, 2010 validates instruments made under the Ordinance from 2 October 2007, so this instrument is listed under that Act.",
+  "parent": "competition-act-2010"
  },
  {
   "id": "competition-commission-investigating-officers-rules-2007",
@@ -3426,7 +3494,8 @@
    "manual": true
   },
   "enacted": "2008-04-24",
-  "file": "competition-commission-investigating-officers-rules-2007.pdf"
+  "file": "competition-commission-investigating-officers-rules-2007.pdf",
+  "parent": "competition-act-2010"
  },
  {
   "id": "competition-commission-extension-exemption-rules-2007",
@@ -3450,7 +3519,8 @@
   },
   "enacted": "2008-04-24",
   "file": "competition-commission-extension-exemption-rules-2007.pdf",
-  "noteMaxSize": 10
+  "noteMaxSize": 10,
+  "parent": "competition-act-2010"
  },
  {
   "id": "competition-appellate-tribunal-rules-2015",
@@ -3474,7 +3544,8 @@
    "manual": true
   },
   "enacted": "2015-07-31",
-  "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules and forms are not included. The text as printed refers to the Competition Ordinance, 2007. An official Gazette copy of the Rules (scanned, no text layer) is held by the editor; the text here stays as read from the printed edition so it can be read and searched."
+  "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules and forms are not included. The text as printed refers to the Competition Ordinance, 2007. An official Gazette copy of the Rules (scanned, no text layer) is held by the editor; the text here stays as read from the printed edition so it can be read and searched.",
+  "parent": "competition-act-2010"
  },
  {
   "id": "modaraba-companies-rules-1981",
@@ -3500,7 +3571,8 @@
    "manual": true
   },
   "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. The Schedules (forms of accounts and prospectus) are not included.",
-  "file": "modaraba-companies-rules-1981.pdf"
+  "file": "modaraba-companies-rules-1981.pdf",
+  "parent": "modaraba-ordinance-1980"
  },
  {
   "id": "companies-incorporation-regulations-2017",
@@ -3525,7 +3597,8 @@
   },
   "status": "repealed",
   "caution": "Repealed by S.R.O. 210(I)/2024 (12 February 2024). Kept for matters of earlier periods. Text read from the older (December 2021) scan of the printed edition, the last text before the repeal (the edition records no other later change). Unverified: to be checked against the scan. Annexures and forms are not included.",
-  "file": "companies-incorporation-regulations-2017.pdf"
+  "file": "companies-incorporation-regulations-2017.pdf",
+  "parent": "companies-act-2017"
  },
  {
   "id": "intermediaries-registration-regulations-2017",
@@ -3549,7 +3622,8 @@
    "manual": true
   },
   "status": "repealed",
-  "file": "intermediaries-registration-regulations-2017.pdf"
+  "file": "intermediaries-registration-regulations-2017.pdf",
+  "parent": "companies-act-2017"
  },
  {
   "id": "prudential-regulations-nbfc",
@@ -3575,7 +3649,8 @@
    "manual": true
   },
   "enacted": "2004-01-21",
-  "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Provisions are numbered by Part (for example II.1), as the printed numbering restarts in each Part. The classification tables in regulation III.5 were read column by column and are given row by row (classification, determinant, treatment of income, provisions to be made); the text of SECP Circular No. 23 of 2004, which the edition prints inside the table, is included. The Annexures (borrower's fact sheets and the form for approval of directors) are not reproduced. The printed text goes from regulation III.5 to III.7 (no regulation 6). The small margin table in regulation II.5(2) is flattened and should be checked against the scan."
+  "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Provisions are numbered by Part (for example II.1), as the printed numbering restarts in each Part. The classification tables in regulation III.5 were read column by column and are given row by row (classification, determinant, treatment of income, provisions to be made); the text of SECP Circular No. 23 of 2004, which the edition prints inside the table, is included. The Annexures (borrower's fact sheets and the form for approval of directors) are not reproduced. The printed text goes from regulation III.5 to III.7 (no regulation 6). The small margin table in regulation II.5(2) is flattened and should be checked against the scan.",
+  "parent": "companies-ordinance-1984"
  },
  {
   "id": "prudential-regulations-consumer-finance-nbfc",
@@ -3601,7 +3676,8 @@
    "manual": true
   },
   "enacted": "2006-01-09",
-  "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Provisions are numbered by Part (for example II.1), as the printed numbering restarts in each Part. The classification tables in regulations D.7 and E.5 were read from the page and are given row by row; the small limits table in C.2 and the table in B are flattened and should be checked against the scan. The covering circular and contents list are not included."
+  "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Provisions are numbered by Part (for example II.1), as the printed numbering restarts in each Part. The classification tables in regulations D.7 and E.5 were read from the page and are given row by row; the small limits table in C.2 and the table in B are flattened and should be checked against the scan. The covering circular and contents list are not included.",
+  "parent": "companies-ordinance-1984"
  },
  {
   "id": "companies-buy-back-rules-1999",
@@ -3630,7 +3706,11 @@
    5
   ],
   "enacted": "1999-12-14",
-  "caution": "Made under the Companies Ordinance, 1984, which the Companies Act, 2017 repealed; confirm whether it is still in force. Sub-rule (2) of rule 4 was omitted by S.R.O. 660(I)/2001; the printed numbering goes from rule 4 to rule 6. Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules, forms and annexures are not included."
+  "caution": "Made under the Companies Ordinance, 1984, which the Companies Act, 2017 repealed; confirm whether it is still in force. Sub-rule (2) of rule 4 was omitted by S.R.O. 660(I)/2001; the printed numbering goes from rule 4 to rule 6. Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules, forms and annexures are not included.",
+  "parent": "companies-ordinance-1984",
+  "alsoUnder": [
+   "companies-act-2017"
+  ]
  },
  {
   "id": "companies-rehabilitation-sick-units-rules-1999",
@@ -3654,7 +3734,11 @@
   },
   "enacted": "1999-08-03",
   "caution": "Made under the Companies Ordinance, 1984, which the Companies Act, 2017 repealed; confirm whether it is still in force. The notification number is printed as S.R.O. 897(I)/2012 against the date 3 August 1999; recorded as printed. Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules, forms and annexures are not included.",
-  "file": "companies-rehabilitation-sick-units-rules-1999.pdf"
+  "file": "companies-rehabilitation-sick-units-rules-1999.pdf",
+  "parent": "companies-ordinance-1984",
+  "alsoUnder": [
+   "companies-act-2017"
+  ]
  },
  {
   "id": "secp-appellate-bench-procedure-rules-2003",
@@ -3680,7 +3764,8 @@
    "manual": true
   },
   "caution": "Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules, forms and annexures are not included.",
-  "file": "secp-appellate-bench-procedure-rules-2003.pdf"
+  "file": "secp-appellate-bench-procedure-rules-2003.pdf",
+  "parent": "secp-act-1997"
  },
  {
   "id": "group-companies-registration-regulations-2008",
@@ -3705,7 +3790,8 @@
    "manual": true
   },
   "status": "repealed",
-  "caution": "Repealed by S.R.O. 210(I)/2024 (12 February 2024). Kept for matters of earlier periods. Text from the last printed text before the repeal (the edition records no other later change). Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules, forms and annexures are not included."
+  "caution": "Repealed by S.R.O. 210(I)/2024 (12 February 2024). Kept for matters of earlier periods. Text from the last printed text before the repeal (the edition records no other later change). Text read from the older (December 2021) scan of the printed edition, because the newer scan lacks these pages; the edition's later updates to 20 June 2026 record no change to this instrument. Unverified: to be checked against the scan. Schedules, forms and annexures are not included.",
+  "parent": "companies-ordinance-1984"
  },
  {
   "id": "shariah-advisors-regulations-2017",
@@ -3732,7 +3818,8 @@
   "plainNumberProvisions": [
    "12"
   ],
-  "file": "shariah-advisors-regulations-2017.pdf"
+  "file": "shariah-advisors-regulations-2017.pdf",
+  "parent": "companies-act-2017"
  },
  {
   "id": "shariah-governance-regulations-2018",
@@ -3756,7 +3843,8 @@
    "manual": true
   },
   "status": "repealed",
-  "file": "shariah-governance-regulations-2018.pdf"
+  "file": "shariah-governance-regulations-2018.pdf",
+  "parent": "companies-act-2017"
  },
  {
   "id": "companies-act-1913",
@@ -4229,7 +4317,8 @@
    "corporate"
   ],
   "aliases": [
-   "Clearing House Regulations 2016"
+   "Clearing House Regulations 2016",
+   "Clearing Houses Licensing and Operations Regulations 2017"
   ],
   "enacted": "2016-08-09",
   "amendedUpTo": "2026-06-16",
@@ -4241,7 +4330,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "securities-brokers-licensing-operations-regulations-2016",
@@ -4271,7 +4361,8 @@
   "caution": "Read by machine from SECP's consolidated PDF (updated as of 8 April 2024). Regulation 37 (management rating) was omitted by S.R.O. 360(I)/2023; the PDF reproduces its old text in a note, which is not shown here as a regulation.",
   "numberingGaps": [
    37
-  ]
+  ],
+  "parent": "securities-act-2015"
  },
  {
   "id": "nbfc-notified-entities-regulations-2008",
@@ -4315,7 +4406,8 @@
    52,
    53,
    65
-  ]
+  ],
+  "parent": "companies-ordinance-1984"
  },
  {
   "id": "reit-regulations-2022",
@@ -4341,7 +4433,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "companies-ordinance-1984"
  },
  {
   "id": "prudential-regulations-sme-financing",
@@ -4368,7 +4461,8 @@
   },
   "caution": "Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into regulations); read it in the PDF. The State Bank may have issued later circulars amending it.",
   "pdfOnly": true,
-  "number": "State Bank of Pakistan, SME, Housing & Sustainable Finance Department"
+  "number": "State Bank of Pakistan, SME, Housing & Sustainable Finance Department",
+  "parent": "banking-companies-ordinance-1962"
  },
  {
   "id": "prudential-regulations-microfinance-banks",
@@ -4395,7 +4489,8 @@
   },
   "caution": "Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into regulations); read it in the PDF. The State Bank may have issued later circulars amending it.",
   "pdfOnly": true,
-  "number": "State Bank of Pakistan, Agriculture Credit & Financial Inclusion Department"
+  "number": "State Bank of Pakistan, Agriculture Credit & Financial Inclusion Department",
+  "parent": "microfinance-institutions-ordinance-2001"
  },
  {
   "id": "prudential-regulations-corporate-commercial-banking",
@@ -4422,7 +4517,8 @@
   },
   "caution": "Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into regulations); read it in the PDF. The State Bank may have issued later circulars amending it.",
   "pdfOnly": true,
-  "number": "State Bank of Pakistan, Banking Policy & Regulations Department"
+  "number": "State Bank of Pakistan, Banking Policy & Regulations Department",
+  "parent": "banking-companies-ordinance-1962"
  },
  {
   "id": "prudential-regulations-infrastructure-project-financing",
@@ -4448,7 +4544,8 @@
   },
   "caution": "Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into regulations); read it in the PDF. The State Bank may have issued later circulars amending it.",
   "pdfOnly": true,
-  "number": "State Bank of Pakistan, Infrastructure, Housing & SME Finance Department"
+  "number": "State Bank of Pakistan, Infrastructure, Housing & SME Finance Department",
+  "parent": "banking-companies-ordinance-1962"
  },
  {
   "id": "prudential-regulations-agriculture-financing",
@@ -4475,7 +4572,8 @@
   },
   "caution": "Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into regulations); read it in the PDF. The State Bank may have issued later circulars amending it.",
   "pdfOnly": true,
-  "number": "State Bank of Pakistan, Agriculture Credit & Financial Inclusion Department"
+  "number": "State Bank of Pakistan, Agriculture Credit & Financial Inclusion Department",
+  "parent": "banking-companies-ordinance-1962"
  },
  {
   "id": "prudential-regulations-consumer-financing",
@@ -4504,7 +4602,8 @@
   },
   "caution": "Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into regulations); read it in the PDF. The State Bank may have issued later circulars amending it.",
   "pdfOnly": true,
-  "number": "State Bank of Pakistan, Banking Policy & Regulations Department"
+  "number": "State Bank of Pakistan, Banking Policy & Regulations Department",
+  "parent": "banking-companies-ordinance-1962"
  },
  {
   "id": "prudential-regulations-housing-finance",
@@ -4531,7 +4630,8 @@
   },
   "caution": "Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into regulations); read it in the PDF. The State Bank may have issued later circulars amending it.",
   "pdfOnly": true,
-  "number": "State Bank of Pakistan, Infrastructure, Housing & SME Finance Department"
+  "number": "State Bank of Pakistan, Infrastructure, Housing & SME Finance Department",
+  "parent": "banking-companies-ordinance-1962"
  },
  {
   "id": "companies-prohibition-unlawful-activities-regulations-2026",
@@ -4606,7 +4706,8 @@
   "caution": "Image-only PDF (a scan with no text layer): read it in the PDF; it is not searchable by words. Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into sections); the State Bank may have issued later circulars amending it.",
   "pdfOnly": true,
   "enacted": "2016-08-24",
-  "amendedUpTo": "2016-08-24"
+  "amendedUpTo": "2016-08-24",
+  "parent": "credit-bureaus-act-2015"
  },
  {
   "id": "credit-bureau-rules-2016",
@@ -4631,7 +4732,8 @@
   "caution": "Image-only PDF (a scan with no text layer): read it in the PDF; it is not searchable by words. Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into sections); the State Bank may have issued later circulars amending it.",
   "pdfOnly": true,
   "enacted": "2016-04-08",
-  "amendedUpTo": "2016-04-08"
+  "amendedUpTo": "2016-04-08",
+  "parent": "credit-bureaus-act-2015"
  },
  {
   "id": "regulatory-framework-exchange-companies",
@@ -4654,7 +4756,8 @@
    "manual": true
   },
   "caution": "Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into sections); the State Bank may have issued later circulars amending it.",
-  "pdfOnly": true
+  "pdfOnly": true,
+  "parent": "foreign-exchange-regulation-act-1947"
  },
  {
   "id": "business-conduct-fair-treatment-framework",
@@ -4677,7 +4780,8 @@
    "manual": true
   },
   "caution": "Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into sections); the State Bank may have issued later circulars amending it.",
-  "pdfOnly": true
+  "pdfOnly": true,
+  "parent": "banking-companies-ordinance-1962"
  },
  {
   "id": "lender-of-last-resort-regulations",
@@ -4700,7 +4804,8 @@
    "manual": true
   },
   "caution": "Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into sections); the State Bank may have issued later circulars amending it.",
-  "pdfOnly": true
+  "pdfOnly": true,
+  "parent": "state-bank-of-pakistan-act-1956"
  },
  {
   "id": "sbp-aml-cft-cpf-regulations-2022",
@@ -4725,7 +4830,8 @@
   "caution": "Shown as the State Bank's PDF as downloaded on 23 Nov 2026 (its layout does not allow reliable conversion into sections); the State Bank may have issued later circulars amending it.",
   "pdfOnly": true,
   "enacted": "2022-11-28",
-  "amendedUpTo": "2022-11-28"
+  "amendedUpTo": "2022-11-28",
+  "parent": "aml-act-2010"
  },
  {
   "id": "corporate-restructuring-companies-act-2016",
@@ -4817,7 +4923,11 @@
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
   },
-  "caution": "Made under the repealed Companies Ordinance 1984; applicability under the Companies Act 2017 is to be confirmed."
+  "caution": "Made under the repealed Companies Ordinance 1984; applicability under the Companies Act 2017 is to be confirmed.",
+  "parent": "companies-ordinance-1984",
+  "alsoUnder": [
+   "companies-act-2017"
+  ]
  },
  {
   "id": "companies-asset-backed-securitization-rules-1999",
@@ -4838,7 +4948,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
-  }
+  },
+  "parent": "companies-act-2017"
  },
  {
   "id": "anti-money-laundering-rules-2008",
@@ -4861,7 +4972,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF."
+  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF.",
+  "parent": "aml-act-2010"
  },
  {
   "id": "brokers-agents-registration-rules-2001",
@@ -4884,7 +4996,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF."
+  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF.",
+  "parent": "securities-and-exchange-ordinance-1969"
  },
  {
   "id": "credit-rating-companies-rules-1995",
@@ -4905,7 +5018,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
-  }
+  },
+  "parent": "securities-and-exchange-ordinance-1969"
  },
  {
   "id": "companies-audit-cost-accounts-rules-1998",
@@ -4927,7 +5041,8 @@
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
   },
-  "caution": "Made under the repealed Companies Ordinance 1984; applicability under the Companies Act 2017 is to be confirmed."
+  "caution": "Made under the repealed Companies Ordinance 1984; applicability under the Companies Act 2017 is to be confirmed.",
+  "parent": "companies-ordinance-1984"
  },
  {
   "id": "companies-appointment-of-trustees-rules-1973",
@@ -4949,7 +5064,8 @@
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
   },
-  "caution": "Made under the repealed Companies Ordinance 1984; applicability under the Companies Act 2017 is to be confirmed."
+  "caution": "Made under the repealed Companies Ordinance 1984; applicability under the Companies Act 2017 is to be confirmed.",
+  "parent": "companies-appointment-of-trustees-act-1972"
  },
  {
   "id": "companies-profits-workers-participation-rules-1971",
@@ -4972,7 +5088,8 @@
    "manual": true
   },
   "caution": "Made under an earlier law; applicability today is to be confirmed. Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF.",
-  "pdfOnly": true
+  "pdfOnly": true,
+  "parent": "companies-profits-workers-participation-act-1968"
  },
  {
   "id": "companies-share-capital-variation-rules-2000",
@@ -4995,7 +5112,11 @@
    "manual": true
   },
   "caution": "Made under the repealed Companies Ordinance 1984; applicability under the Companies Act 2017 is to be confirmed. Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF.",
-  "pdfOnly": true
+  "pdfOnly": true,
+  "parent": "companies-ordinance-1984",
+  "alsoUnder": [
+   "companies-act-2017"
+  ]
  },
  {
   "id": "public-companies-employees-stock-option-scheme-rules-2001",
@@ -5017,7 +5138,11 @@
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
   },
-  "caution": "Made under the repealed Companies Ordinance 1984; applicability under the Companies Act 2017 is to be confirmed."
+  "caution": "Made under the repealed Companies Ordinance 1984; applicability under the Companies Act 2017 is to be confirmed.",
+  "parent": "companies-ordinance-1984",
+  "alsoUnder": [
+   "companies-act-2017"
+  ]
  },
  {
   "id": "stock-exchange-members-eligibility-rules-2001",
@@ -5038,7 +5163,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
-  }
+  },
+  "parent": "securities-and-exchange-ordinance-1969"
  },
  {
   "id": "stock-exchange-members-inspection-rules-2001",
@@ -5059,7 +5185,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
-  }
+  },
+  "parent": "securities-and-exchange-ordinance-1969"
  },
  {
   "id": "unit-linked-products-fund-rules-2015",
@@ -5080,7 +5207,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
-  }
+  },
+  "parent": "insurance-ordinance-2000"
  },
  {
   "id": "underwriters-rules-2015",
@@ -5101,7 +5229,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
-  }
+  },
+  "parent": "securities-and-exchange-ordinance-1969"
  },
  {
   "id": "balloters-transfer-agent-rules-2015",
@@ -5122,7 +5251,11 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
-  }
+  },
+  "parent": "securities-and-exchange-ordinance-1969",
+  "alsoUnder": [
+   "securities-act-2015"
+  ]
  },
  {
   "id": "employees-provident-fund-investment-rules-1996",
@@ -5143,7 +5276,11 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
-  }
+  },
+  "parent": "companies-ordinance-1984",
+  "alsoUnder": [
+   "companies-act-2017"
+  ]
  },
  {
   "id": "voluntary-pension-system-rules-2005",
@@ -5168,7 +5305,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF."
+  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF.",
+  "parent": "companies-ordinance-1984"
  },
  {
   "id": "commodity-exchange-futures-contracts-rules-2005",
@@ -5189,7 +5327,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/rules/",
    "manual": true
-  }
+  },
+  "parent": "securities-and-exchange-ordinance-1969"
  },
  {
   "id": "fi-secured-transactions-registry-rules-2019",
@@ -5212,7 +5351,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF."
+  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF.",
+  "parent": "financial-institutions-secured-transactions-act-2016"
  },
  {
   "id": "securities-and-exchange-ordinance-1969",
@@ -5281,7 +5421,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "companies-act-2017"
  },
  {
   "id": "book-building-regulations-2015",
@@ -5302,7 +5443,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "secp-act-1997"
  },
  {
   "id": "debt-securities-trustee-regulations-2012",
@@ -5324,7 +5466,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "caution": "Made under the repealed Companies Ordinance 1984; later Debt Securities Trustee provisions are under the Securities Act 2015. Whether these still apply is to be confirmed."
+  "caution": "Made under the repealed Companies Ordinance 1984; later Debt Securities Trustee provisions are under the Securities Act 2015. Whether these still apply is to be confirmed.",
+  "parent": "companies-ordinance-1984"
  },
  {
   "id": "companies-general-provisions-forms-regulations-2018",
@@ -5345,7 +5488,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "companies-act-2017"
  },
  {
   "id": "self-regulatory-organizations-registration-regulations-2022",
@@ -5366,7 +5510,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "secp-act-1997"
  },
  {
   "id": "securities-exchanges-licensing-operations-regulations-2016",
@@ -5387,7 +5532,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "securities-act-2015"
  },
  {
   "id": "modaraba-regulations-2021",
@@ -5400,7 +5546,7 @@
    "corporate"
   ],
   "aliases": [],
-  "amendedUpToLabel": "Updated August 15, 2022 (SECP)",
+  "amendedUpToLabel": "Updated till 24 January 2024 (SECP; S.R.O. 67(I)/2024)",
   "source": {
    "name": "Securities and Exchange Commission of Pakistan",
    "url": "https://www.secp.gov.pk"
@@ -5408,7 +5554,9 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "amendedUpTo": "2024-01-24",
+  "parent": "modaraba-ordinance-1980"
  },
  {
   "id": "insurance-accounting-regulations-2017",
@@ -5429,7 +5577,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "insurance-ordinance-2000"
  },
  {
   "id": "general-takaful-accounting-regulations-2019",
@@ -5452,7 +5601,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF."
+  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF.",
+  "parent": "insurance-ordinance-2000"
  },
  {
   "id": "insurance-sound-prudent-management-regulations-2012",
@@ -5473,7 +5623,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "insurance-ordinance-2000"
  },
  {
   "id": "third-party-administrators-health-insurance-regulations-2014",
@@ -5496,7 +5647,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF."
+  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF.",
+  "parent": "secp-act-1997"
  },
  {
   "id": "association-charitable-not-for-profit-regulations-2018",
@@ -5517,7 +5669,8 @@
   "watch": {
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
-  }
+  },
+  "parent": "companies-act-2017"
  },
  {
   "id": "companies-e-voting-regulations-2016",
@@ -5540,7 +5693,8 @@
    "manual": true
   },
   "caution": "Made under the repealed Companies Ordinance 1984; whether it still applies under the Companies Act 2017 is to be confirmed. Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF.",
-  "pdfOnly": true
+  "pdfOnly": true,
+  "parent": "companies-ordinance-1984"
  },
  {
   "id": "companies-registration-offices-regulations-2018",
@@ -5562,7 +5716,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "caution": "Largely repealed by S.R.O. 210(I)/2024; check which provisions remain."
+  "caution": "Largely repealed by S.R.O. 210(I)/2024; check which provisions remain.",
+  "parent": "companies-act-2017"
  },
  {
   "id": "private-equity-venture-capital-fund-regulations-2008",
@@ -5584,7 +5739,8 @@
    "page": "https://www.secp.gov.pk/laws/regulations/",
    "manual": true
   },
-  "caution": "Likely superseded by the Private Funds Regulations 2015; to be confirmed."
+  "caution": "Likely superseded by the Private Funds Regulations 2015; to be confirmed.",
+  "parent": "companies-ordinance-1984"
  },
  {
   "id": "trade-marks-ordinance-2001",
@@ -5781,7 +5937,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as the IPO Pakistan PDF as published (its scanned layout does not allow reliable conversion into provisions); read it on this page, or open it in a new tab."
+  "caution": "Shown as the IPO Pakistan PDF as published (its scanned layout does not allow reliable conversion into provisions); read it on this page, or open it in a new tab.",
+  "parent": "trade-marks-ordinance-2001"
  },
  {
   "id": "patents-rules-2003",
@@ -5802,7 +5959,8 @@
   "watch": {
    "page": "https://ipo.gov.pk/ip_legislation",
    "manual": true
-  }
+  },
+  "parent": "patents-ordinance-2000"
  },
  {
   "id": "registered-designs-rules-2023",
@@ -5825,7 +5983,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as the IPO Pakistan PDF as published (its scanned layout does not allow reliable conversion into provisions); read it on this page, or open it in a new tab."
+  "caution": "Shown as the IPO Pakistan PDF as published (its scanned layout does not allow reliable conversion into provisions); read it on this page, or open it in a new tab.",
+  "parent": "registered-designs-ordinance-2000"
  },
  {
   "id": "copyright-rules-1967",
@@ -5848,7 +6007,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as the IPO Pakistan PDF as published (its scanned layout does not allow reliable conversion into provisions); read it on this page, or open it in a new tab."
+  "caution": "Shown as the IPO Pakistan PDF as published (its scanned layout does not allow reliable conversion into provisions); read it on this page, or open it in a new tab.",
+  "parent": "copyright-ordinance-1962"
  },
  {
   "id": "geographical-indications-rules-2020",
@@ -5871,7 +6031,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as the IPO Pakistan PDF as published (its scanned layout does not allow reliable conversion into provisions); read it on this page, or open it in a new tab."
+  "caution": "Shown as the IPO Pakistan PDF as published (its scanned layout does not allow reliable conversion into provisions); read it on this page, or open it in a new tab.",
+  "parent": "geographical-indications-act-2020"
  },
  {
   "id": "ipo-pakistan-service-rules-2022",
@@ -5894,7 +6055,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as the IPO Pakistan PDF as published (its scanned layout does not allow reliable conversion into provisions); read it on this page, or open it in a new tab."
+  "caution": "Shown as the IPO Pakistan PDF as published (its scanned layout does not allow reliable conversion into provisions); read it on this page, or open it in a new tab.",
+  "parent": "ipo-pakistan-act-2012"
  },
  {
   "id": "ipo-pakistan-financial-rules-2022",
@@ -5917,7 +6079,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as the IPO Pakistan PDF as published (its scanned layout does not allow reliable conversion into provisions); read it on this page, or open it in a new tab."
+  "caution": "Shown as the IPO Pakistan PDF as published (its scanned layout does not allow reliable conversion into provisions); read it on this page, or open it in a new tab.",
+  "parent": "ipo-pakistan-act-2012"
  },
  {
   "id": "anti-terrorism-act-1997",
@@ -5961,7 +6124,8 @@
   "watch": {
    "page": "https://www.fmu.gov.pk/laws/",
    "manual": true
-  }
+  },
+  "parent": "aml-act-2010"
  },
  {
   "id": "counter-measures-high-risk-jurisdictions-rules-2020",
@@ -5982,7 +6146,8 @@
   "watch": {
    "page": "https://www.fmu.gov.pk/laws/",
    "manual": true
-  }
+  },
+  "parent": "aml-act-2010"
  },
  {
   "id": "fmu-aml-regulations-2015",
@@ -6005,7 +6170,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF."
+  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF.",
+  "parent": "aml-act-2010"
  },
  {
   "id": "suspicious-currency-transaction-reporting-regulations-2025",
@@ -6027,7 +6193,8 @@
    "page": "https://www.fmu.gov.pk/laws/",
    "manual": true
   },
-  "enacted": "2025-11-06"
+  "enacted": "2025-11-06",
+  "parent": "aml-act-2010"
  },
  {
   "id": "competition-merger-control-regulations-2016",
@@ -6049,7 +6216,8 @@
    "page": "https://cc.gov.pk/home/regulations",
    "manual": true
   },
-  "enacted": "2016-12-28"
+  "enacted": "2016-12-28",
+  "parent": "competition-act-2010"
  },
  {
   "id": "competition-leniency-regulations-2019",
@@ -6072,7 +6240,8 @@
    "manual": true
   },
   "pdfOnly": true,
-  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF."
+  "caution": "Shown as SECP's PDF as downloaded (its layout does not allow reliable conversion into provisions); read it in the PDF.",
+  "parent": "competition-act-2010"
  },
  {
   "id": "competition-exemption-regulations-2020",
@@ -6093,7 +6262,8 @@
   "watch": {
    "page": "https://cc.gov.pk/home/regulations",
    "manual": true
-  }
+  },
+  "parent": "competition-act-2010"
  },
  {
   "id": "psx-rule-book",
@@ -6117,7 +6287,8 @@
   },
   "caution": "Exchange rules made by the Pakistan Stock Exchange, not a statute. Shown as the PDF on PSX's website dated 27 August 2025 (its layout does not allow reliable conversion into rules); later amendments may not be shown.",
   "amendedUpTo": "2025-08-27",
-  "pdfOnly": true
+  "pdfOnly": true,
+  "parent": "securities-act-2015"
  },
  {
   "id": "cdc-regulations",
@@ -6145,7 +6316,8 @@
    "manual": true
   },
   "caution": "The Central Depository Company's own regulations (approved by SECP under the Central Depositories Act, 1997), shown as the company's master-copy PDF as saved by the editor (252 pages; chapters numbered 1 to 21 with clauses such as 6.7.4): read it in the PDF. Not converted to text and not checked by a person. A draft amendment of 2018 (S.R.O. 489(I)/2018) is in Notices, not in this copy.",
-  "pdfOnly": true
+  "pdfOnly": true,
+  "parent": "central-depositories-act-1997"
  },
  {
   "id": "epza-ordinance-1980",
@@ -6300,5 +6472,571 @@
    "manual": true
   },
   "parent": "epza-ordinance-1980"
+ },
+ {
+  "id": "customs-rules-2001",
+  "title": "Customs Rules, 2001",
+  "number": "S.R.O. 450(I)/2001",
+  "type": "rules",
+  "unit": "Rule",
+  "parent": "customs-act-1969",
+  "categories": [
+   "tax"
+  ],
+  "aliases": [
+   "Customs Rules",
+   "Coastal Goods Rules, 2020",
+   "Transportation of Coastal Goods Rules",
+   "Tracking and Monitoring of Cargo Rules, 2023",
+   "Customs Agents Licensing Rules",
+   "Temporary Importation of Motor Vehicles Rules"
+  ],
+  "amendedUpTo": "2026-07-31",
+  "amendedUpToLabel": "31 July 2026 (FBR consolidated edition)",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/act-rules-ordinances/131226"
+  },
+  "pdfUrl": "https://download1.fbr.gov.pk/Docs/202611111211658454CustomsRulesSRO450-2001.pdf",
+  "file": "customs-rules-2001.pdf"
+ },
+ {
+  "id": "ict-tax-on-services-ordinance-2001",
+  "title": "Islamabad Capital Territory (Tax on Services) Ordinance, 2001",
+  "number": "Ordinance No. XLII of 2001",
+  "type": "ordinance",
+  "unit": "Section",
+  "categories": [
+   "tax"
+  ],
+  "aliases": [
+   "ICT Ordinance 2001",
+   "ICT (Tax on Services) Ordinance"
+  ],
+  "amendedUpTo": "2025-06-30",
+  "amendedUpToLabel": "30 June 2025 (FBR, as amended by the Finance Act, 2025)",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/act-rules-ordinances/131226"
+  },
+  "pdfUrl": "https://download1.fbr.gov.pk/Docs/2025711172945966ICTOUpdatedupto30.06.2025.pdf",
+  "file": "ict-tax-on-services-ordinance-2001.pdf",
+  "bodyEndPage": 5,
+  "schedules": [
+   {
+    "title": "Table-1",
+    "page": 6
+   },
+   {
+    "title": "Table-2",
+    "page": 13
+   }
+  ]
+ },
+ {
+  "id": "sales-tax-special-procedure-withholding-rules-2007",
+  "title": "Sales Tax Special Procedure (Withholding) Rules, 2007",
+  "number": "",
+  "type": "rules",
+  "unit": "Rule",
+  "parent": "sales-tax-act-1990",
+  "categories": [
+   "tax"
+  ],
+  "aliases": [
+   "Withholding Rules 2007"
+  ],
+  "amendedUpTo": "2015-06-30",
+  "amendedUpToLabel": "30 June 2015 (FBR edition, with S.R.O. 485(I)/2015)",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/act-rules-ordinances/131226"
+  },
+  "pdfUrl": "https://download1.fbr.gov.pk/Docs/2015941394735438reupdatedSalesTaxSpecialprocedure(Withholding)Rules2007updatedupto30.06.2015.pdf",
+  "caution": "The FBR edition states: \"May not be used as a reference in court.\" FBR has published no later consolidated copy; later amending notifications are listed on this page.",
+  "file": "sales-tax-special-procedure-withholding-rules-2007.pdf"
+ },
+ {
+  "id": "sales-tax-special-procedures-rules-2007",
+  "title": "Sales Tax Special Procedures Rules, 2007",
+  "number": "",
+  "type": "rules",
+  "unit": "Rule",
+  "parent": "sales-tax-act-1990",
+  "categories": [
+   "tax"
+  ],
+  "aliases": [
+   "Sales Tax Special Procedure Rules 2007"
+  ],
+  "amendedUpTo": "2015-06-30",
+  "amendedUpToLabel": "30 June 2015 (FBR edition, with S.R.O. 484(I)/2015)",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/act-rules-ordinances/131226"
+  },
+  "pdfUrl": "https://download1.fbr.gov.pk/Docs/2015941394857200reupdatedSalesTaxSpecialProcedureRules2007updatedupto30.06.2015.pdf",
+  "caution": "The FBR edition states: \"May not be used as a reference in courts.\" FBR has published no later consolidated copy; later amending notifications are listed on this page.",
+  "file": "sales-tax-special-procedures-rules-2007.pdf"
+ },
+ {
+  "id": "baggage-rules-2006",
+  "title": "Baggage Rules, 2006",
+  "number": "S.R.O. 666(I)/2006",
+  "enacted": "2006-06-28",
+  "type": "rules",
+  "unit": "Rule",
+  "parent": "customs-act-1969",
+  "categories": [
+   "tax"
+  ],
+  "aliases": [],
+  "amendedUpToLabel": "As made (S.R.O. 666(I)/2006, 28 June 2006); later amendments are listed on this page",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/act-rules-ordinances/131226"
+  },
+  "pdfUrl": "https://download1.fbr.gov.pk/SROs/2024129141213475172006sro666.pdf",
+  "file": "baggage-rules-2006.pdf"
+ },
+ {
+  "id": "sharing-declaration-assets-civil-servants-rules-2023",
+  "title": "Sharing of Declaration of Assets of Civil Servants Rules, 2023",
+  "number": "S.R.O. 80(I)/2023",
+  "enacted": "2023-02-01",
+  "type": "rules",
+  "unit": "Rule",
+  "parent": "income-tax-ordinance-2001",
+  "categories": [
+   "tax"
+  ],
+  "aliases": [],
+  "amendedUpToLabel": "As made (S.R.O. 80(I)/2023, 1 February 2023)",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/act-rules-ordinances/131226"
+  },
+  "file": "sharing-declaration-assets-civil-servants-rules-2023.pdf"
+ },
+ {
+  "id": "listed-companies-takeovers-regulations-2008",
+  "title": "Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Regulations, 2008",
+  "number": "S.R.O. 906(I)/2008",
+  "enacted": "2008-08-29",
+  "type": "regulations",
+  "unit": "Regulation",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "Takeovers Regulations 2008"
+  ],
+  "amendedUpToLabel": "As published on SECP's website",
+  "source": {
+   "name": "Securities and Exchange Commission of Pakistan",
+   "url": "https://www.secp.gov.pk"
+  },
+  "file": "listed-companies-takeovers-regulations-2008.pdf",
+  "parent": "listed-companies-takeovers-ordinance-2002",
+  "alsoUnder": [
+   "securities-act-2015"
+  ]
+ },
+ {
+  "id": "reit-regulations-2015",
+  "title": "Real Estate Investment Trust Regulations, 2015",
+  "number": "S.R.O. 328(I)/2015",
+  "enacted": "2015-04-16",
+  "type": "regulations",
+  "unit": "Regulation",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "REIT Regulations 2015",
+   "Reits Regulations 2015"
+  ],
+  "amendedUpToLabel": "SECP consolidated copy",
+  "source": {
+   "name": "Securities and Exchange Commission of Pakistan",
+   "url": "https://www.secp.gov.pk"
+  },
+  "file": "reit-regulations-2015.pdf",
+  "parent": "companies-ordinance-1984"
+ },
+ {
+  "id": "sec-insurance-rules-2002",
+  "title": "Securities and Exchange Commission (Insurance) Rules, 2002",
+  "number": "S.R.O. 938(I)/2002",
+  "enacted": "2002-12-12",
+  "type": "rules",
+  "unit": "Rule",
+  "parent": "insurance-ordinance-2000",
+  "categories": [
+   "insurance"
+  ],
+  "aliases": [
+   "SEC (Insurance) Rules 2002",
+   "SECP Insurance Rules 2002",
+   "Insurance Rules 2002",
+   "Sec Insurance Rules 2002"
+  ],
+  "amendedUpToLabel": "As published on SECP's website",
+  "source": {
+   "name": "Securities and Exchange Commission of Pakistan",
+   "url": "https://www.secp.gov.pk"
+  },
+  "file": "sec-insurance-rules-2002.pdf"
+ },
+ {
+  "id": "companies-registration-offices-regulations-2003",
+  "title": "Companies (Registration Offices) Regulations, 2003",
+  "number": "S.R.O. 891(I)/2003",
+  "enacted": "2003-09-05",
+  "type": "regulations",
+  "unit": "Regulation",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "Registration Offices Regulations 2003"
+  ],
+  "amendedUpTo": "2011-06-13",
+  "amendedUpToLabel": "SECP copy including amendments up to 13 June 2011",
+  "source": {
+   "name": "Securities and Exchange Commission of Pakistan",
+   "url": "https://www.secp.gov.pk"
+  },
+  "file": "companies-registration-offices-regulations-2003.pdf",
+  "parent": "companies-ordinance-1984"
+ },
+ {
+  "id": "debt-securities-trustees-regulations-2017",
+  "title": "Debt Securities Trustees Regulations, 2017",
+  "number": "S.R.O. 15(I)/2017",
+  "enacted": "2017-01-11",
+  "type": "regulations",
+  "unit": "Regulation",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "Debt Securities Trustees Regulations 2017",
+   "DST Regulations 2017"
+  ],
+  "amendedUpToLabel": "As notified on 11 January 2017 (S.R.O. 15(I)/2017); later amendments are listed on the page",
+  "source": {
+   "name": "Securities and Exchange Commission of Pakistan",
+   "url": "https://www.secp.gov.pk/document/sro-15-i2017-debt-securities-regulations-2017/"
+  },
+  "file": "debt-securities-trustees-regulations-2017.pdf",
+  "pdfUrl": "https://www.secp.gov.pk/document/sro-15-i2017-debt-securities-regulations-2017/",
+  "parent": "securities-act-2015",
+  "amendedUpTo": "2017-01-11"
+ },
+ {
+  "id": "customs-reward-rules-2012",
+  "title": "Customs Reward Rules, 2012",
+  "number": "S.R.O. 1386(I)/2012",
+  "enacted": "2012-11-27",
+  "type": "rules",
+  "unit": "Rule",
+  "parent": "customs-act-1969",
+  "categories": [
+   "tax"
+  ],
+  "aliases": [],
+  "amendedUpToLabel": "As made (S.R.O. 1386(I)/2012, 27 November 2012); later amendments are listed on this page",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/act-rules-ordinances/131226"
+  },
+  "pdfUrl": "https://download1.fbr.gov.pk/SROs/20121130101147441382012sro1386.pdf",
+  "file": "customs-reward-rules-2012.pdf"
+ },
+ {
+  "id": "inland-revenue-reward-rules-2016",
+  "title": "Inland Revenue Reward Rules, 2016",
+  "number": "S.R.O. 398(I)/2016",
+  "enacted": "2016-05-05",
+  "type": "rules",
+  "unit": "Rule",
+  "parent": "income-tax-ordinance-2001",
+  "categories": [
+   "tax"
+  ],
+  "aliases": [],
+  "amendedUpToLabel": "As made (S.R.O. 398(I)/2016)",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/act-rules-ordinances/131226"
+  },
+  "pdfUrl": "https://download1.fbr.gov.pk/SROs/20165615518394292016SRO398.pdf",
+  "file": "inland-revenue-reward-rules-2016.pdf"
+ },
+ {
+  "id": "inland-revenue-reward-rules-2021",
+  "title": "Inland Revenue Reward Rules, 2021",
+  "number": "",
+  "type": "rules",
+  "unit": "Rule",
+  "parent": "income-tax-ordinance-2001",
+  "categories": [
+   "tax"
+  ],
+  "aliases": [
+   "Reward Rules 2021"
+  ],
+  "amendedUpToLabel": "As made (FBR copy); later amendments are listed on this page",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/act-rules-ordinances/131226"
+  },
+  "file": "inland-revenue-reward-rules-2021.pdf"
+ },
+ {
+  "id": "dnfbps-regulatory-powers-functions-regulations-2020",
+  "title": "DNFBPs (Regulatory Powers and Functions) Regulations, 2020",
+  "number": "S.R.O. 1319(I)/2020",
+  "enacted": "2020-12-10",
+  "type": "regulations",
+  "unit": "Regulation",
+  "parent": "aml-act-2010",
+  "categories": [
+   "aml"
+  ],
+  "aliases": [
+   "DNFBP Regulations 2020"
+  ],
+  "amendedUpToLabel": "As made (S.R.O. 1319(I)/2020, FBR)",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/act-rules-ordinances/131226"
+  },
+  "pdfUrl": "https://download1.fbr.gov.pk/SROs/202012151512244106FinalSRO1319of2020.pdf",
+  "file": "dnfbps-regulatory-powers-functions-regulations-2020.pdf"
+ },
+ {
+  "id": "reit-regulations-2008",
+  "title": "Real Estate Investment Trust Regulations, 2008",
+  "number": "S.R.O. 94(I)/2008",
+  "enacted": "2008-01-31",
+  "type": "regulations",
+  "unit": "Regulation",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "REIT Regulations 2008"
+  ],
+  "amendedUpToLabel": "As made (S.R.O. 94(I)/2008)",
+  "source": {
+   "name": "Securities and Exchange Commission of Pakistan",
+   "url": "https://www.secp.gov.pk"
+  },
+  "file": "reit-regulations-2008.pdf",
+  "parent": "companies-ordinance-1984"
+ },
+ {
+  "id": "companies-further-issue-of-shares-regulations-2018",
+  "title": "Companies (Further Issue of Shares) Regulations, 2018",
+  "number": "S.R.O. 1399(I)/2018",
+  "enacted": "2018-11-14",
+  "type": "regulations",
+  "unit": "Regulation",
+  "parent": "companies-act-2017",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "Further Issue of Shares Regulations 2018"
+  ],
+  "amendedUpTo": "2019-05-23",
+  "amendedUpToLabel": "SECP consolidated copy after amendment, May 2019",
+  "source": {
+   "name": "Securities and Exchange Commission of Pakistan",
+   "url": "https://www.secp.gov.pk"
+  },
+  "file": "companies-further-issue-of-shares-regulations-2018.pdf"
+ },
+ {
+  "id": "eou-sme-rules-2008",
+  "title": "Export Oriented Units and Small and Medium Enterprises Rules, 2008",
+  "number": "S.R.O. 327(I)/2008",
+  "enacted": "2008-03-29",
+  "type": "rules",
+  "unit": "Rule",
+  "parent": "customs-act-1969",
+  "categories": [
+   "tax"
+  ],
+  "aliases": [
+   "EOU Rules 2008",
+   "Export Oriented Units and Medium Enterprises Rules, 2008",
+   "EOU and SME Rules 2008"
+  ],
+  "amendedUpTo": "2014-07-16",
+  "amendedUpToLabel": "FBR up-to-date copy (posted 16 July 2014); later amendments are listed on this page",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk"
+  },
+  "pdfUrl": "https://download1.fbr.gov.pk/SROs/20147161471154626SRO327(I)2008EOU(Uptodate).pdf",
+  "file": "eou-sme-rules-2008.pdf"
+ },
+ {
+  "id": "listed-companies-ccg-regulations-2017",
+  "title": "Listed Companies (Code of Corporate Governance) Regulations, 2017",
+  "number": "S.R.O. 1216(I)/2017",
+  "enacted": "2017-11-22",
+  "type": "regulations",
+  "unit": "Regulation",
+  "parent": "companies-act-2017",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "CCG Regulations 2017",
+   "Listed CCG Regulations 2017",
+   "Listed CCG Regulations2017"
+  ],
+  "amendedUpToLabel": "As made (S.R.O. 1216(I)/2017), SECP's copy",
+  "source": {
+   "name": "Securities and Exchange Commission of Pakistan",
+   "url": "https://www.secp.gov.pk"
+  },
+  "file": "listed-companies-ccg-regulations-2017.pdf"
+ },
+ {
+  "id": "secp-aml-cft-regulations-2018",
+  "title": "Securities and Exchange Commission of Pakistan (Anti Money Laundering and Countering Financing of Terrorism) Regulations, 2018",
+  "number": "S.R.O. 770(I)/2018",
+  "enacted": "2018-06-13",
+  "type": "regulations",
+  "unit": "Regulation",
+  "parent": "aml-act-2010",
+  "categories": [
+   "aml"
+  ],
+  "aliases": [
+   "AML Regulations 2018",
+   "SECP AML/CFT Regulations 2018"
+  ],
+  "amendedUpToLabel": "SECP copy as amended (listed as \"-amended\", 3 January 2019)",
+  "source": {
+   "name": "Securities and Exchange Commission of Pakistan",
+   "url": "https://www.secp.gov.pk"
+  },
+  "file": "secp-aml-cft-regulations-2018.pdf"
+ },
+ {
+  "id": "tracking-monitoring-cargo-rules-2012",
+  "title": "Tracking and Monitoring of Cargo Rules, 2012",
+  "number": "S.R.O. 413(I)/2012",
+  "enacted": "2012-04-25",
+  "type": "rules",
+  "unit": "Rule",
+  "parent": "customs-act-1969",
+  "categories": [
+   "tax"
+  ],
+  "aliases": [
+   "Tracking Rules 2012"
+  ],
+  "amendedUpToLabel": "As made (S.R.O. 413(I)/2012, 25 April 2012), from FBR's Word file",
+  "source": {
+   "name": "Federal Board of Revenue",
+   "url": "https://www.fbr.gov.pk/ShowSROs?Department=Customs"
+  },
+  "pdfUrl": "https://download1.fbr.gov.pk/SROs/20124281542033464SRO413dt25.4.2012.doc",
+  "file": "tracking-monitoring-cargo-rules-2012.pdf"
+ },
+ {
+  "id": "companies-general-provisions-forms-rules-1985",
+  "title": "Companies (General Provisions and Forms) Rules, 1985",
+  "number": "S.R.O. 1235(I)/85",
+  "enacted": "1985-12-14",
+  "type": "rules",
+  "unit": "Rule",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "Companies General Provisions and Forms Rules 1985",
+   "Companies General Provision and Forms Rules 1985",
+   "Companies Forms Rules 1985",
+   "GPF Rules 1985"
+  ],
+  "amendedUpTo": "2016-05-30",
+  "amendedUpToLabel": "SECP's Word file, as amended up to 30 May 2016",
+  "source": {
+   "name": "Securities and Exchange Commission of Pakistan",
+   "url": "https://www.secp.gov.pk/laws/rules/"
+  },
+  "file": "companies-general-provisions-forms-rules-1985.pdf",
+  "parent": "companies-ordinance-1984"
+ },
+ {
+  "id": "companies-appointment-of-trustees-act-1972",
+  "title": "Companies (Appointment of Trustees) Act, 1972",
+  "number": "Act No. XV of 1972",
+  "type": "act",
+  "unit": "Section",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "Appointment of Trustees Act 1972"
+  ],
+  "amendedUpToLabel": "Pakistan Code text dated 11 November 2024",
+  "source": {
+   "name": "Pakistan Code (Ministry of Law and Justice)",
+   "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bpuUY2Np-sg-jjjjjjjjjjjjj"
+  },
+  "file": "companies-appointment-of-trustees-act-1972.pdf",
+  "pdfUrl": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bpuUY2Np-sg-jjjjjjjjjjjjj"
+ },
+ {
+  "id": "companies-profits-workers-participation-act-1968",
+  "title": "Companies Profits (Workers Participation) Act, 1968",
+  "number": "Act No. XII of 1968",
+  "type": "act",
+  "unit": "Section",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "WPPF Act",
+   "Workers Profit Participation Act",
+   "Workers Participation Act 1968"
+  ],
+  "amendedUpToLabel": "Pakistan Code text",
+  "source": {
+   "name": "Pakistan Code (Ministry of Law and Justice)",
+   "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJub-sg-jjjjjjjjjjjjj"
+  },
+  "file": "companies-profits-workers-participation-act-1968.pdf",
+  "pdfUrl": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJub-sg-jjjjjjjjjjjjj"
+ },
+ {
+  "id": "listed-companies-takeovers-ordinance-2002",
+  "title": "Listed Companies (Substantial Acquisition of Voting Shares and Takeovers) Ordinance, 2002",
+  "number": "Ordinance No. CIII of 2002",
+  "type": "ordinance",
+  "unit": "Section",
+  "categories": [
+   "corporate"
+  ],
+  "aliases": [
+   "Takeovers Ordinance 2002",
+   "Take-Overs Ordinance 2002"
+  ],
+  "amendedUpToLabel": "Pakistan Code text, as repealed by the Securities Act, 2015",
+  "source": {
+   "name": "Pakistan Code (Ministry of Law and Justice)",
+   "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FtbZ8%3D-sg-jjjjjjjjjjjjj"
+  },
+  "file": "listed-companies-takeovers-ordinance-2002.pdf",
+  "pdfUrl": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FtbZ8%3D-sg-jjjjjjjjjjjjj"
  }
 ]

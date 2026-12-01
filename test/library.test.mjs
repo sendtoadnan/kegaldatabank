@@ -52,6 +52,9 @@ test('build writes pages, search index and offline cache', () => {
   }
   const { acts } = loadLibrary();
   for (const a of acts) assert.ok(files.includes(`acts/${a.id}/index.html`));
+  const insp = fs.readFileSync(path.join(outDir, 'inspector.html'), 'utf8');
+  for (const a of acts) assert.ok(insp.includes(`id="i-${a.id}"`), `${a.id} is not on the Inspector page`);
+  assert.match(fs.readFileSync(path.join(outDir, 'acts/companies-regulations-2024/index.html'), 'utf8'), /inspector\.html#i-companies-regulations-2024/, 'a law page links to its history');
 
   const ca = pageWithParts(outDir, 'acts/companies-act-2017');
   assert.match(ca, /id="s-183"/);
@@ -113,10 +116,19 @@ test('build writes pages, search index and offline cache', () => {
   assert.match(caPage, /Checked on regulator website/);
   const s199 = caPage.slice(caPage.indexOf('id="s-199"'), caPage.indexOf('id="s-200"'));
   assert.match(s199, /prov-related[\s\S]*Investment in Associated Companies/, 'section 199 lists its regulations');
+  // the Content-Security-Policy (_headers) lets inline scripts run only by hash, so no page may carry an inline event handler such as onclick=
+  for (const f of ['index.html', 'contents.html', 'search.html', 'acts/companies-act-2017/index.html']) assert.doesNotMatch(fs.readFileSync(path.join(outDir, f), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''), /\son(click|change|submit|load|error|input|keydown)=/, `${f} has an inline event handler`);
+  const headers = fs.readFileSync(path.join(outDir, '_headers'), 'utf8');
+  assert.doesNotMatch(headers.match(/script-src[^;]*/)[0], /unsafe-inline/);
+  assert.match(headers, /script-src 'self' 'sha256-/);
   const sw = fs.readFileSync(path.join(outDir, 'sw.js'), 'utf8');
   assert.doesNotMatch(sw, /search-notes\.json/, 'the notes index is cached on first use, not precached');
   assert.doesNotMatch(sw, /__VERSION__|__PRECACHE__/);
   assert.match(sw, /"\.\/search-index\.json"/);
+  // cache.addAll() rejects the whole list on a duplicate or a missing file, and the service worker then never installs (found 2 Dec 2026: notices.html listed twice)
+  const pre = JSON.parse(sw.match(/PRECACHE = (\[.*?\]);/)[1]);
+  assert.equal(new Set(pre).size, pre.length, 'the offline cache list has a duplicate');
+  for (const f of pre) assert.ok(fs.existsSync(path.join(outDir, f)), `offline cache lists a missing file ${f}`);
   fs.rmSync(outDir, { recursive: true, force: true });
 });
 
@@ -283,3 +295,33 @@ test('Companies Act register entries are linked to the library or to Notificatio
   assert.match(sec, /More in Securities market/, 'a law page lists the other instruments of its subject');
 });
 
+
+test('the Inspector covers every instrument, and no law repealed by another is shown in force', () => {
+  const { acts } = loadLibrary();
+  const lc = JSON.parse(fs.readFileSync(new URL('../data/lifecycle.json', import.meta.url), 'utf8'));
+  const ids = new Set(lc.instruments.map((v) => v.id));
+  for (const a of acts) assert.ok(ids.has(a.id), `${a.id} is missing from data/lifecycle.json: run python3 tools/lifecycle.py`);
+  for (const v of lc.instruments) {
+    const codes = v.issues.map((i) => i.code);
+    assert.ok(!codes.includes('repealed-shown-in-force'), `${v.id}: repealed by another instrument but shown in force`);
+    assert.ok(!codes.includes('replacement-missing'), `${v.id}: replaced by an instrument not in the library`);
+    if (v.status === 'repealed') assert.equal(v.state, 'repealed', `${v.id}: status and state disagree`);
+  }
+});
+
+test('schedule search text matches each instrument\'s schedules and new instruments start Unverified', () => {
+  // data/schedule-text/<id>.json is made by scripts/extract_schedule_text.py; when schedules are added or
+  // put inline it must be re-run, or search shows words twice or points to pages that moved.
+  const { acts } = loadLibrary();
+  const byId = new Map(acts.map((a) => [a.id, a]));
+  const dir = 'data/schedule-text';
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+    const st = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    const a = byId.get(st.id);
+    assert.ok(a, `${f}: no instrument ${st.id}`);
+    if (st.pdfOnly) continue;
+    assert.deepEqual(st.schedules.map((s) => s.title), (a.schedules || []).map((s) => s.title), `${st.id}: schedule text is stale: run scripts/extract_schedule_text.py ${st.id}`);
+  }
+  // a verified instrument names who checked it (or the editor's declaration): no tool may mark text verified on its own
+  for (const a of acts) if (a.verification?.status === 'verified') assert.ok(a.verification.verifiedBy, `${a.id}: verified without verifiedBy`);
+});

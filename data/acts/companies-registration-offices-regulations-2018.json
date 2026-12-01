@@ -9,7 +9,7 @@
  ],
  "aliases": [],
  "amendedUpToLabel": "As published on SECP's website",
- "status": "in-force",
+ "status": "repealed",
  "source": {
   "name": "Securities and Exchange Commission of Pakistan",
   "url": "https://www.secp.gov.pk/laws/regulations/"
@@ -384,7 +384,7 @@
    ]
   }
  ],
- "caution": "Largely repealed by S.R.O. 201(I)/2024; check which provisions remain.",
+ "caution": "Repealed by regulation 148(1)(iii) of the Companies Regulations, 2024 (S.R.O. 201(I)/2024), in full from 22 July 2025: S.R.O. 1350(I)/2025 removed the exception that had kept regulation 13 in force to the extent of section 426. Kept for matters of earlier periods.",
  "schedules": [
   {
    "title": "Annexure A",
@@ -485,5 +485,7 @@
    "page": 24,
    "name": "Company registration office certificate on granting status of active company"
   }
- ]
+ ],
+ "replacedBy": "companies-regulations-2024",
+ "parent": "companies-act-2017"
 }
