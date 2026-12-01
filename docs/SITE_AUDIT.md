@@ -73,6 +73,7 @@ Tools (all in `tools/audit/`, see `CLAUDE.md`): own link and HTML checker (85,79
 | Content-Security-Policy still allowed `'unsafe-inline'` scripts | the build writes `_headers` with the hash of every inline script (3 today) and no `'unsafe-inline'` for scripts; the one inline `onclick` (Back to top) became a listener in `app.js`; a test fails on any inline handler |
 | No `Cross-Origin-Opener-Policy` | `same-origin` added in `netlify.toml` |
 | axe: links in the register tables (`related.html`) below the 24 px target size (WCAG 2.2) | links in `.sources-table` cells are at least 24 px |
+| Notifications desktop layout shift 0.5 (one run in four to six on the preview): the chip row wrapped to a second line when Inter replaced the system font, pushing the page down. Reproduced locally by delaying the font files (CLS 0.526 in 1 of 6 runs) | a fallback face with Inter's measurements (`Inter Fallback`, Arial scaled) in `fonts.css` and the font stack: 0.001 in 6 of 6 runs |
 | Local server: no 404 page, `.txt`, `.xml`, `.png`, `.pdf`, `.webp` sent as downloads | `scripts/serve.mjs` serves `404.html` with status 404 and the right types |
 
 ### Clean
@@ -86,4 +87,6 @@ Tools (all in `tools/audit/`, see `CLAUDE.md`): own link and HTML checker (85,79
 ### Lighthouse
 First run on the deploy preview before these fixes (Netlify edge, compression, caching); mobile performance 84 to 100 (Income Tax Ordinance 91, Compare 89, Workspace 93, others 96 to 100), desktop 100 everywhere except Notifications (79, one layout-shift outlier), accessibility 100 on all. **SEO 63 and Best Practices 93 on every page are preview artifacts**: previews send `X-Robots-Tag: noindex` and load Netlify's own frame (blocked by our CSP, one console error). The local build scores SEO 100 and Best Practices 100.
 
-Known and left alone: Notifications desktop showed a layout shift of 0.5 once in four runs on the preview (0 in eight local runs); the 30 MB `search-index.json` is cached by the service worker on first visit (about 4 MB over the wire); `dom-size` on the Index and law pages (large documents by nature). A second Lighthouse run on the preview after the push is still to be recorded here.
+Second run on the preview after the push (42 of 42 end-to-end checks pass there too; the only console message is Netlify's own preview frame): mobile performance 99, 100, 100, 100, 100, 100, 99, 91 (Compare), 98 (Income Tax Ordinance); desktop 100 on every page except Notifications (79, the layout shift fixed afterwards); accessibility 100 on all. Compare mobile (91) computes word differences in the browser.
+
+Known and left alone: the 30 MB `search-index.json` is cached by the service worker on first visit (about 4 MB over the wire); `dom-size` on the Index and law pages (large documents by nature).
