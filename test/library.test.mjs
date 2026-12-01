@@ -52,6 +52,9 @@ test('build writes pages, search index and offline cache', () => {
   }
   const { acts } = loadLibrary();
   for (const a of acts) assert.ok(files.includes(`acts/${a.id}/index.html`));
+  const insp = fs.readFileSync(path.join(outDir, 'inspector.html'), 'utf8');
+  for (const a of acts) assert.ok(insp.includes(`id="i-${a.id}"`), `${a.id} is not on the Inspector page`);
+  assert.match(fs.readFileSync(path.join(outDir, 'acts/companies-regulations-2024/index.html'), 'utf8'), /inspector\.html#i-companies-regulations-2024/, 'a law page links to its history');
 
   const ca = pageWithParts(outDir, 'acts/companies-act-2017');
   assert.match(ca, /id="s-183"/);
@@ -295,11 +298,4 @@ test('the Inspector covers every instrument, and no law repealed by another is s
     assert.ok(!codes.includes('replacement-missing'), `${v.id}: replaced by an instrument not in the library`);
     if (v.status === 'repealed') assert.equal(v.state, 'repealed', `${v.id}: status and state disagree`);
   }
-  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-insp-'));
-  build({ outDir });
-  const page = fs.readFileSync(path.join(outDir, 'inspector.html'), 'utf8');
-  for (const a of acts) assert.ok(page.includes(`id="i-${a.id}"`), `${a.id} is not on the Inspector page`);
-  const law = fs.readFileSync(path.join(outDir, 'acts/companies-regulations-2024/index.html'), 'utf8');
-  assert.match(law, /inspector\.html#i-companies-regulations-2024/, 'a law page links to its history');
-  fs.rmSync(outDir, { recursive: true, force: true });
 });
