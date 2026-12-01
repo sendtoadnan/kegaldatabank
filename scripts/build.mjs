@@ -94,6 +94,10 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
   // Each schedule, annexure and form shown as a PDF link also has its own PDF and Word file (tools/forms_export.py).
   const formsDir = path.join(ROOT, 'sources', 'forms');
   const formsIndex = fs.existsSync(path.join(formsDir, 'index.json')) ? JSON.parse(fs.readFileSync(path.join(formsDir, 'index.json'), 'utf8')) : {};
+  // the cut-out PDF/Word of a schedule, matched by its title (files are named "NN-<slug of the title>"), never by position alone:
+  // splitting or reordering an instrument's schedules would otherwise give a form another form's file (Companies Regulations 2024, 1 Dec 2026)
+  const formSlug = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || 'form';
+  const formFile = (id, x, k) => { const all = formsIndex[id] || {}; const want = formSlug(x.title); const byPos = all[String(k + 1)]; const base = (f) => String(f.pdf).split('/').pop().replace(/\.pdf$/, '').replace(/^\d+-/, ''); if (byPos && base(byPos) === want) return byPos; return Object.values(all).find((f) => base(f) === want) || null; };
   const byId = new Map(acts.map((a) => [a.id, a]));
   const children = (id) => acts.filter((a) => a.parent === id);
   // the subject group of each instrument on the Index (our own arrangement): a law page lists its neighbours there
@@ -570,11 +574,15 @@ ${body}
         ? `<div class="notice ok"><strong>Verified</strong> against ${e(act.verification.against)} by ${e(act.verification.verifiedBy)} on ${e(act.verification.verifiedOn)}.</div>`
         : `<div class="notice warn"><strong>Unverified text.</strong> ${e(act.verification.note || 'This text has not yet been checked against an official source.')}</div>`;
     const caution = act.caution ? `<div class="notice warn"><strong>Note on this edition.</strong> ${e(act.caution)}</div>` : '';
+    // amending notifications newer than this text (tools/later_amendments.py): shown, linked, never worked in silently
+    const later = act.laterAmendments?.length
+      ? `<div class="notice warn later-amendments"><strong>Later amendments not yet worked into this text.</strong> The text on this page is the edition of ${e(act.amendedUpToLabel || act.lastAmended || 'the date shown')}; these notifications amend it and are in Notifications:<ul>${act.laterAmendments.map((x) => `<li><a href="${base}notifications.html?q=${encodeURIComponent(x.no || x.title)}">${e(x.no || 'Notification')}</a> (${e(x.date)}): ${e(x.title)}</li>`).join('')}</ul></div>`
+      : '';
     const sourceNotes = act.sourceNotes ? `<p class="muted small source-notes">${e(act.sourceNotes)}</p>` : '';
 
     const schedules = act.schedules?.length
       ? `<section class="schedules"><details class="part fold sched-group" id="schedules"><summary class="part-sum"><h2 class="part-heading">Schedules, annexures and forms</h2><span class="part-count">${act.schedules.length} item${act.schedules.length === 1 ? '' : 's'}</span></summary>${pdfScheds.length ? `<p class="muted small">Schedules are mostly tables, so they are shown as published in the official PDF.</p><ul class="act-list">${act.schedules
-          .map((x, k) => (x.text ? '' : `<li class="act-row" data-sched="${k}"><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${x.page}" target="_blank" rel="noopener"><span class="act-title">${e(x.title)}</span><span class="act-meta">Official PDF, page ${x.page}</span></a>${(() => { const f = formsIndex[act.id]?.[String(k + 1)]; return f ? `<span class="form-dl" role="group" aria-label="Download ${e(x.title)}"><a class="dl" href="${base}forms/${f.pdf}" download title="This form only, cut from the official PDF (${f.pages} page${f.pages === 1 ? '' : 's'})">PDF</a>${f.docx ? `<a class="dl" href="${base}forms/${f.docx}" download title="${f.docxNote === 'ocr' ? 'Word copy: text read by OCR from a scanned page, check it against the PDF' : 'Word copy made from the PDF; layout may differ slightly'}">Word${f.docxNote === 'ocr' ? ' (OCR)' : ''}</a>` : ''}</span>` : ''; })()}${Array.isArray(x.pageLinks) && x.pageLinks.length ? `<details class="page-links"><summary>${x.pageLinks.length} forms and parts, each opened at its page of the official PDF</summary><ul>${x.pageLinks.map((l) => `<li><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${l.page}" target="_blank" rel="noopener">${e(l.title)}</a> <span class="muted small">PDF p.${l.page}${l.to ? `–${l.to}` : ''}</span></li>`).join('')}</ul></details>` : ''}</li>`))
+          .map((x, k) => (x.text ? '' : `<li class="act-row" data-sched="${k}"><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${x.page}" target="_blank" rel="noopener"><span class="act-title">${e(x.title)}</span><span class="act-meta">Official PDF, page ${x.page}</span></a>${(() => { const f = formFile(act.id, x, k); return f ? `<span class="form-dl" role="group" aria-label="Download ${e(x.title)}"><a class="dl" href="${base}forms/${f.pdf}" download title="This form only, cut from the official PDF (${f.pages} page${f.pages === 1 ? '' : 's'})">PDF</a>${f.docx ? `<a class="dl" href="${base}forms/${f.docx}" download title="${f.docxNote === 'ocr' ? 'Word copy: text read by OCR from a scanned page, check it against the PDF' : 'Word copy made from the PDF; layout may differ slightly'}">Word${f.docxNote === 'ocr' ? ' (OCR)' : ''}</a>` : ''}</span>` : ''; })()}${Array.isArray(x.pageLinks) && x.pageLinks.length ? `<details class="page-links"><summary>${x.pageLinks.length} forms and parts, each opened at its page of the official PDF</summary><ul>${x.pageLinks.map((l) => `<li><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${l.page}" target="_blank" rel="noopener">${e(l.title)}</a> <span class="muted small">PDF p.${l.page}${l.to ? `–${l.to}` : ''}</span></li>`).join('')}</ul></details>` : ''}</li>`))
           .join('')}</ul>` : ''}${inlineScheds.length && act.schedulesNote ? `<p class="muted small">${e(act.schedulesNote)}</p>` : ''}${inlineScheds
           .map(([x, k]) => {
             const paras = renderParas(x.text, (t) => e(t));
@@ -608,7 +616,7 @@ ${body}
       <p><a class="btn" href="${pdf}" target="_blank" rel="noopener">${act.sourcePdfUrl ? "Open the PDF on the regulator's website" : 'Open the PDF in a new tab'}</a></p>`
       : '';
 
-    const nForms = Object.keys(formsIndex[act.id] || {}).length;
+    const nForms = (act.schedules || []).filter((x, k) => formFile(act.id, x, k)).length;
     const relPanel = `<aside class="rel-panel" id="related" aria-label="Related material">
       ${byLaw.has(act.id) ? '<section id="nf-panel"><h2>Notifications on this section</h2><p class="muted small" id="nf-panel-sec">Scroll to a section to see the notifications that act under or affect it.</p><div id="nf-panel-list"></div><p class="small"><a href="notifications.html">All notifications on this law</a></p></section>' : ''}
       ${(() => { const g = groupOf.get(act.id); if (!g) return ''; const sib = g.items.filter((id) => id !== act.id && byId.has(id) && !kids.some((k) => k.id === id) && !(parent && parent.id === id)); if (!sib.length) return ''; const li = (id) => `<li><a href="../${id}/index.html">${e(byId.get(id).title)}</a></li>`; return `<section class="rel-subject"><h2>More in ${e(g.name)}</h2><ul>${sib.slice(0, 8).map(li).join('')}</ul>${sib.length > 8 ? `<details class="rel-more"><summary>${sib.length - 8} more</summary><ul>${sib.slice(8).map(li).join('')}</ul></details>` : ''}<p class="small"><a href="../../contents.html#${g.id}">The whole subject on the Index</a></p></section>`; })()}
@@ -649,6 +657,7 @@ ${body}
       <details class="meta-wrap" id="about" open><summary>Details of this instrument</summary><dl class="meta">${meta}</dl></details>
       ${verification}
       ${caution}
+      ${later}
       ${sourceNotes}
       ${pdfOnly}
       ${act.parts.length ? `<div class="act-actions"><button type="button" class="btn" data-print>Print</button>${hasNotes(act) ? `
@@ -1004,7 +1013,7 @@ ${body}
         const m = SCH.exec(x.title || '');
         const ty = m ? (m[1] ? 'Schedule' : KIND[m[2].toUpperCase()]) : 'Schedule';
         const no = m ? (m[1] ? String(ORD[m[1].toUpperCase()]) : m[3].replace(/\s+/g, '').replace(/^([A-Za-z]+)[-–]/, '$1-')) : '';
-        const f = formsIndex[a.id]?.[String(k + 1)];
+        const f = formFile(a.id, x, k);
         // a short title ("Form 9") gets what the form is for, from the first lines of its text
         // the form's printed name, from its first lines: skip fee notes, letterheads, serial-number and place/date lines and
         // bracketed references; take the heading (a run of capitals lines, or a line that opens like a form's name)

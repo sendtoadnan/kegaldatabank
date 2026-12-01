@@ -78,7 +78,7 @@ def extract(act):
     sch = act.get("schedules") or []
     if not sch:
         return None
-    order = sorted(range(len(sch)), key=lambda k: (sch[k]["page"], k))
+    order = sorted((k for k in range(len(sch)) if sch[k].get("page")), key=lambda k: (sch[k]["page"], k))   # a schedule without a page (text from elsewhere) is skipped
     starts = sorted({sch[k]["page"] for k in order})
     out = [None] * len(sch)
     seen = set()
@@ -96,6 +96,7 @@ def extract(act):
         end = max(start, min(end, n))
         text = clean(" ".join(doc[i - 1].get_text() for i in range(start, end + 1)))
         out[k] = {"title": sch[k]["title"], "page": start, "text": text}
+    out = [o or {"title": sch[k]["title"], "page": 0, "text": ""} for k, o in enumerate(out)]
     return {"id": act["id"], "pdfOnly": False, "schedules": out}
 
 
