@@ -113,7 +113,7 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
     return [...(a.aliases || []), ...(extras.searchTerms[a.id] || [])].filter((t) => !seen.has(t.toLowerCase()) && seen.add(t.toLowerCase()));
   };
   const dateLabel = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-  const chgItem = (c) => `<li><span class="chg-kind chg-${c.kind.toLowerCase()}">${e(c.kind)}</span> ${c.act && byId.has(c.act) ? `<a href="acts/${c.act}/index.html">${e(c.text)}</a>` : e(c.text)} <time class="muted small" datetime="${c.date}">${dateLabel(c.date)}</time></li>`;
+  const chgItem = (c) => `<li><span class="chg-kind chg-${c.kind.toLowerCase()}">${e(c.kind)}</span> ${c.act && byId.has(c.act) ? `<a href="acts/${c.act}/index.html">${e(c.text)}</a>${lifeTags(c.act)}` : e(c.text)} <time class="muted small" datetime="${c.date}">${dateLabel(c.date)}</time></li>`;
   const evidenceLink = (base, file, text = 'Screenshot') => `<a href="${base}evidence/${e(file)}" target="_blank" rel="noopener">${text}</a>`;
   const written = [];
 
@@ -159,6 +159,8 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
     const a = m && acts.find((x) => x.id === m[1]);
     if (a && a.sourcePdfUrl) r.url = a.sourcePdfUrl;
   }
+  // state of a notification from the later ones held that withdraw or amend it (Inspector, Notifications tab)
+  const notifState = (r) => { const rels = new Set((r.by || []).map((b) => b[2])); return rels.has('withdraws') ? 'withdrawn' : rels.has('amends') ? 'amended' : /\bdraft\b/i.test(r.title) ? 'draft' : 'none'; };
   const notifRegs = { fbr: 'FBR', secp: 'SECP', psx: 'PSX', cdc: 'CDC', fmu: 'FMU', ccp: 'Competition Commission', ipo: 'IPO Pakistan', epza: 'EPZA' };
   const notifRegFull = { fbr: 'Federal Board of Revenue', secp: 'Securities and Exchange Commission of Pakistan', psx: 'Pakistan Stock Exchange', cdc: 'Central Depository Company', fmu: 'Financial Monitoring Unit', ccp: 'Competition Commission of Pakistan', ipo: 'IPO Pakistan', epza: 'Export Processing Zones Authority' };
   const byLaw = new Map();
@@ -240,6 +242,58 @@ ${body}
         ? `<span class="badge ok" title="Checked against ${e(act.verification.against)} by ${e(act.verification.verifiedBy)} on ${e(act.verification.verifiedOn)}">Verified</span>`
         : `<span class="badge warn" title="${e(act.verification.note || 'Not yet checked against an official source')}">Unverified</span>`;
 
+  // ---------- the life of each instrument (data/lifecycle.json, made by tools/lifecycle.py): tags and lines shown wherever an instrument is listed ----------
+  const LC = (() => { const p = path.join(dataDir || path.join(ROOT, 'data'), 'lifecycle.json'); return new Map((fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')).instruments : []).map((v) => [v.id, v])); })();
+  const dLong = (d) => { if (!d) return ''; const [y, m, dd] = d.split('-'); return dd ? `${+dd} ${['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][+m - 1]} ${y}` : y; };
+  const lifeFacts = (id) => {
+    const v = LC.get(id), a = byId.get(id);
+    if (!v || !a) return null;
+    const full = v.repealedBy.filter((r) => !r.partial);
+    const dated = v.amendments.filter((x) => x.date).sort((x, y) => x.date.localeCompare(y.date));
+    return {
+      v, repealed: a.status === 'repealed' || v.status === 'repealed',
+      rdate: full.map((r) => r.date).find(Boolean) || '',
+      by: full.map((r) => (r.by && byId.get(r.by) ? { id: r.by, title: byId.get(r.by).title } : r.text ? { text: r.text } : null)).filter(Boolean),
+      replacedBy: v.replacedBy && byId.get(v.replacedBy) ? v.replacedBy : '',
+      nAmend: v.amendments.length, last: dated[dated.length - 1] || null,
+      pending: v.issues.some((i) => i.code === 'amendments-pending'),
+    };
+  };
+  const byName = (f) => f.by.map((b) => b.title || b.text).join('; ');
+  // short tags: Repealed (with the year) · Amended · Newer amendments (a notification newer than the text); the title attribute carries the detail
+  const lifeTags = (id) => {
+    const f = lifeFacts(id); if (!f) return '';
+    const out = [];
+    if (f.repealed) out.push(`<span class="badge bad life-tag" data-life="repealed" title="${e(`Repealed${f.rdate ? ' ' + dLong(f.rdate) : ''}${byName(f) ? ' by ' + byName(f) : ''}${f.replacedBy ? '. Replaced by ' + byId.get(f.replacedBy).title : ''}`)}">Repealed${f.rdate ? ' ' + f.rdate.slice(0, 4) : ''}</span>`);
+    else {
+      if (f.nAmend) out.push(`<span class="badge soft life-tag" data-life="amended" title="${e(`Amended by ${f.nAmend} instrument${f.nAmend === 1 ? '' : 's'}${f.last ? `, latest ${f.last.by} (${dLong(f.last.date)})` : ''}. The Inspector lists each.`)}">Amended</span>`);
+      if (f.pending) out.push(`<span class="badge warn life-tag" data-life="pending" title="A notification newer than the text on this site amends it: not yet worked into the text.">Newer amendments</span>`);
+    }
+    return out.length ? ' ' + out.join(' ') : '';
+  };
+  // a line for a repealed instrument: when, by what, and what replaced it ("rel" is the path from the page to acts/)
+  const lifeLine = (id, rel) => {
+    const f = lifeFacts(id); if (!f || !f.repealed) return '';
+    const by = f.by.map((b) => (b.id ? `<a href="${rel}${b.id}/index.html">${e(b.title)}</a>` : e(b.text))).join('; ');
+    return `Repealed${f.rdate ? ' ' + e(dLong(f.rdate)) : ''}${by ? ` by ${by}` : ''}${f.replacedBy ? ` · replaced by <a href="${rel}${f.replacedBy}/index.html">${e(byId.get(f.replacedBy).title)}</a>` : ''}`;
+  };
+  // the strip at the head of a law page: made → amended → repealed, with a link to the Inspector's full history
+  const lifeStrip = (act, rel, base) => {
+    const f = lifeFacts(act.id); if (!f) return '';
+    const v = f.v, steps = [];
+    steps.push(`<li class="ls-made"><span class="ls-k">Made</span><span>${v.made ? e(dLong(v.made)) : 'date not recorded'}${v.number ? ` · ${e(v.number)}` : ''}</span></li>`);
+    const ex = v.amendments.filter((x) => !x.sources.includes('later'));
+    steps.push(f.nAmend
+      ? `<li class="ls-amend"><span class="ls-k">Amended</span><span>${f.nAmend} amending instrument${f.nAmend === 1 ? '' : 's'} found${f.last ? `, latest ${e(f.last.by)} (${e(dLong(f.last.date))})` : ''}${ex.length < f.nAmend ? ` · ${f.nAmend - ex.length} newer than the text on this site` : ''}</span></li>`
+      : `<li class="ls-amend"><span class="ls-k">Amended</span><span>no amendment recorded</span></li>`);
+    if (f.pending) steps.push(`<li class="ls-pend"><span class="ls-k">Text</span><span>${e(v.edition || 'edition not stated')}: <a href="${base}notifications.html">newer amendments are not yet worked into it</a></span></li>`);
+    const part = v.repealedBy.filter((r) => r.partial);
+    if (part.length) steps.push(`<li class="ls-amend"><span class="ls-k">Partly repealed</span><span>${part.map((r) => `by ${r.by && byId.get(r.by) ? `<a href="${rel}${r.by}/index.html">${e(byId.get(r.by).title)}</a>` : e(r.text || '')}`).join('; ')}</span></li>`);
+    if (f.repealed) steps.push(`<li class="ls-rep"><span class="ls-k">Repealed</span><span>${lifeLine(act.id, rel).replace(/^Repealed/, '') || 'no repealing instrument recorded'}</span></li>`);
+    if (v.replaces.length) steps.push(`<li class="ls-repl"><span class="ls-k">Replaced or repealed</span><span>${v.replaces.filter((id) => byId.has(id)).map((id) => `<a href="${rel}${id}/index.html">${e(byId.get(id).title)}</a>`).join(', ')}</span></li>`);
+    return `<section class="life-strip${f.repealed ? ' is-repealed' : ''}" id="life" aria-label="Life of this instrument">${f.repealed ? `<p class="life-note" role="note"><strong>This instrument is repealed.</strong> Read it for periods before it was repealed${f.replacedBy ? `; the law now in force is <a href="${rel}${f.replacedBy}/index.html">${e(byId.get(f.replacedBy).title)}</a>` : ''}.</p>` : ''}<ol class="life-steps">${steps.join('')}</ol><p class="small life-more"><a href="${base}inspector.html#i-${e(act.id)}">Every amending instrument and its evidence, in the Inspector</a></p></section>`;
+  };
+
   // Amendment notes that belong to a heading or to the title and enacting text rather than to a provision.
   const noteList = (notes, label, idPrefix) =>
     notes && notes.length
@@ -266,7 +320,7 @@ ${body}
           <span class="act-title">${e(act.title)}</span>
           <span class="act-meta">${act.number ? `${e(act.number)} · ` : ''}${typeLabel(act.type)} · ${size}${upto}</span>
         </a>
-        ${verificationBadge(act)}
+        ${verificationBadge(act)}${lifeTags(act.id)}
       </li>`;
   };
 
@@ -369,7 +423,7 @@ ${body}
   <section class="home-cols">
     <div>
       <h2 class="section-label">Recently updated</h2>
-      <ul class="changes">${changelog.slice(0, 5).map((c) => `<li><span class="chg-kind chg-${c.kind.toLowerCase()}">${e(c.kind)}</span> ${c.act && byId.has(c.act) ? `<a href="acts/${c.act}/index.html">${e(c.text)}</a>` : e(c.text)} <time class="muted small" datetime="${c.date}">${dateLabel(c.date)}</time></li>`).join('')}</ul>
+      <ul class="changes">${changelog.slice(0, 5).map((c) => `<li><span class="chg-kind chg-${c.kind.toLowerCase()}">${e(c.kind)}</span> ${c.act && byId.has(c.act) ? `<a href="acts/${c.act}/index.html">${e(c.text)}</a>${lifeTags(c.act)}` : e(c.text)} <time class="muted small" datetime="${c.date}">${dateLabel(c.date)}</time></li>`).join('')}</ul>
       <p class="small"><a href="workspace.html#changes">All changes</a> · <a href="sources.html">Editions checked against the regulators' websites</a></p>
     </div>
     <div>
@@ -469,7 +523,7 @@ ${body}
     const hubStatus = (r) => { const b = (r.by || [])[0]; return `${/\bdraft\b/i.test(r.title) ? ' <span class="badge warn">Draft</span>' : ''}${b ? ` <span class="badge ${b[2] === 'withdraws' ? 'bad' : 'warn'}">${b[2] === 'withdraws' ? 'Withdrawn' : 'Amended'} by ${e(b[1])}</span>` : ''}`; };
     const relatedTo = (no) => {
       const out = [...(cited.get(no)?.values() || [])].map(
-        ({ kid, provisions }) => `<li><a href="../${kid.id}/index.html#${provisionAnchor(provisions[0])}">${e(kid.title)}</a> <span class="muted">— ${e(kid.unit.toLowerCase())}${provisions.length > 1 ? 's' : ''} ${provisions.map((n) => `<a href="../${kid.id}/index.html#${provisionAnchor(n)}">${e(displayNo(n))}</a>`).join(', ')}</span></li>`
+        ({ kid, provisions }) => `<li><a href="../${kid.id}/index.html#${provisionAnchor(provisions[0])}">${e(kid.title)}</a>${lifeTags(kid.id)} <span class="muted">— ${e(kid.unit.toLowerCase())}${provisions.length > 1 ? 's' : ''} ${provisions.map((n) => `<a href="../${kid.id}/index.html#${provisionAnchor(n)}">${e(displayNo(n))}</a>`).join(', ')}</span></li>`
       );
       const usedHub = new Set();
       for (const i of register?.instruments || []) {
@@ -477,7 +531,7 @@ ${body}
         if (nt && (i.sections || []).includes(no)) usedHub.add(nt.id);
         if (!(i.sections || []).includes(no) || (lib && cited.get(no)?.has(lib))) continue;
         const name = lib ? `<a href="../${lib}/index.html">${e(i.title)}</a>` : i.url ? `<a href="${e(i.url)}" target="_blank" rel="noopener">${e(i.title)}</a>` : e(i.title);
-        const tag = i.status === 'repealed' ? '<span class="badge bad">Repealed</span>' : lib ? '' : nt ? `<span class="badge ok">In Notifications</span>${hubStatus(nt)} <span class="small">${noticeLink(nt, '../../')}</span>` : '<span class="badge warn">Not in library or Notifications yet</span>';
+        const tag = i.status === 'repealed' ? '<span class="badge bad">Repealed</span>' : lib ? lifeTags(lib).trim() : nt ? `<span class="badge ok">In Notifications</span>${hubStatus(nt)} <span class="small">${noticeLink(nt, '../../')}</span>` : '<span class="badge warn">Not in library or Notifications yet</span>';
         out.push(`<li>${name} ${tag}${otherLaw(i)}</li>`);
       }
       // notices the Notifications hub links to this section (made under it, or affecting it) that the register does not name
@@ -622,8 +676,8 @@ ${body}
     const nForms = (act.schedules || []).filter((x, k) => formFile(act.id, x, k)).length;
     const relPanel = `<aside class="rel-panel" id="related" aria-label="Related material">
       ${byLaw.has(act.id) ? '<section id="nf-panel"><h2>Notifications on this section</h2><p class="muted small" id="nf-panel-sec">Scroll to a section to see the notifications that act under or affect it.</p><div id="nf-panel-list"></div><p class="small"><a href="notifications.html">All notifications on this law</a></p></section>' : ''}
-      ${(() => { const g = groupOf.get(act.id); if (!g) return ''; const sib = g.items.filter((id) => id !== act.id && byId.has(id) && !kids.some((k) => k.id === id) && !(parent && parent.id === id)); if (!sib.length) return ''; const li = (id) => `<li><a href="../${id}/index.html">${e(byId.get(id).title)}</a></li>`; return `<section class="rel-subject"><h2>More in ${e(g.name)}</h2><ul>${sib.slice(0, 8).map(li).join('')}</ul>${sib.length > 8 ? `<details class="rel-more"><summary>${sib.length - 8} more</summary><ul>${sib.slice(8).map(li).join('')}</ul></details>` : ''}<p class="small"><a href="../../contents.html#${g.id}">The whole subject on the Index</a></p></section>`; })()}
-      ${parent || kids.length || alsoParents.length ? `<section><h2>Related instruments</h2><ul>${parent ? `<li><span class="muted small">Made under</span><br><a href="../${parent.id}/index.html">${e(parent.title)}</a></li>` : ''}${alsoParents.map((p2) => `<li><span class="muted small">Continued under</span><br><a href="../${p2.id}/index.html">${e(p2.title)}</a></li>`).join('')}${kids.slice(0, 8).map((k) => `<li><a href="../${k.id}/index.html">${e(k.title)}</a></li>`).join('')}${kids.length > 8 ? `<li class="muted small">and ${kids.length - 8} more below</li>` : ''}</ul></section>` : ''}
+      ${(() => { const g = groupOf.get(act.id); if (!g) return ''; const sib = g.items.filter((id) => id !== act.id && byId.has(id) && !kids.some((k) => k.id === id) && !(parent && parent.id === id)); if (!sib.length) return ''; const li = (id) => `<li><a href="../${id}/index.html">${e(byId.get(id).title)}</a>${lifeTags(id)}</li>`; return `<section class="rel-subject"><h2>More in ${e(g.name)}</h2><ul>${sib.slice(0, 8).map(li).join('')}</ul>${sib.length > 8 ? `<details class="rel-more"><summary>${sib.length - 8} more</summary><ul>${sib.slice(8).map(li).join('')}</ul></details>` : ''}<p class="small"><a href="../../contents.html#${g.id}">The whole subject on the Index</a></p></section>`; })()}
+      ${parent || kids.length || alsoParents.length ? `<section><h2>Related instruments</h2><ul>${parent ? `<li><span class="muted small">Made under</span><br><a href="../${parent.id}/index.html">${e(parent.title)}</a>${lifeTags(parent.id)}</li>` : ''}${alsoParents.map((p2) => `<li><span class="muted small">Continued under</span><br><a href="../${p2.id}/index.html">${e(p2.title)}</a>${lifeTags(p2.id)}</li>`).join('')}${kids.slice(0, 8).map((k) => `<li><a href="../${k.id}/index.html">${e(k.title)}</a>${lifeTags(k.id)}</li>`).join('')}${kids.length > 8 ? `<li class="muted small">and ${kids.length - 8} more below</li>` : ''}</ul></section>` : ''}
       ${register ? '<section><h2>Rules by section</h2><p class="small"><a href="related.html">Every rule, regulation and notification under this Act, section by section</a></p></section>' : ''}
       ${cmp ? `<section><h2>Earlier law</h2><p class="small"><a href="${cmp.otherId}.html">${e(cmp.otherTitle)}: matching sections</a><br><a href="${base}compare.html?a=${act.id}&amp;b=${cmp.otherId}">Open both side by side</a></p></section>` : ''}
       ${nForms ? `<section><h2>Forms</h2><p class="small"><a href="#schedules">${nForms} schedule${nForms === 1 ? '' : 's'}, annexure${nForms === 1 ? '' : 's'} and forms to download as PDF or Word</a></p></section>` : ''}
@@ -644,7 +698,7 @@ ${body}
       <p class="crumbs"><a href="${base}index.html">Library</a>${parent ? ` / <a href="../${parent.id}/index.html">${e(parent.title)}</a>` : ''}</p>
       <h1>${e(act.title)} ${verificationBadge(act)}</h1>
       <div class="reader-bar">
-        <span class="badge ${act.status === 'repealed' ? 'bad' : 'ok'}">${act.status === 'repealed' ? 'Repealed' : 'In force'}</span>
+        <span class="badge ${act.status === 'repealed' ? 'bad' : 'ok'}">${act.status === 'repealed' ? 'Repealed' : 'In force'}</span>${act.status === 'repealed' ? '' : lifeTags(act.id)}
         ${act.amendedUpToLabel ? `<span class="muted small">${e(act.amendedUpToLabel)}</span>` : ''}
         <span class="reader-actions">
           ${pdf ? `<a class="btn-sm" href="${pdf}" target="_blank" rel="noopener">Official PDF</a>` : ''}
@@ -652,6 +706,7 @@ ${body}
           <a class="btn-sm" href="${base}compare.html?a=${act.id}${cmp ? `&amp;b=${cmp.otherId}` : ''}">Compare</a>
         </span>
       </div>
+      ${lifeStrip(act, '../', base)}
       <nav class="reader-tabs" aria-label="This instrument">${act.parts.length ? '<button type="button" class="tabs-contents" id="toc-open" aria-controls="toc" aria-expanded="false">Contents</button>' : ''}${act.parts.length && byLaw.has(act.id) ? '<button type="button" class="tabs-contents tabs-nf" id="nf-open" aria-expanded="false">On this section</button>' : ''}<a href="#top-text" class="on">Text</a>${act.schedules?.length ? '<a href="#schedules">Schedules and forms</a>' : ''}${kids.length || register || cmp ? '<a href="#related">Related</a>' : ''}${byLaw.has(act.id) ? `<a href="notifications.html">Notifications <span class="tag">${byLaw.get(act.id).length}</span></a>` : ''}<a href="#about">About this edition</a>${act.parts.length > 1 ? '<span class="pos-chip" id="pos-chip" aria-hidden="true"></span>' : ''}</nav>
       ${act.parts.length + (act.schedules?.length ? 1 + inlineScheds.length : 0) >= 2 ? `<p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button>${lazyParts ? ' <span class="muted">Parts load as you open them: use Expand all before searching this page with Ctrl+F.</span>' : ''}</p>` : ''}
       <span id="top-text"></span>
@@ -715,7 +770,7 @@ ${body}
           const name = lib ? `<a href="../${lib}/index.html">${e(i.title)}</a>` : i.url ? `<a href="${e(i.url)}" target="_blank" rel="noopener">${e(i.title)}</a>` : e(i.title);
           const state = i.status === 'repealed'
             ? `<span class="badge bad">Repealed</span>${i.replacedBy ? ` <span class="muted small">replaced by <a href="../${i.replacedBy}/index.html">${e(byId.get(i.replacedBy).title)}</a></span>` : ''}`
-            : lib ? '<span class="badge ok">In library</span>' : nt ? `<span class="badge ok">In Notifications</span><br><span class="small">${noticeLink(nt, '../../')}</span>` : '<span class="badge warn">Not in library or Notifications yet</span>'
+            : lib ? `<span class="badge ok">In library</span>${lifeTags(lib)}` : nt ? `<span class="badge ok">In Notifications</span><br><span class="small">${noticeLink(nt, '../../')}</span>` : '<span class="badge warn">Not in library or Notifications yet</span>'
           const other = otherLaw(i);
           const secs = (i.sections || []).map((n) => `<a href="index.html#${provisionAnchor(n)}">${e(displayNo(n))}</a>`).join(', ') || '<span class="muted">to confirm</span>';
           const latest = [i.latest ? e(i.latest) : '', i.seen ? `<span class="muted small">seen ${dateLabel(i.seen.date)} · ${evidenceLink(base, i.seen.screenshot)}</span>` : '', pageLink(i.secpPage)].filter(Boolean).join('<br>');
@@ -737,7 +792,7 @@ ${body}
           const fromLibrary = [...(cited.get(s.no)?.values() || [])].map(({ kid, provisions }) => `<a href="../${kid.id}/index.html#${provisionAnchor(provisions[0])}">${e(kid.title)}</a> <span class="muted small">(${provisions.map(displayNo).join(', ')})</span>`);
           const fromRegister = register.instruments
             .filter((i) => (i.sections || []).includes(s.no) && !(effLib(i) && cited.get(s.no)?.has(effLib(i))))
-            .map((i) => (effLib(i) ? `<a href="../${effLib(i)}/index.html">${e(i.title)}</a>` : `${e(i.title)}${i.status === 'repealed' ? ' <span class="badge bad">Repealed</span>' : resolveReg(i).notice ? ` <span class="badge ok">In Notifications</span> <span class="small">${noticeLink(resolveReg(i).notice, '../../')}</span>` : ' <span class="badge warn">Not in library or Notifications yet</span>'}${otherLaw(i)}`));
+            .map((i) => (effLib(i) ? `<a href="../${effLib(i)}/index.html">${e(i.title)}</a>${lifeTags(effLib(i))}` : `${e(i.title)}${i.status === 'repealed' ? ' <span class="badge bad">Repealed</span>' : resolveReg(i).notice ? ` <span class="badge ok">In Notifications</span> <span class="small">${noticeLink(resolveReg(i).notice, '../../')}</span>` : ' <span class="badge warn">Not in library or Notifications yet</span>'}${otherLaw(i)}`));
           const found = [...fromLibrary, ...fromRegister];
           if (!words && !found.length) return '';
           // Sections whose details are fixed in each order or notice need no rule or regulation.
@@ -990,7 +1045,7 @@ ${body}
     write(
       'palette-index.json',
       JSON.stringify(
-        acts.map((a) => ({ id: a.id, t: a.title, n: a.number || '', ty: a.type, st: a.status || 'in-force', v: a.verification.status === 'verified' ? 1 : 0, pdf: a.pdfOnly ? 1 : 0, k: [...(a.aliases || []), ...(extras.searchTerms[a.id] || [])].join(' | ') }))
+        acts.map((a) => ({ id: a.id, t: a.title, n: a.number || '', ty: a.type, st: a.status || 'in-force', ...(lifeFacts(a.id)?.nAmend && a.status !== 'repealed' ? { am: lifeFacts(a.id).nAmend } : {}), ...(lifeFacts(a.id)?.rdate ? { rd: lifeFacts(a.id).rdate } : {}), v: a.verification.status === 'verified' ? 1 : 0, pdf: a.pdfOnly ? 1 : 0, k: [...(a.aliases || []), ...(extras.searchTerms[a.id] || [])].join(' | ') }))
       )
     );
   }
@@ -1177,12 +1232,26 @@ ${body}
       <a href="workspace.html#changes">What changed</a>
     </nav>
     <section class="ws ws-main insp-page" aria-label="Inspector">
-      <header class="ws-head"><div><h1>Inspector</h1><p class="muted">The life of each of the ${items.length} laws, rules and regulations: when it was made, every amending instrument found, where the text on this site stands, amendments not yet worked in, and repeal. The evidence for each step is shown: an amendment note printed in the official text, an amending notification held in Notifications, or the repeal provision of another law. “No amendment recorded” means none was found in these sources, not that none exists. Checked ${e(fmt(lc.generated || ''))}.</p></div></header>
+      <header class="ws-head"><div><h1>Inspector</h1><p class="muted">Two tabs: the life of each of the ${items.length} laws, rules and regulations, and of the notifications issued under them. For each law: when it was made, every amending instrument found, where the text on this site stands, amendments not yet worked in, and repeal. The evidence for each step is shown: an amendment note printed in the official text, an amending notification held in Notifications, or the repeal provision of another law. “No amendment recorded” means none was found in these sources, not that none exists. Checked ${e(fmt(lc.generated || ''))}.</p></div></header>
+      <div class="insp-tabs" role="tablist" aria-label="What to inspect"><button type="button" role="tab" id="tab-laws" aria-controls="panel-laws" aria-selected="true">Laws, rules and regulations <span class="tag">${items.length}</span></button><button type="button" role="tab" id="tab-notif" aria-controls="panel-notif" aria-selected="false" tabindex="-1">Notifications <span class="tag">${notifRows.length.toLocaleString('en-GB')}</span></button></div>
+      <div role="tabpanel" id="panel-laws" aria-labelledby="tab-laws">
       <ul class="stat-tiles stat-tiles-sm"><li><strong>${cnt((v) => v.status !== 'repealed')}</strong><span>in force</span></li><li><strong>${cnt((v) => v.state === 'amended')}</strong><span>amended</span></li><li><strong>${cnt((v) => v.state === 'no amendment recorded')}</strong><span>no amendment recorded</span></li><li><strong>${cnt((v) => v.state === 'repealed')}</strong><span>repealed</span></li><li><strong>${cnt((v) => v.issues.some((i) => SERIOUS.has(i.code)))}</strong><span>need action</span></li></ul>
       <div class="insp-tools"><label class="sr-only" for="insp-q">Filter by name, number or amending instrument</label><input id="insp-q" class="idx-filter" type="search" placeholder="Filter by name, number or amending instrument (e.g. S.R.O. 1350)" autocomplete="off">
         <div class="ff-types" role="group" aria-label="Show"><button type="button" class="chip" data-f="" aria-pressed="true">All</button><button type="button" class="chip" data-f="amended" aria-pressed="false">Amended</button><button type="button" class="chip" data-f="no amendment recorded" aria-pressed="false">No amendment recorded</button><button type="button" class="chip" data-f="repealed" aria-pressed="false">Repealed</button><button type="button" class="chip" data-f="!action" aria-pressed="false">Needs action</button><button type="button" class="chip" data-f="!pending" aria-pressed="false">Amendments not yet in the text</button></div>
         <p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button> <span class="muted" id="insp-count" aria-live="polite"></span></p></div>
       <div class="insp-list">${items.map(row).join('')}</div>
+      </div>
+      <div role="tabpanel" id="panel-notif" aria-labelledby="tab-notif" hidden>
+        <p class="muted">The life of the ${notifRows.length.toLocaleString('en-GB')} notifications, circulars, orders and guidelines in the library: when each was issued and by whom, the law and section it acts under, and any later notification held here that amends or withdraws it. A notification that amends or withdraws another is shown with the ones it acts on. <strong>“None recorded” means no later notification among those held says so, not that none exists.</strong> Drafts are read from the title.</p>
+        <ul class="stat-tiles stat-tiles-sm" id="nf-stats">${(() => { const c = { total: notifRows.length, amended: 0, withdrawn: 0, draft: 0 }; for (const r of notifRows) { const st = notifState(r); if (c[st] !== undefined) c[st]++; } const acting = new Set(); for (const r of notifRows) for (const b of r.by || []) acting.add(b[0]); return `<li><strong>${c.total.toLocaleString('en-GB')}</strong><span>held</span></li><li><strong>${c.amended}</strong><span>amended by a later one</span></li><li><strong>${c.withdrawn}</strong><span>withdrawn by a later one</span></li><li><strong>${c.draft}</strong><span>drafts</span></li><li><strong>${acting.size}</strong><span>amend or withdraw others</span></li>`; })()}</ul>
+        <div class="insp-tools"><label class="sr-only" for="nf-q">Filter notifications</label><input id="nf-q" class="idx-filter" type="search" placeholder="Filter by title, number, law or regulator (e.g. S.R.O. 1350, Easy Exit, FBR)" autocomplete="off" disabled>
+          <div class="ff-types" role="group" aria-label="Show" id="nf-chips"><button type="button" class="chip" data-nf="" aria-pressed="true">All with a history</button><button type="button" class="chip" data-nf="amended" aria-pressed="false">Amended</button><button type="button" class="chip" data-nf="withdrawn" aria-pressed="false">Withdrawn</button><button type="button" class="chip" data-nf="draft" aria-pressed="false">Drafts</button><button type="button" class="chip" data-nf="acting" aria-pressed="false">Amend or withdraw others</button></div>
+          <p class="insp-sel"><label>Regulator <select id="nf-reg"><option value="">All</option>${Object.entries(notifRegs).map(([k, v]) => `<option value="${k}">${e(v)}</option>`).join('')}</select></label> <span class="muted small" id="nf-count" aria-live="polite"></span></p></div>
+        <p class="muted small" id="nf-status" aria-live="polite">Loading the notifications’ history…</p>
+        <ol class="insp-nlist" id="nf-list"></ol>
+        <p class="small"><button type="button" class="btn-sm" id="nf-more" hidden>Show more</button></p>
+        <noscript><p>This tab needs JavaScript. Every notification can be read in the <a href="notifications.html">Notifications hub</a>.</p></noscript>
+      </div>
       <p class="muted small">Made by <code>tools/lifecycle.py</code>; the full report with every instrument is in the repository (<code>docs/LIFECYCLE_REPORT.md</code>).</p>
     </section>
   </div>
@@ -1244,6 +1313,34 @@ ${body}
   if (notifRows.length) {
     const slimRow = (r) => ({ i: r.id, r: r.reg, k: r.kind, n: r.no || '', d: r.date || '', t: r.title, u: r.url, s: r.src || '', sl: r.srcl || '', l: r.laws, g: r.tags, o: r.origin.map((x) => [x.law, x.a, x.l]), a: r.affects.map((x) => [x.law, x.a, x.l]), f: r.refs, x: r.by || [], h: r.pct || [], z: r.gone ? 1 : 0, ti: r.tid || '' });
     write('notifications/index.json', JSON.stringify({ regs: notifRegs, regsFull: notifRegFull, laws: lawsUsed, rows: notifRows.map(slimRow) }));
+    // Lifecycle of the notifications held (shown in the Inspector): a later notification that withdraws or amends one gives it its state;
+    // "none recorded" means none was found among those held, not that none exists. Only notifications with something to show are listed.
+    {
+      const held = new Map(notifRows.map((r) => [r.id, r]));
+      const actsOn = new Map();
+      for (const r of notifRows) for (const [by, , rel] of r.by || []) { if (!held.has(by)) continue; if (!actsOn.has(by)) actsOn.set(by, []); actsOn.get(by).push([r.id, r.no || '', rel]); }
+      const stats = {}; const usedLaws = new Set();
+      const rows = [];
+      for (const r of notifRows) {
+        const st = notifState(r), on = actsOn.get(r.id) || [];
+        const g = (stats[r.reg] ||= { total: 0, none: 0, amended: 0, withdrawn: 0, draft: 0, acting: 0, gone: 0 });
+        g.total++; g[st]++; if (on.length) g.acting++; if (r.gone) g.gone++;
+        if (st === 'none' && !on.length && !r.gone) continue;
+        const short = (t) => (t.length > 150 ? t.slice(0, 147) + '…' : t);
+        const lawsOf = [...new Set([...(r.origin || []).map((x) => x.law), ...(r.affects || []).map((x) => x.law)])].filter((l) => byId.has(l));
+        lawsOf.forEach((l) => usedLaws.add(l));
+        rows.push({
+          i: r.id, r: r.reg, k: r.kind, n: r.no || '', d: r.date || '', t: short(r.title), st,
+          by: (r.by || []).filter((b) => held.has(b[0])).map((b) => [b[0], b[1], b[2], held.get(b[0]).date || '']),
+          on: on.map((x) => [x[0], x[1], x[2], held.get(x[0])?.date || '']),
+          o: (r.origin || []).filter((x) => byId.has(x.law)).slice(0, 2).map((x) => [x.law, x.a, x.l]),
+          af: (r.affects || []).filter((x) => byId.has(x.law)).slice(0, 4).map((x) => [x.law, x.a, x.l]),
+          ...(r.gone ? { z: 1 } : {}), u: r.url || '', ti: r.tid || '',
+        });
+      }
+      rows.sort((a, b) => (b.d || '').localeCompare(a.d || ''));
+      write('notifications/lifecycle.json', JSON.stringify({ generated: new Date().toISOString().slice(0, 10), regs: notifRegs, regsFull: notifRegFull, stats, laws: Object.fromEntries([...usedLaws].map((l) => [l, byId.get(l).title])), rows }));
+    }
     for (const [l, rows] of byLaw) {
       const sections = {};
       for (const r of rows) {
@@ -1413,7 +1510,7 @@ ${body}
     const all = cat.categories.flatMap((g) => g.items).filter((x) => !x.notices);
     const state = (x) =>
       x.notices ? '<span class="badge ok">In Notices</span>'
-      : x.library ? '<span class="badge ok">In library</span>'
+      : x.library ? `<span class="badge ok">In library</span>${lifeTags(x.library)}`
       : x.register ? '<span class="badge other">In register</span>'
       : x.status === 'repealed' ? '<span class="badge bad">Repealed</span>'
       : '<span class="badge warn">Not in library yet</span>';
@@ -1519,9 +1616,10 @@ ${body}
     const missing = acts.filter((a) => !seen.has(a.id)).map((a) => a.id);
     if (missing.length) throw new Error(`contents-groups.json lacks: ${missing.join(', ')}`);
     const nProv = (a) => a.parts.reduce((n, p) => n + p.sections.length, 0);
-    const row = (a) => `<li class="idx-item" data-q="${e((a.title + ' ' + (a.number || '') + ' ' + (a.aliases || []).join(' ')).toLowerCase())}">
+    const row = (a) => `<li class="idx-item" data-life="${lifeFacts(a.id)?.repealed ? 'repealed' : lifeFacts(a.id)?.nAmend ? 'amended' : 'current'}" data-q="${e((a.title + ' ' + (a.number || '') + ' ' + (a.aliases || []).join(' ')).toLowerCase())}">
         <a href="acts/${a.id}/index.html"><span class="idx-title">${e(a.title)}</span></a>
-        <span class="idx-meta">${a.number ? e(a.number) + ' · ' : ''}${e(typeLabel(a.type))}${a.status === 'repealed' ? ' <span class="badge bad">Repealed</span>' : ''}${a.pdfOnly || !nProv(a) ? ' · text in the official PDF' : ` · ${nProv(a)} ${a.unit.toLowerCase()}${nProv(a) === 1 ? '' : 's'}`}${a.amendedUpToLabel ? ' · ' + e(a.amendedUpToLabel) : ''}${a.verification.status === 'verified' ? ' <span class="badge ok">Checked</span>' : ''}</span>
+        <span class="idx-meta">${a.number ? e(a.number) + ' · ' : ''}${e(typeLabel(a.type))}${lifeTags(a.id)}${a.pdfOnly || !nProv(a) ? ' · text in the official PDF' : ` · ${nProv(a)} ${a.unit.toLowerCase()}${nProv(a) === 1 ? '' : 's'}`}${a.amendedUpToLabel ? ' · ' + e(a.amendedUpToLabel) : ''}${a.verification.status === 'verified' ? ' <span class="badge ok">Checked</span>' : ''}</span>
+        ${lifeFacts(a.id)?.repealed ? `<span class="idx-meta idx-life">${lifeLine(a.id, 'acts/')}</span>` : ''}
         ${a.id === 'companies-act-2017' ? '<span class="idx-meta"><a href="acts/companies-act-2017/related.html">Rules, regulations and notifications by section</a></span>' : ''}
       </li>`;
     const body = groups
@@ -1540,11 +1638,12 @@ ${body}
     <p>All ${acts.length} instruments in the library, by subject: the Act first, then the rules and regulations made under it. Each title opens the instrument.</p>
     <p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all subjects</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button></p>
     <input class="idx-filter" id="idx-filter" type="search" placeholder="Filter by title, number or short name" aria-label="Filter the index" autocomplete="off">
+    <div class="ff-types idx-life" role="group" aria-label="Show by status"><button type="button" class="chip" data-life-f="" aria-pressed="true">All ${acts.length}</button><button type="button" class="chip" data-life-f="inforce" aria-pressed="false">In force ${acts.filter((a) => !lifeFacts(a.id)?.repealed).length}</button><button type="button" class="chip" data-life-f="amended" aria-pressed="false">Amended ${acts.filter((a) => !lifeFacts(a.id)?.repealed && lifeFacts(a.id)?.nAmend).length}</button><button type="button" class="chip" data-life-f="repealed" aria-pressed="false">Repealed ${acts.filter((a) => lifeFacts(a.id)?.repealed).length}</button></div>
     <nav class="chips" aria-label="Subjects">${groups.map((g) => `<a class="chip" href="#${g.id}">${e(g.name)}</a>`).join('')}</nav>
     <p class="muted small" id="idx-empty" hidden>Nothing matches.</p>
     ${body}
   </section>
-  <script>(function(){var f=document.getElementById('idx-filter');if(!f)return;f.addEventListener('input',function(){var q=f.value.trim().toLowerCase(),n=0;document.querySelectorAll('.idx-item').forEach(function(li){var ok=!q||li.getAttribute('data-q').indexOf(q)>-1;li.hidden=!ok;if(ok)n++;});document.querySelectorAll('.idx-group').forEach(function(g){g.hidden=!!q&&!g.querySelector('.idx-item:not([hidden])');});document.getElementById('idx-empty').hidden=n>0;});})();</script>`,
+  <script>(function(){var f=document.getElementById('idx-filter');if(!f)return;var mode='';function run(){var q=f.value.trim().toLowerCase(),n=0;document.querySelectorAll('.idx-item').forEach(function(li){var l=li.getAttribute('data-life');var ok=(!q||li.getAttribute('data-q').indexOf(q)>-1)&&(!mode||(mode==='inforce'?l!=='repealed':l===mode));li.hidden=!ok;if(ok)n++;});document.querySelectorAll('.idx-group').forEach(function(g){var any=g.querySelector('.idx-item:not([hidden])');g.hidden=(!!q||!!mode)&&!any;if(mode&&any)g.open=true;});document.getElementById('idx-empty').hidden=n>0;}f.addEventListener('input',run);document.querySelectorAll('[data-life-f]').forEach(function(b){b.addEventListener('click',function(){mode=b.getAttribute('data-life-f');document.querySelectorAll('[data-life-f]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});run();});});})();</script>`,
       })
     );
   }
@@ -1553,7 +1652,7 @@ ${body}
   const actById = new Map(acts.map((a) => [a.id, a]));
   const taskFile = path.join(dataDir || path.join(ROOT, 'data'), 'search-guide-tasks.json');
   const taskList = fs.existsSync(taskFile) ? JSON.parse(fs.readFileSync(taskFile, 'utf8')).tasks || [] : [];
-  const actLink = (a) => `<a href="acts/${a.id}/index.html">${e(a.title)}</a>`;
+  const actLink = (a) => `<a href="acts/${a.id}/index.html">${e(a.title)}</a>${lifeTags(a.id)}`;
   const guideTasks = taskList.length
     ? `<section class="guide-cat" id="tasks"><h2>Common starting points <span class="count">${taskList.length}</span></h2><p class="muted small">Where to look first for a common job. These open whole laws and rules, not particular provisions.</p><dl class="term-list">${taskList
         .map((t) => {
@@ -1612,8 +1711,8 @@ ${body}
         const withTerms = list.filter((a) => searchTermsFor(a).length);
         const without = list.filter((a) => !searchTermsFor(a).length);
         return `<section class="guide-cat"><h2 id="cat-${c.id}">${e(c.name)} <span class="count">${withTerms.length}</span></h2><dl class="term-list">${withTerms
-          .map((a) => `<div data-q="${e((a.title + ' ' + (a.number || '') + ' ' + searchTermsFor(a).join(' ')).toLowerCase())}"><dt><a href="acts/${a.id}/index.html">${e(a.title)}</a>${a.number ? ` <span class="muted small">${e(a.number)}</span>` : ''}</dt><dd>${searchTermsFor(a).map((t) => `<a class="chip" href="search.html?q=${encodeURIComponent(t)}">${e(t)}</a>`).join(' ')}</dd></div>`)
-          .join('')}</dl>${without.length ? `<details class="no-terms"><summary>${without.length} more with no everyday names recorded yet</summary><p class="muted small">Search finds these by their title and number. Names and topics can be added to <code>data/search-terms.json</code>.</p><ul>${without.map((a) => `<li data-q="${e((a.title + ' ' + (a.number || '')).toLowerCase())}"><a href="acts/${a.id}/index.html">${e(a.title)}</a></li>`).join('')}</ul></details>` : ''}</section>`;
+          .map((a) => `<div data-q="${e((a.title + ' ' + (a.number || '') + ' ' + searchTermsFor(a).join(' ')).toLowerCase())}"><dt><a href="acts/${a.id}/index.html">${e(a.title)}</a>${lifeTags(a.id)}${a.number ? ` <span class="muted small">${e(a.number)}</span>` : ''}</dt><dd>${searchTermsFor(a).map((t) => `<a class="chip" href="search.html?q=${encodeURIComponent(t)}">${e(t)}</a>`).join(' ')}</dd></div>`)
+          .join('')}</dl>${without.length ? `<details class="no-terms"><summary>${without.length} more with no everyday names recorded yet</summary><p class="muted small">Search finds these by their title and number. Names and topics can be added to <code>data/search-terms.json</code>.</p><ul>${without.map((a) => `<li data-q="${e((a.title + ' ' + (a.number || '')).toLowerCase())}"><a href="acts/${a.id}/index.html">${e(a.title)}</a>${lifeTags(a.id)}</li>`).join('')}</ul></details>` : ''}</section>`;
       })
       .join('')}
   </section>`,
@@ -1665,6 +1764,8 @@ ${body}
       terms: extras.searchTerms[a.id] || [],
       verified: a.verification.status === 'verified',
       status: a.status || 'in-force',
+      ...(lifeFacts(a.id)?.nAmend && a.status !== 'repealed' ? { amended: lifeFacts(a.id).nAmend } : {}),
+      ...(lifeFacts(a.id)?.repealed ? { repealed: lifeFacts(a.id).rdate || true } : {}),
       placeholder: !!a.placeholder,
     })),
     provisions: acts.flatMap((a) => {

@@ -90,3 +90,7 @@ First run on the deploy preview before these fixes (Netlify edge, compression, c
 Second run on the preview after the push (42 of 42 end-to-end checks pass there too; the only console message is Netlify's own preview frame): mobile performance 99, 100, 100, 100, 100, 100, 99, 91 (Compare), 98 (Income Tax Ordinance); desktop 100 on every page except Notifications (79, the layout shift fixed afterwards); accessibility 100 on all. Compare mobile (91) computes word differences in the browser.
 
 Known and left alone: the 30 MB `search-index.json` is cached by the service worker on first visit (about 4 MB over the wire); `dom-size` on the Index and law pages (large documents by nature).
+
+
+### After the merge (live site, 2 Dec 2026)
+PR #44 merged (8f88a9b); the live site passes the same 42 end-to-end checks. Lighthouse on the live site: SEO 100, accessibility 100, performance 98 to 100 (mobile) and 100 (desktop), layout shift 0. Best Practices stays 93: Netlify injects `/.netlify/scripts/hud` into every page and that script runs an inline script our policy blocks (one console error, not from our code). Allowing it would mean weakening the policy, so it is left blocked; switching off Netlify's injected overlay in the site settings would restore 100.

@@ -16,6 +16,12 @@
     }
   }
 
+  // Life of an instrument beside its name (data from the Inspector: repealed with its year, or amended).
+  function lifeBadge(a) {
+    if (a.repealed || a.status === 'repealed') return ' <span class="badge bad life-tag">Repealed' + (typeof a.repealed === 'string' && a.repealed ? ' ' + a.repealed.slice(0, 4) : '') + '</span>';
+    if (a.amended) return ' <span class="badge soft life-tag" title="Amended by ' + a.amended + ' instrument' + (a.amended === 1 ? '' : 's') + '">Amended</span>';
+    return '';
+  }
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -589,7 +595,7 @@
       ? (/^https?:/.test(r.p.pdf) ? r.p.pdf : BASE + r.p.pdf) + '#page=' + r.p.pdfPage
       : BASE + 'acts/' + r.a.id + '/index.html' + (r.p.anchor ? (hl ? '?hl=' + encodeURIComponent(hl) : '') + '#' + r.p.anchor : '');
     var heading = r.p.no ? r.a.unit + ' ' + r.p.no + (r.p.title ? ' — ' + r.p.title : '') : r.p.title;
-    var badge = r.a.placeholder ? ' · <span class="badge bad">Placeholder</span>' : r.a.verified ? '' : ' · <span class="badge warn">Unverified</span>';
+    var badge = (r.a.placeholder ? ' · <span class="badge bad">Placeholder</span>' : r.a.verified ? '' : ' · <span class="badge warn">Unverified</span>') + lifeBadge(r.a);
     return (
       '<li class="result"><a href="' + url + '">' +
       '<span class="result-title">' + highlight(heading, terms) + '</span>' +
@@ -702,7 +708,7 @@
       rows.map(function (r) {
         var url = BASE + 'acts/' + r.a.id + '/index.html' + (r.p.anchor ? '#' + r.p.anchor : '');
         var heading = r.p.no ? r.a.unit + ' ' + r.p.no + (r.p.title ? ' \u2014 ' + r.p.title : '') : r.p.title;
-        var badge = r.a.placeholder ? ' \u00b7 <span class="badge bad">Placeholder</span>' : r.a.verified ? '' : ' \u00b7 <span class="badge warn">Unverified</span>';
+        var badge = (r.a.placeholder ? ' \u00b7 <span class="badge bad">Placeholder</span>' : r.a.verified ? '' : ' \u00b7 <span class="badge warn">Unverified</span>') + lifeBadge(r.a);
         var text = r.p.text.slice(r.h.start, r.h.start + r.h.len).trim();
         return '<li class="result"><a href="' + url + '"><span class="result-title">' + esc(heading) + '</span>' +
           '<span class="act-meta">' + esc(r.a.title) + ' \u00b7 ' + esc(r.p.part) + badge + '</span>' +
@@ -876,7 +882,7 @@
         if (found.length) {
           html += '<h2 class="result-head">Laws and rules <span class="count">' + found.length + '</span></h2><ul class="instrument-hits">' +
             found.slice(0, 8).map(function (r) {
-              return '<li><a href="' + BASE + 'acts/' + r.act.id + '/index.html">' + esc(r.act.title) + '</a>' +
+              return '<li><a href="' + BASE + 'acts/' + r.act.id + '/index.html">' + esc(r.act.title) + '</a>' + lifeBadge(r.act) +
                 (r.hit ? ' <span class="muted small">found by “' + esc(r.hit) + '”</span>' : '') + '</li>';
             }).join('') + '</ul>';
         }
