@@ -130,7 +130,7 @@ test('build writes pages, search index and offline cache', () => {
   const pre = JSON.parse(sw.match(/PRECACHE = (\[.*?\]);/)[1]);
   assert.equal(new Set(pre).size, pre.length, 'the offline cache list has a duplicate');
   for (const f of pre) assert.ok(fs.existsSync(path.join(outDir, f)), `offline cache lists a missing file ${f}`);
-  fs.rmSync(outDir, { recursive: true, force: true });
+  // outDir is removed after the last test that reads it (every repealed instrument is tagged…)
 });
 
 test('importer turns statute text into provisions', () => {
@@ -338,6 +338,7 @@ test('every repealed instrument is tagged Repealed wherever it is listed, and no
   }
   const insp = fs.readFileSync(path.join(outDir, 'inspector.html'), 'utf8');
   assert.match(insp, /role="tab" id="tab-notif"/);
+  fs.rmSync(outDir, { recursive: true, force: true });
 });
 
 test('schedule search text matches each instrument\'s schedules and new instruments start Unverified', () => {
