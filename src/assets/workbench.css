@@ -458,3 +458,31 @@ button[aria-disabled='true'] { cursor: progress; opacity: .8; }
 /* WCAG 2.2 target size: links inside the register tables (the "Screenshot" link sat 70px from a neighbour on 2 Dec 2026, axe target-size) */
 .sources-table td a { display: inline-block; min-height: 24px; min-width: 24px; line-height: 24px; text-align: center; }
 .sources-table td .small a, .sources-table td.small a { min-height: 24px; line-height: 24px; }
+
+/* ---- life of an instrument: tags beside every listing, the strip on a law page (Inspector data) ---- */
+.badge.soft { background: transparent; color: var(--warn-fg); border: 1px solid var(--warn-fg); text-transform: none; font-weight: 500; }
+.life-tag { margin-left: 4px; vertical-align: middle; white-space: nowrap; }
+.idx-life { display: block; color: var(--bad-fg); }
+.idx-life a { color: inherit; text-decoration: underline; }
+.idx-life-row, .idx-life { font-size: .85rem; }
+.life-strip { border: 1px solid var(--border); border-left: 4px solid var(--ok-fg, #067647); border-radius: 8px; background: var(--surface); padding: 10px 14px; margin: 10px 0 14px; }
+.life-strip.is-repealed { border-left-color: var(--bad-fg, #b42318); }
+.life-note { margin: 0 0 8px; }
+.life-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.life-steps > li { display: grid; grid-template-columns: minmax(6.5em, 9em) 1fr; gap: 10px; font-size: .92rem; }
+.life-steps .ls-k { color: var(--muted); font-weight: 600; }
+.life-steps .ls-pend .ls-k { color: var(--warn-fg); }
+.life-steps .ls-rep .ls-k { color: var(--bad-fg); }
+.life-more { margin: 8px 0 0; }
+.idx-life-chips, .idx-life { margin-top: 2px; }
+@media (max-width: 640px) { .life-steps > li { grid-template-columns: 1fr; gap: 0; } }
+
+/* ---- Inspector tabs and the notifications list ---- */
+.insp-tabs { display: flex; gap: 4px; flex-wrap: wrap; border-bottom: 2px solid var(--border); margin: 14px 0; }
+.insp-tabs [role='tab'] { font: inherit; font-weight: 600; background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -2px; padding: 8px 14px; cursor: pointer; color: var(--muted); }
+.insp-tabs [role='tab'][aria-selected='true'] { color: var(--fg, inherit); border-bottom-color: var(--accent, #1a56db); }
+.insp-tabs [role='tab']:focus-visible { outline: 2px solid var(--accent, #1a56db); outline-offset: 2px; }
+.insp-nlist { list-style: none; margin: 8px 0; padding: 0; }
+.insp-nlist > li { border-top: 1px solid var(--border); }
+.insp-sel { margin: 4px 0 0; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.insp-nitem .insp-t { font-weight: 500; }

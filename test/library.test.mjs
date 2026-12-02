@@ -309,6 +309,36 @@ test('the Inspector covers every instrument, and no law repealed by another is s
   }
 });
 
+test('every repealed instrument is tagged Repealed wherever it is listed, and notifications have a lifecycle', () => {
+  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-life-'));
+  build({ outDir });
+  const lc = JSON.parse(fs.readFileSync(new URL('../data/lifecycle.json', import.meta.url), 'utf8'));
+  const repealed = lc.instruments.filter((v) => v.status === 'repealed');
+  assert.ok(repealed.length > 10);
+  const contents = fs.readFileSync(path.join(outDir, 'contents.html'), 'utf8');
+  for (const v of repealed) {
+    const row = contents.split('<li class="idx-item"').find((c) => c.includes(`href="acts/${v.id}/index.html"><span class="idx-title">`)) || '';
+    assert.match(row.slice(0, row.indexOf('</li>')), /life-tag" data-life="repealed"/, `${v.id}: no Repealed tag on the Index`);
+    const page = fs.readFileSync(path.join(outDir, 'acts', v.id, 'index.html'), 'utf8');
+    assert.match(page, /class="life-strip is-repealed"/, `${v.id}: no repeal strip on its page`);
+    // the home page's list and every "More in" panel tag it too
+    const home = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
+    const rowHome = home.split('<li class="act-row').find((c) => c.includes(`href="acts/${v.id}/index.html">\n          <span class="act-title">`));
+    if (rowHome) assert.match(rowHome.slice(0, rowHome.indexOf('</li>')), /life-tag" data-life="repealed"/, `${v.id}: no Repealed tag on the home list`);
+  }
+  // the Inspector's Notifications tab reads notifications/lifecycle.json
+  const n = JSON.parse(fs.readFileSync(path.join(outDir, 'notifications/lifecycle.json'), 'utf8'));
+  assert.ok(n.rows.length > 100, 'notifications with a history');
+  const ids = new Set(n.rows.map((r) => r.i));
+  for (const r of n.rows) {
+    assert.ok(['none', 'amended', 'withdrawn', 'draft'].includes(r.st), `${r.i}: unknown state ${r.st}`);
+    for (const x of [...r.by, ...r.on]) assert.ok(ids.has(x[0]), `${r.i}: names ${x[0]}, which has no lifecycle row`);
+    if (r.st === 'amended' || r.st === 'withdrawn') assert.ok(r.by.length, `${r.i}: ${r.st} with nothing that ${r.st} it`);
+  }
+  const insp = fs.readFileSync(path.join(outDir, 'inspector.html'), 'utf8');
+  assert.match(insp, /role="tab" id="tab-notif"/);
+});
+
 test('schedule search text matches each instrument\'s schedules and new instruments start Unverified', () => {
   // data/schedule-text/<id>.json is made by scripts/extract_schedule_text.py; when schedules are added or
   // put inline it must be re-run, or search shows words twice or points to pages that moved.

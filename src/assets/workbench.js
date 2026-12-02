@@ -149,7 +149,7 @@
       } else {
         var hits = acts.filter(function (a) { var hay = (a.t + ' ' + a.n + ' ' + a.k).toLowerCase(); return words.every(function (w) { return hay.indexOf(w) >= 0; }); });
         hits.sort(function (a, b) { return (b.t.toLowerCase().indexOf(words[0]) === 0) - (a.t.toLowerCase().indexOf(words[0]) === 0) || (a.st === 'repealed') - (b.st === 'repealed'); });
-        hits.slice(0, 7).forEach(function (a) { out.push({ head: 'Laws and rules', t: a.t, s: (a.st === 'repealed' ? 'Repealed' : a.n) || '', href: actUrl(a.id) }); });
+        hits.slice(0, 7).forEach(function (a) { out.push({ head: 'Laws and rules', t: a.t, s: (a.st === 'repealed' ? 'Repealed' + (a.rd ? ' ' + a.rd.slice(0, 4) : '') : (a.am ? 'Amended · ' : '') + a.n) || '', href: actUrl(a.id) }); });
         var jump = /^(s|sec|section|r|rule|reg|regulation)\.?\s*\d/i.test(q) ? 'Jump to ' : 'Search the text for ';
         out.push({ head: 'Search', t: jump + '“' + q + '”', s: '', href: BASE + 'search.html?q=' + encodeURIComponent(q) });
         out.push({ head: 'Search', t: 'Search by meaning: “' + q + '”', s: '', href: BASE + 'search.html?q=' + encodeURIComponent(q) + '&meaning=1' });
