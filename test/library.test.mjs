@@ -47,6 +47,7 @@ function pageWithParts(outDir, rel) {
 test('build writes pages, search index and offline cache', () => {
   const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-'));
   const { files, index } = build({ outDir });
+  globalThis.__ldbOut = outDir; // reused by later tests that only read the built pages (one build, not several)
   for (const f of ['index.html', 'search.html', 'shelf.html', 'about.html', 'search-index.json', 'sw.js', 'manifest.webmanifest', 'assets/app.js', 'assets/styles.css']) {
     assert.ok(files.includes(f), `missing ${f}`);
   }
@@ -310,8 +311,8 @@ test('the Inspector covers every instrument, and no law repealed by another is s
 });
 
 test('every repealed instrument is tagged Repealed wherever it is listed, and notifications have a lifecycle', () => {
-  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-life-'));
-  build({ outDir });
+  const outDir = globalThis.__ldbOut;
+  assert.ok(outDir, 'the build test runs first');
   const lc = JSON.parse(fs.readFileSync(new URL('../data/lifecycle.json', import.meta.url), 'utf8'));
   const repealed = lc.instruments.filter((v) => v.status === 'repealed');
   assert.ok(repealed.length > 10);
