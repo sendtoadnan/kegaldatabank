@@ -486,3 +486,7 @@ button[aria-disabled='true'] { cursor: progress; opacity: .8; }
 .insp-nlist > li { border-top: 1px solid var(--border); }
 .insp-sel { margin: 4px 0 0; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
 .insp-nitem .insp-t { font-weight: 500; }
+
+/* life tags on pinned laws, collections and history */
+.pin .life-tag { margin: 4px 0 0; }
+.col-item .life-tag, .ws-continue .life-tag, #ws-continue .life-tag { margin-left: 6px; }

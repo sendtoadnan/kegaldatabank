@@ -128,6 +128,7 @@ test('build writes pages, search index and offline cache', () => {
   // cache.addAll() rejects the whole list on a duplicate or a missing file, and the service worker then never installs (found 2 Dec 2026: notices.html listed twice)
   const pre = JSON.parse(sw.match(/PRECACHE = (\[.*?\]);/)[1]);
   assert.equal(new Set(pre).size, pre.length, 'the offline cache list has a duplicate');
+  assert.ok(pre.includes('./notifications/lifecycle.json'), "the Inspector's Notifications tab works offline");
   for (const f of pre) assert.ok(fs.existsSync(path.join(outDir, f)), `offline cache lists a missing file ${f}`);
 
   // every repealed instrument is tagged wherever it is listed; notifications have a lifecycle

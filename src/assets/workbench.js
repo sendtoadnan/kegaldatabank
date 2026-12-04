@@ -25,9 +25,21 @@
   var paletteData = null;
   function loadActs() {
     if (paletteData) return paletteData;
-    paletteData = fetch(BASE + 'palette-index.json').then(function (r) { return r.json(); });
+    paletteData = fetch(BASE + 'palette-index.json').then(function (r) { return r.json(); }).then(function (list) {
+      lifeMap = {}; list.forEach(function (a) { lifeMap[a.id] = a; });
+      document.dispatchEvent(new Event('ldb:life'));   // pinned laws, collections and history redraw with their tags
+      return list;
+    });
     return paletteData;
   }
+  // Repealed (with its year) or Amended beside a law's name, from the palette index (the Inspector's data)
+  var lifeMap = null;
+  function lifeHtml(id) {
+    var a = lifeMap && lifeMap[id]; if (!a) return '';
+    if (a.st === 'repealed') return ' <span class="badge bad life-tag">Repealed' + (a.rd ? ' ' + esc(a.rd.slice(0, 4)) : '') + '</span>';
+    return a.am ? ' <span class="badge soft life-tag">Amended</span>' : '';
+  }
+  function lifeText(a) { return a.st === 'repealed' ? ' (repealed' + (a.rd ? ' ' + a.rd.slice(0, 4) : '') + ')' : a.am ? ' (amended)' : ''; }
   function actUrl(id, anchor) { return BASE + 'acts/' + encodeURIComponent(id) + '/index.html' + (anchor ? '#' + encodeURIComponent(anchor) : ''); }
   var ID_OK = /^[a-z0-9][a-z0-9-]{0,120}$/;
 
@@ -183,17 +195,18 @@
     function saveCols() { save(K.cols, cols); }
     function renderContinue() {
       var h = load(K.hist, []).slice(0, 8), el = $('#ws-continue');
-      el.innerHTML = h.length ? h.map(function (x) { return '<li><a href="' + actUrl(x.act, x.anchor) + '">' + esc(x.title) + (x.label ? ' · ' + esc(x.label) : '') + '</a><span class="muted small">' + ago(x.ts) + '</span></li>'; }).join('') : '<li class="ws-empty">Nothing yet. Laws you open appear here, at the place you stopped reading.</li>';
+      el.innerHTML = h.length ? h.map(function (x) { return '<li><a href="' + actUrl(x.act, x.anchor) + '">' + esc(x.title) + (x.label ? ' · ' + esc(x.label) : '') + '</a>' + lifeHtml(x.act) + '<span class="muted small">' + ago(x.ts) + '</span></li>'; }).join('') : '<li class="ws-empty">Nothing yet. Laws you open appear here, at the place you stopped reading.</li>';
     }
     function renderPins() {
       var p = pins(), el = $('#ws-pinned');
-      el.innerHTML = p.length ? p.map(function (x) { return '<div class="pin"><a href="' + actUrl(x.id) + '">' + esc(x.title) + '</a><button type="button" data-unpin="' + esc(x.id) + '" aria-label="Unpin ' + esc(x.title) + '">×</button></div>'; }).join('') : '<p class="ws-empty">No pinned laws. Press <em>Pin</em> at the top of any law to keep it here.</p>';
+      el.innerHTML = p.length ? p.map(function (x) { return '<div class="pin"><a href="' + actUrl(x.id) + '">' + esc(x.title) + '</a>' + lifeHtml(x.id) + '<button type="button" data-unpin="' + esc(x.id) + '" aria-label="Unpin ' + esc(x.title) + '">×</button></div>'; }).join('') : '<p class="ws-empty">No pinned laws. Press <em>Pin</em> at the top of any law to keep it here.</p>';
       $$('[data-unpin]', el).forEach(function (b) { b.addEventListener('click', function () { save(K.pins, pins().filter(function (x) { return x.id !== b.dataset.unpin; })); renderPins(); renderCols(); }); });
     }
     function itemHtml(c, it, i) {
       var link = it.t === 'prov' ? actUrl(it.act, it.anchor) : actUrl(it.id);
       var label = it.t === 'prov' ? esc(it.unit + ' ' + it.no + ' — ' + it.title) + ' <span class="muted small">' + esc(it.actTitle) + '</span>' : esc(it.title);
-      return '<div class="col-item"><a href="' + link + '">' + label + '</a><button type="button" data-rm="' + c + ':' + i + '" aria-label="Remove from collection">×</button></div>';
+      var tag = lifeHtml(it.t === 'prov' ? it.act : it.id);
+      return '<div class="col-item"><a href="' + link + '">' + label + '</a>' + tag + '<button type="button" data-rm="' + c + ':' + i + '" aria-label="Remove from collection">×</button></div>';
     }
     function renderCols() {
       var el = $('#ws-collections'); renderSide();
@@ -261,6 +274,8 @@
       });
     }
     renderContinue(); renderPins(); renderCols(); renderSearches($('#ws-searches')); renderSide(); renderSplits();
+    document.addEventListener('ldb:life', function () { renderContinue(); renderPins(); renderCols(); });
+    loadActs();
     var offBtn = $('#ws-offline');
     if (offBtn) offBtn.addEventListener('click', function () {
       var urls = []; pins().forEach(function (p) { urls.push('acts/' + p.id + '/index.html', 'text/' + p.id + '.json'); });
@@ -280,7 +295,7 @@
     (function () { var a0 = params.get('a') || 'companies-act-2017', b0 = params.get('b') || (a0 === 'companies-act-2017' ? 'companies-ordinance-1984' : ''); if (/^[a-z0-9-]+$/.test(a0)) { fetchHead(a0).catch(function () {}); fetchText(a0).catch(function () {}); } if (/^[a-z0-9-]+$/.test(b0)) { fetchHead(b0).catch(function () {}); fetchText(b0).catch(function () {}); } })();
     Promise.all([loadActs(), fetch(BASE + 'comparison/pairs.json').then(function (r) { return r.json(); })]).then(function (r) {
       actList = r[0]; var acts = r[0].filter(function (a) { return !a.pdf; }); state.pairs = r[1];
-      var opts = acts.map(function (a) { return '<option value="' + esc(a.id) + '">' + esc(a.t) + '</option>'; }).join('');
+      var opts = acts.map(function (a) { return '<option value="' + esc(a.id) + '">' + esc(a.t + lifeText(a)) + '</option>'; }).join('');
       selA.innerHTML = opts; selB.innerHTML = opts;
       selA.value = params.get('a') || 'companies-act-2017'; selB.value = params.get('b') || (selA.value === 'companies-act-2017' ? 'companies-ordinance-1984' : acts[1].id);
       if (!selA.value) selA.selectedIndex = 0; if (!selB.value) selB.selectedIndex = 1;
