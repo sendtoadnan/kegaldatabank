@@ -43,5 +43,23 @@ page = await open('/search.html');
 await type(page, '#q', 'aml'); out.search = (await state(page, '#q')).rows.slice(0, 4);
 await page.screenshot({ path: '/tmp/t/search.png' });
 await page.close();
+
+// boxes with their own words: command palette, Find a form, Compare jump boxes, the in-law filter
+const ghostOf = (page, sel) => page.evaluate((s) => { const i = document.querySelector(s); const g = i.closest('.sg-host') && i.closest('.sg-host').querySelector('.sg-ghost'); const p = i.closest('.sg-host') && i.closest('.sg-host').querySelector('.sg-panel'); return { ghost: g ? g.innerText : null, rows: p ? [...p.querySelectorAll('.sg-row')].slice(0, 5).map((r) => r.innerText.replace(/\s+/g, ' ').trim()) : null }; }, sel);
+page = await open('/index.html');
+await page.evaluate(() => document.getElementById('palette-open').click());
+await new Promise((r) => setTimeout(r, 500));
+await type(page, '#pal-q', 'easy ex'); await new Promise((r) => setTimeout(r, 2500));
+out.palette = await page.evaluate(() => ({ ghost: document.querySelector('.pal-box .sg-ghost') && document.querySelector('.pal-box .sg-ghost').innerText, items: [...document.querySelectorAll('.pal-list li')].slice(0, 10).map((l) => l.innerText.replace(/\s+/g, ' ').trim()) }));
+await page.close();
+page = await open('/forms.html'); await new Promise((r) => setTimeout(r, 2500));
+await type(page, '#ff-q', 'form 9'); out.forms = await ghostOf(page, '#ff-q'); await page.close();
+page = await open('/acts/companies-act-2017/index.html');
+await type(page, '#toc-filter', 'winding'); out.toc = await ghostOf(page, '#toc-filter'); await page.close();
+page = await open('/compare.html?a=companies-act-2017&b=companies-ordinance-1984'); await new Promise((r) => setTimeout(r, 4000));
+await type(page, '.cmp-jump', 'winding'); out.compare = await ghostOf(page, '.cmp-jump');
+await page.evaluate(() => { const r = document.querySelector('.sg-row'); if (r) r.click(); }); await new Promise((r) => setTimeout(r, 800));
+out.compareAfterPick = await page.evaluate(() => document.querySelector('.cmp-jump').value);
+await page.close();
 console.log(JSON.stringify(out, null, 1)); console.log('errors:', errors.length ? errors : 'none');
 await browser.close();

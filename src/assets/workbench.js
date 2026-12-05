@@ -123,6 +123,7 @@
     palInput = $('#pal-q', pal); palList = $('.pal-list', pal);
     pal.addEventListener('mousedown', function (e) { if (e.target === pal) closePalette(); });
     palInput.addEventListener('input', renderPalette);
+    if (window.LDBSuggest) window.LDBSuggest.ghost(palInput, { tab: false });
     palInput.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowDown') { palSel = Math.min(palItems.length - 1, palSel + 1); markSel(); e.preventDefault(); }
       else if (e.key === 'ArrowUp') { palSel = Math.max(0, palSel - 1); markSel(); e.preventDefault(); }
@@ -150,7 +151,12 @@
       palList.innerHTML = '<li class="pal-state" role="presentation">The list of laws could not be loaded. Check your connection and type again, or press Enter to search.</li>';
       return null;
     }).then(function (acts) {
-      if (!acts) return;
+      if (!acts) return null;
+      // notifications and section headings come from the suggestion data (fetched on first use)
+      return Promise.resolve(q && window.LDBSuggest ? window.LDBSuggest.lookup(q).catch(function () { return null; }) : null).then(function (extra) { return [acts, extra]; });
+    }).then(function (pair) {
+      if (!pair || palInput.value.trim() !== q) return;   // a newer search is already showing
+      var acts = pair[0], extra = pair[1];
       ready = true; clearTimeout(slow); box.classList.remove('pal-busy'); palList.removeAttribute('aria-busy');
       var out = [], words = q.toLowerCase().split(/\s+/).filter(Boolean);
       if (!q) {
@@ -162,6 +168,10 @@
         var hits = acts.filter(function (a) { var hay = (a.t + ' ' + a.n + ' ' + a.k).toLowerCase(); return words.every(function (w) { return hay.indexOf(w) >= 0; }); });
         hits.sort(function (a, b) { return (b.t.toLowerCase().indexOf(words[0]) === 0) - (a.t.toLowerCase().indexOf(words[0]) === 0) || (a.st === 'repealed') - (b.st === 'repealed'); });
         hits.slice(0, 7).forEach(function (a) { out.push({ head: 'Laws and rules', t: a.t, s: (a.st === 'repealed' ? 'Repealed' + (a.rd ? ' ' + a.rd.slice(0, 4) : '') : (a.am ? 'Amended · ' : '') + a.n) || '', href: actUrl(a.id) }); });
+        if (extra) {
+          extra.notifs.slice(0, 3).forEach(function (n) { out.push({ head: 'Notifications', t: (n.n ? n.n + ' \u2014 ' : '') + n.t, s: (n.d || ''), href: BASE + 'notifications.html?q=' + encodeURIComponent(n.n || n.t) }); });
+          extra.secs.slice(0, 3).forEach(function (x) { out.push({ head: 'Sections', t: x.n + ' \u2014 ' + x.t, s: '', href: BASE + 'acts/' + x.a + '/index.html#' + x.an }); });
+        }
         var jump = /^(s|sec|section|r|rule|reg|regulation)\.?\s*\d/i.test(q) ? 'Jump to ' : 'Search the text for ';
         out.push({ head: 'Search', t: jump + '“' + q + '”', s: '', href: BASE + 'search.html?q=' + encodeURIComponent(q) });
         out.push({ head: 'Search', t: 'Search by meaning: “' + q + '”', s: '', href: BASE + 'search.html?q=' + encodeURIComponent(q) + '&meaning=1' });
@@ -460,6 +470,12 @@
       };
       body.onclick = function (e) { var el = e.target.closest('.cmp-sec'); if (el && !e.target.closest('a')) inspect(side, el.dataset.key); };
       var jump = $('.cmp-jump', panes[side]);
+      // complete from this instrument's headings; choosing one jumps to it
+      (function (f) { if (window.LDBSuggest) f(window.LDBSuggest); else (window.LDBSuggestQ = window.LDBSuggestQ || []).push(f); })(function (S) {
+        S.attachLocal(jump, { items: function () {
+          return $$('.cmp-sec', body).map(function (el) { var a = el.querySelector('a'), no = el.querySelector('.no'); return { t: a ? a.textContent.replace(/\s+/g, ' ').trim() : '', s: no ? no.textContent.trim() : '' }; }).filter(function (x) { return x.t; });
+        }, pick: function () { jump.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter' })); } });
+      });
       jump.onkeydown = function (e) {
         if (e.key !== 'Enter') return;
         var q = jump.value.trim().toLowerCase(); if (!q) return;
