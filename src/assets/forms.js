@@ -154,6 +154,8 @@
   loadList().then(function (d) {
     results.setAttribute('aria-busy', 'false'); if (window.LDBBusy) window.LDBBusy.stop();
     rows = d.rows;
+    // complete the form's number or name (the page keeps its own list below the box)
+    (function (f) { if (window.LDBSuggest) f(window.LDBSuggest); else (window.LDBSuggestQ = window.LDBSuggestQ || []).push(f); })(function (S) { S.attachLocal(input, { panel: false, items: function () { var out = []; rows.forEach(function (r) { out.push({ t: label(r) }); var n = name(r).slice(0, 70); if (n && n !== r.t) out.push({ t: n }); }); return out; } }); });
     rows.forEach(function (r) { r._h = (r.ty + ' ' + r.no + ' ' + r.t + ' ' + r.lt + ' ' + r.pt + ' ' + r.al + ' ' + (r.pu || '')).toLowerCase(); });
     var q0 = new URL(location.href).searchParams.get('q');
     if (q0) { input.value = q0; run(false); } else run(false);
