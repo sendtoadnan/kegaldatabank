@@ -1,6 +1,9 @@
 // Urdu interface strings for Legal Databank (English text → Urdu). First draft: to be reviewed by a native reader.
 // The law itself stays in English, as published. Loaded only when a reader chooses Urdu (see workbench.js).
 window.LDB_UR = {
+  'Nothing matches': 'کوئی نتیجہ نہیں',
+  'Search for': 'تلاش کریں',
+  'Sections': 'دفعات',
   'Skip to content': 'مواد پر جائیں',
   'Library': 'لائبریری',
   'Index': 'اشاریہ',

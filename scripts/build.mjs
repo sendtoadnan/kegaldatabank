@@ -230,6 +230,7 @@ ${body}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="${base}assets/app.js" defer></script>
 <script src="${base}assets/workbench.js" defer></script>
+<script src="${base}assets/suggest.js" defer></script>
 <script src="${base}assets/notifications.js" defer></script>
 </body>
 </html>
@@ -1048,6 +1049,31 @@ ${body}
         acts.map((a) => ({ id: a.id, t: a.title, n: a.number || '', ty: a.type, st: a.status || 'in-force', ...(lifeFacts(a.id)?.nAmend && a.status !== 'repealed' ? { am: lifeFacts(a.id).nAmend } : {}), ...(lifeFacts(a.id)?.rdate ? { rd: lifeFacts(a.id).rdate } : {}), v: a.verification.status === 'verified' ? 1 : 0, pdf: a.pdfOnly ? 1 : 0, k: [...(a.aliases || []), ...(extras.searchTerms[a.id] || [])].join(' | ') }))
       )
     );
+  }
+
+  // ---------- search suggestions: the names, numbers, notifications and section headings that every search box completes from ----------
+  // suggest-core.json (laws and their names) is small and cached offline; suggest-more.json (notifications, section headings) is fetched on the first keystroke.
+  {
+    const shortTitle = (t) => {
+      let x = t.replace(/\bSecurities and Exchange Commission of Pakistan\b/g, 'SECP').replace(/\bRegulations\b/g, 'Regs').replace(/\bRegulation\b/g, 'Reg').replace(/\bOrdinance\b/g, 'Ord.');
+      if (x.length > 48) x = x.replace(/\bCompanies\b/g, 'Cos.');
+      x = x.replace(/,\s*((?:19|20)\d\d)$/, ' $1').replace(/^The /, '');
+      if (x.length > 52) x = x.replace(/\bPakistan\b/g, 'Pak.');
+      return x;
+    };
+    const cleanNotice = (t) => { const c = String(t).replace(/\s+/g, ' ').replace(/^\d+\s+/, '').replace(/^(the\s+)?gazette of pakistan\s*/i, '').replace(/\s+dated\b.*$/i, '').trim(); return c.replace(/^s\.?r\.?o\.?\s*[\d()a-z]+\/?\d*\s*/i, '') || c || String(t); };
+    const titleOf = (id) => (byId.get(id) ? byId.get(id).title : '');
+    write('suggest-core.json', JSON.stringify({
+      laws: acts.map((a) => {
+        const f = lifeFacts(a.id);
+        return { id: a.id, t: a.title, s: shortTitle(a.title), n: /\d/.test(a.number || '') ? a.number : '', ty: a.type, u: a.unit, st: f?.repealed ? 'r' : f?.nAmend ? 'a' : 'i', rd: f?.rdate || '', am: f?.nAmend || 0,
+          k: searchTermsFor(a).join(' | '), rb: f?.replacedBy ? titleOf(f.replacedBy) : '', pa: a.parent ? titleOf(a.parent) : '' };
+      }),
+    }));
+    write('suggest-more.json', JSON.stringify({
+      notifs: notifRows.map((r) => [r.reg, r.kind, r.no || '', r.date || '', cleanNotice(r.title).slice(0, 110), (r.laws || []).slice(0, 3), { withdrawn: 'w', amended: 'a', draft: 'd', none: '' }[notifState(r)]]),
+      secs: acts.flatMap((a) => a.parts.flatMap((pt) => pt.sections.filter((x) => x.title && stripMarkers(x.title).trim()).map((x) => [a.id, displayNo(x.no), stripMarkers(x.title).slice(0, 80), provisionAnchor(x.no)]))),
+    }));
   }
 
   // ---------- forms: every form, annexure, schedule and appendix of every instrument, found from one box ----------
@@ -1908,7 +1934,7 @@ ${body}
 
   // The service worker precaches the app shell and search index; instrument pages and PDFs
   // are cached as they are opened, so everything a reader has used stays available offline.
-  const precache = [...new Set(written)].filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && !f.startsWith('assets/ai/') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && (!f.startsWith('notifications/') || f === 'notifications/lifecycle.json') && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
+  const precache = [...new Set(written)].filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && !f.startsWith('assets/ai/') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && (!f.startsWith('notifications/') || f === 'notifications/lifecycle.json') && f !== 'suggest-more.json' && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
   const version = crypto.createHash('sha256').update(precache.map((f) => f + fs.statSync(path.join(outDir, f)).size).join('|')).update(JSON.stringify(index)).digest('hex').slice(0, 12);
   const sw = fs.readFileSync(path.join(ROOT, 'src', 'sw.template.js'), 'utf8').replace('__VERSION__', version).replace('__PRECACHE__', JSON.stringify(precache.map((f) => `./${f}`)));
   write('sw.js', sw);
