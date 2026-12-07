@@ -353,6 +353,12 @@
     // shows how many times they occur in each provision and the total.
     var filter = document.getElementById('toc-filter');
     if (filter) {
+      // complete from this law's own headings (search suggestions, assets/suggest.js)
+      (function (f) { if (window.LDBSuggest) f(window.LDBSuggest); else (window.LDBSuggestQ = window.LDBSuggestQ || []).push(f); })(function (S) {
+        S.attachLocal(filter, { items: function () {
+          return Array.prototype.map.call(document.querySelectorAll('.toc-list a'), function (a) { var c = a.cloneNode(true); Array.prototype.forEach.call(c.querySelectorAll('.toc-hits'), function (x) { x.remove(); }); return { t: c.textContent.replace(/\s+/g, ' ').trim() }; });
+        } });
+      });
       var tocItems = null;
       var norm = function (t) { return t.toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\s+/g, ' '); };
       var prepare = function () {

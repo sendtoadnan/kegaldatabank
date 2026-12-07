@@ -128,6 +128,21 @@ test('build writes pages, search index and offline cache', () => {
   // cache.addAll() rejects the whole list on a duplicate or a missing file, and the service worker then never installs (found 2 Dec 2026: notices.html listed twice)
   const pre = JSON.parse(sw.match(/PRECACHE = (\[.*?\]);/)[1]);
   assert.equal(new Set(pre).size, pre.length, 'the offline cache list has a duplicate');
+  assert.ok(pre.includes('./notifications/lifecycle.json'), "the Inspector's Notifications tab works offline");
+  // search suggestions: laws and names cached offline, notifications and section headings fetched on demand
+  assert.ok(pre.includes('./suggest-core.json') && !pre.includes('./suggest-more.json'), 'suggest-core.json is precached, suggest-more.json is not');
+  const sg = JSON.parse(fs.readFileSync(path.join(outDir, 'suggest-core.json'), 'utf8'));
+  assert.equal(sg.laws.length, acts.length, 'every instrument is in the suggestions');
+  assert.ok(sg.laws.some((l) => l.id === 'companies-easy-exit-regulations-2014' && l.st === 'r' && l.rb), 'a repealed law carries its status and replacement');
+  const more = JSON.parse(fs.readFileSync(path.join(outDir, 'suggest-more.json'), 'utf8'));
+  assert.ok(more.notifs.length > 1000 && more.secs.length > 1000, 'notification and section suggestions are present');
+  assert.match(fs.readFileSync(path.join(outDir, 'index.html'), 'utf8'), /assets\/suggest\.js/, 'pages load the suggestions script');
+  // history of a section: notes and rules beside the notifications, in notifications/by-law/<law>.json
+  const byLaw = JSON.parse(fs.readFileSync(path.join(outDir, 'notifications/by-law/companies-act-2017.json'), 'utf8'));
+  assert.ok(byLaw.tl && Object.keys(byLaw.tl).length > 50, 'sections of the Companies Act have a history');
+  const s2 = byLaw.tl['s-2'];
+  assert.ok(s2 && s2.notes.length >= 1 && s2.rules.length >= 1, 'section 2 has amendment notes and rules that cite it');
+  assert.ok(s2.notes.every((n) => /^(\d{4}(-\d\d-\d\d)?)?$/.test(n[0])), 'note dates are ISO dates or years');
   for (const f of pre) assert.ok(fs.existsSync(path.join(outDir, f)), `offline cache lists a missing file ${f}`);
 
   // every repealed instrument is tagged wherever it is listed; notifications have a lifecycle

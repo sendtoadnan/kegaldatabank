@@ -230,6 +230,7 @@ ${body}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="${base}assets/app.js" defer></script>
 <script src="${base}assets/workbench.js" defer></script>
+<script src="${base}assets/suggest.js" defer></script>
 <script src="${base}assets/notifications.js" defer></script>
 </body>
 </html>
@@ -293,6 +294,38 @@ ${body}
     if (v.replaces.length) steps.push(`<li class="ls-repl"><span class="ls-k">Replaced or repealed</span><span>${v.replaces.filter((id) => byId.has(id)).map((id) => `<a href="${rel}${id}/index.html">${e(byId.get(id).title)}</a>`).join(', ')}</span></li>`);
     return `<section class="life-strip${f.repealed ? ' is-repealed' : ''}" id="life" aria-label="Life of this instrument">${f.repealed ? `<p class="life-note" role="note"><strong>This instrument is repealed.</strong> Read it for periods before it was repealed${f.replacedBy ? `; the law now in force is <a href="${rel}${f.replacedBy}/index.html">${e(byId.get(f.replacedBy).title)}</a>` : ''}.</p>` : ''}<ol class="life-steps">${steps.join('')}</ol><p class="small life-more"><a href="${base}inspector.html#i-${e(act.id)}">Every amending instrument and its evidence, in the Inspector</a></p></section>`;
   };
+
+  // ---------- history of each section: amendment notes printed under it, and the rules and regulations made under the law that cite it ----------
+  // The page merges these with the notifications (notifications/by-law/<law>.json) and shows them in date order. Memoised per law.
+  const histCache = new Map();
+  const historyFor = (l) => {
+    if (histCache.has(l)) return histCache.get(l);
+    const tl = {}, lawAct = byId.get(l);
+    const MON = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+    const noteDate = (t) => {
+      const rxd = /(\d{1,2})(?:st|nd|rd|th)?[\s,.\-]+(?:of\s+)?([A-Za-z]{3,9})[\s,.\-]+((?:19|20)\d\d)/;
+      const iso = (m) => { if (!m) return ''; const mo = MON[m[2].slice(0, 3).toLowerCase()]; return mo ? `${m[3]}-${String(mo).padStart(2, '0')}-${String(+m[1]).padStart(2, '0')}` : ''; };
+      const dated = /dated\s+(.{6,40})/i.exec(t);
+      return (dated && iso(rxd.exec(dated[1]))) || iso(rxd.exec(t)) || (/\b((?:19|20)\d\d)\b/.exec(t) || [])[1] || '';
+    };
+    const ensure = (a) => (tl[a] ||= { notes: [], rules: [] });
+    for (const pt of lawAct.parts) for (const sec of pt.sections) {
+      for (const f of sec.fn || []) {
+        const text = stripMarkers(String(f.text || '')).replace(/\s+/g, ' ').trim(); if (!text) continue;
+        const kind = (/^(substituted|inserted|omitted|added|amended|deleted|renumbered|repealed|re-?lettered|re-?designated|rescinded)/i.exec(text) || [])[1];
+        if (ensure(provisionAnchor(sec.no)).notes.some((n) => n[2] === text.slice(0, 260))) continue;
+        ensure(provisionAnchor(sec.no)).notes.push([noteDate(text), kind ? kind[0].toUpperCase() + kind.slice(1).toLowerCase() : 'Note', text.slice(0, 260)]);
+      }
+    }
+    for (const [no, byKid] of citedSections(lawAct, children(l), extras.formMaps)) for (const { kid, provisions } of byKid.values()) {
+      ensure(provisionAnchor(no)).rules.push([kid.id, kid.title, kid.type, LC.get(kid.id)?.made || '', kid.status === 'repealed' ? 'r' : '', provisions.slice(0, 6).map((n) => displayNo(n)), provisionAnchor(provisions[0])]);
+    }
+    const n = Object.values(tl).reduce((t, x) => t + x.notes.length + x.rules.length, 0);
+    const res = { tl, n };
+    histCache.set(l, res); return res;
+  };
+  const hasHist = (id) => byLaw.has(id) || historyFor(id).n > 0;
+
 
   // Amendment notes that belong to a heading or to the title and enacting text rather than to a provision.
   const noteList = (notes, label, idPrefix) =>
@@ -675,7 +708,7 @@ ${body}
 
     const nForms = (act.schedules || []).filter((x, k) => formFile(act.id, x, k)).length;
     const relPanel = `<aside class="rel-panel" id="related" aria-label="Related material">
-      ${byLaw.has(act.id) ? '<section id="nf-panel"><h2>Notifications on this section</h2><p class="muted small" id="nf-panel-sec">Scroll to a section to see the notifications that act under or affect it.</p><div id="nf-panel-list"></div><p class="small"><a href="notifications.html">All notifications on this law</a></p></section>' : ''}
+      ${hasHist(act.id) ? '<section id="nf-panel"><h2>History of this section</h2><p class="muted small" id="nf-panel-sec">Scroll to a section to see its notifications, amendment notes, and the rules and regulations that cite it, in date order.</p><div id="nf-panel-list"></div>' + (byLaw.has(act.id) ? '<p class="small"><a href="notifications.html">All notifications on this law</a></p>' : '') + '</section>' : ''}
       ${(() => { const g = groupOf.get(act.id); if (!g) return ''; const sib = g.items.filter((id) => id !== act.id && byId.has(id) && !kids.some((k) => k.id === id) && !(parent && parent.id === id)); if (!sib.length) return ''; const li = (id) => `<li><a href="../${id}/index.html">${e(byId.get(id).title)}</a>${lifeTags(id)}</li>`; return `<section class="rel-subject"><h2>More in ${e(g.name)}</h2><ul>${sib.slice(0, 8).map(li).join('')}</ul>${sib.length > 8 ? `<details class="rel-more"><summary>${sib.length - 8} more</summary><ul>${sib.slice(8).map(li).join('')}</ul></details>` : ''}<p class="small"><a href="../../contents.html#${g.id}">The whole subject on the Index</a></p></section>`; })()}
       ${parent || kids.length || alsoParents.length ? `<section><h2>Related instruments</h2><ul>${parent ? `<li><span class="muted small">Made under</span><br><a href="../${parent.id}/index.html">${e(parent.title)}</a>${lifeTags(parent.id)}</li>` : ''}${alsoParents.map((p2) => `<li><span class="muted small">Continued under</span><br><a href="../${p2.id}/index.html">${e(p2.title)}</a>${lifeTags(p2.id)}</li>`).join('')}${kids.slice(0, 8).map((k) => `<li><a href="../${k.id}/index.html">${e(k.title)}</a>${lifeTags(k.id)}</li>`).join('')}${kids.length > 8 ? `<li class="muted small">and ${kids.length - 8} more below</li>` : ''}</ul></section>` : ''}
       ${register ? '<section><h2>Rules by section</h2><p class="small"><a href="related.html">Every rule, regulation and notification under this Act, section by section</a></p></section>' : ''}
@@ -684,7 +717,7 @@ ${body}
       <section><h2>Source and checks</h2><p class="small">${verificationBadge(act)} ${act.verification.status === 'verified' ? e(act.verification.verifiedBy || '') : 'Not yet checked by a person.'}<br>${pdf ? `<a href="${pdf}" target="_blank" rel="noopener">Official PDF</a> · ` : ''}<a href="#about">Details of this edition</a></p></section>
     </aside>`;
     const body = `
-  <div class="act-layout${act.pdfOnly || !act.parts.length ? ' no-toc' : ''} has-rel" data-act="${act.id}"${byLaw.has(act.id) ? ` data-notif="${byLaw.get(act.id).length}"` : ''} data-act-title="${e(act.title)}" data-unit="${e(act.unit)}">
+  <div class="act-layout${act.pdfOnly || !act.parts.length ? ' no-toc' : ''} has-rel" data-act="${act.id}"${hasHist(act.id) ? ` data-notif="${byLaw.has(act.id) ? byLaw.get(act.id).length : 0}"` : ''} data-act-title="${e(act.title)}" data-unit="${e(act.unit)}">
     ${act.parts.length ? `<aside class="toc" id="toc" aria-label="Contents">
       <details open>
         <summary>Contents</summary>
@@ -707,7 +740,7 @@ ${body}
         </span>
       </div>
       ${lifeStrip(act, '../', base)}
-      <nav class="reader-tabs" aria-label="This instrument">${act.parts.length ? '<button type="button" class="tabs-contents" id="toc-open" aria-controls="toc" aria-expanded="false">Contents</button>' : ''}${act.parts.length && byLaw.has(act.id) ? '<button type="button" class="tabs-contents tabs-nf" id="nf-open" aria-expanded="false">On this section</button>' : ''}<a href="#top-text" class="on">Text</a>${act.schedules?.length ? '<a href="#schedules">Schedules and forms</a>' : ''}${kids.length || register || cmp ? '<a href="#related">Related</a>' : ''}${byLaw.has(act.id) ? `<a href="notifications.html">Notifications <span class="tag">${byLaw.get(act.id).length}</span></a>` : ''}<a href="#about">About this edition</a>${act.parts.length > 1 ? '<span class="pos-chip" id="pos-chip" aria-hidden="true"></span>' : ''}</nav>
+      <nav class="reader-tabs" aria-label="This instrument">${act.parts.length ? '<button type="button" class="tabs-contents" id="toc-open" aria-controls="toc" aria-expanded="false">Contents</button>' : ''}${act.parts.length && hasHist(act.id) ? '<button type="button" class="tabs-contents tabs-nf" id="nf-open" aria-expanded="false">On this section</button>' : ''}<a href="#top-text" class="on">Text</a>${act.schedules?.length ? '<a href="#schedules">Schedules and forms</a>' : ''}${kids.length || register || cmp ? '<a href="#related">Related</a>' : ''}${byLaw.has(act.id) ? `<a href="notifications.html">Notifications <span class="tag">${byLaw.get(act.id).length}</span></a>` : ''}<a href="#about">About this edition</a>${act.parts.length > 1 ? '<span class="pos-chip" id="pos-chip" aria-hidden="true"></span>' : ''}</nav>
       ${act.parts.length + (act.schedules?.length ? 1 + inlineScheds.length : 0) >= 2 ? `<p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button>${lazyParts ? ' <span class="muted">Parts load as you open them: use Expand all before searching this page with Ctrl+F.</span>' : ''}</p>` : ''}
       <span id="top-text"></span>
       ${act.preamble ? `<p class="preamble">${e(stripMarkers(act.preamble))}</p>` : ''}
@@ -746,7 +779,7 @@ ${body}
             base,
             page: 'act',
             body: `
-  <div class="act-layout no-toc" data-act="${act.id}" data-act-title="${e(act.title)}" data-unit="${e(act.unit)}"${byLaw.has(act.id) ? ` data-notif="${byLaw.get(act.id).length}"` : ''}>
+  <div class="act-layout no-toc" data-act="${act.id}" data-act-title="${e(act.title)}" data-unit="${e(act.unit)}"${hasHist(act.id) ? ` data-notif="${byLaw.has(act.id) ? byLaw.get(act.id).length : 0}"` : ''}>
     <article class="act">
       <p class="crumbs"><a href="${base}index.html">Library</a> / <a href="index.html">${e(act.title)}</a></p>
       <h1>${e(act.title)}</h1>
@@ -1045,9 +1078,34 @@ ${body}
     write(
       'palette-index.json',
       JSON.stringify(
-        acts.map((a) => ({ id: a.id, t: a.title, n: a.number || '', ty: a.type, st: a.status || 'in-force', ...(lifeFacts(a.id)?.nAmend && a.status !== 'repealed' ? { am: lifeFacts(a.id).nAmend } : {}), ...(lifeFacts(a.id)?.rdate ? { rd: lifeFacts(a.id).rdate } : {}), v: a.verification.status === 'verified' ? 1 : 0, pdf: a.pdfOnly ? 1 : 0, k: [...(a.aliases || []), ...(extras.searchTerms[a.id] || [])].join(' | ') }))
+        acts.map((a) => ({ id: a.id, t: a.title, n: a.number || '', ty: a.type, st: a.status || 'in-force', ...(lifeFacts(a.id)?.nAmend && a.status !== 'repealed' ? { am: lifeFacts(a.id).nAmend } : {}), ...(lifeFacts(a.id)?.rdate ? { rd: lifeFacts(a.id).rdate } : {}), ...(lifeFacts(a.id)?.replacedBy ? { rb: lifeFacts(a.id).replacedBy } : {}), v: a.verification.status === 'verified' ? 1 : 0, pdf: a.pdfOnly ? 1 : 0, k: [...(a.aliases || []), ...(extras.searchTerms[a.id] || [])].join(' | ') }))
       )
     );
+  }
+
+  // ---------- search suggestions: the names, numbers, notifications and section headings that every search box completes from ----------
+  // suggest-core.json (laws and their names) is small and cached offline; suggest-more.json (notifications, section headings) is fetched on the first keystroke.
+  {
+    const shortTitle = (t) => {
+      let x = t.replace(/\bSecurities and Exchange Commission of Pakistan\b/g, 'SECP').replace(/\bRegulations\b/g, 'Regs').replace(/\bRegulation\b/g, 'Reg').replace(/\bOrdinance\b/g, 'Ord.');
+      if (x.length > 48) x = x.replace(/\bCompanies\b/g, 'Cos.');
+      x = x.replace(/,\s*((?:19|20)\d\d)$/, ' $1').replace(/^The /, '');
+      if (x.length > 52) x = x.replace(/\bPakistan\b/g, 'Pak.');
+      return x;
+    };
+    const cleanNotice = (t) => { const c = String(t).replace(/\s+/g, ' ').replace(/^\d+\s+/, '').replace(/^(the\s+)?gazette of pakistan\s*/i, '').replace(/\s+dated\b.*$/i, '').trim(); return c.replace(/^s\.?r\.?o\.?\s*[\d()a-z]+\/?\d*\s*/i, '') || c || String(t); };
+    const titleOf = (id) => (byId.get(id) ? byId.get(id).title : '');
+    write('suggest-core.json', JSON.stringify({
+      laws: acts.map((a) => {
+        const f = lifeFacts(a.id);
+        return { id: a.id, t: a.title, s: shortTitle(a.title), n: /\d/.test(a.number || '') ? a.number : '', ty: a.type, u: a.unit, st: f?.repealed ? 'r' : f?.nAmend ? 'a' : 'i', rd: f?.rdate || '', am: f?.nAmend || 0,
+          k: searchTermsFor(a).join(' | '), rb: f?.replacedBy ? titleOf(f.replacedBy) : '', pa: a.parent ? titleOf(a.parent) : '' };
+      }),
+    }));
+    write('suggest-more.json', JSON.stringify({
+      notifs: notifRows.map((r) => [r.reg, r.kind, r.no || '', r.date || '', cleanNotice(r.title).slice(0, 110), (r.laws || []).slice(0, 3), { withdrawn: 'w', amended: 'a', draft: 'd', none: '' }[notifState(r)]]),
+      secs: acts.flatMap((a) => a.parts.flatMap((pt) => pt.sections.filter((x) => x.title && stripMarkers(x.title).trim()).map((x) => [a.id, displayNo(x.no), stripMarkers(x.title).slice(0, 80), provisionAnchor(x.no)]))),
+    }));
   }
 
   // ---------- forms: every form, annexure, schedule and appendix of every instrument, found from one box ----------
@@ -1347,7 +1405,13 @@ ${body}
         for (const x of r.origin) if (x.law === l) (sections[x.a] = sections[x.a] || []).push([r.id, 'o']);
         for (const x of r.affects) if (x.law === l) (sections[x.a] = sections[x.a] || []).push([r.id, 'a']);
       }
-      write(`notifications/by-law/${l}.json`, JSON.stringify({ law: l, title: byId.get(l).title, regs: notifRegs, laws: lawsUsed, rows: rows.map(slimRow), sections }));
+      const tl = historyFor(l).tl, lawAct = byId.get(l);
+      write(`notifications/by-law/${l}.json`, JSON.stringify({ law: l, title: lawAct.title, unit: lawAct.unit, regs: notifRegs, laws: lawsUsed, rows: rows.map(slimRow), sections, tl }));
+    }
+    // laws with no notification but with amendment notes or rules that cite their sections still get a history panel
+    for (const a of acts) {
+      if (byLaw.has(a.id) || !historyFor(a.id).n) continue;
+      write(`notifications/by-law/${a.id}.json`, JSON.stringify({ law: a.id, title: a.title, unit: a.unit, regs: notifRegs, laws: lawsUsed, rows: [], sections: {}, tl: historyFor(a.id).tl }));
     }
     write('notifications/laws.json', JSON.stringify(Object.fromEntries([...byLaw].map(([l, rows]) => [l, rows.length]))));
     const regCount = Object.fromEntries(Object.keys(notifRegs).map((k) => [k, notifRows.filter((r) => r.reg === k).length]));
@@ -1908,7 +1972,7 @@ ${body}
 
   // The service worker precaches the app shell and search index; instrument pages and PDFs
   // are cached as they are opened, so everything a reader has used stays available offline.
-  const precache = [...new Set(written)].filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && !f.startsWith('assets/ai/') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && !f.startsWith('notifications/') && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
+  const precache = [...new Set(written)].filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && !f.startsWith('assets/ai/') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && (!f.startsWith('notifications/') || f === 'notifications/lifecycle.json') && f !== 'suggest-more.json' && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
   const version = crypto.createHash('sha256').update(precache.map((f) => f + fs.statSync(path.join(outDir, f)).size).join('|')).update(JSON.stringify(index)).digest('hex').slice(0, 12);
   const sw = fs.readFileSync(path.join(ROOT, 'src', 'sw.template.js'), 'utf8').replace('__VERSION__', version).replace('__PRECACHE__', JSON.stringify(precache.map((f) => `./${f}`)));
   write('sw.js', sw);
