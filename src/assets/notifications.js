@@ -195,7 +195,7 @@
       if (panel) panel.innerHTML = timelineHtml(a, 60);
       if (sheet && sheet.classList.contains('open')) sheetFill(a, name);
     }
-    function sheetFill(a, name) { var h = a ? timelineHtml(a, 120) : ''; $('.nf-sheet-body', sheet).innerHTML = '<h2>History of ' + esc(name || 'this section') + '</h2>' + (h || '<p class="muted">Nothing is linked to this section yet: no notification, amendment note, rule or regulation.</p>') + '<p class="small"><a href="notifications.html">All notifications on this law</a></p>'; }
+    function sheetFill(a, name) { var h = a ? timelineHtml(a, 120) : ''; $('.nf-sheet-body', sheet).innerHTML = '<h2>History of ' + esc(name || 'this section') + '</h2>' + (h || '<p class="muted">Nothing is linked to this section yet: no notification, amendment note, rule or regulation.</p>') + (data && data.rows.length ? '<p class="small"><a href="notifications.html">All notifications on this law</a></p>' : ''); }
     // the order and type buttons, in the panel and in the phone sheet
     document.addEventListener('click', function (e) {
       var f = e.target.closest && e.target.closest('[data-tl-f]'), o = e.target.closest && e.target.closest('[data-tl-o]');
