@@ -26,6 +26,21 @@ out.notesOnly = await page.evaluate(() => [...document.querySelectorAll('#nf-pan
 await page.evaluate(() => localStorage.removeItem('ldb-tl-order'));
 await page.screenshot({ path: '/tmp/t/history.png' }); await page.close();
 
+// 1b. the same history on a phone: the sheet, its order and type buttons (the sheet must stay on its section), and the tab opened before any section is chosen
+page = await open('/acts/companies-act-2017/index.html', 420); await wait(3000);
+const sheet = () => page.evaluate(() => ({ title: (document.querySelector('.nf-sheet.open .nf-sheet-body h2') || {}).textContent, events: document.querySelectorAll('.nf-sheet.open .tl-ev').length }));
+await page.evaluate(() => { localStorage.removeItem('ldb-tl-order'); document.querySelector('#s-2 .nf-badge').click(); }); await wait(700);
+out.phoneOpen = await sheet();
+await page.evaluate(() => document.querySelector('.nf-sheet.open [data-tl-o]').click()); await wait(400);
+await page.evaluate(() => [...document.querySelectorAll('.nf-sheet.open [data-tl-f]')].find((b) => b.dataset.tlF === 'rule').click()); await wait(400);
+out.phoneOrderThenRules = await sheet();
+await page.evaluate(() => window.scrollBy(0, 1500)); await wait(900);
+out.phoneAfterPageScroll = (await sheet()).title;
+await page.evaluate(() => localStorage.removeItem('ldb-tl-order')); await page.close();
+page = await open('/acts/companies-act-2017/index.html', 420); await wait(3000);
+await page.evaluate(() => document.getElementById('nf-open').click()); await wait(700);
+out.phoneTabAtLoad = await sheet(); await page.close();
+
 // 2. Compare
 page = await open('/compare.html?a=companies-act-2017&b=companies-ordinance-1984&diff=1&sync=0'); await wait(5000);
 out.cmp = await page.evaluate(() => ({ url: location.search, diff: document.getElementById('cmp-diff').checked, sync: document.getElementById('cmp-sync').checked, finders: document.querySelectorAll('.cmp-find').length, life: document.getElementById('cmp-life').innerText, nextDisabled: document.getElementById('cmp-next').disabled }));
