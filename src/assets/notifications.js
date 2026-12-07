@@ -24,7 +24,7 @@
   }
   function statusChips(r) {
     var w = (r.x || []).filter(function (x) { return x[2] === 'withdraws'; }), a = (r.x || []).filter(function (x) { return x[2] === 'amends'; }), out = '';
-    function link(x) { return '<a href="' + BASE + 'notifications.html?q=' + encodeURIComponent(x[1]) + '">S.R.O. ' + esc(x[1]) + '</a>'; }
+    function link(x) { return '<a href="' + BASE + 'notifications.html?q=' + encodeURIComponent(x[1]) + '">' + (/^s\.?r\.?o/i.test(x[1]) ? '' : 'S.R.O. ') + esc(x[1]) + '</a>'; }
     if (w.length) out += '<span class="tag nf-st-w">Withdrawn by ' + link(w[0]) + (w.length > 1 ? ' +' + (w.length - 1) : '') + '</span>';
     if (a.length) out += '<span class="tag nf-st-a">Amended by ' + link(a[0]) + (a.length > 1 ? ' +' + (a.length - 1) : '') + '</span>';
     return out;
@@ -200,8 +200,15 @@
     document.addEventListener('click', function (e) {
       var f = e.target.closest && e.target.closest('[data-tl-f]'), o = e.target.closest && e.target.closest('[data-tl-o]');
       if (!f && !o) return;
+      var inSheet = !!(f || o).closest('.nf-sheet-body');   // which box the button is in: the phone sheet or the side panel
       if (f) only = f.dataset.tlF; if (o) { order = order === 'asc' ? 'desc' : 'asc'; try { localStorage.setItem('ldb-tl-order', order); } catch (x) {} }
-      if (current) { show(current); var again = $('[data-tl-f="' + only + '"]') || $('[data-tl-o]'); if (again && o) { var ob = $('[data-tl-o]'); if (ob) ob.focus(); } }
+      if (current) {
+        show(current);
+        // the list was redrawn: put focus back on the same button in the same box, without scrolling the page
+        var sel = f ? '[data-tl-f="' + f.dataset.tlF + '"]' : '[data-tl-o]';
+        var root = inSheet ? $('.nf-sheet-body', sheet) : $('#nf-panel-list'), again = root && $(sel, root);
+        if (again && again.focus) again.focus({ preventScroll: true });
+      }
     });
     function buildSheet() {
       sheet = document.createElement('div'); sheet.className = 'nf-sheet'; sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-label', 'History of this section');
@@ -210,8 +217,16 @@
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sheet.classList.contains('open')) openSheet(false); });
     }
     var current = null;
+    // with no section chosen yet: the first one on screen (or below) that has a history, else the first that has one
+    function firstWithHistory() {
+      var all = $$('.provision').filter(function (p) { return p.id && summary(p.id).n > 0; });
+      var seen = all.filter(function (p) { return p.getBoundingClientRect().bottom > 60; })[0];
+      return (seen || all[0] || {}).id || null;
+    }
     function openSheet(on, a) {
-      if (!sheet) buildSheet(); sheet.classList.toggle('open', on); var b = $('#nf-open'); if (b) b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      if (!sheet) buildSheet();
+      if (on && !a && !current) current = firstWithHistory();
+      sheet.classList.toggle('open', on); var b = $('#nf-open'); if (b) b.setAttribute('aria-expanded', on ? 'true' : 'false');
       if (on) { var id = a || current; var prov = id && document.getElementById(id); sheetFill(id, prov ? ((layout.dataset.unit || 'Section') + ' ' + (prov.dataset.no || '')) : ''); $('.nf-sheet-close', sheet).focus(); }
     }
     getJSON('notifications/by-law/' + actId + '.json').then(function (m) {
@@ -230,7 +245,7 @@
       document.addEventListener('ldb:provisions', function (e) { addBadges(e.detail.root); });
       if (current) show(current);
     });
-    document.addEventListener('ldb:section', function (e) { current = e.detail.id; show(current); });
+    document.addEventListener('ldb:section', function (e) { if (sheet && sheet.classList.contains('open')) return; current = e.detail.id; show(current); });
     var ob = $('#nf-open'); if (ob) ob.addEventListener('click', function () { openSheet(!(sheet && sheet.classList.contains('open'))); });
   }
 })();
