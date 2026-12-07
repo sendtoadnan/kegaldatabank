@@ -150,17 +150,61 @@
     var sheet = null;
     function forSection(a) { return ((data && data.sections[a]) || []).map(function (x) { return { r: byId[x[0]], role: x[1] }; }).filter(function (x) { return x.r; }); }
     function secCard(x) { return card(data, x.r, actId).replace('class="nf-card"', 'class="nf-card nf-mini"').replace('<div class="nf-meta">', '<div class="nf-meta"><span class="tag ' + (x.role === 'o' ? 'nf-tag-o' : '') + '">' + (x.role === 'o' ? 'Made under this section' : 'Affects this section') + '</span>'); }
-    function show(a) {
-      if (!data) return; var items = forSection(a); var prov = document.getElementById(a);
-      var name = prov ? ((layout.dataset.unit || 'Section') + ' ' + (prov.dataset.no || '')).trim() : '';
-      if (label) label.textContent = items.length ? name + ': ' + items.length + ' notification' + (items.length === 1 ? '' : 's') : (name ? name + ': none linked' : '');
-      var html = items.slice(0, 8).map(secCard).join('') + (items.length > 8 ? '<p class="small"><a href="notifications.html?sec=' + encodeURIComponent((prov && prov.dataset.no) || '') + '">All ' + items.length + ' on this law\'s Notifications tab</a></p>' : '');
-      if (panel) panel.innerHTML = html;
-      if (sheet && sheet.classList.contains('open')) sheetFill(a, name, items);
+    // History of a section: the notifications that act under or affect it, the amendment notes printed under it, and the rules and
+    // regulations made under this law that cite it, in date order (oldest first, or newest first), narrowed by type.
+    var order = 'asc', only = 'all', TYPES = { act: 'Act', ordinance: 'Ordinance', rules: 'Rules', regulations: 'Regulations', framework: 'Framework', manual: 'Manual', order: 'Order' };
+    try { order = localStorage.getItem('ldb-tl-order') === 'desc' ? 'desc' : 'asc'; } catch (e) {}
+    function events(a) {
+      var out = [], t = (data && data.tl && data.tl[a]) || { notes: [], rules: [] };
+      forSection(a).forEach(function (x) { out.push({ d: x.r.d || '', k: 'notif', x: x }); });
+      t.notes.forEach(function (n) { out.push({ d: n[0] || '', k: 'note', kind: n[1], t: n[2] }); });
+      t.rules.forEach(function (r) { out.push({ d: r[3] || '', k: 'rule', id: r[0], t: r[1], kind: TYPES[r[2]] || 'Rules', repealed: r[4] === 'r', prov: r[5], anchor: r[6] }); });
+      return out;
     }
-    function sheetFill(a, name, items) { $('.nf-sheet-body', sheet).innerHTML = '<h2>' + esc(name || 'This section') + '</h2>' + (items.length ? items.slice(0, 20).map(secCard).join('') : '<p class="muted">No notification is linked to this section yet.</p>') + '<p class="small"><a href="notifications.html">All notifications on this law</a></p>'; }
+    function sorted(list) {
+      var asc = order === 'asc';
+      return list.map(function (e, i) { return { e: e, i: i }; }).sort(function (x, y) {
+        var dx = x.e.d || '', dy = y.e.d || '';
+        if (!dx || !dy) return dx === dy ? x.i - y.i : (dx ? -1 : 1);   // undated ones last either way
+        return (asc ? dx.localeCompare(dy) : dy.localeCompare(dx)) || x.i - y.i;
+      }).map(function (x) { return x.e; });
+    }
+    function evHtml(e) {
+      var date = e.d ? (e.d.length === 4 ? e.d : fmtDate(e.d)) : 'Date not stated', body;
+      if (e.k === 'notif') body = secCard(e.x);
+      else if (e.k === 'note') body = '<div class="nf-card nf-mini"><div class="nf-meta"><span class="tag">Amendment note</span><span class="tag">' + esc(e.kind) + '</span></div><p class="small tl-note">' + esc(e.t) + '</p></div>';
+      else body = '<div class="nf-card nf-mini"><div class="nf-meta"><span class="tag">' + esc(e.kind) + '</span>' + (e.repealed ? '<span class="tag nf-st-w">Repealed</span>' : '') + '</div><a class="nf-title" href="' + esc(BASE + 'acts/' + e.id + '/index.html#' + e.anchor) + '">' + esc(e.t) + '</a><p class="small muted">Cites this section in ' + (e.prov.length > 1 ? 'rules ' : 'rule ') + esc(e.prov.join(', ')) + '</p></div>';
+      return '<li class="tl-ev tl-' + e.k + '"><time class="tl-date"' + (e.d ? ' datetime="' + esc(e.d) + '"' : '') + '>' + esc(date) + '</time>' + body + '</li>';
+    }
+    function timelineHtml(a, limit) {
+      var all = events(a), cnt = { all: all.length, notif: 0, note: 0, rule: 0 };
+      all.forEach(function (e) { cnt[e.k]++; });
+      if (!all.length) return '';
+      var list = sorted(only === 'all' ? all : all.filter(function (e) { return e.k === only; })), more = limit && list.length > limit ? list.length - limit : 0;
+      if (more) list = list.slice(0, limit);
+      var chipsH = [['all', 'All'], ['notif', 'Notifications'], ['note', 'Amendment notes'], ['rule', 'Rules and regulations']].filter(function (f) { return f[0] === 'all' || cnt[f[0]]; }).map(function (f) { return '<button type="button" class="tl-chip' + (only === f[0] ? ' on' : '') + '" data-tl-f="' + f[0] + '" aria-pressed="' + (only === f[0]) + '">' + f[1] + ' <span class="tl-n">' + cnt[f[0]] + '</span></button>'; }).join('');
+      var html = '<div class="tl-bar" role="group" aria-label="Show only">' + chipsH + '<button type="button" class="tl-chip tl-order" data-tl-o="1" aria-label="Sort order: ' + (order === 'asc' ? 'oldest first; press for newest first' : 'newest first; press for oldest first') + '">' + (order === 'asc' ? 'Oldest first ↓' : 'Newest first ↑') + '</button></div><ol class="tl">', year = null;
+      list.forEach(function (e) { var y = (e.d || '').slice(0, 4) || 'Undated'; if (y !== year) { year = y; html += '<li class="tl-year" role="presentation">' + esc(y) + '</li>'; } html += evHtml(e); });
+      return html + '</ol>' + (more ? '<p class="small"><a href="notifications.html?sec=' + encodeURIComponent((document.getElementById(a) && document.getElementById(a).dataset.no) || '') + '">' + more + ' more: all notifications on this law\'s Notifications tab</a></p>' : '');
+    }
+    function summary(a) { var e = events(a), c = { notif: 0, note: 0, rule: 0 }; e.forEach(function (x) { c[x.k]++; }); var parts = []; if (c.notif) parts.push(c.notif + ' notification' + (c.notif === 1 ? '' : 's')); if (c.note) parts.push(c.note + ' amendment note' + (c.note === 1 ? '' : 's')); if (c.rule) parts.push(c.rule + ' rule' + (c.rule === 1 ? '' : 's') + ' or regulation' + (c.rule === 1 ? '' : 's')); return { n: e.length, text: parts.join(', ') }; }
+    function show(a) {
+      if (!data) return; var prov = document.getElementById(a);
+      var name = prov ? ((layout.dataset.unit || 'Section') + ' ' + (prov.dataset.no || '')).trim() : '', sm = summary(a);
+      if (label) label.textContent = sm.n ? 'History of ' + name + ': ' + sm.text : (name ? name + ': nothing linked yet' : '');
+      if (panel) panel.innerHTML = timelineHtml(a, 60);
+      if (sheet && sheet.classList.contains('open')) sheetFill(a, name);
+    }
+    function sheetFill(a, name) { var h = a ? timelineHtml(a, 120) : ''; $('.nf-sheet-body', sheet).innerHTML = '<h2>History of ' + esc(name || 'this section') + '</h2>' + (h || '<p class="muted">Nothing is linked to this section yet: no notification, amendment note, rule or regulation.</p>') + '<p class="small"><a href="notifications.html">All notifications on this law</a></p>'; }
+    // the order and type buttons, in the panel and in the phone sheet
+    document.addEventListener('click', function (e) {
+      var f = e.target.closest && e.target.closest('[data-tl-f]'), o = e.target.closest && e.target.closest('[data-tl-o]');
+      if (!f && !o) return;
+      if (f) only = f.dataset.tlF; if (o) { order = order === 'asc' ? 'desc' : 'asc'; try { localStorage.setItem('ldb-tl-order', order); } catch (x) {} }
+      if (current) { show(current); var again = $('[data-tl-f="' + only + '"]') || $('[data-tl-o]'); if (again && o) { var ob = $('[data-tl-o]'); if (ob) ob.focus(); } }
+    });
     function buildSheet() {
-      sheet = document.createElement('div'); sheet.className = 'nf-sheet'; sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-label', 'Notifications on this section');
+      sheet = document.createElement('div'); sheet.className = 'nf-sheet'; sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-label', 'History of this section');
       sheet.innerHTML = '<div class="nf-sheet-grab"></div><button type="button" class="btn-sm nf-sheet-close">Close</button><div class="nf-sheet-body"></div>'; document.body.appendChild(sheet);
       $('.nf-sheet-close', sheet).addEventListener('click', function () { openSheet(false); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sheet.classList.contains('open')) openSheet(false); });
@@ -168,16 +212,16 @@
     var current = null;
     function openSheet(on, a) {
       if (!sheet) buildSheet(); sheet.classList.toggle('open', on); var b = $('#nf-open'); if (b) b.setAttribute('aria-expanded', on ? 'true' : 'false');
-      if (on) { var id = a || current; var prov = id && document.getElementById(id); sheetFill(id, prov ? ((layout.dataset.unit || 'Section') + ' ' + (prov.dataset.no || '')) : '', id ? forSection(id) : []); $('.nf-sheet-close', sheet).focus(); }
+      if (on) { var id = a || current; var prov = id && document.getElementById(id); sheetFill(id, prov ? ((layout.dataset.unit || 'Section') + ' ' + (prov.dataset.no || '')) : ''); $('.nf-sheet-close', sheet).focus(); }
     }
     getJSON('notifications/by-law/' + actId + '.json').then(function (m) {
       data = m; m.rows.forEach(function (r) { byId[r.i] = r; });
       // a small "Notifications (n)" button under each section heading that has some
       function addBadges(root) {
       $$('.provision', root).forEach(function (p) {
-        var n = (m.sections[p.id] || []).length; if (!n || $('.nf-badge', p)) return;
+        var n = summary(p.id).n; if (!n || $('.nf-badge', p)) return;
         var head = $('.prov-head', p); if (!head) return;
-        var b = document.createElement('button'); b.type = 'button'; b.className = 'nf-badge'; b.textContent = 'Notifications (' + n + ')'; b.setAttribute('aria-label', n + ' notification' + (n === 1 ? '' : 's') + ' on this section');
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'nf-badge'; b.textContent = 'History (' + n + ')'; b.setAttribute('aria-label', 'History of this section: ' + summary(p.id).text);
         b.addEventListener('click', function () { current = p.id; show(p.id); if (window.matchMedia('(max-width: 1280px)').matches) openSheet(true, p.id); else { var pn = $('#nf-panel'); if (pn) pn.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } });
         head.appendChild(b);
       });

@@ -218,6 +218,96 @@
       var tag = lifeHtml(it.t === 'prov' ? it.act : it.id);
       return '<div class="col-item"><a href="' + link + '">' + label + '</a>' + tag + '<button type="button" data-rm="' + c + ':' + i + '" aria-label="Remove from collection">×</button></div>';
     }
+    // Add one or more sections of a law, rule or regulation to a collection: choose the law, then tick sections, filter them, or type numbers and ranges ("3, 7-9, 162")
+    var picker = null;
+    function parseRange(text, list) {   // list: [{no}] in the order printed; returns {idx: [positions], miss: [tokens not found]}
+      var idx = [], miss = [];
+      String(text).split(/[,;\n]+/).forEach(function (tok) {
+        tok = tok.replace(/^\s*(sections?|rules?|regulations?|regs?|s|r)\.?\s+/i, '').trim(); if (!tok) return;
+        var m = /^(.+?)\s*(?:-|\u2013|to)\s*(.+)$/i.exec(tok), a, b, i;
+        function at(n) { n = n.trim().toLowerCase(); for (var k = 0; k < list.length; k++) if (String(list[k].no).toLowerCase() === n) return k; return -1; }
+        if (m && (a = at(m[1])) > -1 && (b = at(m[2])) > -1) { for (i = Math.min(a, b); i <= Math.max(a, b); i++) idx.push(i); }
+        else if ((a = at(tok)) > -1) idx.push(a);
+        else miss.push(tok);
+      });
+      return { idx: idx, miss: miss };
+    }
+    function openPicker(ci, acts, preId, msg) {
+      var host = $('#pick-' + ci), btn = $('[data-picksec="' + ci + '"]'); if (!host) return;
+      var col = cols[ci], data = null, keep = msg || '';
+      host.hidden = false; btn.setAttribute('aria-expanded', 'true');
+      var lawOpts = '<option value="">Choose a law, rule or regulation\u2026</option>' + acts.filter(function (a) { return !a.pdf; }).map(function (a) { return '<option value="' + esc(a.id) + '"' + (a.id === preId ? ' selected' : '') + '>' + esc(a.t + lifeText(a)) + '</option>'; }).join('');
+      host.innerHTML = '<fieldset class="pick-box"><legend>Add sections to \u201c' + esc(col.name) + '\u201d</legend>' +
+        '<div class="pick-lbl"><label for="pick-find-' + ci + '">Find the law</label><input id="pick-find-' + ci + '" type="search" class="pick-find" placeholder="Type a name, number or short name: easy exit, AML, 1984" autocomplete="off"></div>' +
+        '<label class="pick-lbl">Law <select class="pick-law" aria-label="Law, rule or regulation to take sections from">' + lawOpts + '</select></label>' +
+        '<div class="pick-body" hidden><div class="col-tools"><input type="search" class="pick-f" aria-label="Search the sections by number or words" placeholder="Search by number or words" autocomplete="off"><label class="pick-txt-l"><input type="checkbox" class="pick-txt"> Also search inside the text</label><input type="text" class="pick-r" aria-label="Pick by number or range, for example 3, 7-9, 162" placeholder="Or type numbers: 3, 7-9, 162" autocomplete="off"><button type="button" class="btn-sm pick-rb">Tick these</button></div>' +
+        '<div class="col-tools"><button type="button" class="btn-sm pick-all">Tick all shown</button><button type="button" class="btn-sm pick-none">Clear ticks</button><span class="muted small pick-shown" aria-live="polite"></span><span class="muted small pick-n"></span></div>' +
+        '<div class="pick-list" role="group" aria-label="Sections"></div>' +
+        '<div class="col-tools"><button type="button" class="btn pick-add" disabled>Add to collection</button><button type="button" class="btn-sm pick-close">Close</button></div></div>' +
+        '<p class="muted small pick-msg" role="status" aria-live="polite">' + esc(msg || '') + '</p></fieldset>';
+      var sel = $('.pick-law', host), body = $('.pick-body', host), list = $('.pick-list', host), f = $('.pick-f', host), r = $('.pick-r', host), n = $('.pick-n', host), shownEl = $('.pick-shown', host), txt = $('.pick-txt', host), find = $('.pick-find', host), add = $('.pick-add', host), say = $('.pick-msg', host);
+      function boxes() { return $$('input[type=checkbox]:not(:disabled)', list); }
+      function count() { var c = boxes().filter(function (b) { return b.checked; }).length; n.textContent = c ? c + ' ticked' : ''; add.disabled = !c; add.textContent = c ? 'Add ' + c + ' section' + (c === 1 ? '' : 's') + ' to collection' : 'Add to collection'; }
+      function drawList() {
+        var have = {}; col.items.forEach(function (it) { if (it.t === 'prov' && it.act === data.id) have[it.anchor] = 1; });
+        list.innerHTML = data.p.map(function (x, i) {
+          var done = have[x.anchor];
+          return '<label class="pick-row" data-q="' + esc((x.no + ' ' + (x.title || '') + ' ' + (x.part || '')).toLowerCase()) + '"><input type="checkbox" value="' + i + '"' + (done ? ' checked disabled' : '') + '> <span class="pick-no">' + esc(x.no) + '</span> <span>' + esc(x.title || '(no heading)') + '</span><span class="pick-snip muted small" hidden></span>' + (done ? ' <span class="muted small">already in this collection</span>' : '') + '</label>';
+        }).join('');
+        count();
+      }
+      function load(id) {
+        body.hidden = true; list.innerHTML = ''; if (!id) { picker = { ci: ci }; return; }
+        picker = { ci: ci, id: id }; say.textContent = 'Loading the sections\u2026';
+        fetch(BASE + 'text/' + id + '.json').then(function (res) { if (!res.ok) throw new Error(res.status); return res.json(); }).then(function (d) {
+          if (picker && picker.id !== id) return;
+          data = d; say.textContent = keep || d.p.length + ' ' + d.unit.toLowerCase() + (d.p.length === 1 ? '' : 's') + ' in ' + d.title + '.'; keep = ''; body.hidden = false; drawList(); if (!say.textContent || !/^Added/.test(say.textContent)) f.focus();
+        }).catch(function () { say.textContent = 'The sections of this law could not be loaded. Check your connection and choose it again.'; });
+      }
+      sel.addEventListener('change', function () { load(sel.value); });
+      // search: numbers and headings, and (when ticked) the words inside each section's text, with the matching words shown in context
+      function applyFilter() {
+        if (!data) return;
+        var words = f.value.trim().toLowerCase().split(/\s+/).filter(Boolean), inText = txt.checked, rows = $$('.pick-row', list), shown = 0;
+        rows.forEach(function (row, i) {
+          var x = data.p[i], snip = $('.pick-snip', row), ok = words.every(function (w) { return row.dataset.q.indexOf(w) > -1; });
+          snip.hidden = true; snip.textContent = '';
+          if (!ok && inText && words.length) {
+            x.lc = x.lc || String(x.text || '').toLowerCase().replace(/\s+/g, ' ');
+            ok = words.every(function (w) { return x.lc.indexOf(w) > -1; });
+            if (ok) { var at = x.lc.indexOf(words[0]), from = Math.max(0, at - 40); snip.textContent = '\u2026' + x.lc.slice(from, at + 70).trim() + '\u2026'; snip.hidden = false; }
+          }
+          row.hidden = !ok; if (ok) shown++;
+        });
+        shownEl.textContent = words.length ? shown + ' of ' + rows.length + ' match' + (shown === 1 ? 'es' : '') : '';
+        if (words.length && !shown && !inText) shownEl.textContent += ' \u2014 try \u201cAlso search inside the text\u201d';
+      }
+      f.addEventListener('input', applyFilter); txt.addEventListener('change', applyFilter);
+      // find the law by typing (the list below stays as it was): suggestions complete from the library's names
+      (function (fn) { if (window.LDBSuggest) fn(window.LDBSuggest); else (window.LDBSuggestQ = window.LDBSuggestQ || []).push(fn); })(function (S) {
+        var items = acts.filter(function (a) { return !a.pdf; }).map(function (a) { return { t: a.t, s: lifeText(a).replace(/[()]/g, '').trim(), id: a.id }; });
+        S.attachLocal(find, { items: function () { return items; }, pick: function (it) { sel.value = it.id; load(it.id); find.value = ''; } });
+      });
+      list.addEventListener('change', count);
+      $('.pick-all', host).addEventListener('click', function () { $$('.pick-row:not([hidden]) input:not(:disabled)', list).forEach(function (b) { b.checked = true; }); count(); });
+      $('.pick-none', host).addEventListener('click', function () { boxes().forEach(function (b) { b.checked = false; }); count(); });
+      function tick() {
+        var res = parseRange(r.value, data.p), cb = $$('input[type=checkbox]', list);
+        f.value = ''; applyFilter();
+        res.idx.forEach(function (i) { if (!cb[i].disabled) cb[i].checked = true; });
+        count(); say.textContent = (res.idx.length ? res.idx.length + ' ticked. ' : '') + (res.miss.length ? 'Not found in this law: ' + res.miss.join(', ') + '.' : '');
+      }
+      $('.pick-rb', host).addEventListener('click', tick);
+      r.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); tick(); } });
+      add.addEventListener('click', function () {
+        var chosen = boxes().filter(function (b) { return b.checked; }), unit = data.unit;
+        chosen.forEach(function (b) { var x = data.p[+b.value]; col.items.push({ t: 'prov', act: data.id, anchor: x.anchor, no: x.no, unit: unit, title: x.title || '', actTitle: data.title }); });
+        saveCols(); picker = { ci: ci, id: data.id, msg: 'Added ' + chosen.length + ' ' + unit.toLowerCase() + (chosen.length === 1 ? '' : 's') + ' of ' + data.title + '. Choose more, or close.' };
+        renderCols();
+      });
+      $('.pick-close', host).addEventListener('click', function () { picker = null; host.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.focus(); });
+      if (preId) load(preId); else sel.focus();
+    }
     function renderCols() {
       var el = $('#ws-collections'); renderSide();
       if (!cols.length) { el.innerHTML = '<p class="ws-empty">Collections group laws and provisions for a matter, with a private note. Create one to start.</p>'; return; }
@@ -228,13 +318,15 @@
           var sopts = shelf.length ? '<select data-addprov="' + ci + '" aria-label="Add a saved provision"><option value="">Add a saved provision…</option>' + shelf.map(function (s, si) { return '<option value="' + si + '">' + esc(s.unit + ' ' + s.no + ' — ' + s.title + ' (' + s.actTitle + ')') + '</option>'; }).join('') + '</select>' : '';
           return '<details class="col" open id="col-' + ci + '" data-ci="' + ci + '"><summary>' + esc(c.name) + ' <span class="muted small">' + c.items.length + ' item' + (c.items.length === 1 ? '' : 's') + '</span></summary><div class="col-body">' +
             (c.items.length ? c.items.map(function (it, i) { return itemHtml(ci, it, i); }).join('') : '<p class="ws-empty">Empty.</p>') +
-            '<div class="col-tools"><select data-addact="' + ci + '" aria-label="Add a law">' + opts + '</select>' + sopts + '</div>' +
+            '<div class="col-tools"><select data-addact="' + ci + '" aria-label="Add a law">' + opts + '</select><button type="button" class="btn-sm" data-picksec="' + ci + '" aria-expanded="false" aria-controls="pick-' + ci + '">Add sections of a law…</button>' + sopts + '</div><div class="col-pick" id="pick-' + ci + '" hidden></div>' +
             '<label class="sr-only" for="note-' + ci + '">Private note</label><textarea id="note-' + ci + '" data-note="' + ci + '" placeholder="Private note for this collection">' + esc(c.note || '') + '</textarea>' +
             '<div class="col-tools"><input type="text" value="' + esc(c.name) + '" data-name="' + ci + '" aria-label="Collection name"><button type="button" class="btn-sm" data-rename="' + ci + '">Rename</button><button type="button" class="btn-sm" data-cmp="' + ci + '">Compare first two laws</button><button type="button" class="btn-sm" data-del="' + ci + '">Delete collection</button></div></div></details>';
         }).join('');
         $$('[data-rm]', el).forEach(function (b) { b.addEventListener('click', function () { var p = b.dataset.rm.split(':'); cols[+p[0]].items.splice(+p[1], 1); saveCols(); renderCols(); }); });
         $$('[data-addact]', el).forEach(function (s) { s.addEventListener('change', function () { if (!s.value) return; var id = s.value.slice(2), a = acts.filter(function (x) { return x.id === id; })[0]; cols[+s.dataset.addact].items.push({ t: 'act', id: id, title: a.t }); saveCols(); renderCols(); }); });
         $$('[data-addprov]', el).forEach(function (s) { s.addEventListener('change', function () { if (s.value === '') return; var sh = shelf[+s.value]; cols[+s.dataset.addprov].items.push({ t: 'prov', act: sh.act, anchor: sh.anchor, no: sh.no, unit: sh.unit, title: sh.title, actTitle: sh.actTitle }); saveCols(); renderCols(); }); });
+        $$('[data-picksec]', el).forEach(function (b) { b.addEventListener('click', function () { var ci = +b.dataset.picksec; if (!$('#pick-' + ci).hidden) { picker = null; $('#pick-' + ci).hidden = true; b.setAttribute('aria-expanded', 'false'); } else { picker = { ci: ci }; openPicker(ci, acts); } }); });
+        if (picker && cols[picker.ci]) openPicker(picker.ci, acts, picker.id, picker.msg);
         $$('[data-note]', el).forEach(function (t) { t.addEventListener('input', function () { cols[+t.dataset.note].note = t.value; saveCols(); }); });
         $$('[data-rename]', el).forEach(function (b) { b.addEventListener('click', function () { var v = $('[data-name="' + b.dataset.rename + '"]', el).value.trim(); if (v) { cols[+b.dataset.rename].name = v; saveCols(); renderCols(); } }); });
         $$('[data-del]', el).forEach(function (b) { b.addEventListener('click', function () { if (b.dataset.sure) { cols.splice(+b.dataset.del, 1); saveCols(); renderCols(); } else { b.dataset.sure = '1'; b.textContent = 'Click again to delete'; } }); });
@@ -310,8 +402,27 @@
       selA.value = params.get('a') || 'companies-act-2017'; selB.value = params.get('b') || (selA.value === 'companies-act-2017' ? 'companies-ordinance-1984' : acts[1].id);
       if (!selA.value) selA.selectedIndex = 0; if (!selB.value) selB.selectedIndex = 1;
       selA.addEventListener('change', go); selB.addEventListener('change', go);
+      if (params.get('sync') === '0') sync.checked = false;
+      sync.addEventListener('change', saveUrl);
+      // find a law by typing, on each side (the lists stay as they were)
+      [[selA, 'left'], [selB, 'right']].forEach(function (pr) {
+        var sel = pr[0], inp = document.createElement('input');
+        inp.type = 'search'; inp.className = 'cmp-find'; inp.placeholder = 'Find a law for the ' + pr[1] + ' side'; inp.setAttribute('aria-label', 'Find a law for the ' + pr[1] + ' side'); inp.autocomplete = 'off';
+        sel.closest('label').insertAdjacentElement('afterend', inp);
+        (function (fn) { if (window.LDBSuggest) fn(window.LDBSuggest); else (window.LDBSuggestQ = window.LDBSuggestQ || []).push(fn); })(function (S) {
+          var items = acts.map(function (a) { return { t: a.t, s: lifeText(a).replace(/[()]/g, '').trim(), id: a.id }; });
+          S.attachLocal(inp, { items: function () { return items; }, pick: function (it) { sel.value = it.id; inp.value = ''; go(); } });
+        });
+      });
+      // step through the matched sections, from the buttons or the [ and ] keys
+      var nav = document.createElement('p'); nav.className = 'cmp-nav small';
+      nav.innerHTML = '<button type="button" class="btn-sm" id="cmp-prev" title="Previous matched section ([)">\u2191 Previous match</button> <button type="button" class="btn-sm" id="cmp-next" title="Next matched section (])">\u2193 Next match</button> <span class="muted" id="cmp-nav-msg" role="status" aria-live="polite">Keys: [ and ] step through matched sections.</span>';
+      note.insertAdjacentElement('afterend', nav);
+      $('#cmp-prev').addEventListener('click', function () { stepMatch(-1); }); $('#cmp-next').addEventListener('click', function () { stepMatch(1); });
+      document.addEventListener('keydown', function (e) { var t = e.target.tagName; if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test(t) || e.target.isContentEditable) return; if (e.key === ']') stepMatch(1); else if (e.key === '[') stepMatch(-1); });
+      var life = document.createElement('p'); life.id = 'cmp-life'; life.className = 'cmp-life small'; life.setAttribute('role', 'note'); note.insertAdjacentElement('beforebegin', life);
       $('#cmp-swap').addEventListener('click', function () { var t = selA.value; selA.value = selB.value; selB.value = t; go(); });
-      diffBox.addEventListener('change', function () { renderAll(); });
+      diffBox.addEventListener('change', function () { renderAll(); saveUrl(); });
       $('#cmp-offline').addEventListener('click', function () { keepOffline(['compare.html', 'palette-index.json', 'comparison/pairs.json', 'text/' + selA.value + '.json', 'text/' + selB.value + '.json', 'acts/' + selA.value + '/index.html', 'acts/' + selB.value + '/index.html'], $('#cmp-offline-status')); });
       go();
     });
@@ -348,8 +459,33 @@
     }
     function fetchHead(id) { return headCache[id] || (headCache[id] = fetch(BASE + 'text/' + id + '.head.json').then(function (r) { if (!r.ok) throw new Error('head'); return r.json(); })); }
     function fetchText(id) { return textCache[id] || (textCache[id] = fetch(BASE + 'text/' + id + '.json').then(function (r) { return r.json(); })); }
+    function saveUrl() { var q = '?a=' + selA.value + '&b=' + selB.value + (diffBox.checked || (!state.diffRestored && params.get('diff') === '1') ? '&diff=1' : '') + (sync.checked ? '' : '&sync=0'); try { history.replaceState(null, '', q); } catch (e) {} }
+    // what each side is: repealed, amended, replaced by the other
+    function lifeNote() {
+      var el = $('#cmp-life'); if (!el || !lifeMap) return;
+      var A = lifeMap[selA.value], B = lifeMap[selB.value], out = [];
+      function d(x) { return x ? new Date(x + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : ''; }
+      function one(X, side, O) {
+        if (!X || X.st !== 'repealed') return '';
+        var rep = X.rb && lifeMap[X.rb];
+        return '<strong>' + esc(X.t) + '</strong> (' + side + ') was repealed' + (X.rd ? ' on ' + esc(d(X.rd)) : '') + (rep ? ' and replaced by <strong>' + esc(rep.t) + '</strong>' + (O && O.id === X.rb ? ', the law on the other side' : '') : '') + '. Read it for the period before that.';
+      }
+      out.push(one(A, 'left', B), one(B, 'right', A));
+      el.innerHTML = out.filter(Boolean).join('<br>'); el.hidden = !el.innerHTML;
+    }
+    function stepMatch(dir) {
+      var data = state.a, msg = $('#cmp-nav-msg'); if (!data || !Object.keys(state.map.a || {}).length) { if (msg) msg.textContent = 'These two laws have no matched sections.'; return; }
+      ensureAll();
+      var keys = data.p.map(function (x) { return x.key; }), cur = topKey('a'), i = cur ? keys.indexOf(cur.dataset.key) : -1, k;
+      for (k = i + dir; k >= 0 && k < keys.length; k += dir) if (state.map.a[keys[k]]) break;
+      if (k < 0 || k >= keys.length) { if (msg) msg.textContent = dir > 0 ? 'No later matched section.' : 'No earlier matched section.'; return; }
+      var el = $('.cmp-sec[data-key="' + String(keys[k]).replace(/"/g, '\\"') + '"]', panes.a); if (!el) return;
+      state.lock = 0; scrollTo('a', el); inspect('a', keys[k]);
+      if (msg) msg.textContent = (data.unit || 'Section') + ' ' + data.p[k].no + ' and its match.';
+    }
     function go() {
-      history.replaceState(null, '', '?a=' + selA.value + '&b=' + selB.value);
+      saveUrl(); lifeNote();
+      (function (m) { if (m) m.textContent = 'Keys: [ and ] step through matched sections.'; })($('#cmp-nav-msg'));
       note.textContent = 'Loading…';
       // first screenful of both texts at once, then the whole texts
       var want = selA.value + '|' + selB.value, drawnFull = false, headDrawn = false;
@@ -363,10 +499,12 @@
         state.a = r[0]; state.b = r[1]; buildMap(); renderAll(headDrawn);
         var mapped = Object.keys(state.map.a).length;
         diffBox.disabled = !mapped; if (!mapped) diffBox.checked = false;
+        if (mapped && params.get('diff') === '1' && !state.diffRestored) { state.diffRestored = 1; diffBox.checked = true; renderAll(true); }
         recordSplit(); renderTabs();
         var wantSec = params.get('sec'); if (wantSec && !state.jumped) { state.jumped = 1; ensureAll(); var el = $('.cmp-sec[data-key="' + wantSec.replace(/"/g, '\\"') + '"]', panes.a); if (el) { setTimeout(function () { state.lock = 0; scrollTo('a', el); inspect('a', wantSec); }, 200); } }
+        $('#cmp-prev').disabled = $('#cmp-next').disabled = !mapped;
         note.textContent = mapped ? 'Matched sections: choose or scroll to a section on either side and the other follows. Matches are found automatically; confirm before relying on them.' : 'These two laws have no section matches, so each side scrolls on its own (or in proportion, with “Scroll together”).';
-      });
+      }).catch(function () { if (want === selA.value + '|' + selB.value) note.textContent = 'One of the two texts could not be loaded. Check your connection, then choose the laws again.'; });
     }
     function buildMap() {
       state.map = { a: {}, b: {} };
@@ -407,6 +545,7 @@
         var data = state[side], oside = other[side], odata = state[oside];
         var byKey = {}; odata.p.forEach(function (s) { byKey[s.key] = s; });
         $('.cmp-count', panes[side]).textContent = data.p.length + ' ' + data.unit.toLowerCase() + 's · ' + (data.status === 'repealed' ? 'repealed' : 'in force') + (data.verified ? ' · checked' : '');
+        if (data.status === 'repealed') $('.cmp-count', panes[side]).insertAdjacentHTML('beforeend', lifeHtml(data.id)); else if (lifeMap && lifeMap[data.id] && lifeMap[data.id].am) $('.cmp-count', panes[side]).insertAdjacentHTML('beforeend', lifeHtml(data.id));
         var bodyEl = $('.cmp-body', panes[side]); bodyEl.setAttribute('role', 'region'); bodyEl.setAttribute('aria-label', data.title + ' (text)'); bodyEl.setAttribute('lang', 'en'); bodyEl.setAttribute('dir', 'ltr');
         function one(s) {
           var m = state.map[side][s.key], html;

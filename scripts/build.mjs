@@ -676,7 +676,7 @@ ${body}
 
     const nForms = (act.schedules || []).filter((x, k) => formFile(act.id, x, k)).length;
     const relPanel = `<aside class="rel-panel" id="related" aria-label="Related material">
-      ${byLaw.has(act.id) ? '<section id="nf-panel"><h2>Notifications on this section</h2><p class="muted small" id="nf-panel-sec">Scroll to a section to see the notifications that act under or affect it.</p><div id="nf-panel-list"></div><p class="small"><a href="notifications.html">All notifications on this law</a></p></section>' : ''}
+      ${byLaw.has(act.id) ? '<section id="nf-panel"><h2>History of this section</h2><p class="muted small" id="nf-panel-sec">Scroll to a section to see its notifications, amendment notes, and the rules and regulations that cite it, in date order.</p><div id="nf-panel-list"></div><p class="small"><a href="notifications.html">All notifications on this law</a></p></section>' : ''}
       ${(() => { const g = groupOf.get(act.id); if (!g) return ''; const sib = g.items.filter((id) => id !== act.id && byId.has(id) && !kids.some((k) => k.id === id) && !(parent && parent.id === id)); if (!sib.length) return ''; const li = (id) => `<li><a href="../${id}/index.html">${e(byId.get(id).title)}</a>${lifeTags(id)}</li>`; return `<section class="rel-subject"><h2>More in ${e(g.name)}</h2><ul>${sib.slice(0, 8).map(li).join('')}</ul>${sib.length > 8 ? `<details class="rel-more"><summary>${sib.length - 8} more</summary><ul>${sib.slice(8).map(li).join('')}</ul></details>` : ''}<p class="small"><a href="../../contents.html#${g.id}">The whole subject on the Index</a></p></section>`; })()}
       ${parent || kids.length || alsoParents.length ? `<section><h2>Related instruments</h2><ul>${parent ? `<li><span class="muted small">Made under</span><br><a href="../${parent.id}/index.html">${e(parent.title)}</a>${lifeTags(parent.id)}</li>` : ''}${alsoParents.map((p2) => `<li><span class="muted small">Continued under</span><br><a href="../${p2.id}/index.html">${e(p2.title)}</a>${lifeTags(p2.id)}</li>`).join('')}${kids.slice(0, 8).map((k) => `<li><a href="../${k.id}/index.html">${e(k.title)}</a>${lifeTags(k.id)}</li>`).join('')}${kids.length > 8 ? `<li class="muted small">and ${kids.length - 8} more below</li>` : ''}</ul></section>` : ''}
       ${register ? '<section><h2>Rules by section</h2><p class="small"><a href="related.html">Every rule, regulation and notification under this Act, section by section</a></p></section>' : ''}
@@ -1046,7 +1046,7 @@ ${body}
     write(
       'palette-index.json',
       JSON.stringify(
-        acts.map((a) => ({ id: a.id, t: a.title, n: a.number || '', ty: a.type, st: a.status || 'in-force', ...(lifeFacts(a.id)?.nAmend && a.status !== 'repealed' ? { am: lifeFacts(a.id).nAmend } : {}), ...(lifeFacts(a.id)?.rdate ? { rd: lifeFacts(a.id).rdate } : {}), v: a.verification.status === 'verified' ? 1 : 0, pdf: a.pdfOnly ? 1 : 0, k: [...(a.aliases || []), ...(extras.searchTerms[a.id] || [])].join(' | ') }))
+        acts.map((a) => ({ id: a.id, t: a.title, n: a.number || '', ty: a.type, st: a.status || 'in-force', ...(lifeFacts(a.id)?.nAmend && a.status !== 'repealed' ? { am: lifeFacts(a.id).nAmend } : {}), ...(lifeFacts(a.id)?.rdate ? { rd: lifeFacts(a.id).rdate } : {}), ...(lifeFacts(a.id)?.replacedBy ? { rb: lifeFacts(a.id).replacedBy } : {}), v: a.verification.status === 'verified' ? 1 : 0, pdf: a.pdfOnly ? 1 : 0, k: [...(a.aliases || []), ...(extras.searchTerms[a.id] || [])].join(' | ') }))
       )
     );
   }
@@ -1373,7 +1373,29 @@ ${body}
         for (const x of r.origin) if (x.law === l) (sections[x.a] = sections[x.a] || []).push([r.id, 'o']);
         for (const x of r.affects) if (x.law === l) (sections[x.a] = sections[x.a] || []).push([r.id, 'a']);
       }
-      write(`notifications/by-law/${l}.json`, JSON.stringify({ law: l, title: byId.get(l).title, regs: notifRegs, laws: lawsUsed, rows: rows.map(slimRow), sections }));
+      // History of each section, beside the notifications: the amendment notes printed under it, and the rules and regulations made under this law that cite it.
+      // The page merges these with the notifications and shows them in date order.
+      const tl = {};
+      const lawAct = byId.get(l), MON = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+      const noteDate = (t) => {
+        const rxd = /(\d{1,2})(?:st|nd|rd|th)?[\s,.\-]+(?:of\s+)?([A-Za-z]{3,9})[\s,.\-]+((?:19|20)\d\d)/;
+        const iso = (m) => { if (!m) return ''; const mo = MON[m[2].slice(0, 3).toLowerCase()]; return mo ? `${m[3]}-${String(mo).padStart(2, '0')}-${String(+m[1]).padStart(2, '0')}` : ''; };
+        const dated = /dated\s+(.{6,40})/i.exec(t);
+        return (dated && iso(rxd.exec(dated[1]))) || iso(rxd.exec(t)) || (/\b((?:19|20)\d\d)\b/.exec(t) || [])[1] || '';
+      };
+      const ensure = (a) => (tl[a] ||= { notes: [], rules: [] });
+      for (const pt of lawAct.parts) for (const sec of pt.sections) {
+        for (const f of sec.fn || []) {
+          const text = stripMarkers(String(f.text || '')).replace(/\s+/g, ' ').trim(); if (!text) continue;
+          const kind = (/^(substituted|inserted|omitted|added|amended|deleted|renumbered|repealed|re-?lettered|re-?designated|rescinded)/i.exec(text) || [])[1];
+          if (ensure(provisionAnchor(sec.no)).notes.some((n) => n[2] === text.slice(0, 260))) continue;
+          ensure(provisionAnchor(sec.no)).notes.push([noteDate(text), kind ? kind[0].toUpperCase() + kind.slice(1).toLowerCase() : 'Note', text.slice(0, 260)]);
+        }
+      }
+      for (const [no, byKid] of citedSections(lawAct, children(l), extras.formMaps)) for (const { kid, provisions } of byKid.values()) {
+        ensure(provisionAnchor(no)).rules.push([kid.id, kid.title, kid.type, LC.get(kid.id)?.made || '', kid.status === 'repealed' ? 'r' : '', provisions.slice(0, 6).map((n) => displayNo(n)), provisionAnchor(provisions[0])]);
+      }
+      write(`notifications/by-law/${l}.json`, JSON.stringify({ law: l, title: lawAct.title, unit: lawAct.unit, regs: notifRegs, laws: lawsUsed, rows: rows.map(slimRow), sections, tl }));
     }
     write('notifications/laws.json', JSON.stringify(Object.fromEntries([...byLaw].map(([l, rows]) => [l, rows.length]))));
     const regCount = Object.fromEntries(Object.keys(notifRegs).map((k) => [k, notifRows.filter((r) => r.reg === k).length]));

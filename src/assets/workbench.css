@@ -522,3 +522,50 @@ button[aria-disabled='true'] { cursor: progress; opacity: .8; }
 .sg-tag.kind { background: var(--surface-2); color: var(--muted); }
 .sg-empty { padding: 12px 14px; color: var(--muted); }
 @media (max-width: 520px) { .sg-sub { display: none; } }
+
+/* ---- adding sections of a law to a collection ---- */
+.col-pick[hidden] { display: none; }
+.pick-box { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px 12px; margin: 8px 0; display: grid; gap: 8px; background: var(--surface); }
+.pick-box legend { font-weight: 600; padding: 0 6px; }
+.pick-lbl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pick-lbl select { flex: 1; min-width: 0; max-width: 100%; }
+.pick-list { max-height: 18rem; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); }
+.pick-row { display: flex; gap: 8px; align-items: baseline; padding: 5px 10px; cursor: pointer; border-bottom: 1px solid var(--border); }
+.pick-row[hidden] { display: none; }
+.pick-row:hover { background: var(--surface-2); }
+.pick-row input { flex: none; margin-top: .2em; }
+.pick-no { flex: none; min-width: 3.4em; font-weight: 600; font-variant-numeric: tabular-nums; }
+.pick-box { min-width: 0; max-width: 100%; box-sizing: border-box; }
+.pick-box .col-tools { flex-wrap: wrap; }
+.pick-box .pick-f, .pick-box .pick-r { flex: 1 1 11rem; min-width: 0; width: auto; }
+.col-item { align-items: center; }
+.col-item > a { flex: 1; min-width: 0; }
+.col-item .life-tag { flex: none; align-self: center; white-space: nowrap; margin: 0 8px; height: auto; line-height: 1.4; }
+
+/* ---- history of a section: notifications, amendment notes, rules and regulations in date order ---- */
+.tl-bar { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
+.tl-bar button.tl-chip { font: 500 .78rem var(--sans); padding: 3px 10px; min-height: 0; height: auto; width: auto; margin: 0; box-shadow: none; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--text); cursor: pointer; }
+.tl-bar button.tl-chip.on { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+.tl-bar button.tl-order { margin-inline-start: auto; }
+.tl-bar button.tl-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tl-n { opacity: .75; font-size: .72rem; }
+ol.tl { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 2px solid var(--border); }
+.tl-year { margin: 12px 0 4px -14px; padding-left: 14px; font: 700 .8rem var(--sans); letter-spacing: .04em; color: var(--muted); }
+.tl-ev { position: relative; padding: 4px 0 8px; }
+.tl-ev::before { content: ''; position: absolute; left: -20px; top: 10px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--bg); }
+.tl-ev.tl-note::before { background: var(--warn-fg); }
+.tl-ev.tl-rule::before { background: var(--ok-fg); }
+.tl-date { display: block; font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; margin-bottom: 2px; }
+.tl-note { margin: 4px 0 0; }
+.pick-box .pick-find { flex: 1 1 14rem; min-width: 0; }
+.pick-txt-l { display: inline-flex; gap: 6px; align-items: center; font-size: .85rem; color: var(--muted); }
+.pick-snip { display: block; flex-basis: 100%; padding-left: 4.4em; }
+.pick-row { flex-wrap: wrap; }
+
+/* ---- Compare: law finders, match stepping, repeal note ---- */
+.cmp-controls .cmp-find { flex: 1 1 12rem; min-width: 0; max-width: 20rem; }
+.cmp-nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 4px 0; }
+.cmp-nav button:disabled { opacity: .5; cursor: not-allowed; }
+.cmp-life { margin: 6px 0; padding: 8px 12px; border-left: 3px solid var(--bad-fg); background: var(--surface); border-radius: 0 8px 8px 0; }
+.cmp-life[hidden] { display: none; }
+.cmp-bar .cmp-jump { flex: 1 1 9rem; min-width: 8rem; }

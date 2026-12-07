@@ -137,6 +137,12 @@ test('build writes pages, search index and offline cache', () => {
   const more = JSON.parse(fs.readFileSync(path.join(outDir, 'suggest-more.json'), 'utf8'));
   assert.ok(more.notifs.length > 1000 && more.secs.length > 1000, 'notification and section suggestions are present');
   assert.match(fs.readFileSync(path.join(outDir, 'index.html'), 'utf8'), /assets\/suggest\.js/, 'pages load the suggestions script');
+  // history of a section: notes and rules beside the notifications, in notifications/by-law/<law>.json
+  const byLaw = JSON.parse(fs.readFileSync(path.join(outDir, 'notifications/by-law/companies-act-2017.json'), 'utf8'));
+  assert.ok(byLaw.tl && Object.keys(byLaw.tl).length > 50, 'sections of the Companies Act have a history');
+  const s2 = byLaw.tl['s-2'];
+  assert.ok(s2 && s2.notes.length >= 1 && s2.rules.length >= 1, 'section 2 has amendment notes and rules that cite it');
+  assert.ok(s2.notes.every((n) => /^(\d{4}(-\d\d-\d\d)?)?$/.test(n[0])), 'note dates are ISO dates or years');
   for (const f of pre) assert.ok(fs.existsSync(path.join(outDir, f)), `offline cache lists a missing file ${f}`);
 
   // every repealed instrument is tagged wherever it is listed; notifications have a lifecycle
