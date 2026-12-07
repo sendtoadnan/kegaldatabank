@@ -569,3 +569,5 @@ ol.tl { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 2px solid
 .cmp-life { margin: 6px 0; padding: 8px 12px; border-left: 3px solid var(--bad-fg); background: var(--surface); border-radius: 0 8px 8px 0; }
 .cmp-life[hidden] { display: none; }
 .cmp-bar .cmp-jump { flex: 1 1 9rem; min-width: 8rem; }
+.nf-mini .nf-st-d { background: var(--warn-bg); color: var(--warn-fg); font-weight: 600; }
+.nf-sched-hist { margin: 6px 0 8px; }

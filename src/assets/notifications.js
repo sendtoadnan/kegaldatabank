@@ -149,7 +149,10 @@
     var actId = layout.dataset.act, panel = $('#nf-panel-list'), label = $('#nf-panel-sec'), data = null, byId = {};
     var sheet = null;
     function forSection(a) { return ((data && data.sections[a]) || []).map(function (x) { return { r: byId[x[0]], role: x[1] }; }).filter(function (x) { return x.r; }); }
-    function secCard(x) { return card(data, x.r, actId).replace('class="nf-card"', 'class="nf-card nf-mini"').replace('<div class="nf-meta">', '<div class="nf-meta"><span class="tag ' + (x.role === 'o' ? 'nf-tag-o' : '') + '">' + (x.role === 'o' ? 'Made under this section' : 'Affects this section') + '</span>'); }
+    function secCard(x) {
+      var draft = /\bdraft\b/i.test(x.r.t) ? '<span class="tag nf-st-d" title="A draft published for comments: not law until issued in final form">Draft</span>' : '';
+      return card(data, x.r, actId).replace('class="nf-card"', 'class="nf-card nf-mini"').replace('<div class="nf-meta">', '<div class="nf-meta"><span class="tag ' + (x.role === 'o' ? 'nf-tag-o' : '') + '">' + (x.role === 'o' ? 'Made under this section' : 'Affects this section') + '</span>' + draft);
+    }
     // History of a section: the notifications that act under or affect it, the amendment notes printed under it, and the rules and
     // regulations made under this law that cite it, in date order (oldest first, or newest first), narrowed by type.
     var order = 'asc', only = 'all', TYPES = { act: 'Act', ordinance: 'Ordinance', rules: 'Rules', regulations: 'Regulations', framework: 'Framework', manual: 'Manual', order: 'Order' };
@@ -188,9 +191,10 @@
       return html + '</ol>' + (more ? '<p class="small"><a href="notifications.html?sec=' + encodeURIComponent((document.getElementById(a) && document.getElementById(a).dataset.no) || '') + '">' + more + ' more: all notifications on this law\'s Notifications tab</a></p>' : '');
     }
     function summary(a) { var e = events(a), c = { notif: 0, note: 0, rule: 0 }; e.forEach(function (x) { c[x.k]++; }); var parts = []; if (c.notif) parts.push(c.notif + ' notification' + (c.notif === 1 ? '' : 's')); if (c.note) parts.push(c.note + ' amendment note' + (c.note === 1 ? '' : 's')); if (c.rule) parts.push(c.rule + ' rule' + (c.rule === 1 ? '' : 's') + ' or regulation' + (c.rule === 1 ? '' : 's')); return { n: e.length, text: parts.join(', ') }; }
+    function nameOf(prov) { return !prov ? '' : prov.id === 'schedules' ? 'the Schedules, annexures and forms' : prov.dataset.no ? ((layout.dataset.unit || 'Section') + ' ' + prov.dataset.no).trim() : (prov.dataset.title || layout.dataset.unit || 'Section'); }
     function show(a) {
       if (!data) return; var prov = document.getElementById(a);
-      var name = prov ? ((layout.dataset.unit || 'Section') + ' ' + (prov.dataset.no || '')).trim() : '', sm = summary(a);
+      var name = nameOf(prov), sm = summary(a);
       if (label) label.textContent = sm.n ? 'History of ' + name + ': ' + sm.text : (name ? name + ': nothing linked yet' : '');
       if (panel) panel.innerHTML = timelineHtml(a, 60);
       if (sheet && sheet.classList.contains('open')) sheetFill(a, name);
@@ -227,7 +231,7 @@
       if (!sheet) buildSheet();
       if (on && !a && !current) current = firstWithHistory();
       sheet.classList.toggle('open', on); var b = $('#nf-open'); if (b) b.setAttribute('aria-expanded', on ? 'true' : 'false');
-      if (on) { var id = a || current; var prov = id && document.getElementById(id); sheetFill(id, prov ? ((layout.dataset.unit || 'Section') + ' ' + (prov.dataset.no || '')) : ''); $('.nf-sheet-close', sheet).focus(); }
+      if (on) { var id = a || current; var prov = id && document.getElementById(id); sheetFill(id, nameOf(prov)); $('.nf-sheet-close', sheet).focus(); }
     }
     getJSON('notifications/by-law/' + actId + '.json').then(function (m) {
       data = m; m.rows.forEach(function (r) { byId[r.i] = r; });
@@ -241,6 +245,16 @@
         head.appendChild(b);
       });
       }
+      // notifications that affect the Schedules as a whole: one History button at the top of that group
+      function addSchedBadge() {
+        var g = $('#schedules'), n = g ? summary('schedules').n : 0; if (!g || !n || $('.nf-sched-hist', g)) return;
+        var sum = $('summary', g); if (!sum) return;
+        var p = document.createElement('p'); p.className = 'nf-sched-hist';
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'nf-badge'; b.textContent = 'History (' + n + ')'; b.setAttribute('aria-label', 'History of the Schedules as a whole: ' + summary('schedules').text);
+        b.addEventListener('click', function () { current = 'schedules'; show('schedules'); if (window.matchMedia('(max-width: 1280px)').matches) openSheet(true, 'schedules'); else { var pn = $('#nf-panel'); if (pn) pn.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } });
+        p.appendChild(b); sum.insertAdjacentElement('afterend', p);
+      }
+      addSchedBadge();
       addBadges(document);
       document.addEventListener('ldb:provisions', function (e) { addBadges(e.detail.root); });
       if (current) show(current);
