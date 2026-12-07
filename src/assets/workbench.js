@@ -258,7 +258,7 @@
       }
       function load(id) {
         body.hidden = true; list.innerHTML = ''; if (!id) { picker = { ci: ci }; return; }
-        picker = { ci: ci, id: id }; say.textContent = 'Loading the sections\u2026';
+        picker = { ci: ci, id: id }; say.textContent = keep || 'Loading the sections\u2026';
         fetch(BASE + 'text/' + id + '.json').then(function (res) { if (!res.ok) throw new Error(res.status); return res.json(); }).then(function (d) {
           if (picker && picker.id !== id) return;
           data = d; say.textContent = keep || d.p.length + ' ' + d.unit.toLowerCase() + (d.p.length === 1 ? '' : 's') + ' in ' + d.title + '.'; keep = ''; body.hidden = false; drawList(); if (!say.textContent || !/^Added/.test(say.textContent)) f.focus();
