@@ -26,6 +26,19 @@ out.notesOnly = await page.evaluate(() => [...document.querySelectorAll('#nf-pan
 await page.evaluate(() => localStorage.removeItem('ldb-tl-order'));
 await page.screenshot({ path: '/tmp/t/history.png' }); await page.close();
 
+// 1a. desktop, real mouse: the History button of a long section must keep that section in the panel (the scroll tracker once overrode it)
+for (const [w, h] of [[1440, 800], [1728, 1000]]) {
+  page = await open('/acts/companies-act-2017/index.html', w); await page.setViewport({ width: w, height: h }); await wait(3000);
+  await page.addStyleTag({ content: 'html{scroll-behavior:auto !important}' });
+  await page.evaluate(() => { const y = document.getElementById('s-2').getBoundingClientRect().top + scrollY - 140; window.scrollTo(0, y); }); await wait(800);
+  const pos = await page.evaluate(() => { const r = document.querySelector('#s-2 .nf-badge').getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; });
+  await page.mouse.click(pos.x, pos.y); await wait(2000);
+  out['desktopClick_' + w] = await page.evaluate(() => ({ label: document.getElementById('nf-panel-sec').textContent.slice(0, 30), events: document.querySelectorAll('#nf-panel-list .tl-ev').length }));
+  await page.evaluate(() => window.scrollBy(0, 300)); await wait(800);
+  out['desktopAfterScroll_' + w] = await page.evaluate(() => document.getElementById('nf-panel-sec').textContent.slice(0, 30));
+  await page.close();
+}
+
 // 1b. the same history on a phone: the sheet, its order and type buttons (the sheet must stay on its section), and the tab opened before any section is chosen
 page = await open('/acts/companies-act-2017/index.html', 420); await wait(3000);
 const sheet = () => page.evaluate(() => ({ title: (document.querySelector('.nf-sheet.open .nf-sheet-body h2') || {}).textContent, events: document.querySelectorAll('.nf-sheet.open .tl-ev').length }));

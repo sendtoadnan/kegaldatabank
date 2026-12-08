@@ -36,7 +36,7 @@ async function sweep(id) {
       const r = await page.evaluate(async (i, phone) => {
         const b = document.querySelectorAll('.nf-badge')[i]; if (!b) return { gone: true };
         const prov = b.closest('.provision') || b.closest('#schedules'), title0 = prov.id === 'schedules' ? 'the Schedules, annexures and forms' : (prov.dataset.title || ''), want = +(/\((\d+)\)/.exec(b.textContent) || [])[1], no = prov.dataset.no || '', unit = document.querySelector('.act-layout').dataset.unit || 'Section';
-        b.click(); await new Promise((r) => setTimeout(r, 60));
+        b.click(); await new Promise((r) => setTimeout(r, phone ? 80 : 700));   // desktop: long enough for the scroll tracker to try to override the choice
         const root = phone ? document.querySelector('.nf-sheet.open .nf-sheet-body') : document.getElementById('nf-panel-list');
         const title = phone ? (root && root.querySelector('h2') ? root.querySelector('h2').textContent : '') : document.getElementById('nf-panel-sec').textContent;
         const evs = root ? [...root.querySelectorAll('.tl-ev')] : [];

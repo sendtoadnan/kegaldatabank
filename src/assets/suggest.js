@@ -273,7 +273,9 @@
     // grey completion from the library's names and topics only (the palette lists its own results)
     ghost: function (inp, o) { o = o || {}; attachLocal(inp, { panel: false, tab: o.tab, load: loadCore, items: function () { return D ? D.phrases.map(function (p) { return { t: p.p }; }) : []; } }); },
     // notifications and section headings that match (for the palette)
-    lookup: function (q) { return loadMore().then(function () { return run(q, false); }); }
+    lookup: function (q) { return loadMore().then(function () { return D && moreReady ? run(q, false) : null; }); },
+    // start fetching the notifications and headings (the command palette calls this when it opens)
+    preload: function () { loadMore(); }
   };
   window.LDBSuggest = API;
   (window.LDBSuggestQ || []).forEach(function (f) { try { f(API); } catch (e) {} });
