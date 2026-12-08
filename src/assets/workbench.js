@@ -151,12 +151,9 @@
       palList.innerHTML = '<li class="pal-state" role="presentation">The list of laws could not be loaded. Check your connection and type again, or press Enter to search.</li>';
       return null;
     }).then(function (acts) {
-      if (!acts) return null;
-      // notifications and section headings come from the suggestion data (fetched on first use)
-      return Promise.resolve(q && window.LDBSuggest ? window.LDBSuggest.lookup(q).catch(function () { return null; }) : null).then(function (extra) { return [acts, extra]; });
-    }).then(function (pair) {
-      if (!pair || palInput.value.trim() !== q) return;   // a newer search is already showing
-      var acts = pair[0], extra = pair[1];
+      if (!acts) return;
+      function paint(extra, again) {
+      if (palInput.value.trim() !== q) return;   // a newer search is already showing
       ready = true; clearTimeout(slow); box.classList.remove('pal-busy'); palList.removeAttribute('aria-busy');
       var out = [], words = q.toLowerCase().split(/\s+/).filter(Boolean);
       if (!q) {
@@ -176,7 +173,7 @@
         out.push({ head: 'Search', t: jump + '“' + q + '”', s: '', href: BASE + 'search.html?q=' + encodeURIComponent(q) });
         out.push({ head: 'Search', t: 'Search by meaning: “' + q + '”', s: '', href: BASE + 'search.html?q=' + encodeURIComponent(q) + '&meaning=1' });
       }
-      palItems = out; palSel = 0;
+      palItems = out; palSel = again ? Math.max(0, Math.min(palSel, out.length - 1)) : 0;
       var last = '';
       palList.innerHTML = out.map(function (o, i) {
         var h = o.head !== last ? '<li class="pal-head" role="presentation">' + esc(o.head) + '</li>' : '';
@@ -184,12 +181,17 @@
         return h + '<li role="option" data-i="' + i + '"><a href="' + esc(o.href) + '"><span>' + esc(o.t) + '</span><small>' + esc(o.s) + '</small></a></li>';
       }).join('');
       markSel();
+      }
+      paint(null, false);   // the laws, at once
+      // notifications and section headings come from the suggestion data (fetched once); they are added when it arrives, without delaying the laws
+      if (q && window.LDBSuggest) window.LDBSuggest.lookup(q).then(function (extra) { if (extra && (extra.notifs.length || extra.secs.length)) paint(extra, true); }, function () {});
     });
   }
   function openPalette() {
     if (!pal) buildPalette();
     lastFocus = document.activeElement;
     pal.classList.add('open'); palInput.value = ''; renderPalette(); palInput.focus();
+    if (window.LDBSuggest && window.LDBSuggest.preload) window.LDBSuggest.preload();
   }
   function closePalette() { if (pal) { pal.classList.remove('open'); if (lastFocus && lastFocus.focus) lastFocus.focus(); } }
   var openBtn = $('#palette-open');

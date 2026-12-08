@@ -241,7 +241,7 @@
         var n = summary(p.id).n; if (!n || $('.nf-badge', p)) return;
         var head = $('.prov-head', p); if (!head) return;
         var b = document.createElement('button'); b.type = 'button'; b.className = 'nf-badge'; b.textContent = 'History (' + n + ')'; b.setAttribute('aria-label', 'History of this section: ' + summary(p.id).text);
-        b.addEventListener('click', function () { current = p.id; show(p.id); if (window.matchMedia('(max-width: 1280px)').matches) openSheet(true, p.id); else { var pn = $('#nf-panel'); if (pn) pn.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } });
+        b.addEventListener('click', function () { choose(p.id); });
         head.appendChild(b);
       });
       }
@@ -251,7 +251,7 @@
         var sum = $('summary', g); if (!sum) return;
         var p = document.createElement('p'); p.className = 'nf-sched-hist';
         var b = document.createElement('button'); b.type = 'button'; b.className = 'nf-badge'; b.textContent = 'History (' + n + ')'; b.setAttribute('aria-label', 'History of the Schedules as a whole: ' + summary('schedules').text);
-        b.addEventListener('click', function () { current = 'schedules'; show('schedules'); if (window.matchMedia('(max-width: 1280px)').matches) openSheet(true, 'schedules'); else { var pn = $('#nf-panel'); if (pn) pn.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } });
+        b.addEventListener('click', function () { choose('schedules'); });
         p.appendChild(b); sum.insertAdjacentElement('afterend', p);
       }
       addSchedBadge();
@@ -259,7 +259,23 @@
       document.addEventListener('ldb:provisions', function (e) { addBadges(e.detail.root); });
       if (current) show(current);
     });
-    document.addEventListener('ldb:section', function (e) { if (sheet && sheet.classList.contains('open')) return; current = e.detail.id; show(current); });
+    // The panel follows the section being read, but a History button the reader pressed wins while its section is still on screen
+    // (without this, the small scroll that brings the panel into view made the tracker switch back to the neighbouring section).
+    var pinned = null;
+    function pinnedOnScreen() { var el = pinned && document.getElementById(pinned); if (!el) return false; var r = el.getBoundingClientRect(); return r.bottom > 80 && r.top < window.innerHeight - 80; }
+    function choose(id) {   // a History button was pressed: show that section, and make the change visible
+      pinned = id; current = id; show(id);
+      if (window.matchMedia('(max-width: 1280px)').matches) { openSheet(true, id); return; }
+      var pn = $('#nf-panel'); if (!pn) return;
+      var r = pn.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > window.innerHeight) pn.scrollIntoView({ block: 'nearest' });   // only when the panel is out of sight: no jolt otherwise
+      pn.classList.remove('nf-flash'); void pn.offsetWidth; pn.classList.add('nf-flash');
+    }
+    document.addEventListener('ldb:section', function (e) {
+      if (sheet && sheet.classList.contains('open')) return;
+      if (pinned) { if (pinnedOnScreen()) return; pinned = null; }
+      current = e.detail.id; show(current);
+    });
     var ob = $('#nf-open'); if (ob) ob.addEventListener('click', function () { openSheet(!(sheet && sheet.classList.contains('open'))); });
   }
 })();

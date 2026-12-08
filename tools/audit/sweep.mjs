@@ -17,8 +17,8 @@ for (const a of acts) {
 const browser = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', args: ['--no-sandbox'] });
 const bad = []; let done = 0;
 async function worker(list) {
-  const p = await browser.newPage(); await p.setViewport({ width: 375, height: 800, isMobile: true, hasTouch: true });
-  let errs = []; p.on('console', (m) => { if (m.type() === 'error') errs.push(m.text().slice(0, 140)); }); p.on('pageerror', (e) => errs.push('pageerror ' + e.message.slice(0, 140)));
+  const p = await browser.newPage(); await p.setViewport(process.argv.includes('--desktop') ? { width: 1400, height: 900 } : { width: 375, height: 800, isMobile: true, hasTouch: true });
+  let errs = []; p.on('console', (m) => { if (m.type() === 'error' && !/inline script violates the following Content Security Policy/.test(m.text())) errs.push(m.text().slice(0, 140)); });   // Netlify's own injected script (not ours) is blocked by our policy: known, see CLAUDE.md p.on('pageerror', (e) => errs.push('pageerror ' + e.message.slice(0, 140)));
   p.on('response', (r) => { if (r.status() >= 400) errs.push(`http ${r.status()} ${r.url().slice(0, 100)}`); });
   for (const u of list) {
     errs = [];
@@ -35,5 +35,5 @@ async function worker(list) {
 }
 const N = 4; const chunks = Array.from({ length: N }, (_, i) => urls.filter((_, k) => k % N === i));
 await Promise.all(chunks.map(worker)); await browser.close();
-console.log(`${done} pages opened at 375px; ${bad.length} with problems`);
+console.log(`${done} pages opened at ${process.argv.includes('--desktop') ? '1400px (desktop)' : '375px (phone)'}; ${bad.length} with problems`);
 for (const [u, i] of bad.slice(0, 60)) console.log(u, JSON.stringify(i));

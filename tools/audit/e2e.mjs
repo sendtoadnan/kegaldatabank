@@ -51,7 +51,7 @@ await check('skip link is first focusable and targets main', async (p) => {
 });
 await check('command palette (Ctrl+K) finds and opens a law', async (p) => {
   await go(p, '/index.html'); await p.keyboard.down('Control'); await p.keyboard.press('k'); await p.keyboard.up('Control'); await sleep(600);
-  const input = await p.$('.palette input, #palette-q, [role=dialog] input, [role=combobox]'); if (!input) return 'no palette input';
+  const input = await p.$('#pal-q'); if (!input) return 'no palette input';   // the palette's own box (the home search box is also a combobox)
   await input.type('trustees 2017', { delay: 20 }); await sleep(900);
   await p.keyboard.press('Enter'); await sleep(1500);
   return /debt-securities-trustees-regulations-2017/.test(p.url()) || p.url();
