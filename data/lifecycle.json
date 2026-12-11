@@ -23838,11 +23838,38 @@
    "edition": "As given in the 2026 printed edition, the latest text for Sindh (including the Sindh Finance Acts to 2024 and the Stamp (Sind Amendment) Act, 2023)",
    "editionDate": "",
    "status": "in-force",
-   "state": "no amendment recorded",
+   "state": "amended",
    "replacedBy": "",
    "repealedBy": [],
    "replaces": [],
-   "amendments": [],
+   "amendments": [
+    {
+     "by": "Sindh Finance Act, 2006",
+     "date": "",
+     "kinds": [
+      "omitted"
+     ],
+     "where": [
+      "Schedule"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    },
+    {
+     "by": "Sindh Finance Act, 2024",
+     "date": "",
+     "kinds": [
+      "omitted"
+     ],
+     "where": [
+      "Schedule"
+     ],
+     "sources": [
+      "in the text"
+     ]
+    }
+   ],
    "issues": [
     {
      "code": "edition-date-unknown",

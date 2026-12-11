@@ -16,8 +16,8 @@
  ],
  "enacted": "1899-01-27",
  "source": {
-  "name": "Sindh Judicial Academy, Updated Laws (Stamp Act, 1899) — The Stamp Act, 1899 (Act II of 1899) as in force in Sindh",
-  "url": "https://sja.gos.pk/assets/Updated_Laws/Stamp%20Act%2C%201899.pdf"
+  "name": "Printed edition of the Stamp Act, 1899 as in force in Sindh (Sindh-only edition); official amending Acts: Provincial Assembly of Sindh",
+  "url": "https://www.pas.gov.pk/acts"
  },
  "amendedUpToLabel": "As given in the 2026 printed edition, the latest text for Sindh (including the Sindh Finance Acts to 2024 and the Stamp (Sind Amendment) Act, 2023)",
  "scan": "~/Documents/Book scans/Sindh Stamp - Stamp Act, E-Stamp Rules, Property Valuation Tables/1. The Stamp Act 1899/1. The Stamp Act 1899.pdf",
@@ -43,7 +43,7 @@
   "verifiedBy": "Editor (declared reliable)",
   "verifiedOn": "2026-12-12"
  },
- "caution": "Footnotes giving the history of each amendment, printed under the text in the edition, are not reproduced; amended wording is shown in square brackets as printed. Schedule I (the rates of stamp duty), printed as a table, is NOT yet in this text: its columns could not be read reliably from the scan, and a wrong rate would mislead. Take the rates from the printed edition or the Gazette.",
+ "caution": "Footnotes giving the history of each amendment, printed under the text in the edition, are not reproduced; amended wording is shown in square brackets as printed. The Schedule (the rates of stamp duty) was read by eye from the printed table pages of the edition, row by row, and typed as text: only the table's current rows are given, not the publisher's footnotes or its 'before substitution' tables. A rate typed wrongly would mislead, so check any rate you rely on against the Act itself (the 2024 and 2025 Finance Acts are linked). The printed edition does not show three substitutions made by the Sindh Finance Act 2024 (Articles 11, 16(A) and 22): they are set out, in the Act's own words, in the second block. Text read by text recognition from a printed edition of the law (no official PDF is held); the editor declared it verified and current as stated in that edition. Where a heading or a number looks wrong, the numbering notes below say so.",
  "headingFixes": 65,
  "replace": [
   [
@@ -66,5 +66,5 @@
  "dropSchedules": true,
  "jurisdiction": "Sindh",
  "editionNote": "The Act as in force in Sindh, with the Sindh amendments, taken from the Sindh-only edition, which is the latest text for Sindh. The Sindh Finance Acts 2024 and 2025, which amend its Schedule I, are in the library from the Provincial Assembly's own files; the Sindh Finance Act 2026 contains no Stamp Act amendment (checked 12 Dec 2026). The all-provinces edition (the federal Act and the other provinces) is kept separate from this one.",
- "sourceNotes": "Official pages for this edition and its Schedule I changes: the Sindh Judicial Academy's updated Stamp Act (linked above); the Sindh Finance Act 2024 and Sindh Finance Act 2025 in this library, each linking to the Provincial Assembly of Sindh's own PDF (https://www.pas.gov.pk/acts)."
+ "sourceNotes": "Official pages for the Schedule's changes: the Sindh Finance Act 2024 and the Sindh Finance Act 2025 in this library, each linking to the Provincial Assembly of Sindh's own PDF (https://www.pas.gov.pk/acts)."
 }

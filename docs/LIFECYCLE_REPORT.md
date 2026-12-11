@@ -6,8 +6,8 @@ Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, 
 
 | State | Instruments |
 |---|---|
-| no amendment recorded | 135 |
-| amended | 87 |
+| no amendment recorded | 134 |
+| amended | 88 |
 | repealed | 37 |
 
 | Issue | Instruments |
@@ -277,7 +277,7 @@ Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, 
 | The Stamp (Balochistan Amendment) Act, 2006 | Balochistan Act II of 2006 2006-11-13 | As published by the Government of Baloch | no amendment recorded | — | — | — |
 | The Stamp (West Pakistan Amendment) Act, 1964 | W.P. Act II of 1964 1964-03-07 | As published by the Government of Baloch | no amendment recorded | — | — | — |
 | The Stamp Act, 1899 (Punjab edition) | Act II of 1899 1899-01-27 | As published on Punjab Laws Online (chec | no amendment recorded | — | — | — |
-| The Stamp Act, 1899 (Sindh edition) | Act II of 1899 1899-01-27 | As given in the 2026 printed edition, th | no amendment recorded | — | — | — |
+| The Stamp Act, 1899 (Sindh edition) | Act II of 1899 1899-01-27 | As given in the 2026 printed edition, th | amended | Sindh Finance Act, 2006, Sindh Finance Act, 2024 | — | — |
 | The Trusts Act, 1882 | Act II of 1882 1882-01-13 | As given in the 2025 printed edition | no amendment recorded | — | — | — |
 | Third Party Administrators for Health Insurance Regulations, 2014 | Securities and Exchange Commission of Pakistan 2014 | As published on SECP's website | no amendment recorded | — | — | — |
 | Third Schedule to the Companies Act, 2017 (Classification of Companies) | Updated to 29 December 2025 2017 | 29 December 2025 | no amendment recorded | — | — | — |

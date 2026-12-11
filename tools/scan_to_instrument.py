@@ -234,7 +234,10 @@ for k in ("replacedBy",):
     if spec.get(k): a[k] = spec[k]
 if spec.get("lastAmended"): a["lastAmended"] = spec["lastAmended"]
 a["verification"] = spec["verification"]
-a["caution"] = " ".join(x for x in (spec.get("caution"), "Text read by text recognition from a printed edition of the law (no official PDF is held); the editor declared it verified and current as stated in that edition. Where a heading or a number looks wrong, the numbering notes below say so.") if x)
+_tail = ("Text taken from the text layer of the official PDF (linked); the editor declared the official download reliable (not a line-by-line check). Where a heading or a number looks wrong, the numbering notes below say so."
+         if spec.get("keepPdf") else
+         "Text read by text recognition from a printed edition of the law (no official PDF is held); the editor declared it verified and current as stated in that edition. Where a heading or a number looks wrong, the numbering notes below say so.")
+a["caution"] = " ".join(x for x in (spec.get("caution"), _tail) if x)
 ap.write_text(json.dumps(a, ensure_ascii=False, indent=1) + "\n")
 if not ("--keep-pdf" in sys.argv) and not spec.get("keepPdf"):
     work.unlink(missing_ok=True)

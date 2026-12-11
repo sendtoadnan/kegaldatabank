@@ -35,7 +35,12 @@
  "group": "stamp-trusts",
  "strip": [
   "^The Punjab Laws$",
-  "^\\d{1,3}\\s*$"
+  "^\\d{1,3}\\s*$",
+  "^Sr\\.?$",
+  "^No\\.$",
+  "^Description of Instrument$",
+  "^Proper Stamp-duty$",
+  "^The Stamp Act 1899 \\(II of 1899\\)$"
  ],
  "unglue": false,
  "verification": {
@@ -44,6 +49,6 @@
   "verifiedBy": "Editor (declared reliable)",
   "verifiedOn": "2026-12-12"
  },
- "caution": "The footnotes giving the history of each amendment, printed under the text in the official copy, are not reproduced here; amended wording is shown in square brackets as printed. The official PDF (linked) carries them.",
+ "caution": "The footnotes giving the history of each amendment, printed under the text in the official copy, are not reproduced here; amended wording is shown in square brackets as printed. The official PDF (linked) carries them. Schedule I is the text layer of the official PDF read in the PDF's own order: its description and duty columns are not paired row by row, so a duty can appear a few lines from the item it belongs to; check each rate against the PDF page (linked) before relying on it.",
  "officialLayout": true
 }
