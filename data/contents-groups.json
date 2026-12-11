@@ -347,13 +347,23 @@
   {
    "id": "stamp-trusts",
    "name": "Stamp duty and trusts",
-   "intro": "The Stamp Act, 1899 as it applies in Sindh and the Sindh e-Stamp Rules, 2020; and the Sindh Trusts Act, 2020 with its Rules and the federal Trusts Act, 1882. Each is the text of one edition, named on its page: the Sindh-only edition is kept apart from any all-provinces edition.",
+   "intro": "The Stamp Act, 1899 as it applies in Sindh and in the Punjab, each its own edition, and the Sindh e-Stamp Rules, 2020; and the Sindh Trusts Act, 2020 with its Rules and the federal Trusts Act, 1882. Each is the text of one named edition: editions for different provinces are never merged.",
    "items": [
     "stamp-act-1899-sindh",
+    "stamp-act-1899-punjab",
     "sindh-e-stamp-rules-2020",
     "sindh-trusts-act-2020",
     "sindh-trusts-rules-2020",
     "trusts-act-1882"
+   ]
+  },
+  {
+   "id": "provincial-finance",
+   "name": "Provincial Finance Acts",
+   "intro": "The provincial Finance Acts that amend the stamp laws, each as published by its Provincial Assembly. The Sindh Finance Act 2026 contains no Stamp Act amendment and is not held.",
+   "items": [
+    "sindh-finance-act-2024",
+    "sindh-finance-act-2025"
    ]
   }
  ]

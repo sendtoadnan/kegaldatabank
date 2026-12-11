@@ -7040,6 +7040,34 @@
     "pdfUrl": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2FtbZ8%3D-sg-jjjjjjjjjjjjj"
   },
   {
+    "id": "stamp-act-1899-punjab",
+    "title": "The Stamp Act, 1899 (Punjab edition)",
+    "number": "Act II of 1899",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "property"
+    ],
+    "aliases": [
+      "Punjab Stamp Act",
+      "Stamp Act Punjab",
+      "Stamp Act 1899 Punjab",
+      "stamp duty Punjab"
+    ],
+    "source": {
+      "name": "Government of the Punjab, Punjab Laws Online",
+      "url": "https://www.punjablaws.gov.pk/lawspdf/15.pdf"
+    },
+    "amendedUpToLabel": "As published on Punjab Laws Online (checked 12 Dec 2026), up to the Stamp (Amendment) Act 2026 (XXIV of 2026)",
+    "caution": "The footnotes giving the history of each amendment, printed under the text in the official copy, are not reproduced here; amended wording is shown in square brackets as printed. The official PDF (linked) carries them.",
+    "jurisdiction": "Punjab",
+    "editionNote": "The Act as in force in the Punjab, from the Government of the Punjab's own consolidated text. The editions for Sindh, the federal area and the other provinces are separate instruments.",
+    "watch": {
+      "manual": true,
+      "note": "Read from a printed edition; no regulator page is watched."
+    }
+  },
+  {
     "id": "stamp-act-1899-sindh",
     "title": "The Stamp Act, 1899 (Sindh edition)",
     "number": "Act II of 1899",
@@ -7062,32 +7090,6 @@
     "caution": "Footnotes giving the history of each amendment, printed under the text in the edition, are not reproduced; amended wording is shown in square brackets as printed. Schedule I (the rates of stamp duty), printed as a table, is NOT yet in this text: its columns could not be read reliably from the scan, and a wrong rate would mislead. Take the rates from the printed edition or the Gazette.",
     "jurisdiction": "Sindh",
     "editionNote": "The Act as in force in Sindh, with the Sindh amendments, taken from the Sindh-only edition, which is the latest text for Sindh. The all-provinces edition (the federal Act and the other provinces) is kept separate from this one.",
-    "watch": {
-      "manual": true,
-      "note": "Read from a printed edition; no regulator page is watched."
-    }
-  },
-  {
-    "id": "sindh-e-stamp-rules-2020",
-    "title": "The Sindh e-Stamp Rules, 2020",
-    "number": "No. CIS/R&T-13-II(2019)/BOR/2020",
-    "type": "rules",
-    "unit": "Rule",
-    "categories": [
-      "property"
-    ],
-    "aliases": [
-      "Sindh e-Stamp Rules",
-      "Sindh e-Stamping Rules",
-      "e-Stamp Rules 2020"
-    ],
-    "source": {
-      "name": "Government of Sindh, Board of Revenue (Revenue and Revenue Department) notification, Karachi, 29 September 2020"
-    },
-    "amendedUpToLabel": "As given in the 2026 printed edition",
-    "parent": "stamp-act-1899-sindh",
-    "jurisdiction": "Sindh",
-    "editionNote": "From the Sindh-only edition of the stamp laws (the latest text for Sindh).",
     "watch": {
       "manual": true,
       "note": "Read from a printed edition; no regulator page is watched."
@@ -7121,6 +7123,32 @@
     }
   },
   {
+    "id": "trusts-act-1882",
+    "title": "The Trusts Act, 1882",
+    "number": "Act II of 1882",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "property"
+    ],
+    "aliases": [
+      "Trust Act 1882",
+      "Trusts Act",
+      "Trust Act"
+    ],
+    "source": {
+      "name": "The Trusts Act, 1882 (Act II of 1882), as printed in the 2025 edition for use in Sindh"
+    },
+    "amendedUpToLabel": "As given in the 2025 printed edition",
+    "caution": "Footnotes giving the history of each amendment, printed under the text in the edition, are not reproduced; amended wording is shown in square brackets as printed.",
+    "jurisdiction": "Pakistan (federal Act, as printed in the Sindh trusts edition)",
+    "editionNote": "The federal Trusts Act, 1882 as printed in the 2025 Sindh trusts edition. That edition notes that the Act is repealed in the Islamabad Capital Territory by Act No. XXV of 2020.",
+    "watch": {
+      "manual": true,
+      "note": "Read from a printed edition; no regulator page is watched."
+    }
+  },
+  {
     "id": "sindh-trusts-rules-2020",
     "title": "The Sindh Trusts Rules, 2020",
     "number": "No. SO I (Ind) Misc/1",
@@ -7148,29 +7176,87 @@
     }
   },
   {
-    "id": "trusts-act-1882",
-    "title": "The Trusts Act, 1882",
-    "number": "Act II of 1882",
-    "type": "act",
-    "unit": "Section",
+    "id": "sindh-e-stamp-rules-2020",
+    "title": "The Sindh e-Stamp Rules, 2020",
+    "number": "No. CIS/R&T-13-II(2019)/BOR/2020",
+    "type": "rules",
+    "unit": "Rule",
     "categories": [
       "property"
     ],
     "aliases": [
-      "Trust Act 1882",
-      "Trusts Act",
-      "Trust Act"
+      "Sindh e-Stamp Rules",
+      "Sindh e-Stamping Rules",
+      "e-Stamp Rules 2020"
     ],
     "source": {
-      "name": "The Trusts Act, 1882 (Act II of 1882), as printed in the 2025 edition for use in Sindh"
+      "name": "Government of Sindh, Board of Revenue (Revenue and Revenue Department) notification, Karachi, 29 September 2020"
     },
-    "amendedUpToLabel": "As given in the 2025 printed edition",
-    "caution": "Footnotes giving the history of each amendment, printed under the text in the edition, are not reproduced; amended wording is shown in square brackets as printed.",
-    "jurisdiction": "Pakistan (federal Act, as printed in the Sindh trusts edition)",
-    "editionNote": "The federal Trusts Act, 1882 as printed in the 2025 Sindh trusts edition. That edition notes that the Act is repealed in the Islamabad Capital Territory by Act No. XXV of 2020.",
+    "amendedUpToLabel": "As given in the 2026 printed edition",
+    "parent": "stamp-act-1899-sindh",
+    "jurisdiction": "Sindh",
+    "editionNote": "From the Sindh-only edition of the stamp laws (the latest text for Sindh).",
     "watch": {
       "manual": true,
       "note": "Read from a printed edition; no regulator page is watched."
+    }
+  },
+  {
+    "id": "sindh-finance-act-2024",
+    "file": "sindh-finance-act-2024.pdf",
+    "title": "The Sindh Finance Act, 2024",
+    "number": "Sindh Act No. II of 2024",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "tax"
+    ],
+    "aliases": [
+      "Sindh Finance Act",
+      "Sindh Finance Act  202",
+      "Sindh budget"
+    ],
+    "enacted": "2024-07-01",
+    "source": {
+      "name": "Provincial Assembly of Sindh",
+      "url": "http://www.pas.gov.pk/uploads/acts/Sindh%20Act%20No.II%20of%202024.pdf"
+    },
+    "pdfOnly": true,
+    "amendedUpToLabel": "As published by the Provincial Assembly of Sindh (downloaded 12 Dec 2026)",
+    "jurisdiction": "Sindh",
+    "editionNote": "Amends Schedule I of the Stamp Act, 1899 in its application to Sindh (Articles 1, 2, 3, 3-A, 4-A, 7, 9, 10, 11, 16 and others), with changes to other Sindh taxes.",
+    "watch": {
+      "page": "https://pas.gov.pk/acts",
+      "manual": true
+    }
+  },
+  {
+    "id": "sindh-finance-act-2025",
+    "file": "sindh-finance-act-2025.pdf",
+    "title": "The Sindh Finance Act, 2025",
+    "number": "Sindh Act No. XVI of 2025",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "tax"
+    ],
+    "aliases": [
+      "Sindh Finance Act",
+      "Sindh Finance Act  202",
+      "Sindh budget"
+    ],
+    "enacted": "2025-07-01",
+    "source": {
+      "name": "Provincial Assembly of Sindh",
+      "url": "https://www.pas.gov.pk/uploads/acts/Sindh_Act_No.XVI_of_2025.pdf"
+    },
+    "pdfOnly": true,
+    "amendedUpToLabel": "As published by the Provincial Assembly of Sindh (downloaded 12 Dec 2026)",
+    "jurisdiction": "Sindh",
+    "editionNote": "Adds Article 26(E) to Schedule I of the Stamp Act, 1899 in its application to Sindh (Rs. 50 on third-party motor insurance), with changes to other Sindh taxes.",
+    "watch": {
+      "page": "https://pas.gov.pk/acts",
+      "manual": true
     }
   }
 ]

@@ -25,11 +25,15 @@ work = ROOT / "sources/pdf" / f"{iid}.pdf"
 
 # 1. the pages
 src = fitz.open(os.path.expanduser(spec["scan"]))
-out = fitz.open()
-for lo, hi in spec["pages"]:
-    out.insert_pdf(src, from_page=lo - 1, to_page=hi - 1)
-out.save(work)
-print(f"{iid}: {len(out)} scan pages cut")
+if spec.get("keepPdf"):
+    import shutil
+    shutil.copyfile(os.path.expanduser(spec["scan"]), work); print(f"{iid}: official PDF kept whole ({len(src)} pages)")
+else:
+    out = fitz.open()
+    for lo, hi in spec["pages"]:
+        out.insert_pdf(src, from_page=lo - 1, to_page=hi - 1)
+    out.save(work)
+    print(f"{iid}: {len(out)} scan pages cut")
 
 # 2. manifest entry and placeholder record
 mp = ROOT / "sources/manifest.json"
@@ -94,28 +98,41 @@ def page_clean(raw, page_no=0):
             out[j:j + 2] = [out[j].strip() + " \u2014 " + out[j + 1].strip()]
         j += 1
     if spec.get("headingFixes") and page_no <= spec["headingFixes"]:
+        # official layouts: a heading ends ".\u2013" (en dash); a footnote digit is fused to a section number ("640." for 40, "141." for 41);
+        # "47. [" with the heading on the next line
+        if spec.get("officialLayout"):
+            out = [re.sub(r"(?<=[a-z\]\)\d])\.\s?[\u2013\u2014]\s?", ".- ", l) for l in out]
+            out = [re.sub(r"^([1-9])(\d{2})\.", lambda m: m.group(2) + ".", l) if re.match(r"^[1-9]\d{2}\.\s*(?:[A-Z\[]|$)", l) and 10 <= int(l[1:3]) <= 99 else l for l in out]
+            out = [l for l in out if l.strip()]
+            j = 0
+            while j < len(out) - 1:
+                if re.fullmatch(r"\[?\d{1,3}[A-Z]{0,2}\.\s*\[?", out[j].strip()) and out[j + 1].strip():
+                    out[j:j + 2] = [out[j].strip() + " " + out[j + 1].strip()]
+                j += 1
         # "[47. Power of payer ..." (an amended section opens with a bracket) -> "47. [Power of payer ..."
         out = [re.sub(r"^\[(\d{1,3}[A-Z]{0,2}\.\s)", r"\1[", l) for l in out]
+        out = [re.sub(r"^\[(\d{1,3}[A-Z]{0,2}\.)(?=[A-Z])", r"\1 [", l) for l in out]   # "[75.Power to make rules" (no space after the number)
         # a heading that wraps over two or three lines ("8. Bonds, debentures ... under Act XI,\n1879.- (1) ...") is joined, so the parser sees "N. Heading.-"
         i, joined = 0, []
         while i < len(out):
             l = out[i]
             if re.match(r"^\d{1,3}[A-Z]{0,2}\.\s+[A-Z\[]", l) and ".-" not in l and len(l) < 125:
                 for j in (i + 1, i + 2):
-                    if j < len(out) and ".-" in out[j] and len(out[j]) < 125 and not re.match(r"^\(?\d{1,3}\)?[.\s]", out[j]) and all(".-" not in x for x in out[i + 1:j]):
+                    if j < len(out) and ".-" in out[j] and (len(out[j]) < 125 or spec.get("officialLayout")) and (not re.match(r"^\(?\d{1,3}\)?[.\s]", out[j]) or (spec.get("officialLayout") and not l.rstrip().endswith((".", ":")))) and all(".-" not in x for x in out[i + 1:j]):
                         l = " ".join(x.strip() for x in out[i:j + 1]); i = j; break
             joined.append(l); i += 1
         out = joined
     return "\n".join(out)
 
-if spec.get("ocrDir"):
-    base = Path(os.path.expanduser(spec["ocrDir"]))
+if spec.get("textLayer") or spec.get("ocrDir"):
+    base = Path(os.path.expanduser(spec["ocrDir"])) if spec.get("ocrDir") else None
     strips = [re.compile(x, re.I) for x in spec.get("strip", [])]
     texts, k = [], 0
-    for lo, hi in spec["pages"]:
+    for lo, hi in (spec["pages"] if not spec.get("keepPdf") else [[1, len(src)]]):
         for n in range(lo, hi + 1):
             k += 1
-            texts.append(f"<<<page {k}>>>\n{page_clean((base / f'p{n:04d}.txt').read_text(), n)}\n")
+            raw_page = src[n - 1].get_text() if spec.get("textLayer") else (base / f'p{n:04d}.txt').read_text()
+            texts.append(f"<<<page {k}>>>\n{page_clean(raw_page, n)}\n")
     cache = Path.home() / "Library/Caches/kegaldatabank-ocr/pdftext"
     cache.mkdir(parents=True, exist_ok=True)
     (cache / f"{iid}.txt").write_text("".join(texts))
@@ -206,7 +223,10 @@ for pt in a.get("parts", []):
         s["text"] = [fix(x, s["no"]) for x in s["text"]]
         if spec.get("unglue", True): s["text"] = [unglue(x, s["no"]) for x in s["text"]]
 if a.get("preamble"): a["preamble"] = clean(a["preamble"])
-a.pop("sourcePdf", None); a.pop("sourcePdfUrl", None); a.pop("pdfOnly", None)
+if spec.get("keepPdf"):
+    a["sourcePdf"] = f"{iid}.pdf"; a.pop("pdfOnly", None)
+else:
+    a.pop("sourcePdf", None); a.pop("sourcePdfUrl", None); a.pop("pdfOnly", None)
 if spec.get("dropSchedules"):
     a["schedules"] = []
 a["status"] = spec.get("status", "in-force")
@@ -216,7 +236,7 @@ if spec.get("lastAmended"): a["lastAmended"] = spec["lastAmended"]
 a["verification"] = spec["verification"]
 a["caution"] = " ".join(x for x in (spec.get("caution"), "Text read by text recognition from a printed edition of the law (no official PDF is held); the editor declared it verified and current as stated in that edition. Where a heading or a number looks wrong, the numbering notes below say so.") if x)
 ap.write_text(json.dumps(a, ensure_ascii=False, indent=1) + "\n")
-if not ("--keep-pdf" in sys.argv):
+if not ("--keep-pdf" in sys.argv) and not spec.get("keepPdf"):
     work.unlink(missing_ok=True)
 
 # 5. subject group
