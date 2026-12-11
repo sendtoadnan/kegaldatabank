@@ -6,13 +6,13 @@ Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, 
 
 | State | Instruments |
 |---|---|
-| no amendment recorded | 134 |
+| no amendment recorded | 135 |
 | amended | 87 |
 | repealed | 37 |
 
 | Issue | Instruments |
 |---|---|
-| edition-date-unknown | 66 |
+| edition-date-unknown | 67 |
 | amendments-pending | 8 |
 | unverified | 3 |
 
@@ -268,6 +268,7 @@ Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, 
 | The Balochistan Finance Act, 2018 | Balochistan Act VII of 2018 2018-05-28 | As published by the Government of Baloch | no amendment recorded | — | — | — |
 | The Balochistan Finance Act, 2019 | Balochistan Act V of 2019 2019-07-01 | As published by the Government of Baloch | no amendment recorded | — | — | — |
 | The Balochistan Stamp (Valuation Tables in respect of Land) Rules, 2013 | Notification No. 90-Stamps/BOR, 5 March 2015 2015-03-05 | As published by the Government of Baloch | no amendment recorded | — | — | — |
+| The Khyber Pakhtunkhwa Finance Act, 2025 | Khyber Pakhtunkhwa Act No. XVIII of 2025 2025-07-01 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
 | The Sindh Finance Act, 2024 | Sindh Act No. II of 2024 2024-07-01 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
 | The Sindh Finance Act, 2025 | Sindh Act No. XVI of 2025 2025-07-01 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
 | The Sindh Trusts Act, 2020 | Sindh Act No. XXIX of 2020 2020-09-28 | As given in the 2025 printed edition, wi | no amendment recorded | — | — | — |
