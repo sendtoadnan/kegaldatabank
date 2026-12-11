@@ -223,7 +223,7 @@ ${body}
 </main>
 <footer class="footer">
   <p><strong>Disclaimer.</strong> Reference text is provided for convenience. Always confirm against the official Gazette or the issuing authority before relying on it in advice, pleadings or filings. Each instrument shows its verification status.</p>
-  <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a> · <a href="${base}sources.html">Sources and checks</a></p>
+  <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a> · <a href="${base}property-valuation.html">Property valuation</a> · <a href="${base}sources.html">Sources and checks</a></p>
   <div class="read-progress" aria-hidden="true"></div>
   <a class="fab-top" href="#" aria-label="Back to top">↑</a>
 </footer>
@@ -1955,6 +1955,42 @@ ${body}
       2
     )
   );
+
+  // ---------- property valuation: the FBR's valuation notifications (Income Tax Ordinance s.68(4)) by city, newest first ----------
+  {
+    const isVal = (r) => r.reg === 'fbr' && /valuation|revision of value|value of immovable|fair market value/i.test(r.title || '') && /propert|immovable|fair market value/i.test(r.title || '');
+    const cityOf = (t) => {
+      const m = /(?:propert(?:y|ies)\s*(?:of|in|at)|with respect to|,)\s*([A-Za-z][A-Za-z .'()-]{2,40})\s*\.?\s*$/i.exec((t || '').trim());
+      if (!m) return 'Not named in the title';
+      const c = m[1].trim().replace(/\s+/g, ' ');
+      const key = c.toLowerCase().replace(/[^a-z]/g, '');
+      const same = { abbotabad: 'Abbottabad', abbottabad: 'Abbottabad', bahawalnagar: 'Bahawalnagar', dikhan: 'Dera Ismail Khan', derraismailkhan: 'Dera Ismail Khan', deraismailkhan: 'Dera Ismail Khan', dgkhan: 'Dera Ghazi Khan', deraghazikhan: 'Dera Ghazi Khan', jehlum: 'Jhelum', jhelum: 'Jhelum', kassur: 'Kasur', kasur: 'Kasur', lasbela: 'Lasbela', lasbella: 'Lasbela', mandibahaudin: 'Mandi Bahauddin', mandibhauddin: 'Mandi Bahauddin', mandibahauddin: 'Mandi Bahauddin', nankanasahib: 'Nankana Sahib', rahimyarkhan: 'Rahim Yar Khan', rahimyarkhan2: 'Rahim Yar Khan', sarghoda: 'Sargodha', sargodha: 'Sargodha', kotlisattianurban: 'Kotli Sattian' };
+      if (same[key]) return same[key];
+      return c.toLowerCase().replace(/(^|[\s(-])([a-z])/g, (x, a, b) => a + b.toUpperCase());
+    };
+    const vrows = notifRows.filter(isVal);
+    const cities = new Map();
+    for (const r of vrows) { const c = cityOf(r.title); if (!cities.has(c)) cities.set(c, []); cities.get(c).push(r); }
+    const order = [...cities.keys()].sort((a, b) => (a === 'Not named in the title') - (b === 'Not named in the title') || a.localeCompare(b));
+    const li = (r) => `<li class="act-row"><span class="muted small">${e(r.date || '')}</span> ${r.no ? `<strong>S.R.O. ${e(r.no)}</strong> ` : ''}${r.url ? `<a href="${e(r.url)}" target="_blank" rel="noopener">${e(r.title)}</a>` : e(r.title)} <a class="small" href="notifications.html?q=${encodeURIComponent(r.no || r.title)}">In Notifications</a></li>`;
+    write(
+      'property-valuation.html',
+      layout({
+        title: `Property valuation tables — ${site.name}`,
+        description: 'The Federal Board of Revenue’s notified valuation of immovable property, city by city, with the notifications as the FBR published them.',
+        base: '',
+        page: 'property-valuation',
+        body: `
+  <section class="prose wide">
+    <h1>Property valuation tables</h1>
+    <p>The Federal Board of Revenue notifies the value of immovable property city by city under section 68(4) of the Income Tax Ordinance, 2001. Where a sale, purchase or transfer is made, these notified values are the ones the Income Tax Ordinance uses to find the fair market value. Provincial stamp duty and registration use the provinces' own valuation tables, which are separate: see the Stamp Act editions and rules in the <a href="contents.html">Index</a> (for example the Balochistan Stamp (Valuation Tables in respect of Land) Rules, 2013).</p>
+    <p class="muted small">${vrows.length} notifications in ${order.length} groups, newest first within each city. Each link opens the FBR's own PDF; the FBR changes its tables often, so check the latest date for your city and the FBR's list before relying on a value. These are not legal advice. A table that revises an earlier one names it: open the newest first.</p>
+    <p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button></p>
+    ${order.map((c) => `<details class="fold" data-fold="closed"><summary><h2 class="sched-h">${e(c)} <span class="muted small">(${cities.get(c).length})</span></h2></summary><ul class="act-list">${cities.get(c).map(li).join('')}</ul></details>`).join('')}
+  </section>`,
+      })
+    );
+  }
 
   // ---------- 404, robots.txt, sitemap.xml ----------
   write(

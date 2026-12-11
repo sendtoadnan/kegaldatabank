@@ -966,7 +966,26 @@
    ]
   }
  ],
- "schedules": [],
- "caution": "Footnotes giving the history of each amendment, printed under the text in the edition, are not reproduced; amended wording is shown in square brackets as printed. Schedule I (the rates of stamp duty), printed as a table, is NOT yet in this text: its columns could not be read reliably from the scan, and a wrong rate would mislead. Take the rates from the printed edition or the Gazette. Text read by text recognition from a printed edition of the law (no official PDF is held); the editor declared it verified and current as stated in that edition. Where a heading or a number looks wrong, the numbering notes below say so.",
+ "schedules": [
+  {
+   "title": "Schedule I",
+   "name": "Stamp-duty on instruments (rates as in the Sindh Judicial Academy's updated Stamp Act, amended up to Sindh Act XXVI of 2023)",
+   "page": 34,
+   "pdf": "stamp-act-1899-sindh-sja.pdf"
+  },
+  {
+   "title": "Schedule I, amended by the Sindh Finance Act 2024",
+   "name": "Articles 1, 2, 3, 3-A, 4-A, 7, 9, 10, 11, 16, 17, 21, 22, 24, 24-A, 26, 27 and others substituted or amended, from 1 July 2024",
+   "page": 1,
+   "pdf": "sindh-finance-act-2024.pdf"
+  },
+  {
+   "title": "Schedule I, amended by the Sindh Finance Act 2025",
+   "name": "Article 26, new Sub-Article (E): Rs. 50 on insurance of a vehicle against third-party risks, from 1 July 2025",
+   "page": 1,
+   "pdf": "sindh-finance-act-2025.pdf"
+  }
+ ],
+ "caution": "Footnotes giving the history of each amendment, printed under the text in the edition, are not reproduced; amended wording is shown in square brackets as printed. Schedule I (the rates of stamp duty) is shown as links to the official files, not as text, because the printed table's columns cannot be read into text without risking a wrong rate: the Sindh Judicial Academy's updated Stamp Act (Schedule I as amended up to Sindh Act XXVI of 2023) and, for what changed after that, the Sindh Finance Acts 2024 and 2025 (the Finance Act 2026 has no Stamp Act amendment). Read the Schedule together with those two Acts: where they differ, the later Finance Act applies. Text read by text recognition from a printed edition of the law (no official PDF is held); the editor declared it verified and current as stated in that edition. Where a heading or a number looks wrong, the numbering notes below say so.",
  "sourceNotes": "Official pages for this edition and its Schedule I changes: the Sindh Judicial Academy's updated Stamp Act (linked above); the Sindh Finance Act 2024 and Sindh Finance Act 2025 in this library, each linking to the Provincial Assembly of Sindh's own PDF (https://www.pas.gov.pk/acts)."
 }
