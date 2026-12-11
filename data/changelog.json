@@ -2,6 +2,12 @@
   "_about": "What changed in the library, newest first. Shown on the Workspace page and the home page. Each entry: date (YYYY-MM-DD), kind (New | Updated | Checked | Forms), text, optional act (instrument id) to link to.",
   "entries": [
     {
+      "date": "2026-12-12",
+      "kind": "New",
+      "text": "Stamp duty and trusts (Sindh): the Stamp Act, 1899 (Sindh edition), the Sindh e-Stamp Rules, 2020, the Sindh Trusts Act, 2020 and its Rules, and the Trusts Act, 1882, each marked with the edition it comes from. Schedule I of the Sindh Stamp Act (the duty rates) is not yet in the text.",
+      "act": "stamp-act-1899-sindh"
+    },
+    {
       "date": "2026-12-02",
       "kind": "Updated",
       "text": "Life of every law shown everywhere: Repealed and Amended tags beside each law in lists, search and the Index (with status filter), a made-amended-repealed strip on each law page, and a Notifications tab in the Inspector"

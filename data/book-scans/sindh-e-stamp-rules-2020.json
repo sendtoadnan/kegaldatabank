@@ -1,0 +1,56 @@
+{
+ "id": "sindh-e-stamp-rules-2020",
+ "title": "The Sindh e-Stamp Rules, 2020",
+ "number": "No. CIS/R&T-13-II(2019)/BOR/2020",
+ "type": "rules",
+ "unit": "Rule",
+ "categories": [
+  "property"
+ ],
+ "aliases": [
+  "Sindh e-Stamp Rules",
+  "Sindh e-Stamping Rules",
+  "e-Stamp Rules 2020"
+ ],
+ "enacted": "2020-09-29",
+ "source": {
+  "name": "Government of Sindh, Board of Revenue (Revenue and Revenue Department) notification, Karachi, 29 September 2020"
+ },
+ "amendedUpToLabel": "As given in the 2026 printed edition",
+ "scan": "~/Documents/Book scans/Sindh Stamp - Stamp Act, E-Stamp Rules, Property Valuation Tables/2. Thr Sindh E-Stamp Rules 2020/2. Thr Sindh E-Stamp Rules 2020.pdf",
+ "pages": [
+  [
+   1,
+   9
+  ]
+ ],
+ "group": "stamp-trusts",
+ "strip": [
+  "^Sindh e-?Stamp Rules,? 2020$",
+  "^Sindh Stamp Laws$",
+  "^\\d{1,3}$"
+ ],
+ "verification": {
+  "status": "verified",
+  "against": "a printed edition of the law (2026); the editor declared the text verified and current as stated in that edition on 12 December 2026 (not a line-by-line check)",
+  "verifiedBy": "Editor (declared reliable)",
+  "verifiedOn": "2026-12-12"
+ },
+ "replace": [
+  [
+   "\\bestamps\\b",
+   "e-stamps"
+  ],
+  [
+   "\\bestamp\\b",
+   "e-stamp"
+  ],
+  [
+   "\\bEstamp\\b",
+   "e-Stamp"
+  ]
+ ],
+ "parent": "stamp-act-1899-sindh",
+ "jurisdiction": "Sindh",
+ "editionNote": "From the Sindh-only edition of the stamp laws (the latest text for Sindh)."
+}

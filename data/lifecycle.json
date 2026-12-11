@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-12",
  "instruments": [
   {
    "id": "aml-act-2010",
@@ -23413,6 +23413,100 @@
    "aliases": []
   },
   {
+   "id": "sindh-e-stamp-rules-2020",
+   "title": "The Sindh e-Stamp Rules, 2020",
+   "type": "rules",
+   "number": "No. CIS/R&T-13-II(2019)/BOR/2020",
+   "made": "2020-09-29",
+   "madeHow": "",
+   "edition": "As given in the 2026 printed edition",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "stamp-act-1899-sindh",
+   "aliases": [
+    "Sindh e-Stamp Rules",
+    "Sindh e-Stamping Rules",
+    "e-Stamp Rules 2020"
+   ]
+  },
+  {
+   "id": "sindh-trusts-act-2020",
+   "title": "The Sindh Trusts Act, 2020",
+   "type": "act",
+   "number": "Sindh Act No. XXIX of 2020",
+   "made": "2020-09-28",
+   "madeHow": "",
+   "edition": "As given in the 2025 printed edition, with the amendments up to that edition",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": [
+    "Sindh Trust Act",
+    "Sindh Trust Act 2020",
+    "Sindh Trusts Act",
+    "trusts Sindh"
+   ]
+  },
+  {
+   "id": "sindh-trusts-rules-2020",
+   "title": "The Sindh Trusts Rules, 2020",
+   "type": "rules",
+   "number": "No. SO I (Ind) Misc/1",
+   "made": "2020-10-01",
+   "madeHow": "",
+   "edition": "As given in the 2025 printed edition, including the notification of 26 June 2023",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "sindh-trusts-act-2020",
+   "aliases": [
+    "Sindh Trust Rules",
+    "Sindh Trust Rules 2020",
+    "Sindh Trusts Rules"
+   ]
+  },
+  {
    "id": "single-member-companies-rules-2003",
    "title": "Single Member Companies (Registration and Regulation) Rules, 2003",
    "type": "rules",
@@ -23518,6 +23612,39 @@
     "SRO 464",
     "SRO 464 2024",
     "subscription money"
+   ]
+  },
+  {
+   "id": "stamp-act-1899-sindh",
+   "title": "The Stamp Act, 1899 (Sindh edition)",
+   "type": "act",
+   "number": "Act II of 1899",
+   "made": "1899-01-27",
+   "madeHow": "",
+   "edition": "As given in the 2026 printed edition, the latest text for Sindh (including the Sindh Finance Acts to 2024 and the Stamp (Sind Amendment) Act, 2023)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": [
+    "Stamp Act",
+    "Stamp Act 1899",
+    "Sindh Stamp Act",
+    "Sindh Stamp Act 1899",
+    "stamp duty"
    ]
   },
   {
@@ -24400,6 +24527,37 @@
    ],
    "parent": "trade-marks-ordinance-2001",
    "aliases": []
+  },
+  {
+   "id": "trusts-act-1882",
+   "title": "The Trusts Act, 1882",
+   "type": "act",
+   "number": "Act II of 1882",
+   "made": "1882-01-13",
+   "madeHow": "",
+   "edition": "As given in the 2025 printed edition",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": [
+    "Trust Act 1882",
+    "Trusts Act",
+    "Trust Act"
+   ]
   },
   {
    "id": "unclaimed-shares-regulations-2017",

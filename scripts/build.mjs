@@ -643,12 +643,14 @@ ${body}
       act.number ? ['Number', e(act.number)] : null,
       ['Type', typeLabel(act.type)],
       ['Status', e(act.status.replace(/-/g, ' '))],
+      act.jurisdiction ? ['Applies in', e(act.jurisdiction)] : null,
+      act.editionNote ? ['Edition', e(act.editionNote)] : null,
       act.enacted ? ['Enacted / notified', e(act.enacted)] : null,
       ['Amended up to', act.amendedUpToLabel ? e(act.amendedUpToLabel) : 'Not stated'],
       parent ? ['Made under', `<a href="../${parent.id}/index.html">${e(parent.title)}</a>`] : null,
       alsoParents.length ? ['Continued under', alsoParents.map((p2) => `<a href="../${p2.id}/index.html">${e(p2.title)}</a>`).join(', ')] : null,
       searchTermsFor(act).length ? ['Also found by', `${searchTermsFor(act).map(e).join(' · ')} <a class="small" href="../../search-guide.html">Search guide</a>`] : null,
-      ['Source', `<a href="${e(act.source.url)}" rel="noopener" target="_blank">${e(act.source.name)}</a>`],
+      ['Source', act.source.url ? `<a href="${e(act.source.url)}" rel="noopener" target="_blank">${e(act.source.name)}</a>` : e(act.source.name)],
       pdf ? ['Official PDF', `<a href="${pdf}" target="_blank" rel="noopener">Open the source PDF</a>`] : null,
       hand
         ? ['Checked on regulator website', `${dateLabel(hand.date)}: ${hand.status === 'current' ? 'no newer edition listed' : '<strong>a newer edition is listed</strong>'} (“${e(hand.entry.listed)}”). ${evidenceLink(base, hand.screenshot, 'View screenshot')}`]
@@ -1514,7 +1516,7 @@ ${body}
           <td>${a.amendedUpToLabel ? e(a.amendedUpToLabel) : a.enacted ? `As enacted (${e(a.enacted)})` : 'Not stated'}</td>
           <td><span class="badge ${cls}">${label}</span>${latest}</td>
           <td>${verificationBadge(a)}</td>
-          <td><a href="${e(page)}" target="_blank" rel="noopener">${e(new URL(page).hostname.replace(/^www\./, ''))}</a></td>
+          <td>${page ? `<a href="${e(page)}" target="_blank" rel="noopener">${e(new URL(page).hostname.replace(/^www\./, ''))}</a>` : `<span class="muted small">Printed edition, no regulator page</span>`}</td>
         </tr>`;
       })
       .join('');
@@ -1682,7 +1684,7 @@ ${body}
     const nProv = (a) => a.parts.reduce((n, p) => n + p.sections.length, 0);
     const row = (a) => `<li class="idx-item" data-life="${lifeFacts(a.id)?.repealed ? 'repealed' : lifeFacts(a.id)?.nAmend ? 'amended' : 'current'}" data-q="${e((a.title + ' ' + (a.number || '') + ' ' + (a.aliases || []).join(' ')).toLowerCase())}">
         <a href="acts/${a.id}/index.html"><span class="idx-title">${e(a.title)}</span></a>
-        <span class="idx-meta">${a.number ? e(a.number) + ' · ' : ''}${e(typeLabel(a.type))}${lifeTags(a.id)}${a.pdfOnly || !nProv(a) ? ' · text in the official PDF' : ` · ${nProv(a)} ${a.unit.toLowerCase()}${nProv(a) === 1 ? '' : 's'}`}${a.amendedUpToLabel ? ' · ' + e(a.amendedUpToLabel) : ''}${a.verification.status === 'verified' ? ' <span class="badge ok">Checked</span>' : ''}</span>
+        <span class="idx-meta">${a.number ? e(a.number) + ' · ' : ''}${e(typeLabel(a.type))}${a.jurisdiction ? ' · ' + e(a.jurisdiction.replace(/ \(.*$/, '')) : ''}${lifeTags(a.id)}${a.pdfOnly || !nProv(a) ? ' · text in the official PDF' : ` · ${nProv(a)} ${a.unit.toLowerCase()}${nProv(a) === 1 ? '' : 's'}`}${a.amendedUpToLabel ? ' · ' + e(a.amendedUpToLabel) : ''}${a.verification.status === 'verified' ? ' <span class="badge ok">Checked</span>' : ''}</span>
         ${lifeFacts(a.id)?.repealed ? `<span class="idx-meta idx-life">${lifeLine(a.id, 'acts/')}</span>` : ''}
         ${a.id === 'companies-act-2017' ? '<span class="idx-meta"><a href="acts/companies-act-2017/related.html">Rules, regulations and notifications by section</a></span>' : ''}
       </li>`;
