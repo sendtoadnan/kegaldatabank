@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "instruments": [
   {
    "id": "aml-act-2010",
@@ -429,11 +429,41 @@
    "categories": [
     "property"
    ],
-   "parent": "",
+   "parent": "stamp-act-1899-balochistan",
    "aliases": [
     "Balochistan e-Stamp Rules",
     "e-Stamping Balochistan",
     "e-Stamp Rules 2021 Balochistan"
+   ]
+  },
+  {
+   "id": "balochistan-finance-act-1994",
+   "title": "The Balochistan Finance Act, 1994",
+   "type": "act",
+   "number": "Balochistan Act IX of 1994",
+   "made": "1994-06-28",
+   "madeHow": "",
+   "edition": "As enacted — as published by the Government of Balochistan (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": [
+    "Balochistan Finance Act",
+    "Balochistan budget"
    ]
   },
   {
@@ -486,6 +516,66 @@
    ]
   },
   {
+   "id": "balochistan-finance-act-2021",
+   "title": "The Balochistan Finance Act, 2021",
+   "type": "act",
+   "number": "Balochistan Act XXI of 2021",
+   "made": "2021-06-29",
+   "madeHow": "",
+   "edition": "As enacted — as published by the Government of Balochistan (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": [
+    "Balochistan Finance Act",
+    "Balochistan budget"
+   ]
+  },
+  {
+   "id": "balochistan-finance-act-2026",
+   "title": "The Balochistan Finance Act, 2026",
+   "type": "act",
+   "number": "Balochistan Act XVI of 2026",
+   "made": "2026-06-29",
+   "madeHow": "",
+   "edition": "As enacted — as published by the Government of Balochistan (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": [
+    "Balochistan Finance Act",
+    "Balochistan budget"
+   ]
+  },
+  {
    "id": "balochistan-stamp-valuation-tables-rules-2013",
    "title": "The Balochistan Stamp (Valuation Tables in respect of Land) Rules, 2013",
    "type": "rules",
@@ -509,7 +599,7 @@
    "categories": [
     "property"
    ],
-   "parent": "",
+   "parent": "stamp-act-1899-balochistan",
    "aliases": [
     "Balochistan valuation tables",
     "property valuation Balochistan"
@@ -18737,6 +18827,41 @@
    ]
   },
   {
+   "id": "punjab-stamp-rules-1934",
+   "title": "The Punjab Stamp Rules, 1934",
+   "type": "rules",
+   "number": "No. 998-E and S, 14 February 1934",
+   "made": "1934-02-14",
+   "madeHow": "",
+   "edition": "As published in the Punjab Digital Library of the Board of Revenue (downloaded 13 Dec 2026); the amendments it carries are printed in square brackets",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "stamp-act-1899-punjab",
+   "aliases": [
+    "Stamp Rules Punjab",
+    "stamp rules Punjab",
+    "Punjab Stamp Rules 1934"
+   ]
+  },
+  {
    "id": "punjab-trusts-act-2020",
    "title": "The Punjab Trusts Act, 2020",
    "type": "act",
@@ -24031,6 +24156,35 @@
    ]
   },
   {
+   "id": "sindh-finance-act-2019",
+   "title": "The Sindh Finance Act, 2019",
+   "type": "act",
+   "number": "Sindh Act No. XII of 2019",
+   "made": "2019-07-05",
+   "madeHow": "",
+   "edition": "As enacted — as published by the Provincial Assembly of Sindh (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": [
+    "Sindh Finance Act, 2019"
+   ]
+  },
+  {
    "id": "sindh-finance-act-2024",
    "title": "The Sindh Finance Act, 2024",
    "type": "act",
@@ -24358,8 +24512,8 @@
    "number": "Act II of 1899",
    "made": "1899-01-27",
    "madeHow": "",
-   "edition": "Unofficial compilation up to the Balochistan Finance Act 2019 (the amending instruments in this library; prepared 13 Dec 2026)",
-   "editionDate": "2019-07-25",
+   "edition": "Unofficial compilation up to the Balochistan Finance Act 2026 (XVI of 2026), with the amending instruments in this library (prepared 13 Dec 2026)",
+   "editionDate": "2026-07-01",
    "status": "in-force",
    "state": "amended",
    "replacedBy": "",
@@ -24413,6 +24567,19 @@
      ],
      "where": [
       "section 9A"
+     ],
+     "sources": [
+      "the amending instrument is held in this library"
+     ]
+    },
+    {
+     "by": "The Balochistan Finance Act, 1994 (Balochistan Act IX of 1994)",
+     "date": "1994-06-28",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "Schedule I substituted (section 2)"
      ],
      "sources": [
       "the amending instrument is held in this library"
@@ -24491,6 +24658,32 @@
      ],
      "where": [
       "Schedule I (whole)"
+     ],
+     "sources": [
+      "the amending instrument is held in this library"
+     ]
+    },
+    {
+     "by": "The Balochistan Finance Act, 2021 (Balochistan Act XXI of 2021)",
+     "date": "2021-06-29",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "section 2 definitions and a new sub-article (in force when the Board of Revenue notifies)"
+     ],
+     "sources": [
+      "the amending instrument is held in this library"
+     ]
+    },
+    {
+     "by": "The Balochistan Finance Act, 2026 (Balochistan Act XVI of 2026)",
+     "date": "2026-06-29",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "Schedule I, serial 23(b) (section 14)"
      ],
      "sources": [
       "the amending instrument is held in this library"
@@ -25177,6 +25370,578 @@
    "replaces": [],
    "amendments": [
     {
+     "by": "Indian Stamp (Amendment) Act 1904 (XV of 1904)",
+     "date": "1904",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Indian Stamp (Amendment) Act 1904 (XVI of 1904)",
+     "date": "1904",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Indian Stamp (Amendment) Act 1906 (V of 1906)",
+     "date": "1906",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Indian Stamp (Amendment) Act 1910 (VI of 1910)",
+     "date": "1910",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Indian Stamp (Amendment) Act 1912 (I of 1912)",
+     "date": "1912",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Decentralization Act 1914 (IV of 1914)",
+     "date": "1914",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Repealing and Amending Act 1914 (X of 1914)",
+     "date": "1914",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Indian Finance Act 1927 (V of 1927)",
+     "date": "1927",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Repealing and Amending Act 1928 (XVIII of 1928)",
+     "date": "1928",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Federal Laws (Revision and Declaration) Act 1951 (XXVI of 1951)",
+     "date": "1951",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Stamp (West Pakistan Amendment) Ordinance 1959 (XLVI of 1959)",
+     "date": "1959",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Central Laws (Statute Reform) Ordinance 1960 (XXI of 1960)",
+     "date": "1960",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Stamp (West Pakistan Amendment) Act 1964 (II of 1964)",
+     "date": "1964",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Ordinance 1969 (VII of 1969)",
+     "date": "1969",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Stamp (Punjab Amendment) Act 1973 (XXVI of 1973)",
+     "date": "1973",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 1975 (XL of 1975)",
+     "date": "1975",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Stamp (Amendment) Ordinance 1984 (XXXVII of 1984)",
+     "date": "1984",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 1986 (IV of 1986)",
+     "date": "1986",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 1990 (I of 1990)",
+     "date": "1990",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 1992 (VI of 1992)",
+     "date": "1992",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 1995 (VI of 1995)",
+     "date": "1995",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 1996 (V of 1996)",
+     "date": "1996",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 1997 (IX of 1997)",
+     "date": "1997",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 1998 (VII of 1998)",
+     "date": "1998",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Ordinance 2000 (III of 2000)",
+     "date": "2000",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2004 (XIX of 2004)",
+     "date": "2004",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2006 (V of 2006)",
+     "date": "2006",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2007 (IV of 2007)",
+     "date": "2007",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2008 (I of 2008)",
+     "date": "2008",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2010 (VI of 2010)",
+     "date": "2010",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Laws (Amendment) Act 2011 (VI of 2011)",
+     "date": "2011",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2012 (XLI of 2012)",
+     "date": "2012",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2014 (XVII of 2014)",
+     "date": "2014",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2015 (XXIX of 2015)",
+     "date": "2015",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Stamp (Amendment) Act 2015 (XXXII of 2015)",
+     "date": "2015",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2016 (XXXV of 2016)",
+     "date": "2016",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2017 (XII of 2017)",
+     "date": "2017",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2018 (XXX of 2018)",
+     "date": "2018",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2019 (XV of 2019)",
+     "date": "2019",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2020 (VIII of 2020)",
+     "date": "2020",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Stamp (Amendment) Act 2021 (XXIX of 2021)",
+     "date": "2021",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2022 (IX of 2022)",
+     "date": "2022",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Punjab Finance Act 2024 (VIII of 2024)",
+     "date": "2024",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
+     "by": "Stamp (Amendment) Act 2025 (XXXVI of 2025)",
+     "date": "2025",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "named in the Act's own footnotes"
+     ],
+     "sources": [
+      "the amendment footnotes printed in the official Punjab Laws Online PDF"
+     ]
+    },
+    {
      "by": "Stamp (Amendment) Act 2026 (Punjab Act XXIV of 2026)",
      "date": "2026",
      "kinds": [
@@ -25256,6 +26021,19 @@
      ],
      "where": [
       "Schedule"
+     ],
+     "sources": [
+      "the amending instrument is held in this library"
+     ]
+    },
+    {
+     "by": "The Sindh Finance Act, 2019 (Sindh Act No. XII of 2019)",
+     "date": "2019-07-05",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "Schedule (Articles 16, 20, 21, 29 and others)"
      ],
      "sources": [
       "the amending instrument is held in this library"

@@ -102,6 +102,17 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
   const byId = new Map(acts.map((a) => [a.id, a]));
   // rules and regulations made under an Act (`parent`), and those a later Act continued as its own (`alsoUnder`, e.g. rules made under the repealed Companies Ordinance 1984 continue under s.509(2)(b) of the Companies Act 2017)
   const children = (id) => acts.filter((a) => a.parent === id || (a.alsoUnder || []).includes(id));
+  // amending instruments held in the library (data/amends.json: `by` is a library id): the Act lists them as "Amended by", each of them says what it amends
+  const amendsFile = path.join(dataDir || path.join(ROOT, 'data'), 'amends.json');
+  const amendedByIds = new Map(), amendsIds = new Map();
+  if (fs.existsSync(amendsFile)) for (const x of JSON.parse(fs.readFileSync(amendsFile, 'utf8')).entries) {
+    if (!byId.has(x.by) || !byId.has(x.target)) continue;
+    if (!amendedByIds.has(x.target)) amendedByIds.set(x.target, new Set());
+    amendedByIds.get(x.target).add(x.by);
+    if (!amendsIds.has(x.by)) amendsIds.set(x.by, new Set());
+    amendsIds.get(x.by).add(x.target);
+  }
+  const sortedByDate = (ids) => [...ids].sort((p, q) => String(byId.get(p).enacted || '').localeCompare(String(byId.get(q).enacted || '')) || byId.get(p).title.localeCompare(byId.get(q).title));
   // the subject group of each instrument on the Index (our own arrangement): a law page lists its neighbours there
   const subjectGroups = JSON.parse(fs.readFileSync(path.join(dataDir || path.join(ROOT, 'data'), 'contents-groups.json'), 'utf8')).groups;
   const groupOf = new Map();
@@ -288,6 +299,8 @@ ${body}
     steps.push(f.nAmend
       ? `<li class="ls-amend"><span class="ls-k">Amended</span><span>${f.nAmend} amending instrument${f.nAmend === 1 ? '' : 's'} found${f.last ? `, latest ${e(f.last.by)} (${e(dLong(f.last.date))})` : ''}${ex.length < f.nAmend ? ` · ${f.nAmend - ex.length} newer than the text on this site` : ''}</span></li>`
       : `<li class="ls-amend"><span class="ls-k">Amended</span><span>no amendment recorded</span></li>`);
+    if (amendsIds.has(act.id)) steps.push(`<li class="ls-amend"><span class="ls-k">Amends</span><span>${sortedByDate(amendsIds.get(act.id)).map((id) => `<a href="${rel}${id}/index.html">${e(byId.get(id).title)}</a>`).join('; ')}</span></li>`);
+    if (amendedByIds.has(act.id)) steps.push(`<li class="ls-amend"><span class="ls-k">Amending instruments in this library</span><span>${amendedByIds.get(act.id).size}: ${sortedByDate(amendedByIds.get(act.id)).map((id) => `<a href="${rel}${id}/index.html">${e(byId.get(id).title.replace(/^The /, ''))}</a>`).join('; ')}</span></li>`);
     if (f.pending) steps.push(`<li class="ls-pend"><span class="ls-k">Text</span><span>${e(v.edition || 'edition not stated')}: <a href="${base}notifications.html">newer amendments are not yet worked into it</a></span></li>`);
     const part = v.repealedBy.filter((r) => r.partial);
     if (part.length) steps.push(`<li class="ls-amend"><span class="ls-k">Partly repealed</span><span>${part.map((r) => `by ${r.by && byId.get(r.by) ? `<a href="${rel}${r.by}/index.html">${e(byId.get(r.by).title)}</a>` : e(r.text || '')}`).join('; ')}</span></li>`);

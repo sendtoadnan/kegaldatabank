@@ -8359,5 +8359,145 @@
       "manual": true,
       "note": "KP Code, checked once; no regulator page is watched."
     }
+  },
+  {
+    "id": "balochistan-finance-act-1994",
+    "file": "balochistan-finance-act-1994.pdf",
+    "title": "The Balochistan Finance Act, 1994",
+    "number": "Balochistan Act IX of 1994",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "tax"
+    ],
+    "aliases": [
+      "Balochistan Finance Act",
+      "Balochistan budget"
+    ],
+    "enacted": "1994-06-28",
+    "source": {
+      "name": "Balochistan Provincial Assembly (pabalochistan.gov.pk)",
+      "url": "https://pabalochistan.gov.pk/storage/4082/2021-04-02_07_31_13_6b247.pdf"
+    },
+    "pdfOnly": true,
+    "amendedUpToLabel": "As enacted — as published by the Government of Balochistan (downloaded 13 Dec 2026)",
+    "jurisdiction": "Balochistan",
+    "editionNote": "Substitutes Schedule I to the Stamp Act, 1899 in Balochistan (section 2); passed by the Balochistan Assembly on 28 June 1994, published in the Balochistan Gazette (Extraordinary) No. 85 of 8 September 1994.",
+    "watch": {
+      "page": "https://balochistan.gov.pk/bor-acts/",
+      "manual": true
+    }
+  },
+  {
+    "id": "balochistan-finance-act-2021",
+    "file": "balochistan-finance-act-2021.pdf",
+    "title": "The Balochistan Finance Act, 2021",
+    "number": "Balochistan Act XXI of 2021",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "tax"
+    ],
+    "aliases": [
+      "Balochistan Finance Act",
+      "Balochistan budget"
+    ],
+    "enacted": "2021-06-29",
+    "source": {
+      "name": "Balochistan Provincial Assembly (pabalochistan.gov.pk)",
+      "url": "https://pabalochistan.gov.pk/storage/4215/2021-07-16_11_08_44_2fc71.pdf"
+    },
+    "pdfOnly": true,
+    "amendedUpToLabel": "As enacted — as published by the Government of Balochistan (downloaded 13 Dec 2026)",
+    "jurisdiction": "Balochistan",
+    "editionNote": "Amends the Stamp Act, 1899 in Balochistan (section 2: definitions of duly stamped, e-stamp, impressed stamp and others, and a new sub-article): in force in the areas and on the dates the Board of Revenue notifies in the Gazette; the Act is otherwise in force from 1 July 2021. Assented to 29 June 2021.",
+    "watch": {
+      "page": "https://balochistan.gov.pk/bor-acts/",
+      "manual": true
+    }
+  },
+  {
+    "id": "balochistan-finance-act-2026",
+    "file": "balochistan-finance-act-2026.pdf",
+    "title": "The Balochistan Finance Act, 2026",
+    "number": "Balochistan Act XVI of 2026",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "tax"
+    ],
+    "aliases": [
+      "Balochistan Finance Act",
+      "Balochistan budget"
+    ],
+    "enacted": "2026-06-29",
+    "source": {
+      "name": "Government of Balochistan (Excise and Taxation Department)",
+      "url": "https://excise.balochistan.gov.pk/wp-content/uploads/2026/06/The-Balochistan-Finance-Act2026Final-Assemebly-Notified-Copy.pdf"
+    },
+    "pdfOnly": true,
+    "amendedUpToLabel": "As enacted — as published by the Government of Balochistan (downloaded 13 Dec 2026)",
+    "jurisdiction": "Balochistan",
+    "editionNote": "Amends Schedule I to the Stamp Act, 1899 in Balochistan (section 14): serial 23, column 3, clause (b), \"Two\" becomes \"one point five\"; in force from 1 July 2026. Assented to 29 June 2026.",
+    "watch": {
+      "page": "https://balochistan.gov.pk/bor-acts/",
+      "manual": true
+    }
+  },
+  {
+    "id": "sindh-finance-act-2019",
+    "file": "sindh-finance-act-2019.pdf",
+    "title": "The Sindh Finance Act, 2019",
+    "number": "Sindh Act No. XII of 2019",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "tax"
+    ],
+    "aliases": [
+      "Sindh Finance Act, 2019"
+    ],
+    "enacted": "2019-07-05",
+    "source": {
+      "name": "Provincial Assembly of Sindh",
+      "url": "https://www.pas.gov.pk/uploads/acts/Sindh%20Act%20No.XII%20of%202019.pdf"
+    },
+    "pdfOnly": true,
+    "amendedUpToLabel": "As enacted — as published by the Provincial Assembly of Sindh (downloaded 13 Dec 2026)",
+    "jurisdiction": "Sindh",
+    "editionNote": "Passed 27 June 2019, assented to by the Governor 5 July 2019, published 10 July 2019, in force from 1 July 2019. Section 2 amends the Schedule to the Stamp Act, 1899 in its application to Sindh (Articles 16, 20, 21, 29 and others).",
+    "watch": {
+      "page": "https://pas.gov.pk/acts",
+      "manual": true
+    }
+  },
+  {
+    "id": "punjab-stamp-rules-1934",
+    "title": "The Punjab Stamp Rules, 1934",
+    "number": "No. 998-E and S, 14 February 1934",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "property"
+    ],
+    "aliases": [
+      "Stamp Rules Punjab",
+      "stamp rules Punjab",
+      "Punjab Stamp Rules 1934"
+    ],
+    "enacted": "1934-02-14",
+    "source": {
+      "name": "Board of Revenue, Punjab (Punjab Digital Library)",
+      "url": "https://digitallibrary.punjab.gov.pk/items/b76cbfe5-60d7-47dc-a237-e73e44e0154b/full"
+    },
+    "amendedUpToLabel": "As published in the Punjab Digital Library of the Board of Revenue (downloaded 13 Dec 2026); the amendments it carries are printed in square brackets",
+    "jurisdiction": "Punjab",
+    "parent": "stamp-act-1899-punjab",
+    "editionNote": "The rules made under section 74 of the Stamp Act, 1899 for the Punjab (supply, sale and accounts of non-judicial and court-fee stamps), from the Board of Revenue Punjab's own library copy (27 pages, text layer).",
+    "file": "punjab-stamp-rules-1934.pdf",
+    "watch": {
+      "manual": true,
+      "note": "KP Code, checked once; no regulator page is watched."
+    }
   }
 ]

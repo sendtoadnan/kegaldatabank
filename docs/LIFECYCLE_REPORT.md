@@ -1,19 +1,19 @@
 # Lifecycle of the laws, rules and regulations
 
-Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.
+Made by `tools/lifecycle.py` on 2026-12-13 (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.
 
 ## Summary
 
 | State | Instruments |
 |---|---|
-| no amendment recorded | 163 |
+| no amendment recorded | 168 |
 | amended | 94 |
 | repealed | 37 |
 
 | Issue | Instruments |
 |---|---|
-| edition-date-unknown | 65 |
-| unverified | 12 |
+| edition-date-unknown | 66 |
+| unverified | 17 |
 | amendments-pending | 8 |
 
 ## Instruments needing action
@@ -265,8 +265,11 @@ Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, 
 | Sukuk (Privately Placed) Regulations, 2017 | S.R.O. 836(I)/2017 2017-08-21 | 20 June 2026 (no later amendment recorde | no amendment recorded | — | — | — |
 | Suspicious Transaction and Currency Transaction Reporting Regulations, 2025 | Securities and Exchange Commission of Pakistan 2025-11-06 | As published on the FMU's website (23 No | no amendment recorded | — | — | — |
 | Takaful Rules, 2012 | S.R.O. 877(I)/2012 2012-07-16 | 22 October 2015 | amended | S.R.O. 1046(I)/2015 (2015-10-22) | — | — |
+| The Balochistan Finance Act, 1994 | Balochistan Act IX of 1994 1994-06-28 | As enacted — as published by the Governm | no amendment recorded | — | — | — |
 | The Balochistan Finance Act, 2018 | Balochistan Act VII of 2018 2018-05-28 | As enacted — as published by the Governm | no amendment recorded | — | — | — |
 | The Balochistan Finance Act, 2019 | Balochistan Act V of 2019 2019-07-01 | As enacted — as published by the Governm | no amendment recorded | — | — | — |
+| The Balochistan Finance Act, 2021 | Balochistan Act XXI of 2021 2021-06-29 | As enacted — as published by the Governm | no amendment recorded | — | — | — |
+| The Balochistan Finance Act, 2026 | Balochistan Act XVI of 2026 2026-06-29 | As enacted — as published by the Governm | no amendment recorded | — | — | — |
 | The Balochistan Stamp (Valuation Tables in respect of Land) Rules, 2013 | Notification No. 90-Stamps/BOR, 5 March 2015 2015-03-05 | As published by the Government of Baloch | no amendment recorded | — | — | — |
 | The Balochistan e-Stamp Rules, 2021 | No. 90-Stamps/BOR of 2021 2022-03-28 | As published on the Balochistan Code (do | no amendment recorded | — | — | — |
 | The Khyber Pakhtunkhwa Finance Act, 1994 | Khyber Pakhtunkhwa Act I of 1994 1994-06-30 | As enacted — as published on the KP Code | no amendment recorded | — | — | — |
@@ -284,11 +287,13 @@ Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, 
 | The Khyber Pakhtunkhwa Finance Ordinance, 1980 | Khyber Pakhtunkhwa Ordinance IX of 1980 1980-06-30 | As enacted — as published on the KP Code | no amendment recorded | — | — | — |
 | The Khyber Pakhtunkhwa Finance Ordinance, 2000 | Khyber Pakhtunkhwa Ordinance II of 2000 2000-06-27 | As enacted — as published on the KP Code | no amendment recorded | — | — | — |
 | The Khyber Pakhtunkhwa Finance Ordinance, 2002 | Khyber Pakhtunkhwa Ordinance XXIII of 2002 2002-06-29 | As enacted — as published on the KP Code | no amendment recorded | — | — | — |
+| The Punjab Stamp Rules, 1934 | No. 998-E and S, 14 February 1934 1934-02-14 | As published in the Punjab Digital Libra | no amendment recorded | — | — | — |
 | The Punjab Stamp Rules, 1934 (as applied in Khyber Pakhtunkhwa) | No. 998-E and S, 14 February 1934 1934-02-14 | As published on the KP Code (downloaded  | no amendment recorded | — | — | — |
 | The Punjab Trusts Act, 2020 | Act XXI of 2020 2020-09-10 | As published on Punjab Laws Online (chec | no amendment recorded | — | — | — |
 | The Sindh Finance (Amendment) Act, 2015 (Act XXV) | Sindh Act No. XXV of 2015 2015-05-18 | As enacted — as published by the Provinc | no amendment recorded | — | — | — |
 | The Sindh Finance Act, 2014 | Sindh Act No. XVII of 2014 2014-07-08 | As enacted — as published by the Provinc | no amendment recorded | — | — | — |
 | The Sindh Finance Act, 2015 | Sindh Act No. XXXVI of 2015 2015-07-13 | As enacted — as published by the Provinc | no amendment recorded | — | — | — |
+| The Sindh Finance Act, 2019 | Sindh Act No. XII of 2019 2019-07-05 | As enacted — as published by the Provinc | no amendment recorded | — | — | — |
 | The Sindh Finance Act, 2024 | Sindh Act No. II of 2024 2024-07-01 | As enacted — as published by the Provinc | no amendment recorded | — | — | — |
 | The Sindh Finance Act, 2025 | Sindh Act No. XVI of 2025 2025-07-01 | As enacted — as published by the Provinc | no amendment recorded | — | — | — |
 | The Sindh Trusts (Amendment) Act, 2021 | Sindh Act No. VIII of 2021 2021-04-23 | As enacted — as published by the Provinc | no amendment recorded | — | — | — |
@@ -304,10 +309,10 @@ Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, 
 | The Stamp (Sindh Amendment) Act, 2020 | Sindh Act No. X of 2020 2020-07-07 | As enacted — as published by the Provinc | no amendment recorded | — | — | — |
 | The Stamp (Sindh Amendment) Act, 2023 | Sindh Act No. XXVI of 2023 2023-08-05 | As enacted — as published by the Provinc | no amendment recorded | — | — | — |
 | The Stamp (West Pakistan Amendment) Act, 1964 | W.P. Act II of 1964 1964-03-07 | As enacted — as published by the Governm | no amendment recorded | — | — | — |
-| The Stamp Act, 1899 (Balochistan edition, unofficial compilation) | Act II of 1899 1899-01-27 | Unofficial compilation up to the Balochi | amended | The Stamp (Balochistan Amendment) Ordinance, 1959 (West Pakistan Ordinance XLVI of 1959) (1959-08-15), The Stamp (West Pakistan Amendment) Act, 1964 (W.P. Act II of 1964) (1964-03-07), The Stamp (Balochistan Amendment) Ordinance, 1983 (Balochistan Ordinance XIV of 1983) (1983-09-04), The Stamp (Balochistan Amendment) Ordinance, 1985 (Balochistan Ordinance I of 1985) (1985-01-14), The Stamps (Balochistan Amendment) Ordinance, 2001 (Balochistan Ordinance IV of 2001) (2001-03-09), The Stamp (Balochistan Amendment) Ordinance, 2002 (Balochistan Ordinance III of 2002) (2002-03-04), The Stamp (Balochistan 2nd Amendment) Ordinance, 2002 (Balochistan Ordinance VIII of 2002) (2002-04-08), The Stamp (Balochistan Amendment) Act, 2006 (Balochistan Act II of 2006) (2006-11-13), The Balochistan Finance Act, 2018 (Balochistan Act VII of 2018) (2018-05-28), The Balochistan Finance Act, 2019 (Balochistan Act V of 2019) (2019-07-01) | — | — |
+| The Stamp Act, 1899 (Balochistan edition, unofficial compilation) | Act II of 1899 1899-01-27 | Unofficial compilation up to the Balochi | amended | The Stamp (Balochistan Amendment) Ordinance, 1959 (West Pakistan Ordinance XLVI of 1959) (1959-08-15), The Stamp (West Pakistan Amendment) Act, 1964 (W.P. Act II of 1964) (1964-03-07), The Stamp (Balochistan Amendment) Ordinance, 1983 (Balochistan Ordinance XIV of 1983) (1983-09-04), The Stamp (Balochistan Amendment) Ordinance, 1985 (Balochistan Ordinance I of 1985) (1985-01-14), The Balochistan Finance Act, 1994 (Balochistan Act IX of 1994) (1994-06-28), The Stamps (Balochistan Amendment) Ordinance, 2001 (Balochistan Ordinance IV of 2001) (2001-03-09), The Stamp (Balochistan Amendment) Ordinance, 2002 (Balochistan Ordinance III of 2002) (2002-03-04), The Stamp (Balochistan 2nd Amendment) Ordinance, 2002 (Balochistan Ordinance VIII of 2002) (2002-04-08), The Stamp (Balochistan Amendment) Act, 2006 (Balochistan Act II of 2006) (2006-11-13), The Balochistan Finance Act, 2018 (Balochistan Act VII of 2018) (2018-05-28), The Balochistan Finance Act, 2019 (Balochistan Act V of 2019) (2019-07-01), The Balochistan Finance Act, 2021 (Balochistan Act XXI of 2021) (2021-06-29) … +1 | — | — |
 | The Stamp Act, 1899 (Khyber Pakhtunkhwa edition) | Act II of 1899 1899-01-27 | As published on the KP Code, updated til | amended | Act XVIII of 1928 (1928), Act XXVI of 1951 (1955-10-14), Finance Act, 1952 (1955-10-14), Indian Stamp (Punjab Amendment) Act, 1922 (1955-10-14), Indian Stamp (Sind Amendment) Act, 1938 (1955-10-14), Ordinance XLVI of 1959 (1959), Act II of 1964 (1964), The West Pakistan Finance Act, 1965 (West Pakistan Act I of 1965) (1965-07-01), The West Pakistan Finance Ordinance, 1969 (West Pakistan Ordinance VII of 1969) (1969-06-20), The Khyber Pakhtunkhwa Finance Ordinance, 1980 (Khyber Pakhtunkhwa Ordinance IX of 1980) (1980-06-30), The Khyber Pakhtunkhwa Finance Act, 1994 (Khyber Pakhtunkhwa Act I of 1994) (1994-06-30), The Khyber Pakhtunkhwa Finance Act, 1995 (Khyber Pakhtunkhwa Act I of 1995) (1995-07-02) … +27 | — | — |
-| The Stamp Act, 1899 (Punjab edition) | Act II of 1899 1899-01-27 | As published on Punjab Laws Online (chec | amended | Stamp (Amendment) Act 2026 (Punjab Act XXIV of 2026) (2026) | — | — |
-| The Stamp Act, 1899 (Sindh edition) | Act II of 1899 1899-01-27 | As given in the 2026 printed edition, th | amended | The Sindh Finance Act, 2014 (Sindh Act No. XVII of 2014) (2014-07-08), The Sindh Finance (Amendment) Act, 2015 (Act XXV) (Sindh Act No. XXV of 2015) (2015-05-18), The Sindh Finance Act, 2015 (Sindh Act No. XXXVI of 2015) (2015-07-13), The Stamp (Sindh Amendment) Act, 2020 (Sindh Act No. X of 2020) (2020-07-07), The Stamp (Sindh Amendment) Act, 2023 (Sindh Act No. XXVI of 2023) (2023-08-05), The Sindh Finance Act, 2024 (Sindh Act No. II of 2024) (2024-07-01), The Sindh Finance Act, 2025 (Sindh Act No. XVI of 2025) (2025-07-01), Sindh Finance Act, 2006, Sindh Finance Act, 2024 | — | — |
+| The Stamp Act, 1899 (Punjab edition) | Act II of 1899 1899-01-27 | As published on Punjab Laws Online (chec | amended | Indian Stamp (Amendment) Act 1904 (XV of 1904) (1904), Indian Stamp (Amendment) Act 1904 (XVI of 1904) (1904), Indian Stamp (Amendment) Act 1906 (V of 1906) (1906), Indian Stamp (Amendment) Act 1910 (VI of 1910) (1910), Indian Stamp (Amendment) Act 1912 (I of 1912) (1912), Decentralization Act 1914 (IV of 1914) (1914), Repealing and Amending Act 1914 (X of 1914) (1914), Indian Finance Act 1927 (V of 1927) (1927), Repealing and Amending Act 1928 (XVIII of 1928) (1928), Federal Laws (Revision and Declaration) Act 1951 (XXVI of 1951) (1951), Stamp (West Pakistan Amendment) Ordinance 1959 (XLVI of 1959) (1959), Central Laws (Statute Reform) Ordinance 1960 (XXI of 1960) (1960) … +33 | — | — |
+| The Stamp Act, 1899 (Sindh edition) | Act II of 1899 1899-01-27 | As given in the 2026 printed edition, th | amended | The Sindh Finance Act, 2014 (Sindh Act No. XVII of 2014) (2014-07-08), The Sindh Finance (Amendment) Act, 2015 (Act XXV) (Sindh Act No. XXV of 2015) (2015-05-18), The Sindh Finance Act, 2015 (Sindh Act No. XXXVI of 2015) (2015-07-13), The Sindh Finance Act, 2019 (Sindh Act No. XII of 2019) (2019-07-05), The Stamp (Sindh Amendment) Act, 2020 (Sindh Act No. X of 2020) (2020-07-07), The Stamp (Sindh Amendment) Act, 2023 (Sindh Act No. XXVI of 2023) (2023-08-05), The Sindh Finance Act, 2024 (Sindh Act No. II of 2024) (2024-07-01), The Sindh Finance Act, 2025 (Sindh Act No. XVI of 2025) (2025-07-01), Sindh Finance Act, 2006, Sindh Finance Act, 2024 | — | — |
 | The Stamp Act, 1899 (federal edition) | Act II of 1899 1899-01-27 | As published on Pakistan Code (downloade | amended | Federal Laws (Revision and Declaration) Ordinance, 1981 (Ordinance No. XXVII of 1981) (1981), Finance Act, 2019 (Act No. V of 2019), as in force in the Islamabad Capital Territory (2019), Finance Act, 2021 (Act No. VIII of 2021) (2021), Finance Act, 2025 (Act No. XIX of 2025) (2025) | — | — |
 | The Stamp Act, 1899 in Balochistan: guide to the amendments | Act II of 1899 (as it applies in Balochistan) 1899-01-27 | Amending instruments in this library, up | no amendment recorded | — | — | — |
 | The Stamps (Balochistan Amendment) Ordinance, 2001 | Balochistan Ordinance IV of 2001 2001-03-09 | As enacted — as published on the Balochi | no amendment recorded | — | — | — |
