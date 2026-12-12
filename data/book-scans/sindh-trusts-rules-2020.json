@@ -1,0 +1,67 @@
+{
+ "id": "sindh-trusts-rules-2020",
+ "title": "The Sindh Trusts Rules, 2020",
+ "number": "No. SO I (Ind) Misc/1",
+ "type": "rules",
+ "unit": "Rule",
+ "aliases": [
+  "Sindh Trust Rules",
+  "Sindh Trust Rules 2020",
+  "Sindh Trusts Rules"
+ ],
+ "parent": "sindh-trusts-act-2020",
+ "enacted": "2020-10-01",
+ "pages": [
+  [
+   42,
+   54
+  ]
+ ],
+ "source": {
+  "name": "Government of Sindh, laws — Rules made under the Sindh Trusts Act, 2020, by the Government of Sindh (as amended by notification of 26 June 2023)",
+  "url": "https://www.pas.gov.pk/acts"
+ },
+ "amendedUpToLabel": "As given in the 2025 printed edition, including the notification of 26 June 2023",
+ "strip": [
+  "^THE SINDH TRUST RULES,? 2020$",
+  "^\\d{1,3}$"
+ ],
+ "caution": "Made under section 118 of the Sindh Trusts Act, 2020 (Karachi, 1 October 2020). The notification number is read by text recognition from the edition and should be confirmed. Footnotes giving the history of each amendment are not reproduced.",
+ "categories": [
+  "property"
+ ],
+ "scan": "~/Documents/Book scans/Sindh Trusts Act 2020 - English and Urdu Rules/Sindh Trust Act - 2020 [ENG].pdf",
+ "ocrDir": "~/Documents/Book scans/Sindh Trusts Act 2020 - English and Urdu Rules/_ocr text/Sindh Trusts Act 2020 - English and Urdu Rules - Sindh Trust Act - 2020 [ENG]",
+ "footnotes": true,
+ "headingPeriod": true,
+ "headingFixes": 999,
+ "group": "stamp-trusts",
+ "verification": {
+  "status": "verified",
+  "against": "a printed edition of the law (2025); the editor declared the text verified and current as stated in that edition on 12 December 2026 (not a line-by-line check)",
+  "verifiedBy": "Editor (declared reliable)",
+  "verifiedOn": "2026-12-12"
+ },
+ "preReplace": [
+  [
+   "\\(I\\)",
+   "(1)"
+  ],
+  [
+   "^(4\\. Documents to be presented to the )'IAssistant Director\\] for$",
+   "\\1[Assistant Director] for Registration.-"
+  ],
+  [
+   "^Registration\\. (The following documents should be submitted)",
+   "\\1"
+  ]
+ ],
+ "replace": [
+  [
+   "\\(I\\)",
+   "(1)"
+  ]
+ ],
+ "jurisdiction": "Sindh",
+ "editionNote": "From the 2025 Sindh trusts edition, including the notification of 26 June 2023."
+}

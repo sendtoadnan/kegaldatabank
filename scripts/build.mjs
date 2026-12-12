@@ -223,7 +223,7 @@ ${body}
 </main>
 <footer class="footer">
   <p><strong>Disclaimer.</strong> Reference text is provided for convenience. Always confirm against the official Gazette or the issuing authority before relying on it in advice, pleadings or filings. Each instrument shows its verification status.</p>
-  <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a> · <a href="${base}sources.html">Sources and checks</a></p>
+  <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a> · <a href="${base}property-valuation.html">Property valuation</a> · <a href="${base}sources.html">Sources and checks</a></p>
   <div class="read-progress" aria-hidden="true"></div>
   <a class="fab-top" href="#" aria-label="Back to top">↑</a>
 </footer>
@@ -643,12 +643,14 @@ ${body}
       act.number ? ['Number', e(act.number)] : null,
       ['Type', typeLabel(act.type)],
       ['Status', e(act.status.replace(/-/g, ' '))],
+      act.jurisdiction ? ['Applies in', e(act.jurisdiction)] : null,
+      act.editionNote ? ['Edition', e(act.editionNote)] : null,
       act.enacted ? ['Enacted / notified', e(act.enacted)] : null,
       ['Amended up to', act.amendedUpToLabel ? e(act.amendedUpToLabel) : 'Not stated'],
       parent ? ['Made under', `<a href="../${parent.id}/index.html">${e(parent.title)}</a>`] : null,
       alsoParents.length ? ['Continued under', alsoParents.map((p2) => `<a href="../${p2.id}/index.html">${e(p2.title)}</a>`).join(', ')] : null,
       searchTermsFor(act).length ? ['Also found by', `${searchTermsFor(act).map(e).join(' · ')} <a class="small" href="../../search-guide.html">Search guide</a>`] : null,
-      ['Source', `<a href="${e(act.source.url)}" rel="noopener" target="_blank">${e(act.source.name)}</a>`],
+      ['Source', act.source.url ? `<a href="${e(act.source.url)}" rel="noopener" target="_blank">${e(act.source.name)}</a>` : e(act.source.name)],
       pdf ? ['Official PDF', `<a href="${pdf}" target="_blank" rel="noopener">Open the source PDF</a>`] : null,
       hand
         ? ['Checked on regulator website', `${dateLabel(hand.date)}: ${hand.status === 'current' ? 'no newer edition listed' : '<strong>a newer edition is listed</strong>'} (“${e(hand.entry.listed)}”). ${evidenceLink(base, hand.screenshot, 'View screenshot')}`]
@@ -1127,7 +1129,7 @@ ${body}
     for (const g of JSON.parse(fs.readFileSync(path.join(dataDir || path.join(ROOT, 'data'), 'contents-groups.json'), 'utf8')).groups) for (const id of g.items) familyOf.set(id, byId.get(g.items[0]));
     for (const a of acts) {
       const parent = (a.parent ? byId.get(a.parent) : null) || (familyOf.get(a.id) && familyOf.get(a.id).id !== a.id ? familyOf.get(a.id) : null);
-      const common = { i: a.id, lt: a.title, pt: parent ? parent.title : '', al: (a.aliases || []).slice(0, 4).join(' '), ...(a.status === 'repealed' ? { st: 'r' } : {}) };
+      const common = { i: a.id, it: a.type === 'rules' ? 'rules' : a.type === 'regulations' ? 'regulations' : (a.type === 'act' || a.type === 'ordinance') ? 'law' : 'other', lt: a.title, pt: parent ? parent.title : '', al: (a.aliases || []).slice(0, 4).join(' '), ...(a.status === 'repealed' ? { st: 'r' } : {}) };
       (a.schedules || []).forEach((x, k) => {
         const m = SCH.exec(x.title || '');
         const ty = m ? (m[1] ? 'Schedule' : KIND[m[2].toUpperCase()]) : 'Schedule';
@@ -1192,7 +1194,7 @@ ${body}
     for (const m of extras.formMaps) {
       const act = byId.get(m.act);
       for (const f of m.forms) {
-        rows.push({ i: m.id, lt: m.instrument, pt: act ? act.title : '', al: '', ty: 'Form', no: String(f.form), nk: nkey(String(f.form)), t: `${f.title}${f.rule ? ` (rule ${f.rule})` : ''}${f.act2017.length ? ` — ${act ? act.title : 'Act'}, ${f.act2017.map((n) => 'section ' + displayNo(n)).join(', ')}` : ''}`.slice(0, 260), h: `acts/${m.act}/forms-${m.id}.html`, pg: 0, o: '', old: 1 });
+        rows.push({ i: m.id, it: 'rules', lt: m.instrument, pt: act ? act.title : '', al: '', ty: 'Form', no: String(f.form), nk: nkey(String(f.form)), t: `${f.title}${f.rule ? ` (rule ${f.rule})` : ''}${f.act2017.length ? ` — ${act ? act.title : 'Act'}, ${f.act2017.map((n) => 'section ' + displayNo(n)).join(', ')}` : ''}`.slice(0, 260), h: `acts/${m.act}/forms-${m.id}.html`, pg: 0, o: '', old: 1 });
       }
     }
     write('forms-index.json', JSON.stringify({ n: rows.length, rows }));
@@ -1223,6 +1225,9 @@ ${body}
           <ul id="ff-list" class="ff-list" role="listbox" aria-label="Matching forms" hidden></ul>
         </div>
         <div class="ff-types" role="group" aria-label="Kind"><button type="button" class="chip" data-ty="" aria-pressed="true">All</button><button type="button" class="chip" data-ty="Form" aria-pressed="false">Forms</button><button type="button" class="chip" data-ty="Annexure" aria-pressed="false">Annexures</button><button type="button" class="chip" data-ty="Schedule" aria-pressed="false">Schedules</button><button type="button" class="chip" data-ty="Appendix" aria-pressed="false">Appendices</button></div>
+        <div class="ff-types" role="group" aria-label="Kind of instrument"><button type="button" class="chip" data-it="" aria-pressed="true">All instruments</button><button type="button" class="chip" data-it="law" aria-pressed="false">Laws</button><button type="button" class="chip" data-it="rules" aria-pressed="false">Rules</button><button type="button" class="chip" data-it="regulations" aria-pressed="false">Regulations</button><button type="button" class="chip" data-it="other" aria-pressed="false">Other</button></div>
+        <label for="ff-law" class="ff-label small">Only forms of one law, rule or regulation</label>
+        <select id="ff-law" class="ff-law"><option value="">Any (all of them)</option></select>
         <p class="muted small" id="ff-count" aria-live="polite">Loading the list…</p>
       </div>
       <section id="ff-pick" class="ff-pick" aria-live="polite" hidden></section>
@@ -1514,7 +1519,7 @@ ${body}
           <td>${a.amendedUpToLabel ? e(a.amendedUpToLabel) : a.enacted ? `As enacted (${e(a.enacted)})` : 'Not stated'}</td>
           <td><span class="badge ${cls}">${label}</span>${latest}</td>
           <td>${verificationBadge(a)}</td>
-          <td><a href="${e(page)}" target="_blank" rel="noopener">${e(new URL(page).hostname.replace(/^www\./, ''))}</a></td>
+          <td>${page ? `<a href="${e(page)}" target="_blank" rel="noopener">${e(new URL(page).hostname.replace(/^www\./, ''))}</a>` : `<span class="muted small">Printed edition, no regulator page</span>`}</td>
         </tr>`;
       })
       .join('');
@@ -1682,7 +1687,7 @@ ${body}
     const nProv = (a) => a.parts.reduce((n, p) => n + p.sections.length, 0);
     const row = (a) => `<li class="idx-item" data-life="${lifeFacts(a.id)?.repealed ? 'repealed' : lifeFacts(a.id)?.nAmend ? 'amended' : 'current'}" data-q="${e((a.title + ' ' + (a.number || '') + ' ' + (a.aliases || []).join(' ')).toLowerCase())}">
         <a href="acts/${a.id}/index.html"><span class="idx-title">${e(a.title)}</span></a>
-        <span class="idx-meta">${a.number ? e(a.number) + ' · ' : ''}${e(typeLabel(a.type))}${lifeTags(a.id)}${a.pdfOnly || !nProv(a) ? ' · text in the official PDF' : ` · ${nProv(a)} ${a.unit.toLowerCase()}${nProv(a) === 1 ? '' : 's'}`}${a.amendedUpToLabel ? ' · ' + e(a.amendedUpToLabel) : ''}${a.verification.status === 'verified' ? ' <span class="badge ok">Checked</span>' : ''}</span>
+        <span class="idx-meta">${a.number ? e(a.number) + ' · ' : ''}${e(typeLabel(a.type))}${a.jurisdiction ? ' · ' + e(a.jurisdiction.replace(/ \(.*$/, '')) : ''}${lifeTags(a.id)}${a.pdfOnly || !nProv(a) ? ' · text in the official PDF' : ` · ${nProv(a)} ${a.unit.toLowerCase()}${nProv(a) === 1 ? '' : 's'}`}${a.amendedUpToLabel ? ' · ' + e(a.amendedUpToLabel) : ''}${a.verification.status === 'verified' ? ' <span class="badge ok">Checked</span>' : ''}</span>
         ${lifeFacts(a.id)?.repealed ? `<span class="idx-meta idx-life">${lifeLine(a.id, 'acts/')}</span>` : ''}
         ${a.id === 'companies-act-2017' ? '<span class="idx-meta"><a href="acts/companies-act-2017/related.html">Rules, regulations and notifications by section</a></span>' : ''}
       </li>`;
@@ -1953,6 +1958,42 @@ ${body}
       2
     )
   );
+
+  // ---------- property valuation: the FBR's valuation notifications (Income Tax Ordinance s.68(4)) by city, newest first ----------
+  {
+    const isVal = (r) => r.reg === 'fbr' && /valuation|revision of value|value of immovable|fair market value/i.test(r.title || '') && /propert|immovable|fair market value/i.test(r.title || '');
+    const cityOf = (t) => {
+      const m = /(?:propert(?:y|ies)\s*(?:of|in|at)|with respect to|,)\s*([A-Za-z][A-Za-z .'()-]{2,40})\s*\.?\s*$/i.exec((t || '').trim());
+      if (!m) return 'Not named in the title';
+      const c = m[1].trim().replace(/\s+/g, ' ');
+      const key = c.toLowerCase().replace(/[^a-z]/g, '');
+      const same = { abbotabad: 'Abbottabad', abbottabad: 'Abbottabad', bahawalnagar: 'Bahawalnagar', dikhan: 'Dera Ismail Khan', derraismailkhan: 'Dera Ismail Khan', deraismailkhan: 'Dera Ismail Khan', dgkhan: 'Dera Ghazi Khan', deraghazikhan: 'Dera Ghazi Khan', jehlum: 'Jhelum', jhelum: 'Jhelum', kassur: 'Kasur', kasur: 'Kasur', lasbela: 'Lasbela', lasbella: 'Lasbela', mandibahaudin: 'Mandi Bahauddin', mandibhauddin: 'Mandi Bahauddin', mandibahauddin: 'Mandi Bahauddin', nankanasahib: 'Nankana Sahib', rahimyarkhan: 'Rahim Yar Khan', rahimyarkhan2: 'Rahim Yar Khan', sarghoda: 'Sargodha', sargodha: 'Sargodha', kotlisattianurban: 'Kotli Sattian' };
+      if (same[key]) return same[key];
+      return c.toLowerCase().replace(/(^|[\s(-])([a-z])/g, (x, a, b) => a + b.toUpperCase());
+    };
+    const vrows = notifRows.filter(isVal);
+    const cities = new Map();
+    for (const r of vrows) { const c = cityOf(r.title); if (!cities.has(c)) cities.set(c, []); cities.get(c).push(r); }
+    const order = [...cities.keys()].sort((a, b) => (a === 'Not named in the title') - (b === 'Not named in the title') || a.localeCompare(b));
+    const li = (r) => `<li class="act-row"><span class="muted small">${e(r.date || '')}</span> ${r.no ? `<strong>S.R.O. ${e(r.no)}</strong> ` : ''}${r.url ? `<a href="${e(r.url)}" target="_blank" rel="noopener">${e(r.title)}</a>` : e(r.title)} <a class="small" href="notifications.html?q=${encodeURIComponent(r.no || r.title)}">In Notifications</a></li>`;
+    write(
+      'property-valuation.html',
+      layout({
+        title: `Property valuation tables — ${site.name}`,
+        description: 'The Federal Board of Revenue’s notified valuation of immovable property, city by city, with the notifications as the FBR published them.',
+        base: '',
+        page: 'property-valuation',
+        body: `
+  <section class="prose wide">
+    <h1>Property valuation tables</h1>
+    <p>The Federal Board of Revenue notifies the value of immovable property city by city under section 68(4) of the Income Tax Ordinance, 2001. Where a sale, purchase or transfer is made, these notified values are the ones the Income Tax Ordinance uses to find the fair market value. Provincial stamp duty and registration use the provinces' own valuation tables, which are separate: see the Stamp Act editions and rules in the <a href="contents.html">Index</a> (for example the Balochistan Stamp (Valuation Tables in respect of Land) Rules, 2013).</p>
+    <p class="muted small">${vrows.length} notifications in ${order.length} groups, newest first within each city. Each link opens the FBR's own PDF; the FBR changes its tables often, so check the latest date for your city and the FBR's list before relying on a value. These are not legal advice. A table that revises an earlier one names it: open the newest first.</p>
+    <p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button></p>
+    ${order.map((c) => `<details class="fold" data-fold="closed"><summary><h2 class="sched-h">${e(c)} <span class="muted small">(${cities.get(c).length})</span></h2></summary><ul class="act-list">${cities.get(c).map(li).join('')}</ul></details>`).join('')}
+  </section>`,
+      })
+    );
+  }
 
   // ---------- 404, robots.txt, sitemap.xml ----------
   write(

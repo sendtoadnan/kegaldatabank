@@ -1,18 +1,18 @@
 # Lifecycle of the laws, rules and regulations
 
-Made by `tools/lifecycle.py` on 2026-12-02 (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.
+Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.
 
 ## Summary
 
 | State | Instruments |
 |---|---|
-| no amendment recorded | 121 |
-| amended | 87 |
+| no amendment recorded | 140 |
+| amended | 89 |
 | repealed | 37 |
 
 | Issue | Instruments |
 |---|---|
-| edition-date-unknown | 53 |
+| edition-date-unknown | 74 |
 | amendments-pending | 8 |
 | unverified | 3 |
 
@@ -265,6 +265,27 @@ Made by `tools/lifecycle.py` on 2026-12-02 (shown on the site as the Inspector, 
 | Sukuk (Privately Placed) Regulations, 2017 | S.R.O. 836(I)/2017 2017-08-21 | 20 June 2026 (no later amendment recorde | no amendment recorded | — | — | — |
 | Suspicious Transaction and Currency Transaction Reporting Regulations, 2025 | Securities and Exchange Commission of Pakistan 2025-11-06 | As published on the FMU's website (23 No | no amendment recorded | — | — | — |
 | Takaful Rules, 2012 | S.R.O. 877(I)/2012 2012-07-16 | 22 October 2015 | amended | S.R.O. 1046(I)/2015 (2015-10-22) | — | — |
+| The Balochistan Finance Act, 2018 | Balochistan Act VII of 2018 2018-05-28 | As published by the Government of Baloch | no amendment recorded | — | — | — |
+| The Balochistan Finance Act, 2019 | Balochistan Act V of 2019 2019-07-01 | As published by the Government of Baloch | no amendment recorded | — | — | — |
+| The Balochistan Stamp (Valuation Tables in respect of Land) Rules, 2013 | Notification No. 90-Stamps/BOR, 5 March 2015 2015-03-05 | As published by the Government of Baloch | no amendment recorded | — | — | — |
+| The Khyber Pakhtunkhwa Finance Act, 2025 | Khyber Pakhtunkhwa Act No. XVIII of 2025 2025-07-01 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
+| The Punjab Trusts Act, 2020 | Act XXI of 2020 2020-09-10 | As published on Punjab Laws Online (chec | no amendment recorded | — | — | — |
+| The Sindh Finance (Amendment) Act, 2015 (Act XXV) | Sindh Act No. XXV of 2015 2015-05-18 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
+| The Sindh Finance Act, 2014 | Sindh Act No. XVII of 2014 2014-07-08 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
+| The Sindh Finance Act, 2015 | Sindh Act No. XXXVI of 2015 2015-07-13 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
+| The Sindh Finance Act, 2024 | Sindh Act No. II of 2024 2024-07-01 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
+| The Sindh Finance Act, 2025 | Sindh Act No. XVI of 2025 2025-07-01 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
+| The Sindh Trusts (Amendment) Act, 2021 | Sindh Act No. VIII of 2021 2021-04-23 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
+| The Sindh Trusts Act, 2020 | Sindh Act No. XXIX of 2020 2020-09-28 | As given in the 2025 printed edition, wi | no amendment recorded | — | — | — |
+| The Sindh Trusts Rules, 2020 | No. SO I (Ind) Misc/1 2020-10-01 | As given in the 2025 printed edition, in | no amendment recorded | — | — | — |
+| The Sindh e-Stamp Rules, 2020 | No. CIS/R&T-13-II(2019)/BOR/2020 2020-09-29 | As given in the 2026 printed edition | no amendment recorded | — | — | — |
+| The Stamp (Balochistan Amendment) Act, 2006 | Balochistan Act II of 2006 2006-11-13 | As published by the Government of Baloch | no amendment recorded | — | — | — |
+| The Stamp (Sindh Amendment) Act, 2020 | Sindh Act No. X of 2020 2020-07-07 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
+| The Stamp (Sindh Amendment) Act, 2023 | Sindh Act No. XXVI of 2023 2023-08-05 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
+| The Stamp (West Pakistan Amendment) Act, 1964 | W.P. Act II of 1964 1964-03-07 | As published by the Government of Baloch | no amendment recorded | — | — | — |
+| The Stamp Act, 1899 (Punjab edition) | Act II of 1899 1899-01-27 | As published on Punjab Laws Online (chec | no amendment recorded | — | — | — |
+| The Stamp Act, 1899 (Sindh edition) | Act II of 1899 1899-01-27 | As given in the 2026 printed edition, th | amended | Sindh Finance Act, 2006, Sindh Finance Act, 2024 | — | — |
+| The Trusts Act, 1882 | Act II of 1882 1882-01-13 | As given in the 2025 printed edition | amended | — | The Punjab Trusts Act, 2020 112 (part) | — |
 | Third Party Administrators for Health Insurance Regulations, 2014 | Securities and Exchange Commission of Pakistan 2014 | As published on SECP's website | no amendment recorded | — | — | — |
 | Third Schedule to the Companies Act, 2017 (Classification of Companies) | Updated to 29 December 2025 2017 | 29 December 2025 | no amendment recorded | — | — | — |
 | Tracking and Monitoring of Cargo Rules, 2012 | S.R.O. 413(I)/2012 2012-04-25 | As made (S.R.O. 413(I)/2012, 25 April 20 | repealed | 649(I)/2018 (2018-05-24), 542(I)/2020 (2020-06-08), 1224(I)/2020 (2020-11-13), 1317(I)/2020 (2020-12-07) |   | — |

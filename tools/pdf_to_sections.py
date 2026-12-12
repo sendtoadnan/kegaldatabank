@@ -142,7 +142,7 @@ while i < len(lines):
         return r
     if m and (m.group(2).isdigit() or re.fullmatch(r"[IVXLC]+", m.group(2).upper())):
         _n = int(m.group(2)) if m.group(2).isdigit() else _roman(m.group(2))
-        if not (last_part < _n <= last_part + 2) or re.search(r"\b(of|in|under|to) (these|this|the)\b", t, re.I): m = None
+        if not (last_part < _n <= last_part + 2) or (re.search(r"\b(of|in|under|to) (these|this|the)\b", t, re.I) and "\u2014" not in t): m = None
         else: last_part = _n
     elif m: m = None
     if m and (m.group(3) or nxt.isupper() or len(nxt) < 70) and len(t) < 90 and not t.rstrip().endswith((",", ";")):

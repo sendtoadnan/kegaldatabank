@@ -580,3 +580,4 @@ ol.tl { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 2px solid
 /* long unbroken text (a regulator's PDF address in a notice) must wrap, and must not stretch the text column past the screen */
 .act-layout > * { min-width: 0; }
 .notice, .meta dd, .caution, .prov-body { overflow-wrap: anywhere; }
+.ff-law { max-width: 100%; margin: 4px 0 8px; padding: 6px 8px; font: inherit; border: 1px solid var(--border, #c9c9c9); border-radius: 6px; background: var(--surface, #fff); color: inherit; }

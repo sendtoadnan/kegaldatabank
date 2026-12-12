@@ -7,7 +7,8 @@
   var BASE = document.body.dataset.base || '';
   var list = document.getElementById('ff-list'), count = document.getElementById('ff-count'), pick = document.getElementById('ff-pick');
   var results = document.getElementById('ff-results'), more = document.getElementById('ff-more');
-  var rows = [], shown = 40, kind = '', active = -1, options = [];
+  var rows = [], shown = 40, kind = '', itype = '', law = '', active = -1, options = [];
+  function filtered() { return !!(kind || itype || law); }
   var ROMAN = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10, xi: 11, xii: 12, xiii: 13, xiv: 14, xv: 15, xvi: 16, xvii: 17, xviii: 18, xix: 19, xx: 20 };
   var TYPEWORDS = { form: 'Form', forms: 'Form', annexure: 'Annexure', annex: 'Annexure', annexes: 'Annexure', annexures: 'Annexure', schedule: 'Schedule', schedules: 'Schedule', appendix: 'Appendix', appendices: 'Appendix' };
   var STOP = { of: 1, the: 1, in: 1, to: 1, a: 1, an: 1, and: 1, for: 1, no: 1, number: 1 };
@@ -36,6 +37,8 @@
   }
   function score(r, p) {
     if (kind && r.ty !== kind) return -1000;
+    if (itype && r.it !== itype) return -1000;
+    if (law && r.i !== law) return -1000;
     if (p.ty && !kind && r.ty !== p.ty) return -1000;
     var hay = r._h, s = 0, i;
     for (i = 0; i < p.words.length; i++) {
@@ -107,7 +110,7 @@
   }
   function renderResults(found, q) {
     var n = found.length;
-    count.textContent = q.trim() || kind ? n.toLocaleString('en') + ' match' + (n === 1 ? '' : 'es') + (n > shown ? ', showing the first ' + shown : '') : rows.length.toLocaleString('en') + ' forms, annexures, schedules and appendices: start typing to narrow them down.';
+    count.textContent = q.trim() || filtered() ? n.toLocaleString('en') + ' match' + (n === 1 ? '' : 'es') + (n > shown ? ', showing the first ' + shown : '') : rows.length.toLocaleString('en') + ' forms, annexures, schedules and appendices: start typing to narrow them down.';
     results.innerHTML = found.slice(0, shown).map(function (r, i) {
       return '<li class="ff-res"><div><strong>' + esc(label(r)) + '</strong> <span class="ff-t">' + esc(name(r).slice(0, 200)) + '</span>' + purpose(r) + '<br><span class="muted small">' + esc(lawLine(r)) + '</span>' + (r.st === 'r' ? '<br><span class="small"><span class="badge bad">Repealed</span> ' + (r.nw ? 'now <a href="' + link(r.nw.h) + '">' + esc(r.nw.l + ' — ' + r.nw.t) + '</a>' : r.rb ? 'replaced by the ' + esc(r.rb) : '') + '</span>' : '') + '</div><div class="ff-actions">' + actions(r) + '</div></li>';
     }).join('');
@@ -117,8 +120,8 @@
   var last = [];
   function run(fromTyping) {
     var q = input.value;
-    last = (q.trim() || kind) ? find(q) : [];
-    if (!q.trim() && !kind) { results.innerHTML = ''; count.textContent = rows.length.toLocaleString('en') + ' forms, annexures, schedules and appendices: start typing to narrow them down.'; more.hidden = true; }
+    last = (q.trim() || filtered()) ? find(q) : [];
+    if (!q.trim() && !filtered()) { results.innerHTML = ''; count.textContent = rows.length.toLocaleString('en') + ' forms, annexures, schedules and appendices: start typing to narrow them down.'; more.hidden = true; }
     else renderResults(last, q);
     if (fromTyping) renderOptions(last); else { list.hidden = true; input.setAttribute('aria-expanded', 'false'); }
     try { var u = new URL(location.href); if (q.trim()) u.searchParams.set('q', q.trim()); else u.searchParams.delete('q'); history.replaceState(null, '', u); } catch (e) {}
@@ -142,6 +145,23 @@
       shown = 40; run(false);
     });
   });
+  var lawSel = document.getElementById('ff-law');
+  function fillLaws() {
+    if (!lawSel) return;
+    var seen = {}, opts = [];
+    rows.forEach(function (r) { if ((!itype || r.it === itype) && !seen[r.i]) { seen[r.i] = 1; opts.push([r.lt, r.i]); } });
+    opts.sort(function (a, b) { return a[0].localeCompare(b[0]); });
+    if (law && !seen[law]) law = '';
+    lawSel.innerHTML = '<option value="">Any (all of them)</option>' + opts.map(function (o) { return '<option value="' + esc(o[1]) + '"' + (o[1] === law ? ' selected' : '') + '>' + esc(o[0]) + '</option>'; }).join('');
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.ff-types [data-it]'), function (b) {
+    b.addEventListener('click', function () {
+      itype = b.dataset.it;
+      Array.prototype.forEach.call(document.querySelectorAll('.ff-types [data-it]'), function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      fillLaws(); shown = 40; run(false);
+    });
+  });
+  if (lawSel) lawSel.addEventListener('change', function () { law = lawSel.value; shown = 40; run(false); });
   more.addEventListener('click', function () { shown += 80; renderResults(last, input.value); });
 
   // loading the list: spinner, busy flag and the top bar; a failure offers a retry
@@ -157,6 +177,7 @@
     // complete the form's number or name (the page keeps its own list below the box)
     (function (f) { if (window.LDBSuggest) f(window.LDBSuggest); else (window.LDBSuggestQ = window.LDBSuggestQ || []).push(f); })(function (S) { S.attachLocal(input, { panel: false, items: function () { var out = []; rows.forEach(function (r) { out.push({ t: label(r) }); var n = name(r).slice(0, 70); if (n && n !== r.t) out.push({ t: n }); }); return out; } }); });
     rows.forEach(function (r) { r._h = (r.ty + ' ' + r.no + ' ' + r.t + ' ' + r.lt + ' ' + r.pt + ' ' + r.al + ' ' + (r.pu || '')).toLowerCase(); });
+    fillLaws();
     var q0 = new URL(location.href).searchParams.get('q');
     if (q0) { input.value = q0; run(false); } else run(false);
   }).catch(function () {
