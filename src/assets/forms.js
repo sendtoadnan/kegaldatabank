@@ -145,14 +145,50 @@
       shown = 40; run(false);
     });
   });
-  var lawSel = document.getElementById('ff-law');
+  // searchable choice of one law, rule or regulation (type to narrow the list; arrows, Enter, Escape)
+  var lawIn = document.getElementById('ff-law'), lawList = document.getElementById('ff-law-list'), lawClear = document.getElementById('ff-law-clear');
+  var lawOpts = [], lawShown = [], lawAt = -1;
+  function lawTitle(id) { for (var k = 0; k < lawOpts.length; k++) if (lawOpts[k][1] === id) return lawOpts[k][0]; return ''; }
   function fillLaws() {
-    if (!lawSel) return;
-    var seen = {}, opts = [];
-    rows.forEach(function (r) { if ((!itype || r.it === itype) && !seen[r.i]) { seen[r.i] = 1; opts.push([r.lt, r.i]); } });
-    opts.sort(function (a, b) { return a[0].localeCompare(b[0]); });
+    if (!lawIn) return;
+    var seen = {}; lawOpts = [];
+    rows.forEach(function (r) { if ((!itype || r.it === itype) && !seen[r.i]) { seen[r.i] = 1; lawOpts.push([r.lt, r.i]); } });
+    lawOpts.sort(function (a, b) { return a[0].localeCompare(b[0]); });
     if (law && !seen[law]) law = '';
-    lawSel.innerHTML = '<option value="">Any (all of them)</option>' + opts.map(function (o) { return '<option value="' + esc(o[1]) + '"' + (o[1] === law ? ' selected' : '') + '>' + esc(o[0]) + '</option>'; }).join('');
+    lawIn.value = law ? lawTitle(law) : '';
+    if (lawClear) lawClear.hidden = !law;
+  }
+  function lawClose() { lawList.hidden = true; lawIn.setAttribute('aria-expanded', 'false'); lawAt = -1; }
+  function lawRender() {
+    var qs = lawIn.value.toLowerCase().split(/\s+/).filter(Boolean);
+    if (law && lawIn.value === lawTitle(law)) qs = [];
+    lawShown = [['Any (all of them)', '']].concat(lawOpts.filter(function (o) { var h = o[0].toLowerCase(); return qs.every(function (w) { return h.indexOf(w) > -1; }); }).slice(0, 80));
+    lawList.innerHTML = lawShown.map(function (o, k) { return '<li role="option" id="ff-law-o' + k + '" data-k="' + k + '"' + (o[1] === law ? ' aria-selected="true"' : '') + '><span class="ff-t">' + esc(o[0]) + '</span></li>'; }).join('') || '<li class="muted">No match</li>';
+    lawList.hidden = false; lawIn.setAttribute('aria-expanded', 'true'); lawAt = -1;
+  }
+  function lawPick(k) {
+    var o = lawShown[k]; if (!o) return;
+    law = o[1]; lawIn.value = law ? o[0] : ''; if (lawClear) lawClear.hidden = !law;
+    lawClose(); shown = 40; run(false);
+  }
+  function lawMove(d) {
+    var items = lawList.querySelectorAll('li[data-k]'); if (!items.length) return;
+    lawAt = (lawAt + d + items.length) % items.length;
+    Array.prototype.forEach.call(items, function (li, k) { li.classList.toggle('on', k === lawAt); });
+    items[lawAt].scrollIntoView({ block: 'nearest' }); lawIn.setAttribute('aria-activedescendant', items[lawAt].id);
+  }
+  if (lawIn) {
+    lawIn.addEventListener('focus', function () { lawIn.select(); lawRender(); });
+    lawIn.addEventListener('input', function () { lawRender(); if (!lawIn.value && law) { law = ''; if (lawClear) lawClear.hidden = true; shown = 40; run(false); } });
+    lawIn.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); if (lawList.hidden) lawRender(); lawMove(1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); lawMove(-1); }
+      else if (e.key === 'Enter') { if (!lawList.hidden) { e.preventDefault(); lawPick(lawAt > -1 ? lawAt : (lawShown.length === 2 ? 1 : 0)); } }
+      else if (e.key === 'Escape') { lawClose(); lawIn.value = law ? lawTitle(law) : ''; }
+    });
+    lawList.addEventListener('mousedown', function (e) { var li = e.target.closest('li[data-k]'); if (li) { e.preventDefault(); lawPick(+li.dataset.k); } });
+    lawIn.addEventListener('blur', function () { lawClose(); lawIn.value = law ? lawTitle(law) : ''; });
+    if (lawClear) lawClear.addEventListener('click', function () { law = ''; lawIn.value = ''; lawClear.hidden = true; shown = 40; run(false); lawIn.focus(); });
   }
   Array.prototype.forEach.call(document.querySelectorAll('.ff-types [data-it]'), function (b) {
     b.addEventListener('click', function () {
@@ -161,7 +197,6 @@
       fillLaws(); shown = 40; run(false);
     });
   });
-  if (lawSel) lawSel.addEventListener('change', function () { law = lawSel.value; shown = 40; run(false); });
   more.addEventListener('click', function () { shown += 80; renderResults(last, input.value); });
 
   // loading the list: spinner, busy flag and the top bar; a failure offers a retry

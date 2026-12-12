@@ -40,7 +40,8 @@ function renderParas(list, fmt) {
       else if (filled.length === 1 && cols > 1) body += `<tr class="tbl-title"><th colspan="${cols}" scope="colgroup">${fmt(filled[0], false)}</th></tr>`;
       else body += `<tr>${Array.from({ length: cols }, (_, i) => cell(r.row[i] || '', 'td')).join('')}</tr>`;
     }
-    const tbl = `<div class="tbl-wrap${cols > 6 ? ' tbl-wide' : ''}" role="region" aria-label="Table ${++tblSeq}" tabindex="0"><table>${head ? `<thead>${head}</thead>` : ''}<tbody>${body}</tbody></table></div>`;
+    const duty = rows.some((r) => r.head && r.row.some((c) => /^Proper stamp duty$/i.test(c.trim())));
+    const tbl = `<div class="tbl-wrap${cols > 6 ? ' tbl-wide' : ''}${duty ? ' tbl-duty' : ''}" role="region" aria-label="Table ${++tblSeq}" tabindex="0"><table>${head ? `<thead>${head}</thead>` : ''}<tbody>${body}</tbody></table></div>`;
     // Forms and returns printed as very wide tables are kept (and searchable) but folded away so the paragraphs read cleanly.
     out += cols > 9 ? `<details class="tbl-form"><summary>Form or statement layout (${cols} columns): show</summary>${tbl}</details>` : tbl;
     rows = [];
@@ -1227,7 +1228,7 @@ ${body}
         <div class="ff-types" role="group" aria-label="Kind"><button type="button" class="chip" data-ty="" aria-pressed="true">All</button><button type="button" class="chip" data-ty="Form" aria-pressed="false">Forms</button><button type="button" class="chip" data-ty="Annexure" aria-pressed="false">Annexures</button><button type="button" class="chip" data-ty="Schedule" aria-pressed="false">Schedules</button><button type="button" class="chip" data-ty="Appendix" aria-pressed="false">Appendices</button></div>
         <div class="ff-types" role="group" aria-label="Kind of instrument"><button type="button" class="chip" data-it="" aria-pressed="true">All instruments</button><button type="button" class="chip" data-it="law" aria-pressed="false">Laws</button><button type="button" class="chip" data-it="rules" aria-pressed="false">Rules</button><button type="button" class="chip" data-it="regulations" aria-pressed="false">Regulations</button><button type="button" class="chip" data-it="other" aria-pressed="false">Other</button></div>
         <label for="ff-law" class="ff-label small">Only forms of one law, rule or regulation</label>
-        <select id="ff-law" class="ff-law"><option value="">Any (all of them)</option></select>
+        <div class="ff-box ff-lawbox"><input id="ff-law" class="ff-law" type="text" role="combobox" aria-expanded="false" aria-controls="ff-law-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Search a law, rule or regulation (or leave empty for all)"><button type="button" class="ff-clear" id="ff-law-clear" aria-label="Show forms of all laws" hidden>&times;</button><ul id="ff-law-list" class="ff-list" role="listbox" aria-label="Laws, rules and regulations" hidden></ul></div>
         <p class="muted small" id="ff-count" aria-live="polite">Loading the list…</p>
       </div>
       <section id="ff-pick" class="ff-pick" aria-live="polite" hidden></section>

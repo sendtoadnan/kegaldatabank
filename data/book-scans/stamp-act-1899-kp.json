@@ -1,0 +1,48 @@
+{
+ "id": "stamp-act-1899-kp",
+ "title": "The Stamp Act, 1899 (Khyber Pakhtunkhwa edition)",
+ "number": "Act II of 1899",
+ "type": "act",
+ "unit": "Section",
+ "categories": [
+  "property"
+ ],
+ "aliases": [
+  "KP Stamp Act",
+  "Stamp Act Khyber Pakhtunkhwa",
+  "Stamp Act 1899 KPK",
+  "stamp duty KP",
+  "stamp duty Khyber Pakhtunkhwa"
+ ],
+ "enacted": "1899-01-27",
+ "source": {
+  "name": "Government of Khyber Pakhtunkhwa, Revenue and Estate Department",
+  "url": "https://revenue.kp.gov.pk/wp-content/uploads/2020/08/The-Stamp-Act-1899.pdf"
+ },
+ "amendedUpToLabel": "As published by the Khyber Pakhtunkhwa Revenue and Estate Department (file uploaded August 2020); later Finance Acts are listed in the notice on the page",
+ "jurisdiction": "Khyber Pakhtunkhwa",
+ "editionNote": "The Act as published by the Government of Khyber Pakhtunkhwa's Revenue and Estate Department. It was uploaded in 2020, so changes made by later Khyber Pakhtunkhwa Finance Acts (for example the Finance Act 2025, in this library) are not in this text.",
+ "scan": "~/Downloads/Official stamp laws/KP/KP - Stamp Act 1899 (Revenue Dept).pdf",
+ "textLayer": true,
+ "keepPdf": true,
+ "pages": [
+  [
+   7,
+   86
+  ]
+ ],
+ "footnotes": true,
+ "headingFixes": 0,
+ "group": "stamp-trusts",
+ "strip": [
+  "^\\d{1,3}\\s*\\|\\s*P\\s*a\\s*g\\s*e\\s*$",
+  "^THE STAMP ACT, 1899\\s*$",
+  "^\\d{1,3}\\s*$"
+ ],
+ "unglue": false,
+ "verification": {
+  "status": "unverified"
+ },
+ "caution": "Read page by page from the Khyber Pakhtunkhwa Revenue and Estate Department's own PDF (a 2020 upload with the marginal notes and the Schedule's columns printed apart): each PDF page is one reading unit and the Schedule's rates are not paired row by row, so use the PDF (linked) for the exact layout and check any rate against it. Changes made by later Khyber Pakhtunkhwa Finance Acts are not in this text.",
+ "officialLayout": true
+}

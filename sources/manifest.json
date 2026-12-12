@@ -7615,5 +7615,63 @@
       "page": "https://pas.gov.pk/acts",
       "manual": true
     }
+  },
+  {
+    "id": "stamp-act-1899-federal",
+    "title": "The Stamp Act, 1899 (federal edition)",
+    "number": "Act II of 1899",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "property"
+    ],
+    "aliases": [
+      "Federal Stamp Act",
+      "Stamp Act 1899 Federal",
+      "Stamp Act Islamabad",
+      "stamp duty federal",
+      "Stamp Act ICT"
+    ],
+    "source": {
+      "name": "Pakistan Code, Ministry of Law and Justice",
+      "url": "https://pakistancode.gov.pk/pdffiles/administrator999043d9ce6f33fcbb5ecd8a58f5c79d.pdf"
+    },
+    "amendedUpToLabel": "As published on Pakistan Code (downloaded 12 Dec 2026)",
+    "caution": "The footnotes giving the history of each amendment, printed under the text in the official copy, are not reproduced here; amended wording is shown in square brackets as printed. Schedule I is shown as a table: each duty is paired with its item by its position on the official PDF's page (a reading aid, not printed as a table), so check a rate against the PDF page (linked) before relying on it. Text taken from the text layer of the official PDF (linked), as printed, including its own typing slips. The Act is in its original Article numbering (Schedule I, Articles 1 to 65).",
+    "jurisdiction": "Federal (Islamabad Capital Territory and federal matters)",
+    "editionNote": "The Act as published on Pakistan Code, the Federal Government's own database of federal laws. Each province has its own edition: Punjab and Sindh are separate instruments here.",
+    "watch": {
+      "manual": true,
+      "note": "Read from a printed edition; no regulator page is watched."
+    }
+  },
+  {
+    "id": "stamp-act-1899-kp",
+    "title": "The Stamp Act, 1899 (Khyber Pakhtunkhwa edition)",
+    "number": "Act II of 1899",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "property"
+    ],
+    "aliases": [
+      "KP Stamp Act",
+      "Stamp Act Khyber Pakhtunkhwa",
+      "Stamp Act 1899 KPK",
+      "stamp duty KP",
+      "stamp duty Khyber Pakhtunkhwa"
+    ],
+    "source": {
+      "name": "Government of Khyber Pakhtunkhwa, Revenue and Estate Department",
+      "url": "https://revenue.kp.gov.pk/wp-content/uploads/2020/08/The-Stamp-Act-1899.pdf"
+    },
+    "amendedUpToLabel": "As published by the Khyber Pakhtunkhwa Revenue and Estate Department (file uploaded August 2020); later Finance Acts are listed in the notice on the page",
+    "caution": "Read page by page from the Khyber Pakhtunkhwa Revenue and Estate Department's own PDF (a 2020 upload with the marginal notes and the Schedule's columns printed apart): each PDF page is one reading unit and the Schedule's rates are not paired row by row, so use the PDF (linked) for the exact layout and check any rate against it. Changes made by later Khyber Pakhtunkhwa Finance Acts are not in this text.",
+    "jurisdiction": "Khyber Pakhtunkhwa",
+    "editionNote": "The Act as published by the Government of Khyber Pakhtunkhwa's Revenue and Estate Department. It was uploaded in 2020, so changes made by later Khyber Pakhtunkhwa Finance Acts (for example the Finance Act 2025, in this library) are not in this text.",
+    "watch": {
+      "manual": true,
+      "note": "Read from a printed edition; no regulator page is watched."
+    }
   }
 ]
