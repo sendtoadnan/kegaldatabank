@@ -6,14 +6,14 @@ Made by `tools/lifecycle.py` on 2026-12-13 (shown on the site as the Inspector, 
 
 | State | Instruments |
 |---|---|
-| no amendment recorded | 197 |
-| amended | 94 |
+| no amendment recorded | 254 |
+| amended | 95 |
 | repealed | 37 |
 
 | Issue | Instruments |
 |---|---|
-| edition-date-unknown | 66 |
-| unverified | 46 |
+| edition-date-unknown | 124 |
+| unverified | 104 |
 | amendments-pending | 8 |
 
 ## Instruments needing action
@@ -108,6 +108,7 @@ Made by `tools/lifecycle.py` on 2026-12-13 (shown on the site as the Inspector, 
 | Competition Commission (Extension in Exemption) Rules, 2007 | S.R.O. 401(I)/2008 2008-04-24 | 20 June 2026 (no later change recorded) | no amendment recorded | — | — | — |
 | Competition Commission Enquiry (Conduct of Investigating Officers) Rules, 2008 | S.R.O. 400(I)/2008 2008-04-24 | 20 June 2026 (no later change recorded) | no amendment recorded | — | — | — |
 | Competition Commission of Pakistan (Conduct of Business) Regulations, 2007 | S.R.O. 1191(I)/2007 2007-11-20 | As published on the Competition Commissi | amended | S.R.O. 1128(I)/2008 (2008-10-30), S.R.O. 1200(I)/2016 (2016-12-31) | — | — |
+| Complaint Resolution Procedure, 2003 |  2003 | As published by the regulator (downloade | no amendment recorded | — | — | — |
 | Copyright Ordinance, 1962 | Intellectual Property Organization of Pakistan 1962 | As published on IPO Pakistan's website ( | no amendment recorded | — | — | — |
 | Copyright Rules, 1967 | Intellectual Property Organization of Pakistan 1967 | As published on IPO Pakistan's website ( | no amendment recorded | — | — | — |
 | Corporate Rehabilitation Act, 2018 | Act No. IX of 2018 2018 | 20 June 2026 (no later amendment recorde | no amendment recorded | — | — | — |
@@ -184,7 +185,49 @@ Made by `tools/lifecycle.py` on 2026-12-13 (shown on the site as the Inspector, 
 | Modaraba Companies and Modaraba (Floatation and Control) Ordinance, 1980 | Ordinance No. XXXI of 1980 1980 | 2012 (as stated on the saved copy) | amended | Finance Act, 1999 | — | — |
 | Modaraba Companies and Modaraba Rules, 1981 | S.R.O. 83(I)/1981 1981-01-26 | Updated up to 15 February 2024 | amended | S.R.O. 231(I)/1987 (1987-03-26), S.R.O. 471(I)/2003 (2003-06-04), S.R.O. 388(I)/2009 (2009-05-12), S.R.O. 203(I)/2024 (2024-02-15) | — | — |
 | Modaraba Regulations, 2021 | S.R.O. 284(I)/2021 2021 | Updated till 24 January 2024 (SECP; S.R. | amended | S.R.O. 1547(I)/2022 (2022-08-15), S.R.O. 67(I)/2024 (2024-01-24) | — | — |
+| NEPRA (Alternative & Renewable Energy) Distributed Generation and Net Metering Regulations, 2015 | S.R.O. 892(I)/2015 2015 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Electric Power Procurement) Regulations 2022 | S.R.O. 2136(I)/2022 2022-12-06 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Electric Power Trader) Regulations, 2022 |  2022 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Fees Pertaining to Tariff Standards & Procedure) Regulations, 2002 |  2002-06-17 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Fees) Regulations, 2021 |  2021-06-02 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Fines) Rules, 2002 |  2002-01-19 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Import of Electric Power) Regulations, 2017 | S.R.O. 549(I)/2017 2017 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Interconnection for Renewable Generation Facilities) Regulations, 2015 |  2015 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Market Operator Registration, Standards and Procedure) Rules, 2015 |  2015-05-28 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Procedure for filing appeal before the Authority) Regulations, 2012 |  2012 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Resolution of Disputes between Independent Power Producers and other Licensees) Regulations, 2003 |  2003 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Review Procedure) Regulations, 2009 |  2009 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Security of Information Technology and Operational Technology) Regulations, 2022 |  2022-09-06 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Supply of Electric Power) Regulations, 2015 | S.R.O. 1134(I)/2015 2015 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Uniform System of Accounts) Regulations, 2022 | S.R.O. 631(I)/2022 2022 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Uniform System of Accounts) Rules, 2009 |  2009-08-25 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA (Wheeling of Electric Power) Regulations, 2016 | S.R.O. 549(I)/2016 2016 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Competitive Bidding Tariff (Approval Procedure) Regulations, 2008 |  2008-09-23 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Complaint Handling and Dispute Resolution (Procedure) Rules, 2015 |  2015 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Consumer Eligibility Criteria (Distribution Licensees) Regulations, 2022 | S.R.O. 448(I)/2022 2022-03-28 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Consumer Eligibility Criteria (Electric Power Suppliers) Regulations, 2022 | S.R.O. 447(I)/2022 2022-03-28 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Eligibility Criteria for Consumers of Distribution Companies, 2003 | S.R.O. 743(I)/2003 2003-07-26 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Fine Regulations 2021 | S.R.O. 1463(I)/2021 2021-11-12 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Interim Power Procurement (Procedure & Standards) Regulations, 2005 |  2005-03-16 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Licensing (Application, Modification, Extension and Cancellation) Procedure Regulations 2021 | S.R.O. 760(I)/2021 2021-06-17 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Licensing (Distribution) Regulations 2022 | S.R.O. 445(I)/2022 2022-03-28 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Licensing (Distribution) Rules, 1999 |  1999 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Licensing (Electric Power Supplier) Regulations, 2022 | S.R.O. 446(I)/2022 2022-03-28 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Licensing (Generation) Rules, 2000 |  2000-04-17 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Licensing (Microgrid) Regulations, 2022 | S.R.O. 994(I)/2022 2022-07-06 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Licensing (System Operator) Regulations, 2022 | S.R.O. 2051(I)/2022 2022-11-21 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Open Access (Interconnection and Wheeling of Electric Power) Regulations, 2022 |  2022-11-02 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Performance Standards (Distribution) Regulations, 2026 | S.R.O. 1430(I)/2026 2026-08-25 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Performance Standards (Distribution) Rules, 2005 |  2005-01-11 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Performance Standards (Generation) Rules, 2009 |  2009 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Performance Standards (Transmission) Rules, 2005 |  2005-11-15 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Prosumer Regulations 2026 | S.R.O. 251(I)/2026 2026 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Tariff Standards and Procedure Rules, 1998 |  1998 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| NEPRA Up-front Tariff (Approval & Procedure) Regulations, 2011 |  2011-08-11 | As published by the regulator (downloade | no amendment recorded | — | — | — |
 | National Accountability Ordinance, 1999 | Ordinance No. XVIII of 1999 1999-01-01 | As modified on 26 March 2010 | no amendment recorded | — | — | — |
+| National Electric Power Regulatory Authority (Concurrence) Regulations 2026 | S.R.O. 692(I)/2026 2026-04-27 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| National Electric Power Regulatory Authority (Technical Standards for Grid Connectivity) Regulations 2026 | S.R.O. 693(I)/2026 2026-04-27 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| Natural Gas (Well-head Price) Regulations, 2009 |  2009 | As published by the regulator (downloade | no amendment recorded | — | — | — |
 | Negotiable Instruments Act, 1881 | Act No. XXVI of 1881 1881-12-09 | Edition date not stated on the State Ban | no amendment recorded | — | — | — |
 | Non-Banking Finance Companies (Establishment and Regulation) Rules, 2003 | S.R.O. 310(I)/2003 2003-04-01 | 14 September 2023 | amended | S.R.O. 271(I)/2010 (2010-04-21), S.R.O. 570(I)/2012 (2012-05-25), S.R.O. 1002(I)/2015 (2015-10-15), S.R.O. 437(I)/2019 (2019-04-08), S.R.O. 1313(I)/2023 (2023-09-14) | — | — |
 | Non-Banking Finance Companies and Notified Entities Regulations, 2008 | S.R.O. 1203(I)/2008 2008-11-21 | 15 January 2026 | amended | S.R.O. 764(I)/2009 (2009-10-29), S.R.O. 944(I)/2009 (2009-10-29), S.R.O. 272(I)/2010 (2010-04-21), Amendments in Non Banking Finance Companies and Notified Entities Regulations 20 (2011-06-30), S.R.O. 814(I)/2011 (2011-09-05), S.R.O. 1160(I)/2015 (2015-11-25), S.R.O. 427(I)/2015 (2015-11-25), S.R.O. 789(I)/2016 (2016-08-23), S.R.O. 1179(I)/2016 (2016-12-28), S.R.O. 756(I)/2017 (2017-08-03), S.R.O. 1279(I)/2017 (2017-12-21), S.R.O. 1348(I)/2018 (2018-11-05) … +18 | — | — |
@@ -276,6 +319,12 @@ Made by `tools/lifecycle.py` on 2026-12-13 (shown on the site as the Inspector, 
 | The Balochistan Finance Act, 2026 | Balochistan Act XVI of 2026 2026-06-29 | As enacted — as published by the Governm | no amendment recorded | — | — | — |
 | The Balochistan Stamp (Valuation Tables in respect of Land) Rules, 2013 | Notification No. 90-Stamps/BOR, 5 March 2015 2015-03-05 | As published by the Government of Baloch | no amendment recorded | — | — | — |
 | The Balochistan e-Stamp Rules, 2021 | No. 90-Stamps/BOR of 2021 2022-03-28 | As published on the Balochistan Code (do | no amendment recorded | — | — | — |
+| The Eligibility Criteria (Distribution Licenses) Rules, 2023 | S.R.O. 1110(I)/2023 2023-09-04 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| The Eligibility Criteria (Electric Power Supplier License) Rules, 2023 | S.R.O. 1107(I)/2023 2023 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| The Eligibility Criteria (Electric power Trader Licences) Rules, 2023 | S.R.O. 1112(I)/2023 2023-09-04 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| The Eligibility Criteria (Market Operator License) Rules, 2023 | S.R.O. 1108(I)/2023 2023-09-04 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| The Eligibility Criteria (Transmission Licences) Rules, 2023 | S.R.O. 1111(I)/2023 2023-09-04 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| The Eligibilty Criteria (System Operator License) Rules, 2023 | S.R.O. 1109(I)/2023 2023 | As published by the regulator (downloade | no amendment recorded | — | — | — |
 | The Khyber Pakhtunkhwa Finance Act, 1994 | Khyber Pakhtunkhwa Act I of 1994 1994-06-30 | As enacted — as published on the KP Code | no amendment recorded | — | — | — |
 | The Khyber Pakhtunkhwa Finance Act, 1995 | Khyber Pakhtunkhwa Act I of 1995 1995-07-02 | As enacted — as published on the KP Code | no amendment recorded | — | — | — |
 | The Khyber Pakhtunkhwa Finance Act, 1997 | Khyber Pakhtunkhwa Act III of 1997 1997-07-07 | As enacted — as published on the KP Code | no amendment recorded | — | — | — |
@@ -291,9 +340,18 @@ Made by `tools/lifecycle.py` on 2026-12-13 (shown on the site as the Inspector, 
 | The Khyber Pakhtunkhwa Finance Ordinance, 1980 | Khyber Pakhtunkhwa Ordinance IX of 1980 1980-06-30 | As enacted — as published on the KP Code | no amendment recorded | — | — | — |
 | The Khyber Pakhtunkhwa Finance Ordinance, 2000 | Khyber Pakhtunkhwa Ordinance II of 2000 2000-06-27 | As enacted — as published on the KP Code | no amendment recorded | — | — | — |
 | The Khyber Pakhtunkhwa Finance Ordinance, 2002 | Khyber Pakhtunkhwa Ordinance XXIII of 2002 2002-06-29 | As enacted — as published on the KP Code | no amendment recorded | — | — | — |
+| The Oil & Gas Regulatory Authority's (Procedure for Appeals) Regulations, 2024 |  2024-03-04 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| The Oil and Gas Regulatory Authority Ordinance, 2002 | Ordinance XVII of 2002 2002 | OGRA's copy, amended up to 5 March 2022  | no amendment recorded | — | — | — |
+| The Pakistan Telecommunication (Re-organization) Act, 1996 | Act XVII of 1996 1996 | PTA's copy, amended up to 2024 (download | no amendment recorded | — | — | — |
+| The Pakistan Telecommunication Appellate Tribunal Act, 2024 |  2024 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| The Prevention of Electronic Crimes (Amendment) Act, 2023 |  2023 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| The Prevention of Electronic Crimes (Amendment) Act, 2025 | Act No. II of 2025 2025-01-29 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| The Prevention of Electronic Crimes Act, 2016 | Act XL of 2016 2016 | As published by the regulator (downloade | amended | The Prevention of Electronic Crimes (Amendment) Act, 2025 (Act No. II of 2025) (2025-01-29), The Prevention of Electronic Crimes (Amendment) Act, 2023 () | — | — |
 | The Punjab Stamp Rules, 1934 | No. 998-E and S, 14 February 1934 1934-02-14 | As published in the Punjab Digital Libra | no amendment recorded | — | — | — |
 | The Punjab Stamp Rules, 1934 (as applied in Khyber Pakhtunkhwa) | No. 998-E and S, 14 February 1934 1934-02-14 | As published on the KP Code (downloaded  | no amendment recorded | — | — | — |
 | The Punjab Trusts Act, 2020 | Act XXI of 2020 2020-09-10 | As published on Punjab Laws Online (chec | no amendment recorded | — | — | — |
+| The Registration (Manner And Conditions For Entities Providing Electric Power Services) Rules, 2023 |  2023-09-04 | As published by the regulator (downloade | no amendment recorded | — | — | — |
+| The Regulation of Generation, Transmission and Distribution of Electric Power Act, 1997 (NEPRA Act) |  1997-12-13 | NEPRA's updated copy, all amendments inc | no amendment recorded | — | — | — |
 | The Sind Finance Act, 1975 | Sindh Act No. XV of 1975 1975-06-28 | As enacted — Sindh Government Gazette, a | no amendment recorded | — | — | — |
 | The Sind Finance Act, 1977 | Sindh Act No. VII of 1977 1977-06-29 | As enacted — Sindh Government Gazette, a | no amendment recorded | — | — | — |
 | The Sind Finance Act, 1986 | Sindh Act No. III of 1986 1986-06-30 | As enacted — Sindh Government Gazette, a | no amendment recorded | — | — | — |

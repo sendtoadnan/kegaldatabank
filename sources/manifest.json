@@ -9226,5 +9226,1501 @@
       "page": "https://pas.gov.pk/acts",
       "manual": true
     }
+  },
+  {
+    "id": "nepra-act-1997",
+    "file": "nepra-act-1997.pdf",
+    "title": "The Regulation of Generation, Transmission and Distribution of Electric Power Act, 1997 (NEPRA Act)",
+    "number": "",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [
+      "NEPRA Act",
+      "NEPRA Act 1997",
+      "Electric Power Act"
+    ],
+    "enacted": "1997-12-13",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/1-Act/2022/1.%20%5BUpdated%5D%20NEPRA%20Act%20All%20Amendments%20incorporated%20upto%20december%202021.pdf"
+    },
+    "amendedUpToLabel": "NEPRA's updated copy, all amendments incorporated up to December 2021 (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "NEPRA's own updated copy of the Act with all amendments incorporated up to December 2021 (NEPRA's page also lists the amending Acts of 2011, 2018 and 2021).",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-tariff-standards-and-procedure-rules-1998",
+    "file": "nepra-tariff-standards-and-procedure-rules-1998.pdf",
+    "title": "NEPRA Tariff Standards and Procedure Rules, 1998",
+    "number": "",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.1%20NEPRA%20Tariff%20Standards%20and%20Procedure%20Rules%2C%201998/NEPRA%20%28Tariff%20Standards%20and%20Procedure%29%20Rules%201998%20along%20with%20all%20amendments.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.1); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-licensing-distribution-rules-1999",
+    "file": "nepra-licensing-distribution-rules-1999.pdf",
+    "title": "NEPRA Licensing (Distribution) Rules, 1999",
+    "number": "",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.2%20NEPRA%20Licensing%20%28Distribution%29%20Rules%2C%201999/Licensing%20%28Distribution%29%20Rules%201999.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.2); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-licensing-generation-rules-2000",
+    "file": "nepra-licensing-generation-rules-2000.pdf",
+    "title": "NEPRA Licensing (Generation) Rules, 2000",
+    "number": "",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2000-04-17",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.3%20NEPRA%20Licensing%20%28Generation%29%20Rules%2C%202000/Licensing%20%28Generation%29%20Rules%202000.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.3); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-fines-rules-2002",
+    "file": "nepra-fines-rules-2002.pdf",
+    "title": "NEPRA (Fines) Rules, 2002",
+    "number": "",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2002-01-19",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.5%20NEPRA%20%28Fines%29%20Rules%2C%202002/Fines%20Rules%202002.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.5); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-performance-standards-distribution-rules-2005",
+    "file": "nepra-performance-standards-distribution-rules-2005.pdf",
+    "title": "NEPRA Performance Standards (Distribution) Rules, 2005",
+    "number": "",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2005-01-11",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.6%20NEPRA%20Performance%20Standards%20%28Distribution%29%20Rules%2C%202005/NEPRA%20Performance%20Standards%20%28Distribution%29%20Rules%202005%20along%20with%20amendments.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.6); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-performance-standards-transmission-rules-2005",
+    "file": "nepra-performance-standards-transmission-rules-2005.pdf",
+    "title": "NEPRA Performance Standards (Transmission) Rules, 2005",
+    "number": "",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2005-11-15",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.7%20NEPRA%20Performance%20Standards%20%28Transmission%29%20Rules%2C%202005/Performance%20Standards%20%28Transmission%29%20Rules%202005.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.7); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-performance-standards-generation-rules-2009",
+    "file": "nepra-performance-standards-generation-rules-2009.pdf",
+    "title": "NEPRA Performance Standards (Generation) Rules, 2009",
+    "number": "",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.8%20NEPRA%20Performance%20Standards%20%28Generation%29%20Rules%2C%202009/Performance%20Standards%20%28Generation%29%20Rules%202009%20-%20SRO%201005-I-2009.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.8); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-uniform-system-of-accounts-rules-2009",
+    "file": "nepra-uniform-system-of-accounts-rules-2009.pdf",
+    "title": "NEPRA (Uniform System of Accounts) Rules, 2009",
+    "number": "",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2009-08-25",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.9%20NEPRA%20%28Uniform%20System%20of%20Accounts%29%20Rules%2C%202009/NEPRA%20Uniform%20System%20of%20Accounts%20Rules%202009.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.9); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-market-operator-registration-standards-and-procedure-rules-2015",
+    "file": "nepra-market-operator-registration-standards-and-procedure-rules-2015.pdf",
+    "title": "NEPRA (Market Operator Registration, Standards and Procedure) Rules, 2015",
+    "number": "",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2015-05-28",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.10%20NEPRA%20%28Market%20Operator%20Registration%2C%20Standards%20and%20Procedure%29%20Rules%2C%20%202015/Market%20operator%20Registration%2C%20Standards%20and%20Procedure%20Rules%2C2015.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.10); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-complaint-handling-and-dispute-resolution-procedure-rules-2015",
+    "file": "nepra-complaint-handling-and-dispute-resolution-procedure-rules-2015.pdf",
+    "title": "NEPRA Complaint Handling and Dispute Resolution (Procedure) Rules, 2015",
+    "number": "",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.11%20NEPRA%20Complaint%20Handling%20and%20Dispute%20Resolution%20%28Procedure%29%20Rules%2C%202015/NEPRA%27s%20Compalint%20Handling%20and%20Dispute%20Resolution%20%28Procedure%29%20Rules%202105.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.11); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-the-eligibility-criteria-distribution-licenses-rules-2023",
+    "file": "nepra-the-eligibility-criteria-distribution-licenses-rules-2023.pdf",
+    "title": "The Eligibility Criteria (Distribution Licenses) Rules, 2023",
+    "number": "S.R.O. 1110(I)/2023",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2023-09-04",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.13%20NEPRA%20The%20Eligibility%20Criteria%20%28Distribution%20Licenses%29%20Rules%2C%202023/The%20Eligibility%20Criteria%20%28Distribution%20Licenses%29%20Rules%2C%202023%20%28SRO%201110%28I%29-2023%29.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.13); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-the-eligibility-criteria-electric-power-supplier-license-rules-2023",
+    "file": "nepra-the-eligibility-criteria-electric-power-supplier-license-rules-2023.pdf",
+    "title": "The Eligibility Criteria (Electric Power Supplier License) Rules, 2023",
+    "number": "S.R.O. 1107(I)/2023",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.14%20NEPRA%20The%20Eligibility%20Criteria%20%28Electric%20Power%20Supplier%20License%29%20Rules%2C%202023/The%20Eligibility%20Criteria%20%28Electric%20Power%20Supplier%20License%29%20Rules%2C%202023%20%28SRO%201107%28I%29-2023%29.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.14); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-eligibility-criteria-electric-power-trader-licences-rules-2023",
+    "file": "nepra-eligibility-criteria-electric-power-trader-licences-rules-2023.pdf",
+    "title": "The Eligibility Criteria (Electric power Trader Licences) Rules, 2023",
+    "number": "S.R.O. 1112(I)/2023",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2023-09-04",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.15%20The%20Eligibility%20Criteria%20%28Electric%20power%20Trader%20Licences%29%20Rules%2C%202023/The%20Eligibility%20Criteria%20%28Electric%20power%20Trader%20Licences%29%20Rules%2C%202023%20%28SRO%201112%28I%29-2023%29.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.15); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-eligibility-criteria-market-operator-license-rules-2023",
+    "file": "nepra-eligibility-criteria-market-operator-license-rules-2023.pdf",
+    "title": "The Eligibility Criteria (Market Operator License) Rules, 2023",
+    "number": "S.R.O. 1108(I)/2023",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2023-09-04",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.16%20The%20Eligibility%20Criteria%20%28Market%20Operator%20License%29%20Rules%2C%202023/The%20Eligibility%20Criteria%20%28Market%20Operator%20License%29%20Rules%2C%202023%20%28SRO%201108%28I%29-2023.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.16); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-eligibility-criteria-transmission-licences-rules-2023",
+    "file": "nepra-eligibility-criteria-transmission-licences-rules-2023.pdf",
+    "title": "The Eligibility Criteria (Transmission Licences) Rules, 2023",
+    "number": "S.R.O. 1111(I)/2023",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2023-09-04",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.17%20The%20Eligibility%20Criteria%20%28Transmission%20Licences%29%20Rules%2C%202023/The%20Eligibility%20Criteria%20%28Transmission%20Licences%29%20Rules%2C%202023%20%28SRO%201111%28I%29-2023%29.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.17); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-eligibilty-criteria-system-operator-license-rules-2023",
+    "file": "nepra-eligibilty-criteria-system-operator-license-rules-2023.pdf",
+    "title": "The Eligibilty Criteria (System Operator License) Rules, 2023",
+    "number": "S.R.O. 1109(I)/2023",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.18%20The%20Eligibilty%20Criteria%20%28System%20Operator%20License%29%20Rules%2C%202023/The%20Eligibilty%20Criteria%20%28System%20Operator%20License%29%20Rules%2C%202023%20%28SRO%201109%28I%29-2023%29.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.18); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-registration-manner-and-conditions-for-entities-providing-electric-power-services-ru",
+    "file": "nepra-registration-manner-and-conditions-for-entities-providing-electric-power-services-ru.pdf",
+    "title": "The Registration (Manner And Conditions For Entities Providing Electric Power Services) Rules, 2023",
+    "number": "",
+    "type": "rules",
+    "unit": "Rule",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2023-09-04",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/2-Rules/2.19%20The%20Registration%20%28Manner%20And%20Conditions%20For%20Entities%20Providing%20Electric%20Power%20Services%29%20Rules%2C%202023/The%20Registration%20%28Manner%20And%20Conditions%20For%20Entities%20Providing%20Electric%20Power%20Services%29%20Rules%2C%202023.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 2.19); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-fees-regulations-2021",
+    "file": "nepra-fees-regulations-2021.pdf",
+    "title": "NEPRA (Fees) Regulations, 2021",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2021-06-02",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.19%20NEPRA%20Fees%20Regulations%202021/D-27947-A%20SRO%20660%2002-06-2021.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.19); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-fees-pertaining-to-tariff-standards-procedure-regulations-2002",
+    "file": "nepra-fees-pertaining-to-tariff-standards-procedure-regulations-2002.pdf",
+    "title": "NEPRA (Fees Pertaining to Tariff Standards & Procedure) Regulations, 2002",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2002-06-17",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.2%20NEPRA%20%28Fees%20Pertaining%20to%20Tariff%20Standards%20%26%20Procedure%29%20Regulations%2C%202002/NEPRA%20%28Fees%20pertaining%20to%20Tariff%20Standards%20and%20Procedure%29%20Regulations%202002%20along%20with%20all%20amendments.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.2); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-consumer-eligibility-criteria-2003",
+    "file": "nepra-consumer-eligibility-criteria-2003.pdf",
+    "title": "NEPRA Eligibility Criteria for Consumers of Distribution Companies, 2003",
+    "number": "S.R.O. 743(I)/2003",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2003-07-26",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.3%20NEPRA%20Consumer%20Eligibility%20Criteria%202003/NEPRA%20Eligibility%20Criteria%20for%20Consumer%20of%20Distribution%20Companies%20Regulations%202003%20along%20with%20all%20amendments.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.3); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-resolution-of-disputes-between-independent-power-producers-and-other-licensees-regul",
+    "file": "nepra-resolution-of-disputes-between-independent-power-producers-and-other-licensees-regul.pdf",
+    "title": "NEPRA (Resolution of Disputes between Independent Power Producers and other Licensees) Regulations, 2003",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.4%20NEPRA%20%28Resolution%20of%20Disputes%20between%20Independent%20Power%20Producers%20and%20other%20Licensees%29%20Regulations%2C%202003/Resolution%20of%20Disputes%2C%202003.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.4); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-interim-power-procurement-procedure-standards-regulations-2005",
+    "file": "nepra-interim-power-procurement-procedure-standards-regulations-2005.pdf",
+    "title": "NEPRA Interim Power Procurement (Procedure & Standards) Regulations, 2005",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2005-03-16",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.6%20NEPRA%20Interim%20Power%20Procurement%20%28Procedure%20%26%20Standards%29%20Regulations%2C%202005/NEPRA%20Interim%20Power%20Procurement%20%28Procedure%20and%20Standards%29%20Regulations%202005%20along%20with%20all%20amendments.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.6); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-competitive-bidding-tariff-approval-procedure-regulations-2008",
+    "file": "nepra-competitive-bidding-tariff-approval-procedure-regulations-2008.pdf",
+    "title": "NEPRA Competitive Bidding Tariff (Approval Procedure) Regulations, 2008",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2008-09-23",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.7%20NEPRA%20Competitive%20Bidding%20Tariff%20%28Approval%20Procedure%29%20Regulations%2C%202008/NEPRA%20Competitive%20Bidding%20Tariff%20Regulations%202008%20along%20with%20amendments.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.7); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-review-procedure-regulations-2009",
+    "file": "nepra-review-procedure-regulations-2009.pdf",
+    "title": "NEPRA (Review Procedure) Regulations, 2009",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.8%20NEPRA%20%28Review%20Procedure%29%20Regulations%2C%202009/SRO%201144-1-2009%20Review%20Procedure%20Regs%202009.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.8); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-up-front-tariff-approval-procedure-regulations-2011",
+    "file": "nepra-up-front-tariff-approval-procedure-regulations-2011.pdf",
+    "title": "NEPRA Up-front Tariff (Approval & Procedure) Regulations, 2011",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2011-08-11",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.10%20NEPRA%20Up-front%20Tariff%20%28Approval%20%26%20Procedure%29%20Regulations%2C%202011/NEPRA%20Up-front%20Tariff%20%28Approval%20%20Procedure%29%20Regulations%202011%20along%20with%20all%20amendments.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.10); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-procedure-for-filing-appeal-before-the-authority-regulations-2012",
+    "file": "nepra-procedure-for-filing-appeal-before-the-authority-regulations-2012.pdf",
+    "title": "NEPRA (Procedure for filing appeal before the Authority) Regulations, 2012",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.11%20NEPRA%20%28Procedure%20for%20filing%20appeal%20before%20the%20Authority%29%20Regulations%2C%202012/Notification%20NEPRA%20Procedure%20for%20Filing%20of%20Appeal%20Regulations%202012.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.11); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-alternative-renewable-energy-distributed-generation-and-net-metering-regulations-201",
+    "file": "nepra-alternative-renewable-energy-distributed-generation-and-net-metering-regulations-201.pdf",
+    "title": "NEPRA (Alternative & Renewable Energy) Distributed Generation and Net Metering Regulations, 2015",
+    "number": "S.R.O. 892(I)/2015",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.13%20NEPRA%20%28Alternative%20%26%20Renewable%20Energy%29%20Distributed%20Generation%20and%20Net%20Metering%20Regulations%2C%202015/NOTIFICATION%20SRO%20892%20-2015.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.13); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-supply-of-electric-power-regulations-2015",
+    "file": "nepra-supply-of-electric-power-regulations-2015.pdf",
+    "title": "NEPRA (Supply of Electric Power) Regulations, 2015",
+    "number": "S.R.O. 1134(I)/2015",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.14%20NEPRA%20%28Supply%20of%20Electric%20Power%29%20Regulations%2C%202015/SRO%201134%28I%292015%20Nepra%20Supply%20of%20Electric%20Power%20Regulations%202015.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.14); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-interconnection-regulations",
+    "file": "nepra-interconnection-regulations.pdf",
+    "title": "NEPRA (Interconnection for Renewable Generation Facilities) Regulations, 2015",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.15%20Interconnection/NOTIFICATION%20S.R.O%201266.%202015.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.15); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-wheeling-of-electric-power-regulations",
+    "file": "nepra-wheeling-of-electric-power-regulations.pdf",
+    "title": "NEPRA (Wheeling of Electric Power) Regulations, 2016",
+    "number": "S.R.O. 549(I)/2016",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.16%20NEPRA%20%20Wheeling%20of%20Electric%20Power%20Regulations/SRO%20549%28I%292016.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.16); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-import-of-electric-power-regulations",
+    "file": "nepra-import-of-electric-power-regulations.pdf",
+    "title": "NEPRA (Import of Electric Power) Regulations, 2017",
+    "number": "S.R.O. 549(I)/2017",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.17%20IMPORT%20OF%20ELECTRIC%20POWER/Notification%20%28SRO%20549%28I%292017%29%20Import%20Electric%20Power%20Regulations%2C%202017.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.17); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-licensing-application-modification-extension-and-cancellation-procedure-regulations",
+    "file": "nepra-licensing-application-modification-extension-and-cancellation-procedure-regulations.pdf",
+    "title": "NEPRA Licensing (Application, Modification, Extension and Cancellation) Procedure Regulations 2021",
+    "number": "S.R.O. 760(I)/2021",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2021-06-17",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.18%20NEPRA%20Licensing%20%28Application%2C%20Modification%2C%20Extension%20and%20Cancellation%29%20Procedure%20Regulations%202021/S.R.O%20760%20%28I%29-2021%2017-06-2021.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.18); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-fine-regulations-2021",
+    "file": "nepra-fine-regulations-2021.pdf",
+    "title": "NEPRA Fine Regulations 2021",
+    "number": "S.R.O. 1463(I)/2021",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2021-11-12",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.21%20NEPRA%20Fine%20Regulations%202021/SRO%201463%20%28I%29-21%2012-11-2021.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.21); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-licensing-distribution-regulations-2022",
+    "file": "nepra-licensing-distribution-regulations-2022.pdf",
+    "title": "NEPRA Licensing (Distribution) Regulations 2022",
+    "number": "S.R.O. 445(I)/2022",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2022-03-28",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.22%20NEPRA%20Licensing%20%28Distribution%29%20Regulations%202022/S.R.O%20445%28I%292022%20dated%2028-03-2022.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.22); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-licensing-electric-power-supplier-regulations-2022",
+    "file": "nepra-licensing-electric-power-supplier-regulations-2022.pdf",
+    "title": "NEPRA Licensing (Electric Power Supplier) Regulations, 2022",
+    "number": "S.R.O. 446(I)/2022",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2022-03-28",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.23%20NEPRA%20Licensing%20%28Electric%20Power%20Supplier%29%20Regulations%2C%202022/S.R.O%20446%28I%292022%20dated%2028-03-2022.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.23); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-consumer-eligibility-criteria-electric-power-suppliers-regulations-2022",
+    "file": "nepra-consumer-eligibility-criteria-electric-power-suppliers-regulations-2022.pdf",
+    "title": "NEPRA Consumer Eligibility Criteria (Electric Power Suppliers) Regulations, 2022",
+    "number": "S.R.O. 447(I)/2022",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2022-03-28",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.24%20%20Consumer%20Eligibility%20Criteria%20%28Electric%20Power%20Suppliers%29%20Regulations%2C%202022/S.R.O%20447%28I%292022%20dated%2028-03-2022-.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.24); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-consumer-eligibility-criteria-distribution-licensees-regulations-2022",
+    "file": "nepra-consumer-eligibility-criteria-distribution-licensees-regulations-2022.pdf",
+    "title": "NEPRA Consumer Eligibility Criteria (Distribution Licensees) Regulations, 2022",
+    "number": "S.R.O. 448(I)/2022",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2022-03-28",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.25%20NEPRA%20Consumer%20Eligibility%20Criteria%20%28Distribution%20Licensees%29%20Regulations%2C%202022/S.R.O%20448%28I%292022%20dated%2028-03-2022.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.25); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-usoa-regulations",
+    "file": "nepra-usoa-regulations.pdf",
+    "title": "NEPRA (Uniform System of Accounts) Regulations, 2022",
+    "number": "S.R.O. 631(I)/2022",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.27%20USOA%20Regulations/S.R.O%20631%202022%20dated%2013%20May%202022.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.27); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-electric-power-trader-regulations-2022",
+    "file": "nepra-electric-power-trader-regulations-2022.pdf",
+    "title": "NEPRA (Electric Power Trader) Regulations, 2022",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.28%20NEPRA%20%28Electric%20Power%20Trader%29%20Regulations%2C%202022/NEPRA%20%28EPT%29%20Regulations.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.28); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-microgrid-2022-regulations",
+    "file": "nepra-microgrid-2022-regulations.pdf",
+    "title": "NEPRA Licensing (Microgrid) Regulations, 2022",
+    "number": "S.R.O. 994(I)/2022",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2022-07-06",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.29%20NEPRA%20Microgrid%202022%20Regulations/S.R.O%20994%20%28I%29-2022%20dated%2006-07-2022.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.29); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-security-of-information-technology-and-operational-technology-regulations-2022",
+    "file": "nepra-security-of-information-technology-and-operational-technology-regulations-2022.pdf",
+    "title": "NEPRA (Security of Information Technology and Operational Technology) Regulations, 2022",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2022-09-06",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.30%20%20NEPRA%20Security%20of%20Information%20Technology%20and%20Operational%20Technology%20Regulations%202022/D-7000%20S.R.O%201708%20%28I%29-20-22022%20dated%2006-09-2022.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.30); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-open-access-interconnection-and-regulations",
+    "file": "nepra-open-access-interconnection-and-regulations.pdf",
+    "title": "NEPRA Open Access (Interconnection and Wheeling of Electric Power) Regulations, 2022",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2022-11-02",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.31%20NEPRA%20Open%20Access%20%28Interconnection%20and/S.R.O%201994%20dated%2002-11-2022.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.31); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-licensing-system-operator-2022-regulations",
+    "file": "nepra-licensing-system-operator-2022-regulations.pdf",
+    "title": "NEPRA Licensing (System Operator) Regulations, 2022",
+    "number": "S.R.O. 2051(I)/2022",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2022-11-21",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.32%20NEPRA%20Licensing%20%28System%20Operator%29%202022/S.R.O%202051%20%28I%29-2022%20dated%2021-11-2022.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.32); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-electric-power-procurement-regulations-2022",
+    "file": "nepra-electric-power-procurement-regulations-2022.pdf",
+    "title": "NEPRA (Electric Power Procurement) Regulations 2022",
+    "number": "S.R.O. 2136(I)/2022",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2022-12-06",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.33%20NEPRA%20%28Electric%20Power%20Procurement%29%20Regulations%202022/S.R.O%202136%20%28I%29-2022%20dated%2006-12-2022%20NEPRA%20%28Electric%20Power%20Procurement%29%20Regulations%202022.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.33); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-prosumer-regulations-2026",
+    "file": "nepra-prosumer-regulations-2026.pdf",
+    "title": "NEPRA Prosumer Regulations 2026",
+    "number": "S.R.O. 251(I)/2026",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.35%20NEPRA%20%20Prosumer%20Regulations%202026/NEPRA%20Prosumer%20Regulations%20%28SRO%20251%28I%292026%29%2009-02-26.PDF"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.35); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-concurrence-regulations-2026",
+    "file": "nepra-concurrence-regulations-2026.pdf",
+    "title": "National Electric Power Regulatory Authority (Concurrence) Regulations 2026",
+    "number": "S.R.O. 692(I)/2026",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2026-04-27",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.37%20National%20Electric%20Power%20Regulatory%20Authority%20%28Concurrence%29%20Regulations%202026/SRO%20692%28I%29-2026%20Dated%2027-04-2026%20NEPRA%20Concurrence%20Regulations%202026.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.37); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-technical-standards-for-grid-connectivity-regulations-2026",
+    "file": "nepra-technical-standards-for-grid-connectivity-regulations-2026.pdf",
+    "title": "National Electric Power Regulatory Authority (Technical Standards for Grid Connectivity) Regulations 2026",
+    "number": "S.R.O. 693(I)/2026",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2026-04-27",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.38National%20Electric%20Power%20Regulatory%20Authority%20%28Technical%20Standards%20for%20Grid%20Connectivity%29%20Regulations%202026/SRO%20693%28I%29-2026%20Dated%2027-04-2026%20Grid%20Conncetivity%20Regulations.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.38); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "nepra-performance-standards-distribution-regulations-2026",
+    "file": "nepra-performance-standards-distribution-regulations-2026.pdf",
+    "title": "NEPRA Performance Standards (Distribution) Regulations, 2026",
+    "number": "S.R.O. 1430(I)/2026",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2026-08-25",
+    "source": {
+      "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+      "url": "https://nepra.org.pk/Legislation/3-Reg/3.39%20NEPRA%20Performance%20Standards%20%28Distribution%29%20Regulations%2C%202026/SRO%201430%28I%29-2026%20Dated%2025-08-2026.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From NEPRA's legislation page (folder 3.39); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+    "watch": {
+      "page": "https://nepra.org.pk/Legal.php",
+      "manual": true
+    },
+    "parent": "nepra-act-1997",
+    "pdfOnly": true
+  },
+  {
+    "id": "ogra-ordinance-2002",
+    "file": "ogra-ordinance-2002.pdf",
+    "title": "The Oil and Gas Regulatory Authority Ordinance, 2002",
+    "number": "Ordinance XVII of 2002",
+    "type": "ordinance",
+    "unit": "Section",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [
+      "OGRA Ordinance"
+    ],
+    "source": {
+      "name": "Oil and Gas Regulatory Authority (ogra.org.pk)",
+      "url": "https://ogra.org.pk/download/10015"
+    },
+    "amendedUpToLabel": "OGRA's copy, amended up to 5 March 2022 (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "OGRA's own copy, amended up to 5 March 2022.",
+    "watch": {
+      "page": "https://ogra.org.pk/ordinance",
+      "manual": true
+    },
+    "pdfOnly": true
+  },
+  {
+    "id": "ogra-procedure-for-appeals-regulations-2024",
+    "file": "ogra-procedure-for-appeals-regulations-2024.pdf",
+    "title": "The Oil & Gas Regulatory Authority's (Procedure for Appeals) Regulations, 2024",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2024-03-04",
+    "source": {
+      "name": "Oil and Gas Regulatory Authority (ogra.org.pk)",
+      "url": "https://ogra.org.pk/download/10277"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From OGRA's regulations page, dated 4 March 2024 there.",
+    "watch": {
+      "page": "https://ogra.org.pk/ordinance",
+      "manual": true
+    },
+    "parent": "ogra-ordinance-2002",
+    "pdfOnly": true
+  },
+  {
+    "id": "ogra-natural-gas-well-head-price-regulations-2009",
+    "file": "ogra-natural-gas-well-head-price-regulations-2009.pdf",
+    "title": "Natural Gas (Well-head Price) Regulations, 2009",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "",
+    "source": {
+      "name": "Oil and Gas Regulatory Authority (ogra.org.pk)",
+      "url": "https://ogra.org.pk/download/3565"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From OGRA's regulations page; the amendment of 23 Oct 2009 listed beside it there is a separate file.",
+    "watch": {
+      "page": "https://ogra.org.pk/ordinance",
+      "manual": true
+    },
+    "parent": "ogra-ordinance-2002",
+    "pdfOnly": true
+  },
+  {
+    "id": "ogra-complaint-resolution-procedure-2003",
+    "file": "ogra-complaint-resolution-procedure-2003.pdf",
+    "title": "Complaint Resolution Procedure, 2003",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "",
+    "source": {
+      "name": "Oil and Gas Regulatory Authority (ogra.org.pk)",
+      "url": "https://ogra.org.pk/download/3553"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From OGRA's regulations page.",
+    "watch": {
+      "page": "https://ogra.org.pk/ordinance",
+      "manual": true
+    },
+    "parent": "ogra-ordinance-2002",
+    "pdfOnly": true
+  },
+  {
+    "id": "pakistan-telecommunication-reorganization-act-1996",
+    "file": "pakistan-telecommunication-reorganization-act-1996.pdf",
+    "title": "The Pakistan Telecommunication (Re-organization) Act, 1996",
+    "number": "Act XVII of 1996",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [
+      "PTA Act",
+      "Telecom Act",
+      "Telecommunication Re-organization Act"
+    ],
+    "source": {
+      "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
+      "url": "https://www.pta.gov.pk/assets/media/2026-03-05-PTA-Act,-1996-Amended-up-to-2024.pdf"
+    },
+    "amendedUpToLabel": "PTA's copy, amended up to 2024 (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "The PTA's own copy, amended up to 2024.",
+    "watch": {
+      "page": "https://www.pta.gov.pk/category/act-1397047816-2023-05-30",
+      "manual": true
+    },
+    "pdfOnly": true
+  },
+  {
+    "id": "pta-appellate-tribunal-act-2024",
+    "file": "pta-appellate-tribunal-act-2024.pdf",
+    "title": "The Pakistan Telecommunication Appellate Tribunal Act, 2024",
+    "number": "",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "",
+    "source": {
+      "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
+      "url": "https://www.pta.gov.pk/assets/media/2025-04-07-Appellate-Tribunal-Act-2024.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From the PTA's legal page.",
+    "watch": {
+      "page": "https://www.pta.gov.pk/category/act-1397047816-2023-05-30",
+      "manual": true
+    },
+    "pdfOnly": true
+  },
+  {
+    "id": "prevention-of-electronic-crimes-act-2016",
+    "file": "prevention-of-electronic-crimes-act-2016.pdf",
+    "title": "The Prevention of Electronic Crimes Act, 2016",
+    "number": "Act XL of 2016",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [
+      "PECA",
+      "PECA 2016",
+      "cybercrime law"
+    ],
+    "enacted": "",
+    "source": {
+      "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
+      "url": "https://www.pta.gov.pk/assets/media/2025-04-07-PECA---2016.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From the PTA's legal page (the original text; its amendments of 2023 and 2025 are separate instruments).",
+    "watch": {
+      "page": "https://www.pta.gov.pk/category/act-1397047816-2023-05-30",
+      "manual": true
+    },
+    "pdfOnly": true
+  },
+  {
+    "id": "prevention-of-electronic-crimes-amendment-act-2023",
+    "file": "prevention-of-electronic-crimes-amendment-act-2023.pdf",
+    "title": "The Prevention of Electronic Crimes (Amendment) Act, 2023",
+    "number": "",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "",
+    "source": {
+      "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
+      "url": "https://www.pta.gov.pk/assets/media/2025-04-07-PECA---Amendment-2023.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From the PTA's legal page. Amends the Prevention of Electronic Crimes Act, 2016.",
+    "watch": {
+      "page": "https://www.pta.gov.pk/category/act-1397047816-2023-05-30",
+      "manual": true
+    },
+    "pdfOnly": true
+  },
+  {
+    "id": "prevention-of-electronic-crimes-amendment-act-2025",
+    "file": "prevention-of-electronic-crimes-amendment-act-2025.pdf",
+    "title": "The Prevention of Electronic Crimes (Amendment) Act, 2025",
+    "number": "Act No. II of 2025",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "energy"
+    ],
+    "aliases": [],
+    "enacted": "2025-01-29",
+    "source": {
+      "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
+      "url": "https://www.pta.gov.pk/assets/media/2025-04-07-The-Prevention-of-Electonic-Crimes-Amendment-Act-2025--Act-No-II-of-2025-29th-January-2025-2.pdf"
+    },
+    "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+    "jurisdiction": "Federal",
+    "editionNote": "From the PTA's legal page, dated 29 January 2025 there. Amends the Prevention of Electronic Crimes Act, 2016.",
+    "watch": {
+      "page": "https://www.pta.gov.pk/category/act-1397047816-2023-05-30",
+      "manual": true
+    },
+    "pdfOnly": true
   }
 ]

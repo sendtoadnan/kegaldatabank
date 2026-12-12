@@ -440,6 +440,85 @@
         "sindh-finance-ordinance-2001",
         "sindh-finance-act-2004"
       ]
+    },
+    {
+      "id": "power-sector",
+      "name": "Electric power (NEPRA)",
+      "intro": "The National Electric Power Regulatory Authority Act and the rules and regulations made under it, from NEPRA's own legislation page.",
+      "items": [
+        "nepra-act-1997",
+        "nepra-tariff-standards-and-procedure-rules-1998",
+        "nepra-licensing-distribution-rules-1999",
+        "nepra-licensing-generation-rules-2000",
+        "nepra-fines-rules-2002",
+        "nepra-performance-standards-distribution-rules-2005",
+        "nepra-performance-standards-transmission-rules-2005",
+        "nepra-performance-standards-generation-rules-2009",
+        "nepra-uniform-system-of-accounts-rules-2009",
+        "nepra-market-operator-registration-standards-and-procedure-rules-2015",
+        "nepra-complaint-handling-and-dispute-resolution-procedure-rules-2015",
+        "nepra-the-eligibility-criteria-distribution-licenses-rules-2023",
+        "nepra-the-eligibility-criteria-electric-power-supplier-license-rules-2023",
+        "nepra-eligibility-criteria-electric-power-trader-licences-rules-2023",
+        "nepra-eligibility-criteria-market-operator-license-rules-2023",
+        "nepra-eligibility-criteria-transmission-licences-rules-2023",
+        "nepra-eligibilty-criteria-system-operator-license-rules-2023",
+        "nepra-registration-manner-and-conditions-for-entities-providing-electric-power-services-ru",
+        "nepra-fees-regulations-2021",
+        "nepra-fees-pertaining-to-tariff-standards-procedure-regulations-2002",
+        "nepra-consumer-eligibility-criteria-2003",
+        "nepra-resolution-of-disputes-between-independent-power-producers-and-other-licensees-regul",
+        "nepra-interim-power-procurement-procedure-standards-regulations-2005",
+        "nepra-competitive-bidding-tariff-approval-procedure-regulations-2008",
+        "nepra-review-procedure-regulations-2009",
+        "nepra-up-front-tariff-approval-procedure-regulations-2011",
+        "nepra-procedure-for-filing-appeal-before-the-authority-regulations-2012",
+        "nepra-alternative-renewable-energy-distributed-generation-and-net-metering-regulations-201",
+        "nepra-supply-of-electric-power-regulations-2015",
+        "nepra-interconnection-regulations",
+        "nepra-wheeling-of-electric-power-regulations",
+        "nepra-import-of-electric-power-regulations",
+        "nepra-licensing-application-modification-extension-and-cancellation-procedure-regulations",
+        "nepra-fine-regulations-2021",
+        "nepra-licensing-distribution-regulations-2022",
+        "nepra-licensing-electric-power-supplier-regulations-2022",
+        "nepra-consumer-eligibility-criteria-electric-power-suppliers-regulations-2022",
+        "nepra-consumer-eligibility-criteria-distribution-licensees-regulations-2022",
+        "nepra-usoa-regulations",
+        "nepra-electric-power-trader-regulations-2022",
+        "nepra-microgrid-2022-regulations",
+        "nepra-security-of-information-technology-and-operational-technology-regulations-2022",
+        "nepra-open-access-interconnection-and-regulations",
+        "nepra-licensing-system-operator-2022-regulations",
+        "nepra-electric-power-procurement-regulations-2022",
+        "nepra-prosumer-regulations-2026",
+        "nepra-concurrence-regulations-2026",
+        "nepra-technical-standards-for-grid-connectivity-regulations-2026",
+        "nepra-performance-standards-distribution-regulations-2026"
+      ]
+    },
+    {
+      "id": "oil-gas-sector",
+      "name": "Oil and gas (OGRA)",
+      "intro": "The Oil and Gas Regulatory Authority Ordinance and the regulations made under it, from OGRA's own site.",
+      "items": [
+        "ogra-procedure-for-appeals-regulations-2024",
+        "ogra-natural-gas-well-head-price-regulations-2009",
+        "ogra-complaint-resolution-procedure-2003",
+        "ogra-ordinance-2002"
+      ]
+    },
+    {
+      "id": "telecom-sector",
+      "name": "Telecommunications and electronic crimes (PTA)",
+      "intro": "The Pakistan Telecommunication (Re-organization) Act, the Appellate Tribunal Act and the Prevention of Electronic Crimes Act with its amendments, from the PTA's own legal page.",
+      "items": [
+        "pakistan-telecommunication-reorganization-act-1996",
+        "pta-appellate-tribunal-act-2024",
+        "prevention-of-electronic-crimes-act-2016",
+        "prevention-of-electronic-crimes-amendment-act-2023",
+        "prevention-of-electronic-crimes-amendment-act-2025"
+      ]
     }
   ]
 }
