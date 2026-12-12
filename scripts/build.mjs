@@ -1129,7 +1129,7 @@ ${body}
     for (const g of JSON.parse(fs.readFileSync(path.join(dataDir || path.join(ROOT, 'data'), 'contents-groups.json'), 'utf8')).groups) for (const id of g.items) familyOf.set(id, byId.get(g.items[0]));
     for (const a of acts) {
       const parent = (a.parent ? byId.get(a.parent) : null) || (familyOf.get(a.id) && familyOf.get(a.id).id !== a.id ? familyOf.get(a.id) : null);
-      const common = { i: a.id, lt: a.title, pt: parent ? parent.title : '', al: (a.aliases || []).slice(0, 4).join(' '), ...(a.status === 'repealed' ? { st: 'r' } : {}) };
+      const common = { i: a.id, it: a.type === 'rules' ? 'rules' : a.type === 'regulations' ? 'regulations' : (a.type === 'act' || a.type === 'ordinance') ? 'law' : 'other', lt: a.title, pt: parent ? parent.title : '', al: (a.aliases || []).slice(0, 4).join(' '), ...(a.status === 'repealed' ? { st: 'r' } : {}) };
       (a.schedules || []).forEach((x, k) => {
         const m = SCH.exec(x.title || '');
         const ty = m ? (m[1] ? 'Schedule' : KIND[m[2].toUpperCase()]) : 'Schedule';
@@ -1194,7 +1194,7 @@ ${body}
     for (const m of extras.formMaps) {
       const act = byId.get(m.act);
       for (const f of m.forms) {
-        rows.push({ i: m.id, lt: m.instrument, pt: act ? act.title : '', al: '', ty: 'Form', no: String(f.form), nk: nkey(String(f.form)), t: `${f.title}${f.rule ? ` (rule ${f.rule})` : ''}${f.act2017.length ? ` — ${act ? act.title : 'Act'}, ${f.act2017.map((n) => 'section ' + displayNo(n)).join(', ')}` : ''}`.slice(0, 260), h: `acts/${m.act}/forms-${m.id}.html`, pg: 0, o: '', old: 1 });
+        rows.push({ i: m.id, it: 'rules', lt: m.instrument, pt: act ? act.title : '', al: '', ty: 'Form', no: String(f.form), nk: nkey(String(f.form)), t: `${f.title}${f.rule ? ` (rule ${f.rule})` : ''}${f.act2017.length ? ` — ${act ? act.title : 'Act'}, ${f.act2017.map((n) => 'section ' + displayNo(n)).join(', ')}` : ''}`.slice(0, 260), h: `acts/${m.act}/forms-${m.id}.html`, pg: 0, o: '', old: 1 });
       }
     }
     write('forms-index.json', JSON.stringify({ n: rows.length, rows }));
@@ -1225,6 +1225,9 @@ ${body}
           <ul id="ff-list" class="ff-list" role="listbox" aria-label="Matching forms" hidden></ul>
         </div>
         <div class="ff-types" role="group" aria-label="Kind"><button type="button" class="chip" data-ty="" aria-pressed="true">All</button><button type="button" class="chip" data-ty="Form" aria-pressed="false">Forms</button><button type="button" class="chip" data-ty="Annexure" aria-pressed="false">Annexures</button><button type="button" class="chip" data-ty="Schedule" aria-pressed="false">Schedules</button><button type="button" class="chip" data-ty="Appendix" aria-pressed="false">Appendices</button></div>
+        <div class="ff-types" role="group" aria-label="Kind of instrument"><button type="button" class="chip" data-it="" aria-pressed="true">All instruments</button><button type="button" class="chip" data-it="law" aria-pressed="false">Laws</button><button type="button" class="chip" data-it="rules" aria-pressed="false">Rules</button><button type="button" class="chip" data-it="regulations" aria-pressed="false">Regulations</button><button type="button" class="chip" data-it="other" aria-pressed="false">Other</button></div>
+        <label for="ff-law" class="ff-label small">Only forms of one law, rule or regulation</label>
+        <select id="ff-law" class="ff-law"><option value="">Any (all of them)</option></select>
         <p class="muted small" id="ff-count" aria-live="polite">Loading the list…</p>
       </div>
       <section id="ff-pick" class="ff-pick" aria-live="polite" hidden></section>
