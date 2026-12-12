@@ -175,6 +175,7 @@ def main():
                     if not re.match(r"^[^.;]{0,160}?\b(shall|is|are)\b[^.;]{0,40}\b(stand\s+)?(hereby\s+)?(repealed|rescinded|cease)", after) and not re.search(r"(following|these)[^.;]{0,60}(shall|stand)[^.;]{0,30}repealed[^.;]*$", tn[max(0, m.start() - 600):m.start()]):
                         continue
                     part = bool(re.match(r"^[^.;]{0,40}\b(section|clause|regulation|rule|sub-section|sub-regulation|sub-rule)\s+\(?[0-9ivxl]+", after)) or bool(re.search(r"(clause|section|sub-section|regulation|rule)\s+[\w()]+\s+of\s+(section\s+\w+\s+of\s+)?(the\s+)?$", tn[max(0, m.start() - 60):m.start()]))
+                    part = part or (str(acts[k].get("jurisdiction") or "") in ("Punjab", "Sindh", "Balochistan", "Khyber Pakhtunkhwa") and str(acts[j].get("jurisdiction") or "").startswith("Pakistan"))   # a province repealing a federal Act repeals it there only
                     repealed_by.setdefault(j, []).append({"by": k, "provision": s["no"], "partial": part, "date": acts[k].get("enacted") or ""})
                     break
     acts_t = {k: (a["title"], year(a["title"]), toks(a["title"] + " " + " ".join(a.get("aliases") or []))) for k, a in acts.items()}

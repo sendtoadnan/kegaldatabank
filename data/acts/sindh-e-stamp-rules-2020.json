@@ -24,7 +24,7 @@
  "status": "in-force",
  "verification": {
   "status": "verified",
-  "against": "a printed edition of the law (2026); the editor declared the text verified and current as stated in that edition on 12 December 2026 (not a line-by-line check)",
+  "against": "a printed edition of the law (2026); the editor declared the text verified and current as stated in that edition on 12 December 2026 (not a line-by-line check) 12 Dec 2026: running heads and misread words removed; no official copy of the Rules could be reached (the Sindh Code site did not respond), so the text is not compared with an official file.",
   "verifiedBy": "Editor (declared reliable)",
   "verifiedOn": "2026-12-12"
  },
@@ -55,8 +55,8 @@
       ">(d) \"Bank' means State Bank of Pakistan, or any branch or agency of the State Bank of Pakistan, or any branch of a bank acting as agent of the State Bank of Pakistan under the State Bank of Pakistan Act,1956 (XXXIII of 1956);",
       ">(e) \"Board\" means Board of Revenue, Sindh established under the Sindh Board of Revenue Act, 1957 (XI of 1957);",
       ">(f) \"competent authority\" means the Chief Revenue Authority;",
-      ">(g) \"continuation sheet\" means a blank paper, having security features, attached with the e-stamp issued by ex-of ficio vendor; Sindh e-Stamp Rules, 2020 Sindh Stamp Laws",
-      ">(h) \"ex-of ficio vendor\" means a branch of the Bank authorized to issue e-stamps by the competent authority; \"Government\" means Government of Sindh;",
+      ">(g) \"continuation sheet\" means a blank paper, having security features, attached with the e-stamp issued by ex-officio vendor;",
+      ">(h) \"ex-officio vendor\" means a branch of the Bank authorized to issue e-stamps by the competent authority; \"Government\" means Government of Sindh;",
       ">(i) \"PS id\" means the payment service identification number uniquely identifying a receipt of on line payment;",
       ">(k) \"Registrar\" means Registrar appointed under the Registration Act, 1908 (XVI of 1908);",
       "(1) \"registering authority\" means the registering officer under the Registration Act, 1908 (XVI of 1908);",
@@ -77,9 +77,9 @@
       "(a) to develop, provide and maintain the software infrastructure, including connectively with the central server, for keeping record and data of e-stamping along with requisite credentials for such periods as may, from time to time, be specified by the competent authority;",
       "(b) to develop, provide and maintain the system allowing public at large to generate challans meant for deposit of money in the Bank for purposes of purchase of e-stamp;",
       "(c) to provide training to manpower as per directions of the competent authority;",
-      "(d) to maintain communication between the central server and the Bank, and the central server and the offices of registration Sindh Stamp Laws Sindh e-Stamp Rules, 2020 authority and ex-of ficio vendors, or any other office or place in the province, as may, from time to time, be specified by the competent authority;",
+      "(d) to maintain communication between the central server and the Bank, and the central server and the offices of registration authority and ex-officio vendors, or any other office or place in the province, as may, from time to time, be specified by the competent authority;",
       "(e) to ensure that system does not allow re-use of e-stamp or use of e-stamp against which refund has been claimed. or obtained;",
-      "(f) to issue user id and password to the Bank, ex-of ficio vendor, sub-registrar and others in order to allow them to have access to the system and perform duties assigned to them;",
+      "(f) to issue user id and password to the Bank, ex-officio vendor, sub-registrar and others in order to allow them to have access to the system and perform duties assigned to them;",
       "(g) to ensure that the system shall maintain a permanent history of all the actions performed by users on it;",
       "(h) to arrange reliable, simultaneous and independent warehousing of data of the system;",
       "(i) to prepare a comprehensive user manual of the system for provision to all concerned through the competent authority;",
@@ -91,7 +91,7 @@
       "(n) to prepare and provide reports as required under these rules or as may be directed by the competent authority;",
       "(o) the detail of issued e-stamp shall be.",
       ">(i) Made available on the e-stamping server maintained by the agency;",
-      ">(ii) Accessible to a person authorized by the competent authority; and Sindh e-Stamp Rules, 2020 Sindh Stamp Laws",
+      ">(ii) Accessible to a person authorized by the competent authority; and",
       "(p) to perform any other incidental functions."
      ]
     },
@@ -112,7 +112,7 @@
       "(g) brief description of the instrument on which the stamp duty is intended to be paid;",
       "(h) brief description of the property or type of a court case which is the subject matter of the instrument;",
       "(i) user-id of the official issuing the e-stamp in quick response code at the bottom of the e-stamp;",
-      ">(i) code and location of the ex-of ficio vendor; and",
+      ">(i) code and location of the ex-officio vendor; and",
       "(k) any other distinguishing mark of the e-stamp including quick response code."
      ]
     },
@@ -121,9 +121,9 @@
      "title": "Mode of payment of stamp duty",
      "page": 4,
      "text": [
-      "(1) The payment for purchase of e-stamp shall be made through system generated challan in the ex-of ficio vendor by use of payment methods generally accepted by the bank or on line payment through PS id, as the case may be.",
+      "(1) The payment for purchase of e-stamp shall be made through system generated challan in the ex-officio vendor by use of payment methods generally accepted by the bank or on line payment through PS id, as the case may be.",
       "(2) The competent authority may require submission of information and the manner of its submission in relation to the facts and circumstances affecting the chargeability of an instrument to the duty payable through e-stamp.",
-      "(3) The submission of information, mentioned in sub-rule (2), may be made a condition-precedent for generation of challan from the system. Sindh Stamp Laws Sindh e-Stamp Rules, 2020"
+      "(3) The submission of information, mentioned in sub-rule (2), may be made a condition-precedent for generation of challan from the system."
      ]
     },
     {
@@ -131,8 +131,8 @@
      "title": "Issuance of e-stamp",
      "page": 5,
      "text": [
-      "(1) The ex-of ficio vendor shall issue e-stamp immediately upon submission of original receipted copy of the challan or PS id, as the case may be, after verification of its genuineness from the system.",
-      "(2) The ex-of ficio vendor shall maintain such information and records as may be prescribed by the competent authority."
+      "(1) The ex-officio vendor shall issue e-stamp immediately upon submission of original receipted copy of the challan or PS id, as the case may be, after verification of its genuineness from the system.",
+      "(2) The ex-officio vendor shall maintain such information and records as may be prescribed by the competent authority."
      ]
     },
     {
@@ -152,7 +152,7 @@
      "title": "Number of Sheets",
      "page": 5,
      "text": [
-      "(1) in case of non-judicial e-stamp, the ex-of ficio vendor shall issue an e-stamp along with two continuation sheets.",
+      "(1) in case of non-judicial e-stamp, the ex-officio vendor shall issue an e-stamp along with two continuation sheets.",
       "(2) The e-stamp shall contain all the security features approved by the competent authority and shall inscribe the type of instrument, the denomination and the e-stamp ID:",
       "Provided that competent authority may, by notification in the official Gazette, determine the number of continuation sheets required for any type or denomination of e-stamp.",
       "(3) If the e-stamp and continuation sheets are not sufficient, one or more plain papers may be subjoined for the completion of the instrument"
@@ -163,8 +163,8 @@
      "title": "Single sheet for e-stamp",
      "page": 5,
      "text": [
-      "(1) The ex-of ficio vendor shall issue e-stamp on a single sheet.",
-      "(2) If a single sheet of judicial e-stamp is inadequate to cover the text of the pleadings, the judicial e-stamp may be subjoined by one or more plain papers. Sindhe-Stamp Rules, 2020 Sindh Stamp Laws"
+      "(1) The ex-officio vendor shall issue e-stamp on a single sheet.",
+      "(2) If a single sheet of judicial e-stamp is inadequate to cover the text of the pleadings, the judicial e-stamp may be subjoined by one or more plain papers."
      ]
     },
     {
@@ -174,7 +174,7 @@
      "text": [
       "(1) The registering authority shall before registration of a document, verify the information printed on e-stamp, such as-",
       "(a) e-Stamp ID;",
-      "(b) ex-of ficio vendor's reference number;",
+      "(b) ex-officio vendor's reference number;",
       "(c) the amount, document description; and",
       "(d) the names of the parties and the number of the CNICs.",
       ">(2) The information required under sub-rule (1), shall be verified through-",
@@ -201,7 +201,7 @@
      "title": "Refund or cancellation of the e-stamp",
      "page": 6,
      "text": [
-      "(1) The Chief Inspector of Stamps or Collector may, on an application in the prescribed manner, Sindh Stamp Laws Sindh e-Stamp Rules, 2020 accompanied with the original spoiled, misused, unused or not required for use e-stamp, if satisfied as to the facts and circumstances of the case, make allowance for such e-stamp under the provisions of the Stamps (Non-Judicial) Refund, Renewal and Disposal Rules, 1954.",
+      "(1) The Chief Inspector of Stamps or Collector may, on an application in the prescribed manner, accompanied with the original spoiled, misused, unused or not required for use e-stamp, if satisfied as to the facts and circumstances of the case, make allowance for such e-stamp under the provisions of the Stamps (Non-Judicial) Refund, Renewal and Disposal Rules, 1954.",
       "(2) The Treasury Officer or Sub-Treasury Officer shall, before finalization of a case of refund in respect of e-stamp, confirm through the e-stamping system, the name of the parties, the type of instrument and the amount of e-stamp and also ensure that the e-stamp has not been utilized either for registration or for any other purpose.",
       "(3) The refund granted under this rule shall be recorded in the system.",
       "(4) No authority shall entertain an instrument written on e-stamp against which refund has been allowed by the Treasury Officer or Sub-Treasury Officer.",
@@ -221,7 +221,7 @@
      "title": "Deficiency in stamp duty",
      "page": 7,
      "text": [
-      "(1) If parties to the instrument want to deposit the deficiency in stamp duty of the unexecuted instrument, only first page of e-stamp containing the unique identification number of the original e-stamp shall be issued by the ex-of ficio vendor upon receipt of deficient amount.",
+      "(1) If parties to the instrument want to deposit the deficiency in stamp duty of the unexecuted instrument, only first page of e-stamp containing the unique identification number of the original e-stamp shall be issued by the ex-officio vendor upon receipt of deficient amount.",
       "(2) The amount deposited under sub-rule (1), shall be reflected in the deficiency box, both in figures and words.",
       "(3) If penalty is imposed by the Chief Inspector of Stamps or Collector due to deficiency in the stamp duty on the executed instrument, on deposit of deficient amount and penalty in the bank, the provision of sub-rule (1) shall, as far as possible, apply for issuance of e-stamp."
      ]
@@ -231,7 +231,7 @@
      "title": "Unreadable unique identification number",
      "page": 7,
      "text": [
-      "If unique identification number is not legible or is not available in the system or e-stamp is damaged in such a manner that it is not readable, e-stamp shall be deemed to be invalid and the instrument shall be considered as unstamped. Sindh Stamp Laws Sindh e-Stamp Rules, 2020"
+      "If unique identification number is not legible or is not available in the system or e-stamp is damaged in such a manner that it is not readable, e-stamp shall be deemed to be invalid and the instrument shall be considered as unstamped."
      ]
     },
     {
@@ -260,7 +260,7 @@
       "(1) The person, to whom such password has been allotted by the agency, shall be personally responsible for-",
       ">(a) the password secrecy; and",
       ">(b) any pecuniary loss to the Government exchequer due to breach of the password secrecy.",
-      "(2) The ex-of ficio vendor shall change the password immediately after its allotment to maintain the password secrecy."
+      "(2) The ex-officio vendor shall change the password immediately after its allotment to maintain the password secrecy."
      ]
     },
     {
@@ -276,7 +276,7 @@
       ">(iv) remittance reports;",
       ">(v) cancelled e-stamp certificate report; and",
       ">(vi) any other report or information as may be required by the competent authority.",
-      "(3) The agency shall be solely responsible for securing the system from hacking and security of data. Sindh Stamp Laws Sindh e-Stamp Rules, 2020"
+      "(3) The agency shall be solely responsible for securing the system from hacking and security of data."
      ]
     },
     {

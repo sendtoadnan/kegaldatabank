@@ -24,7 +24,7 @@
  "status": "in-force",
  "verification": {
   "status": "verified",
-  "against": "a printed edition of the law (2025); the editor declared the text verified and current as stated in that edition on 12 December 2026 (not a line-by-line check)",
+  "against": "a printed edition of the law (2025); the editor declared the text verified and current as stated in that edition on 12 December 2026 (not a line-by-line check) 12 Dec 2026: misread words and two merged rules (4A, 9A) corrected; no official copy of the Rules could be reached (the Sindh Code site did not respond), so the text is not compared with an official file.",
   "verifiedBy": "Editor (declared reliable)",
   "verifiedOn": "2026-12-12"
  },
@@ -49,11 +49,11 @@
      "page": 1,
      "text": [
       "(1) In these rules, unless there is anything repugnant in the subject or content,",
-      ">(a) \"Act\" means the Sindh Trust Act, 2020; [(a-i) \"amendment\" means any supplement trust deed to be made for altering or modification of the registered trust deed such as change of bye-laws or rules:]",
+      ">(a) \"Act\" means the Sindh Trust Act, 2020; [(a-i) \"amendment\" means any supplement trust deed to be made for altering or modification of the registered trust deed such as change of by-laws or rules:]",
       ">(b) \"Member\" means any person associated with the Trust such as Author, Trustee, Beneficiary, and any other natural person exercising ultimate effective control over the trust;",
       ">(c) \"Public Trust\" means a Trust whose beneficiaries include the public at large and the number of beneficiaries are temporary and keeps on changing:",
       ">(d) \"Private Trust\" means a Trust whose beneficiaries include families or individuals and are.pre-determined at the time of registration of Trust:",
-      ">(c) \"Schedulc\" means Schedule appended to the Rules:",
+      ">(c) \"Schedule\" means Schedule appended to the Rules:",
       "(2) The words and expressions used but not defined in these rules shall have the meanings assigned to them in the Act."
      ]
     },
@@ -62,7 +62,7 @@
      "title": "Trust Deed, Memorandum of Association (MOA) and Trust Property",
      "page": 1,
      "text": [
-      "a. Trust Deed: A Trust Deed on stamp papers of value of rupees two thousand (Rs.2000) or Secretary may fix from time to time is legal evidence of the existence of the Trust and it contains the governing classes of the trust. The trust deed must contain title of the trust, life of the trust, arbitration clause and affidavit by member of the trust to obey the provisions of the trust Act and rules made there under. This document shall also contain by elaws regarding the changes, removal or addition of the trustees, co-trustee(s) and beneficiaries or any other clause the author deems necessary for operation of the trust in a smooth manner. Each paper of the trust deed should be signed by the author, trustee(s), any other person associated to the trust and attested by notary public. b Memorandum of Association (MOA): Memorandum of Association (MOA) shall define the relationship of the author with the trustee(s) and specify the objectives to which such the trust is formed. Such a document shall contain the name, addresses, cell numbers, occupations and designations of all members of the trust along with their signatures in the presence of two witnesses duly attested by Notary Public. c. The trust property shall also be registered under the Registration Act. 1908."
+      "a. Trust Deed: A Trust Deed on stamp papers of value of rupees two thousand (Rs.2000) or Secretary may fix from time to time is legal evidence of the existence of the Trust and it contains the governing classes of the trust. The trust deed must contain title of the trust, life of the trust, arbitration clause and affidavit by member of the trust to obey the provisions of the trust Act and rules made there under. This document shall also contain by-laws regarding the changes, removal or addition of the trustees, co-trustee(s) and beneficiaries or any other clause the author deems necessary for operation of the trust in a smooth manner. Each paper of the trust deed should be signed by the author, trustee(s), any other person associated to the trust and attested by notary public. b Memorandum of Association (MOA): Memorandum of Association (MOA) shall define the relationship of the author with the trustee(s) and specify the objectives to which such the trust is formed. Such a document shall contain the name, addresses, cell numbers, occupations and designations of all members of the trust along with their signatures in the presence of two witnesses duly attested by Notary Public. c. The trust property shall also be registered under the Registration Act. 1908."
      ]
     },
     {
@@ -72,14 +72,22 @@
      "text": [
       "The following documents should be submitted to the [Assistant Director] by the Assistant Director or trustee(s).",
       "(a) Memorandum of Association: containing name of the trust, main office address of the trust, objectives of the trust and the Author(s) of the Trust Schedule-I.",
-      "(b) Trust Deed: It is the legal evidence of trust's existence and contains rules and regulations of the trust. It shall be presented to the [Assistant Director] in original as well as an attested copy, the original should be returned to the trustee after registration. These documents shall contain by elaws regardingpowers/duties of the trustees and procedure pertaining to the changes, removal or addition of trustees, co-trustee(s) or beneficiaries or any other person exercising ultimate effective control over the trust. It shall also contain procedure for amendment in the trust deed, dissolution of the trustand duties and responsibilities of the members of the trust.",
+      "(b) Trust Deed: It is the legal evidence of trust's existence and contains rules and regulations of the trust. It shall be presented to the [Assistant Director] in original as well as an attested copy, the original should be returned to the trustee after registration. These documents shall contain by-laws regarding powers/duties of the trustees and procedure pertaining to the changes, removal or addition of trustees, co-trustee(s) or beneficiaries or any other person exercising ultimate effective control over the trust. It shall also contain procedure for amendment in the trust deed, dissolution of the trust and duties and responsibilities of the members of the trust.",
       "(c) Affidavit as required under the Section 10(2) of the Act on Schedule-Il.",
       "(d) Attested copies of CNICs or passports copies of members of the trust",
       "(e) Proof of the registered office address of the trust (Electricity/Sui Gas bill or rent agreement, mutation or any other proof). (1 No objection letter signed by the landlord.",
-      "(g) Affidavit on Schedule-III, attesting that neitherany member of the trust nor the trust itself is involved in any criminal activitics and no Icgal proceeding against any of above is under trial in any court of law.",
+      "(g) Affidavit on Schedule-III, attesting that neither any member of the trust nor the trust itself is involved in any criminal activities and no legal proceeding against any of above is under trial in any court of law.",
       "(h) Bank challan of rupees ten thousand and five hundred (Rs.10,500/-) credit to the provincial government under the head of accounts 'IC- 035491.",
       "(i) Any other documents as Director may require. Trust members' details on Schedule-IV.",
-      "(k) It is mandatory for the author as well as two other witnesses to be physically present along with their identity proof at the time of registration. '14A. Registration of amendments in the Trust Deed. (1) In case of any amendment in the Trust deed or for registration of amendment(s) in the trust deed. the Assistant Director shall require the Author or Trusteeto submit the following documents for the purpose:",
+      "(k) It is mandatory for the author as well as two other witnesses to be physically present along with their identity proof at the time of registration."
+     ]
+    },
+    {
+     "no": "4A",
+     "title": "Registration of amendments in the Trust Deed",
+     "page": 2,
+     "text": [
+      "[(1) In case of any amendment in the Trust deed or for registration of amendment(s) in the trust deed. the Assistant Director shall require the Author or Trustee to submit the following documents for the purpose:",
       "(a) Application for registration of amendment of Trust deed:",
       "(b) Copy of previous registered Trust deed;",
       "(c) Amendment deed on stamp paper of value of rupees two thousand (Rs. 2000): the original amendment Trust deed will be returned to the Trustee after registration and issuance of amendment certificate as contained in Schedule-IX;",
@@ -88,8 +96,8 @@
       "(f) Resolution or written consent from the Board of Trustee/Author or approval from relevant regulator for alteration or modification in registered Trust deed such as change of By-laws or rules:",
       "(g) Bank Challan of rupees five thousand (Rs. 5000/-) credited to Government under the head of accounts C-03549:",
       "(h) Any other documents as required by Assistant Director.",
-      ">(2) It will be mandatory forthe author/Trustees as well as two other witnesses to be physicallypresent along with their identity proof and original previous registered Trust deed at the time of registration of amendment Trust deed",
-      ">(3) The Assistant Director after fulfillment of all Icgal requirements may grant amendment Trust deed certificate as per Schedule-IX.",
+      ">(2) It will be mandatory for the author/Trustees as well as two other witnesses to be physically present along with their identity proof and original previous registered Trust deed at the time of registration of amendment Trust deed",
+      ">(3) The Assistant Director after fulfillment of all legal requirements may grant amendment Trust deed certificate as per Schedule-IX.",
       ">(4) If the Trust other than Specialized Trust is already registered under the Act and these rules, such Trust shall not proceed for NOC for the registration of amendment of Trust deed or verification process required under the and these rules, except if the Assistant Director may deem appropriate that the verification is required for the purpose of change in the formation of Trustee/Member of Trustee/Co-Trustee and may send the case to such authorities as per requirement of the Act and these rules.]"
      ]
     },
@@ -108,7 +116,7 @@
       ">(i) The criminal record of the members of the trust.",
       ">(ii) Background of the members.",
       ">(iii) Any other verification they deem necessary.",
-      "(4) The concerned officers shall report within fourteen days of receiving of request of the Director. In case a foreigner is a member of the trust then his or her credentials shall be verified through the embassy of Pakistan in that country and the above time limit shall not apply in such case. 'I5A. Verification of particulars of Specialized Trust. For the purpose of Specialized Trust. there shall be no requirement of verification from Investigating orProsecuting Agency when the NOC is granted by relevant regulator and it shall be deemed that the procedure laid down in sections 13 to 15 of the Act are fulfilled and the Assistant Director after being satisfied with the procedure shall proceed for registration and issuance of certificate under the provisions of the Act and these rules.]"
+      "(4) The concerned officers shall report within fourteen days of receiving of request of the Director. In case a foreigner is a member of the trust then his or her credentials shall be verified through the embassy of Pakistan in that country and the above time limit shall not apply in such case. 'I5A. Verification of particulars of Specialized Trust. For the purpose of Specialized Trust. there shall be no requirement of verification from Investigating or Prosecuting Agency when the NOC is granted by relevant regulator and it shall be deemed that the procedure laid down in sections 13 to 15 of the Act are fulfilled and the Assistant Director after being satisfied with the procedure shall proceed for registration and issuance of certificate under the provisions of the Act and these rules.]"
      ]
     },
     {
@@ -118,9 +126,9 @@
      "text": [
       "The [Assistant Director] may, after fulfillment of all legal requirements, register the trust and issue registration certificate to the trust as per Schedule-V or may refuse the registration, for any of the reasons set out in the Act or for the following reasons:",
       "(a) If the [Assistant Director] deems that the trust or any of its members is involved or likely to be involved in spreading of hatred, militancy, money laundering or threat to national security and harmony.",
-      "(b) The members of the trust failed to provide complete personal details/informationor provided any incomplete/false information or provided fake/forged documents. [(c) If the Assistant Director has knowledge that all member/Trustees of Trust have expired and no supplement trust deed has been registered in accordance with the Act and these rules, he shall refer the case to the concerned Court.for appointment of new Trustee as per provisions of the Act.] 'I6A. Issuance of certificate of Registration of a Specialized Trust. (1) The following documents shall be submitted tothe Assistant Director by the Trustee/Author for the purpose of issuing of certificate of registration to a Specialized Trust:",
+      "(b) The members of the trust failed to provide complete personal details/information or provided any incomplete/false information or provided fake/forged documents. [(c) If the Assistant Director has knowledge that all member/Trustees of Trust have expired and no supplement trust deed has been registered in accordance with the Act and these rules, he shall refer the case to the concerned Court.for appointment of new Trustee as per provisions of the Act.] 'I6A. Issuance of certificate of Registration of a Specialized Trust. (1) The following documents shall be submitted to the Assistant Director by the Trustee/Author for the purpose of issuing of certificate of registration to a Specialized Trust:",
       ">(i) Trust Deed on stamp paper of value of rupees two thousand (Rs.2000/-) in original and the original Trust deed shall be returned to the Trustee after registration and issuance of certificate;",
-      ">(ii) Trust deed contains, by elaws regarding powers, duties of the Trustees and author of Trust. procedure to be adopted for any changes in Trust deed, removal of Trustee, change of author of the Trust. any person exercising ultimate effective control over the Trust or any other clause the author/Trustee deems necessary for operation of the Trust in a smooth manner. Each paper of the Trust deed should be signed by the author, Trustee), any other person Associated to the Trustand attested by Notary Public provided that the list of beneficiaries shall be maintained under Rules 9A;",
+      ">(ii) Trust deed contains, by-laws regarding powers, duties of the Trustees and author of Trust. procedure to be adopted for any changes in Trust deed, removal of Trustee, change of author of the Trust. any person exercising ultimate effective control over the Trust or any other clause the author/Trustee deems necessary for operation of the Trust in a smooth manner. Each paper of the Trust deed should be signed by the author, Trustee), any other person Associated to the Trustand attested by Notary Public provided that the list of beneficiaries shall be maintained under Rules 9A;",
       ">(iii) Procedure for dissolution and winding up of the Trust;",
       ">(iv) No Objection Certificate from the relevant regulator for registration of Specialized Trust;",
       ">(v) Affidavit contained in Schedule-Il or IIl:",
@@ -136,7 +144,7 @@
      "title": "Maintenance of accounts",
      "page": 5,
      "text": [
-      "A trustee or cach trustee. as the case may be. is bound to:",
+      "A trustee or each trustee. as the case may be. is bound to:",
       "(a) keep clear and accurate accounts of the trust property and its income:",
       "(b) at all reasonable times, at the request of the beneficiary, to furnish him with full and accurate information as to the amount and state of the trust-property;",
       "(c) update information within five days of any change in members of the trust or its assets or any other change and provide the same to the [Assistant Director];",
@@ -159,10 +167,10 @@
       ">(e) up-to-date bank account statement;",
       ">(f) details of any new member of the trust.",
       "(2) Verification: The trustee(s) shall submit a soft record of information at the time of registration and during annual renewal and whenever required from time to time in accordance with section 26 of the Act.",
-      "(3) The Director shall check the information so provided against the record available in his office. If he found any change heshall verify with the manner as mentioned in rule \"5\"",
-      "(4) The Directormay summon any or all member of the trustfor any query.",
+      "(3) The Director shall check the information so provided against the record available in his office. If he found any change he shall verify with the manner as mentioned in rule \"5\"",
+      "(4) The Director may summon any or all member of the trust for any query.",
       "(5) Director after receiving verification report(s) if deems necessary may send the case to nay other Investigation Agency for further verification.",
-      "(6) TheDirector after fulfillmentof alllegal requirements may grant annual renewal, in case of any violation of the Act or Rule. [(7) The provisions of this rule shall not applicable to the Specialized Trust.]"
+      "(6) The Director after fulfillment of all legal requirements may grant annual renewal, in case of any violation of the Act or Rule. [(7) The provisions of this rule shall not applicable to the Specialized Trust.]"
      ]
     },
     {
@@ -171,7 +179,7 @@
      "page": 6,
      "text": [
       "(1) The [Assistant Director] shall maintain register of the trust at provincial level and he should provide a copy of the same to concern Assistant Director to keep record at district level as well.",
-      "(2) The |Assistant Director]shall makenecessary arrangements for the development of the register of trust on the *[web portal as may be notified by department from time to time], including defining the internal procedures for its management, and operation, access to its information and other conditions through which its administration will be carried out.",
+      "(2) The |Assistant Director]shall make necessary arrangements for the development of the register of trust on the *[web portal as may be notified by department from time to time], including defining the internal procedures for its management, and operation, access to its information and other conditions through which its administration will be carried out.",
       "(3) Until the commissioning of the on line registration under section (b), the trustee shall use manual forms as provided in Schedules.",
       "(4) Register of the trust shall contain the following information:",
       ">(i) Trust name.",
@@ -188,10 +196,18 @@
       ">(xii) Details of inquiry conducted/under process against the trust or any of its members.",
       ">(xiii) Remarks/Signature of [Assistant Director].",
       "(5) The register of the Trust will be available on the Charity Commission Web Portal and information as required under subsection b (i) to (vi), (ix) and (x) will be made publicly available upon registration in the web portal.",
-      "(6) Competent authorities and reporting entities may request access to the register information as provided in sub section (d). 219A. Maintenance of Register of Specialized Trust.- (1) The Assistant Director shall maintain the register of the Specialized Trust.",
+      "(6) Competent authorities and reporting entities may request access to the register information as provided in sub section (d)."
+     ]
+    },
+    {
+     "no": "9A",
+     "title": "Maintenance of Register of Specialized Trust",
+     "page": 6,
+     "text": [
+      "[(1) The Assistant Director shall maintain the register of the Specialized Trust.",
       "(2) The Assistant Director shall make necessary arrangements for the development of the register of Specialized Trust on Web Portal as may be notified by Government from time to time in consultation with relevant regulator. Including defining the internal procedures for its management, and operation, access to its information and other conditions through which is administration will be carried out.",
       "(3) Until the commissioning of the on line registration under sub-rule (2). the Trustee shall use manual forms as provided in Schedules.",
-      "(4) Register of the Specialized Trust shall contain the following information: 1. Name of the Specialized Trust 2. Nature and Category of Specialized Trust.i. Collective Investment Scheme iI. Voluntary Pension Fund ili. Exchange Traded Fund iv. Real Estate Investment Trust V. Private Equity and Venture Capital Fund vi. Private Fund vii. Gratuity Fund viii. Provident Fund ix. Worker Profit Participation Fund x. Any other fund administered and regulated by relevant regulator. 3. Investment Objectives of Specialized Trust 4. No Objection Certificate from the relevant regulator for registration of Trust 5. Details of Author of the Trust (all fields mandatory).- i. Name of Author il. Legal status of Author iii. NBFC License issued from SECP iv. Registered Address of the Author v. Names and particulars of majority sponsors 6. Details of Trustee.- i. Name of Author ii. Legal status of Author iii. Certificate of registration to act as a Trustee from SECP iv. Registered Address of the Trustee 7. Nature and Typeof Beneficiaries/Investors of Specialized Trust as per applicable laws. 8. Type/Categories of Beneficiaries/Investors allowed as per relevant regulations.]"
+      "(4) Register of the Specialized Trust shall contain the following information: 1. Name of the Specialized Trust 2. Nature and Category of Specialized Trust.i. Collective Investment Scheme iI. Voluntary Pension Fund ili. Exchange Traded Fund iv. Real Estate Investment Trust V. Private Equity and Venture Capital Fund vi. Private Fund vii. Gratuity Fund viii. Provident Fund ix. Worker Profit Participation Fund x. Any other fund administered and regulated by relevant regulator. 3. Investment Objectives of Specialized Trust 4. No Objection Certificate from the relevant regulator for registration of Trust 5. Details of Author of the Trust (all fields mandatory).- i. Name of Author il. Legal status of Author iii. NBFC License issued from SECP iv. Registered Address of the Author v. Names and particulars of majority sponsors 6. Details of Trustee.- i. Name of Author ii. Legal status of Author iii. Certificate of registration to act as a Trustee from SECP iv. Registered Address of the Trustee 7. Nature and Type of Beneficiaries/Investors of Specialized Trust as per applicable laws. 8. Type/Categories of Beneficiaries/Investors allowed as per relevant regulations.]"
      ]
     },
     {
@@ -208,9 +224,9 @@
      "title": "Access to Information",
      "page": 9,
      "text": [
-      "(1) The Denartment and Director through Assistant Director or directly may at any time may ask the trustee(s) for any information relating to the trust or any member of the trust and the trustee shall be bound to provide the requisite information within 10 days of the request in both soft and hard forms or as required.",
+      "(1) The Department and Director through Assistant Director or directly may at any time may ask the trustee(s) for any information relating to the trust or any member of the trust and the trustee shall be bound to provide the requisite information within 10 days of the request in both soft and hard forms or as required.",
       "(2) The Competent Authorities at any time, for the purpose of domestic or international cooperation, may ask for any information related to the trust or any of its members from the trustee and the trustee should provide the information within 07 days of the request in both soft and hard forms or as required in the manner asked for. Both the request of competent authorities and response of trustee should be routed through Home Department in the manner required by the Home Department.",
-      "(3) The reporting entity through Home Departmentmay ask for any information at any time and in any manner. the trustee(s) are hound to provide the details of trust assets, residential address and details of the member of the trust in the manner as asked for within 07 days of the request in both soft and hard forms or as required."
+      "(3) The reporting entity through Home Department may ask for any information at any time and in any manner. the trustee(s) are hound to provide the details of trust assets, residential address and details of the member of the trust in the manner as asked for within 07 days of the request in both soft and hard forms or as required."
      ]
     },
     {
@@ -220,7 +236,7 @@
      "text": [
       "(1) If a trustee or co-trustee is found to have violated the rules [4A, 8, 9 and 9A], the Director upon intimation by the Assistant Director or by his own motion may impose financial penalty up to rupees one million but not less than rupees 0.1 million.",
       "(2) In case of failure to pay penalty under rule 12, the Director may file a complaint in the court of Magistrate First Class on Schedule-VIII against the trustee responsible for incompliance under the Rules. The court may on conviction, award imprisonment which may extend to six months but not be less than one month. The imprisonment granted under this rule shall be in addition to the financial penalty already imposed by Director under rule 12(1)",
-      "(3) In case of violation of rule 11(1)(2)(3), the trustee shall also be liable for imprisonment of minimum three months and maximum six months by the court of Magistrate First Class on the complaint of Director if the trustee(s) failed to providetimelyinformation as askedbyDirector orAssistant Director for sharing the same under Rules 11(2)(3).",
+      "(3) In case of violation of rule 11(1)(2)(3), the trustee shall also be liable for imprisonment of minimum three months and maximum six months by the court of Magistrate First Class on the complaint of Director if the trustee(s) failed to provide timely information as asked by Director or Assistant Director for sharing the same under Rules 11(2)(3).",
       "(4) The Director may authorize any of his sub ordinate officers on his behalf for lodging complaint in the court of magistrate first class against the trustee(s) or Co-trustee(s) as the case may he for any violation of the Act or Rules."
      ]
     },

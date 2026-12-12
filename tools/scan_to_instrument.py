@@ -101,7 +101,7 @@ def page_clean(raw, page_no=0):
         # official layouts: a heading ends ".\u2013" (en dash); a footnote digit is fused to a section number ("640." for 40, "141." for 41);
         # "47. [" with the heading on the next line
         if spec.get("officialLayout"):
-            out = [re.sub(r"(?<=[a-z\]\)\d])\.\s?[\u2013\u2014]\s?", ".- ", l) for l in out]
+            out = [re.sub(r"(?<=[a-z\]\)\d])\.\s?[\u2013\u2014\u2212]\s?", ".- ", l) for l in out]
             out = [re.sub(r"^([1-9])(\d{2})\.", lambda m: m.group(2) + ".", l) if re.match(r"^[1-9]\d{2}\.\s*(?:[A-Z\[]|$)", l) and 10 <= int(l[1:3]) <= 99 else l for l in out]
             out = [l for l in out if l.strip()]
             j = 0
