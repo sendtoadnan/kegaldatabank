@@ -1198,6 +1198,17 @@ ${body}
         rows.push({ i: m.id, it: 'rules', lt: m.instrument, pt: act ? act.title : '', al: '', ty: 'Form', no: String(f.form), nk: nkey(String(f.form)), t: `${f.title}${f.rule ? ` (rule ${f.rule})` : ''}${f.act2017.length ? ` — ${act ? act.title : 'Act'}, ${f.act2017.map((n) => 'section ' + displayNo(n)).join(', ')}` : ''}`.slice(0, 260), h: `acts/${m.act}/forms-${m.id}.html`, pg: 0, o: '', old: 1 });
       }
     }
+    // a form printed over several consecutive pages is one block per page in the instrument: list it once, with its page range
+    {
+      const last = new Map();
+      for (let k = 0; k < rows.length; k++) {
+        const r = rows[k];
+        if (!r.pg) continue;
+        const key = `${r.i}|${r.ty}|${r.no}|${r.t}`;
+        const p = last.get(key);
+        if (p && r.pg - (p.pe || p.pg) <= 1 && r.pg >= p.pg) { p.pe = r.pg; rows.splice(k--, 1); } else last.set(key, r);
+      }
+    }
     write('forms-index.json', JSON.stringify({ n: rows.length, rows }));
     write(
       'forms.html',

@@ -95,7 +95,7 @@
     var a = ['<a class="btn-sm primary" href="' + esc(link(r.h)) + '">' + (r.h.indexOf('#sched') >= 0 ? 'Read it on the law page' : r.h.indexOf('forms-') >= 0 ? 'Open the form table' : 'Open the law’s schedules') + '</a>'];
     if (r.dp) a.push('<a class="btn-sm" href="' + esc(link(r.dp)) + '" download>PDF of this form</a>');
     if (r.dd) a.push('<a class="btn-sm" href="' + esc(link(r.dd)) + '" download>Word</a>');
-    if (r.o) a.push('<a class="btn-sm" href="' + esc(link(r.o)) + '" target="_blank" rel="noopener">Official PDF' + (r.pg ? ', page ' + r.pg : '') + '</a>');
+    if (r.o) a.push('<a class="btn-sm" href="' + esc(link(r.o)) + '" target="_blank" rel="noopener">Official PDF' + (r.pg ? (r.pe && r.pe > r.pg ? ', pages ' + r.pg + '\u2013' + r.pe : ', page ' + r.pg) : '') + '</a>');
     a.push('<button type="button" class="btn-sm" data-cite="' + esc(label(r) + ', ' + r.lt) + '">Copy reference</button>');
     return a.join(' ');
   }
