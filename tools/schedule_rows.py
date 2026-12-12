@@ -6,7 +6,7 @@ import fitz, re, sys, json
 pdf, lo, hi, dx = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4])
 d = fitz.open(pdf)
 ART2 = re.compile(r'^\d{0,2}\[(\d{1,3}[A-Z]?)\.\s*(.*)$')
-FOOT = re.compile(r'^_{8,}|^\d{1,2}\s?(Subs|Ins|Omitted|Added|Rep|The word|See)\b')
+FOOT = re.compile(r'^_{8,}|^\d{1,2}\s*\.*\s*(Subs|Ins|Omit|Added|Add\b|Rep|The [Ww]ord|The [Oo]riginal|See|Deleted\s+(?:vide|by|through|under)|Inserted|Substituted|Amended|Words?|Figures?|Entry|Re-?numbered|Brought|Vide)')
 ART = re.compile(r'^(\d{1,3}\s?-?[A-Z]?)(?:\.|\s)\s*(.*)$')
 MARK = re.compile(r'^[\[\(]*\s*(\(?[a-z]{1,3}\)|\(?[ivx]+\)|\(\d{1,2}\)|[A-Z]\.|\d\))')
 def lines_of(p):
@@ -43,12 +43,33 @@ for pn in range(lo - 1, hi):
     ruley = min([l['y'] for l in desc if FOOT.match(l['text']) and l['y'] > 400] or [9999])
     duty = [u for u in duty if u['y'] < ruley - 1]
     foot = False
-    for l in desc:
+    def split1(l):
+        t = l['text']; cn = cur['art'] if cur else '0'; n = int(re.match(r'\d+', cn).group())
+        allowed = {str(n + 1), str(n + 2), f'{n}A', f'{n}-A', f'{n}-B', f'{n}B', f'{n}(A)', f'{n}(B)'}
+        for mm in sorted(list(re.finditer(r'(?<=[.;:\)a-z])\s+(\d{1,3}(?:-?[A-Z])?)\.\s+(?=[A-Z])', t)) + list(re.finditer(r'(?<=[.;:\)a-z"”])\s+(\d{1,3}\([A-Z]\))\s+(?=[A-Z“"])', t)), key=lambda m_: m_.start()):
+            if mm.group(1) in allowed and mm.start() > 0:
+                return dict(l, text=t[:mm.start()].strip()), dict(l, text=t[mm.start():].strip(), y=l['y'] + 0.01, x=0)
+        return l, None
+    if pn == lo - 1 and '--from-heading' in sys.argv:
+        hy = min([l['y'] for l in desc if re.search(r'SCHEDULE', l['text'])] or [0])
+        desc = [l for l in desc if l['y'] >= hy]; duty = [u for u in duty if u['y'] >= hy]
+    merged = []; gi = 0
+    while gi < len(desc):
+        l = desc[gi]
+        if re.fullmatch(r'\d{1,3}(?:\(?[A-Z]\)?|-?[A-Z])?\.?', l['text']) and l['x'] < 100 and gi + 1 < len(desc) and desc[gi + 1]['y'] - l['y'] < 40:
+            merged.append(dict(l, text=l['text'] + ' ' + desc[gi + 1]['text'])); gi += 2
+        else: merged.append(l); gi += 1
+    desc = merged
+    queue = list(desc)
+    while queue:
+        l = queue.pop(0)
+        l, rest = split1(l)
+        if rest: queue.insert(0, rest)
         t = l['text']
         a = ART.match(t) or ART2.match(t)
         if FOOT.match(t): foot = True
         if foot: continue
-        if a and ((len(a.group(2)) >= 3 and re.match(r'[A-Z][A-Z\-]{2,}|\*{3,}', a.group(2))) or t.startswith(tuple('0123456789[')) and '[' in t[:3]) and l['x'] < 200 and (cur is None or int(re.match(r'\d+', a.group(1)).group()) >= int(re.match(r'\d+', cur['art']).group())):
+        if a and ((len(a.group(2)) >= 3 and (re.match(r'\d?\[?[“"]?[A-Z][A-Z\-]{2,}|\*{3,}', a.group(2)) or (l['x'] < 100 and re.match(r'[A-Z]', a.group(2))))) or t.startswith(tuple('0123456789[')) and '[' in t[:3]) and l['x'] < 200 and (cur is None or int(re.match(r'\d+', a.group(1)).group()) >= int(re.match(r'\d+', cur['art']).group())):
             cur = {'art': a.group(1).replace(' ', ''), 'title': a.group(2), 'items': []}; rows.append(cur)
             item = {'text': '', 'duty': [], 'y': l['y'], 'page': pn + 1, 'head': True}; cur['items'].append(item); items.append(item)
             item['text'] = a.group(2)

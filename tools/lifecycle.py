@@ -187,6 +187,10 @@ def main():
             nm = re.sub(r"^(?:(?:S\.?R\.?O\.?|Notification|Amendments?|in|to|of|the|Draft|No\.?)\s+|[\d()I/]+\s+)+", "", m.group(1), flags=re.I)
             k = match_title(nm, acts_t)
             if k: notes_for.setdefault(k, []).append(r); break
+    AMENDS = {}
+    ap = ROOT / "data/amends.json"
+    if ap.exists():
+        for e in json.loads(ap.read_text())["entries"]: AMENDS.setdefault(e["target"], []).append(e)
     out, issues_all = {}, []
     for k, a in acts.items():
         ev = {}
@@ -197,7 +201,7 @@ def main():
             if d: e["dates"].append(d); e["date"] = max(set(e["dates"]), key=lambda x: (e["dates"].count(x), x))   # the date most notes give
             e["kinds"].add(kind); e["sources"].add(source)
             if where and where not in e["where"]: e["where"].append(where)
-        for s in provisions(a):
+        for s in ([] if a.get("amendsRecorded") else provisions(a)):
             for fn in s.get("fn") or []:
                 for ref, d, kind in amending_refs(fn.get("text", "")): add(ref, d, kind, str(s["no"]), "in the text")
             for nt in s.get("notes") or []:
@@ -209,6 +213,9 @@ def main():
             for t in x.get("text") or []:
                 for br in re.findall(r"\(([^()]{0,160}(?:inserted|substituted|omitted|replaced)[^()]{0,160})\)|\[([^\[\]]{0,200}(?:substituted|inserted|added)[^\[\]]{0,200})\]", t, re.I):
                     for ref, d, kind in amending_refs(br[0] or br[1]): add(ref, d, kind, x["title"][:40], "in the text")
+        for x in AMENDS.get(k, []):
+            b = acts.get(x["by"])
+            add(f"{b['title']} ({b['number']})" if b else x["by"], x.get("date") or (b or {}).get("enacted") or "", x.get("kind") or "amended", x.get("where") or "", x.get("source") or "recorded by hand")
         c, y = keys[k]
         for r in notes_for.get(k, []):
             t = r.get("title") or ""
