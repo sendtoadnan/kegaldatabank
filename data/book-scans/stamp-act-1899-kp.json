@@ -1,0 +1,49 @@
+{
+ "id": "stamp-act-1899-kp",
+ "title": "The Stamp Act, 1899 (Khyber Pakhtunkhwa edition)",
+ "number": "Act II of 1899",
+ "type": "act",
+ "unit": "Section",
+ "categories": [
+  "property"
+ ],
+ "aliases": [
+  "KP Stamp Act",
+  "Stamp Act Khyber Pakhtunkhwa",
+  "Stamp Act 1899 KPK",
+  "stamp duty KP",
+  "stamp duty Khyber Pakhtunkhwa"
+ ],
+ "enacted": "1899-01-27",
+ "source": {
+  "name": "Government of Khyber Pakhtunkhwa, KP Code (Law and Parliamentary Affairs Department), text of the Board of Revenue",
+  "url": "https://kpcode.kp.gov.pk/uploads/THE_STAMP_ACT_1899_Updated_till_XVIII_of_2025.pdf"
+ },
+ "amendedUpToLabel": "As published on the KP Code, updated till Khyber Pakhtunkhwa Act XVIII of 2025 (the Finance Act 2025)",
+ "jurisdiction": "Khyber Pakhtunkhwa",
+ "editionNote": "The Act as in force in Khyber Pakhtunkhwa, from the KP Code's own consolidated text 'updated till XVIII of 2025', with its own footnotes.",
+ "scan": "~/Downloads/Official stamp laws/KP/KP - Stamp Act 1899 updated till XVIII of 2025 (KP Code).pdf",
+ "textLayer": true,
+ "keepPdf": true,
+ "pages": [
+  [
+   1,
+   84
+  ]
+ ],
+ "footnotes": true,
+ "headingFixes": 0,
+ "group": "stamp-trusts",
+ "strip": [
+  "^\\d{1,3}\\s*\\|\\s*P\\s*a\\s*g\\s*e\\s*$",
+  "^THE STAMP ACT, 1899\\s*$",
+  "^\\d{1,3}\\s*$"
+ ],
+ "unglue": false,
+ "verification": {
+  "status": "unverified"
+ },
+ "caution": "Read from the KP Code's official PDF (a typed text with the headings in a margin column and the notes at the foot of each page). The text is as printed, including its own typing slips (for example \"for-'e\", \"parsons\"). The footnotes are the PDF's own; in about a dozen places a footnote number in the text could not be matched to its note and is left as printed. The headings of sections 9A, 32A and 76A are taken from their opening words. Schedule I is a table whose rows pair each duty with its item by position on the PDF page (a reading aid): check a rate against the PDF page (linked) before relying on it. The notes printed at the foot of the Schedule's pages are not reproduced.",
+ "officialLayout": true,
+ "note": "Built by tools/kp_parse.py (sections and footnotes) and tools/schedule_rows.py 45 84 403 --from-heading + tools/schedule_apply_table.py, not by tools/scan_to_instrument.py."
+}

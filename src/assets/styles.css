@@ -431,3 +431,13 @@ html { scroll-behavior: smooth; }
 
 /* long unbroken runs (signature lines of underscores, long codes) must wrap, not widen the page */
 .prov-body p, .prov-body li, .prov-fns li, .prov-fns p, .tbl-wrap td, .tbl-wrap th { overflow-wrap: anywhere; }
+
+/* Schedule of stamp duties: article | description | duty */
+.tbl-wrap.tbl-duty table { table-layout: fixed; min-width: 0; font-size: 0.86rem; }
+.tbl-duty th:nth-child(1) { width: 3.6rem; white-space: nowrap; }
+.tbl-duty th:nth-child(3) { width: 34%; }
+.tbl-duty th, .tbl-duty td { padding: 6px 8px; }
+.tbl-duty td:nth-child(1) { text-align: left; font-weight: 700; white-space: nowrap; }
+.tbl-duty td:nth-child(3) { font-weight: 600; }
+.tbl-duty tbody tr:has(td:nth-child(1):not(:empty)) td { border-top: 2px solid var(--border); }
+.tbl-duty td:nth-child(1):empty + td { padding-left: 1.4rem; }

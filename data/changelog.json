@@ -2,6 +2,48 @@
  "_about": "What changed in the library, newest first. Shown on the Workspace page and the home page. Each entry: date (YYYY-MM-DD), kind (New | Updated | Checked | Forms), text, optional act (instrument id) to link to.",
  "entries": [
   {
+   "date": "2026-12-13",
+   "kind": "New",
+   "text": "Khyber Pakhtunkhwa stamp law from the KP Code: the Punjab Stamp Rules 1934 as applied in KP and 16 Finance Acts and Ordinances that amend the Stamp Act in KP (1965, 1969, 1980, 1994, 1995, 1997, 1998, 2000, 2002, 2004, 2007, 2016, 2020, 2021, 2022, 2024), each read from the KP Code's own PDF.",
+   "act": "punjab-stamp-rules-1934-kp"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "Updated",
+   "text": "The Stamp Act, 1899 (Khyber Pakhtunkhwa edition) is now the KP Code's own consolidated text, updated till KP Act XVIII of 2025, read into sections with its 148 footnotes and a Schedule I table. It replaces the 2020 Revenue Department file, so later Finance Acts are in it.",
+   "act": "stamp-act-1899-kp"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "New",
+   "text": "The Stamp Act, 1899 (Balochistan edition, unofficial compilation): the federal text with the Balochistan Ordinances of 1959, 1985, 2001 and 2002, the 1964 Act and the First Schedule substituted by the Balochistan Finance Act 2019 applied, a footnote for every change. Not an official text; no official one exists.",
+   "act": "stamp-act-1899-balochistan"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "Checked",
+   "text": "Inspector (lifecycle) refreshed for the stamp and trust laws: each edition now lists the instruments that amend it (recorded in data/amends.json where the text has no notes), and the amending Acts and ordinances are marked as enacted.",
+   "act": "stamp-act-1899-federal"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "New",
+   "text": "The Stamp Act, 1899 in Balochistan: a guide to the amendments. Balochistan has no official consolidated Stamp Act, so the guide lists the instruments that amend it and the section or article each changes, with the official texts linked from the library.",
+   "act": "stamp-act-1899-balochistan-guide"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "New",
+   "text": "Balochistan stamp law from the Balochistan Code: six Ordinances amending the Stamp Act 1899 in Balochistan (1959, 1983, 1985, 2001 and two of 2002) and the Balochistan e-Stamp Rules 2021, each read from the Balochistan Code's own PDF.",
+   "act": "balochistan-e-stamp-rules-2021"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "New",
+   "text": "The Stamp Act, 1899 (federal edition), from the official text on Pakistan Code: 82 sections and Schedule I as a table of articles, items and duties. The Khyber Pakhtunkhwa edition is read page by page from the Revenue Department's own PDF. The Schedules of the federal and Sindh editions are tables. Find a form: the choice of one law, rule or regulation can now be searched by typing.",
+   "act": "stamp-act-1899-federal"
+  },
+  {
    "date": "2026-12-12",
    "kind": "Checked",
    "text": "Stamp and trust laws checked against the assemblies' own Acts: the Sindh Stamp Act (five sections that had been merged into others are now separate: 9A, 27C, 32A, 40A, 40B; notes and running heads removed; Schedule checked against the Finance Acts of 2014, 2015, 2024 and 2025), the Sindh Trusts Act 2020 (compared with the Assembly's PDF), the Punjab Stamp Act and the new Punjab Trusts Act 2020 (all 115 sections), and the Trusts Act 1882 (now shown as repealed in Sindh and the Punjab). Added the Stamp (Sindh Amendment) Acts 2020 and 2023, the Sindh Trusts (Amendment) Act 2021 and the Sindh Finance Acts 2014 and 2015."

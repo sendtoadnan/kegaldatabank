@@ -38,7 +38,7 @@
   function score(r, p) {
     if (kind && r.ty !== kind) return -1000;
     if (itype && r.it !== itype) return -1000;
-    if (law && r.i !== law) return -1000;
+    if (law && ('|' + law + '|').indexOf('|' + r.i + '|') < 0) return -1000;
     if (p.ty && !kind && r.ty !== p.ty) return -1000;
     var hay = r._h, s = 0, i;
     for (i = 0; i < p.words.length; i++) {
@@ -95,7 +95,7 @@
     var a = ['<a class="btn-sm primary" href="' + esc(link(r.h)) + '">' + (r.h.indexOf('#sched') >= 0 ? 'Read it on the law page' : r.h.indexOf('forms-') >= 0 ? 'Open the form table' : 'Open the law’s schedules') + '</a>'];
     if (r.dp) a.push('<a class="btn-sm" href="' + esc(link(r.dp)) + '" download>PDF of this form</a>');
     if (r.dd) a.push('<a class="btn-sm" href="' + esc(link(r.dd)) + '" download>Word</a>');
-    if (r.o) a.push('<a class="btn-sm" href="' + esc(link(r.o)) + '" target="_blank" rel="noopener">Official PDF' + (r.pg ? ', page ' + r.pg : '') + '</a>');
+    if (r.o) a.push('<a class="btn-sm" href="' + esc(link(r.o)) + '" target="_blank" rel="noopener">Official PDF' + (r.pg ? (r.pe && r.pe > r.pg ? ', pages ' + r.pg + '\u2013' + r.pe : ', page ' + r.pg) : '') + '</a>');
     a.push('<button type="button" class="btn-sm" data-cite="' + esc(label(r) + ', ' + r.lt) + '">Copy reference</button>');
     return a.join(' ');
   }
@@ -145,14 +145,56 @@
       shown = 40; run(false);
     });
   });
-  var lawSel = document.getElementById('ff-law');
+  // searchable choice of one law, rule or regulation (type to narrow the list; arrows, Enter, Escape)
+  var lawIn = document.getElementById('ff-law'), lawList = document.getElementById('ff-law-list'), lawClear = document.getElementById('ff-law-clear');
+  var lawOpts = [], lawShown = [], lawAt = -1;
+  function lawTitle(id) { for (var k = 0; k < lawOpts.length; k++) if (lawOpts[k][1] === id) return lawOpts[k][0]; return ''; }
   function fillLaws() {
-    if (!lawSel) return;
-    var seen = {}, opts = [];
-    rows.forEach(function (r) { if ((!itype || r.it === itype) && !seen[r.i]) { seen[r.i] = 1; opts.push([r.lt, r.i]); } });
-    opts.sort(function (a, b) { return a[0].localeCompare(b[0]); });
-    if (law && !seen[law]) law = '';
-    lawSel.innerHTML = '<option value="">Any (all of them)</option>' + opts.map(function (o) { return '<option value="' + esc(o[1]) + '"' + (o[1] === law ? ' selected' : '') + '>' + esc(o[0]) + '</option>'; }).join('');
+    if (!lawIn) return;
+    var seen = {}, byTitle = {}; lawOpts = [];
+    // one entry per title: a law and the separate table of its forms (e.g. the Companies (Court) Rules, 1997) are listed once
+    rows.forEach(function (r) {
+      if (itype && r.it !== itype) return;
+      var o = byTitle[r.lt];
+      if (!o) { o = byTitle[r.lt] = [r.lt, r.i]; lawOpts.push(o); seen[r.i] = 1; }
+      else if (('|' + o[1] + '|').indexOf('|' + r.i + '|') < 0) { o[1] += '|' + r.i; seen[r.i] = 1; }
+    });
+    lawOpts.sort(function (a, b) { return a[0].localeCompare(b[0]); });
+    if (law && !seen[law.split('|')[0]]) law = '';
+    lawIn.value = law ? lawTitle(law) : '';
+    if (lawClear) lawClear.hidden = !law;
+  }
+  function lawClose() { lawList.hidden = true; lawIn.setAttribute('aria-expanded', 'false'); lawAt = -1; }
+  function lawRender() {
+    var qs = lawIn.value.toLowerCase().split(/\s+/).filter(Boolean);
+    if (law && lawIn.value === lawTitle(law)) qs = [];
+    lawShown = [['Any (all of them)', '']].concat(lawOpts.filter(function (o) { var h = o[0].toLowerCase(); return qs.every(function (w) { return h.indexOf(w) > -1; }); }).slice(0, 80));
+    lawList.innerHTML = lawShown.map(function (o, k) { return '<li role="option" id="ff-law-o' + k + '" data-k="' + k + '"' + (o[1] === law ? ' aria-selected="true"' : '') + '><span class="ff-t">' + esc(o[0]) + '</span></li>'; }).join('') || '<li class="muted">No match</li>';
+    lawList.hidden = false; lawIn.setAttribute('aria-expanded', 'true'); lawAt = -1;
+  }
+  function lawPick(k) {
+    var o = lawShown[k]; if (!o) return;
+    law = o[1]; lawIn.value = law ? o[0] : ''; if (lawClear) lawClear.hidden = !law;
+    lawClose(); shown = 40; run(false);
+  }
+  function lawMove(d) {
+    var items = lawList.querySelectorAll('li[data-k]'); if (!items.length) return;
+    lawAt = (lawAt + d + items.length) % items.length;
+    Array.prototype.forEach.call(items, function (li, k) { li.classList.toggle('on', k === lawAt); });
+    items[lawAt].scrollIntoView({ block: 'nearest' }); lawIn.setAttribute('aria-activedescendant', items[lawAt].id);
+  }
+  if (lawIn) {
+    lawIn.addEventListener('focus', function () { lawIn.select(); lawRender(); });
+    lawIn.addEventListener('input', function () { lawRender(); if (!lawIn.value && law) { law = ''; if (lawClear) lawClear.hidden = true; shown = 40; run(false); } });
+    lawIn.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); if (lawList.hidden) lawRender(); lawMove(1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); lawMove(-1); }
+      else if (e.key === 'Enter') { if (!lawList.hidden) { e.preventDefault(); lawPick(lawAt > -1 ? lawAt : (lawShown.length === 2 ? 1 : 0)); } }
+      else if (e.key === 'Escape') { lawClose(); lawIn.value = law ? lawTitle(law) : ''; }
+    });
+    lawList.addEventListener('mousedown', function (e) { var li = e.target.closest('li[data-k]'); if (li) { e.preventDefault(); lawPick(+li.dataset.k); } });
+    lawIn.addEventListener('blur', function () { lawClose(); lawIn.value = law ? lawTitle(law) : ''; });
+    if (lawClear) lawClear.addEventListener('click', function () { law = ''; lawIn.value = ''; lawClear.hidden = true; shown = 40; run(false); lawIn.focus(); });
   }
   Array.prototype.forEach.call(document.querySelectorAll('.ff-types [data-it]'), function (b) {
     b.addEventListener('click', function () {
@@ -161,7 +203,6 @@
       fillLaws(); shown = 40; run(false);
     });
   });
-  if (lawSel) lawSel.addEventListener('change', function () { law = lawSel.value; shown = 40; run(false); });
   more.addEventListener('click', function () { shown += 80; renderResults(last, input.value); });
 
   // loading the list: spinner, busy flag and the top bar; a failure offers a retry
