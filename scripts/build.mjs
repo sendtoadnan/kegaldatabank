@@ -235,7 +235,7 @@ ${body}
 </main>
 <footer class="footer">
   <p><strong>Disclaimer.</strong> Reference text is provided for convenience. Always confirm against the official Gazette or the issuing authority before relying on it in advice, pleadings or filings. Each instrument shows its verification status.</p>
-  <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a> · <a href="${base}property-valuation.html">Property valuation</a> · <a href="${base}sources.html">Sources and checks</a></p>
+  <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a> · <a href="${base}property-valuation.html">Property valuation</a> · <a href="${base}sources.html">Sources and checks</a> · <a href="${base}legal-sources.html">Legal sources</a></p>
   <div class="read-progress" aria-hidden="true"></div>
   <a class="fab-top" href="#" aria-label="Back to top">↑</a>
 </footer>
@@ -299,6 +299,7 @@ ${body}
     steps.push(f.nAmend
       ? `<li class="ls-amend"><span class="ls-k">Amended</span><span>${f.nAmend} amending instrument${f.nAmend === 1 ? '' : 's'} found${f.last ? `, latest ${e(f.last.by)} (${e(dLong(f.last.date))})` : ''}${ex.length < f.nAmend ? ` · ${f.nAmend - ex.length} newer than the text on this site` : ''}</span></li>`
       : `<li class="ls-amend"><span class="ls-k">Amended</span><span>no amendment recorded</span></li>`);
+    if (/^stamp-act-1899-(federal|punjab|sindh|kp|balochistan)$/.test(act.id)) steps.push(`<li class="ls-amend"><span class="ls-k">Compare</span><span><a href="${base}stamp-act-compare.html">This edition against the others, section by section and article by article</a></span></li>`);
     if (amendsIds.has(act.id)) steps.push(`<li class="ls-amend"><span class="ls-k">Amends</span><span>${sortedByDate(amendsIds.get(act.id)).map((id) => `<a href="${rel}${id}/index.html">${e(byId.get(id).title)}</a>`).join('; ')}</span></li>`);
     if (amendedByIds.has(act.id)) steps.push(`<li class="ls-amend"><span class="ls-k">Amending instruments in this library</span><span>${amendedByIds.get(act.id).size}: ${sortedByDate(amendedByIds.get(act.id)).map((id) => `<a href="${rel}${id}/index.html">${e(byId.get(id).title.replace(/^The /, ''))}</a>`).join('; ')}</span></li>`);
     if (f.pending) steps.push(`<li class="ls-pend"><span class="ls-k">Text</span><span>${e(v.edition || 'edition not stated')}: <a href="${base}notifications.html">newer amendments are not yet worked into it</a></span></li>`);
@@ -2018,6 +2019,120 @@ ${body}
   </section>`,
       })
     );
+  }
+
+  // ---------- Stamp Act 1899: the five editions side by side (generated; each edition stays its own instrument) ----------
+  {
+    const eds = [
+      ['stamp-act-1899-federal', 'Federal', 'Islamabad Capital Territory and federal matters'],
+      ['stamp-act-1899-punjab', 'Punjab', 'Punjab'],
+      ['stamp-act-1899-sindh', 'Sindh', 'Sindh'],
+      ['stamp-act-1899-kp', 'Khyber Pakhtunkhwa', 'Khyber Pakhtunkhwa'],
+      ['stamp-act-1899-balochistan', 'Balochistan', 'Balochistan (unofficial compilation)'],
+    ].filter(([id]) => byId.has(id));
+    if (eds.length >= 3) {
+      const key = (n) => String(n).toUpperCase().replace(/[^0-9A-Z]/g, '');
+      const wordsOf = (t) => String(t).replace(/\{fn:[^}]+\}/g, ' ').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
+      const secMap = new Map(); // edition id -> Map(key -> {no,title,text,words})
+      const order = []; const titleOf = new Map();
+      for (const [id] of eds) {
+        const m = new Map();
+        for (const p of byId.get(id).parts || []) for (const s of p.sections || []) {
+          const k = key(s.no); const txt = (s.text || []).map((x) => String(x).replace(/^[>|]+/, '').replace(/\{fn:[^}]+\}/g, '')).join(' ');
+          m.set(k, { no: s.no, title: s.title || '', text: txt, words: wordsOf(txt) });
+          if (!titleOf.has(k) && s.title) titleOf.set(k, s.title);
+          if (!order.includes(k)) order.push(k);
+        }
+        secMap.set(id, m);
+      }
+      const num = (k) => { const m = /^(\d+)([A-Z]*)$/.exec(k); return m ? [+m[1], m[2]] : [9999, k]; };
+      order.sort((a, b) => { const x = num(a), y = num(b); return x[0] - y[0] || x[1].localeCompare(y[1]); });
+      const sim = (a, b) => { if (!a.length && !b.length) return 1; const cb = new Map(); for (const w of b) cb.set(w, (cb.get(w) || 0) + 1); let hit = 0; for (const w of a) { const c = cb.get(w); if (c) { hit++; cb.set(w, c - 1); } } return hit / Math.max(a.length, b.length, 1); };
+      const baseId = eds[0][0];
+      const secRows = order.map((k) => {
+        const base = secMap.get(baseId).get(k);
+        const cells = eds.map(([id], i) => {
+          const s = secMap.get(id).get(k);
+          if (!s) return `<td class="cmp-none" title="Not in this edition">—</td>`;
+          const link = `<a href="acts/${id}/index.html#s-${e(String(s.no))}">${e(String(s.no))}</a>`;
+          if (i === 0) return `<td class="cmp-base">${link}</td>`;
+          if (!base) return `<td class="cmp-only">${link} <span class="muted small">only here</span></td>`;
+          const r = sim(s.words, base.words);
+          if (r >= 0.995) return `<td class="cmp-same">${link} <span class="muted small">same</span></td>`;
+          const inBase = new Set(base.words);
+          const marked = s.text.split(/(\s+)/).map((w) => (/\S/.test(w) && !inBase.has(w.toLowerCase().replace(/[^a-z0-9]+/g, '')) && w.replace(/[^a-zA-Z0-9]/g, '') ? `<mark>${e(w)}</mark>` : e(w))).join('');
+          return `<td class="cmp-diff"><details><summary>${link} <span class="muted small">${Math.round(r * 100)}% as federal</span></summary><p class="small">${marked}</p></details></td>`;
+        });
+        return `<tr><th scope="row">${e(String(k.replace(/([0-9])([A-Z])/, '$1-$2')))}</th><td class="cmp-t">${e(titleOf.get(k) || '')}</td>${cells.join('')}</tr>`;
+      }).join('');
+      // Schedule I by article (editions whose Schedule is a table)
+      const artMap = new Map(); const artOrder = []; const artTitle = new Map();
+      for (const [id] of eds) {
+        const sc = (byId.get(id).schedules || []).find((x) => /schedule/i.test(x.title || '') && (x.text || []).some((l) => /^\|/.test(l)));
+        if (!sc) continue;
+        const m = new Map(); let cur = null;
+        for (const l of sc.text) {
+          if (!/^\|/.test(l) || /^\|!/.test(l)) continue;
+          const c = l.split('|').slice(1); const no = (c[0] || '').trim().replace(/[\[\]]/g, '');
+          if (no) { cur = key(no); if (!m.has(cur)) m.set(cur, []); if (!artTitle.has(cur)) artTitle.set(cur, (c[1] || '').split(/ [―—-] /)[0].slice(0, 90)); if (!artOrder.includes(cur)) artOrder.push(cur); }
+          if (cur) m.get(cur).push(c.slice(1).map((x) => String(x).replace(/\{fn:[^}]+\}/g, '').trim()).filter(Boolean).join(' — '));
+        }
+        artMap.set(id, m);
+      }
+      artOrder.sort((a, b) => { const x = num(a), y = num(b); return x[0] - y[0] || x[1].localeCompare(y[1]); });
+      const schedEds = eds.filter(([id]) => artMap.has(id));
+      const artRows = artOrder.map((k) => `<tr><th scope="row">${e(k.replace(/([0-9])([A-Z])/, '$1-$2'))}</th><td class="cmp-t">${e(artTitle.get(k) || '')}</td>${schedEds.map(([id]) => { const v = artMap.get(id).get(k); return v ? `<td class="cmp-rate"><details><summary>${e(v.join(' ').slice(0, 70))}…</summary><ul class="small">${v.map((x) => `<li>${e(x)}</li>`).join('')}</ul></details></td>` : `<td class="cmp-none">—</td>`; }).join('')}</tr>`).join('');
+      const edRows = eds.map(([id, name]) => { const a = byId.get(id); const f = lifeFacts(id); return `<tr><th scope="row"><a href="acts/${id}/index.html">${e(name)}</a></th><td>${e(a.amendedUpToLabel || '')}</td><td>${f ? f.nAmend : ''}</td><td>${e((a.verification && a.verification.status) || '')}</td></tr>`; }).join('');
+      write(
+        'stamp-act-compare.html',
+        layout({
+          title: `The Stamp Act, 1899 across Pakistan — ${site.name}`,
+          description: 'The five editions of the Stamp Act, 1899 (federal, Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan) compared section by section and article by article.',
+          base: '',
+          page: 'stamp-act-compare',
+          body: `
+  <section class="prose wide">
+    <h1>The Stamp Act, 1899 across Pakistan</h1>
+    <p>The Stamp Act, 1899 (Act II of 1899) is in force in every province and in the federal area, but each has amended it separately, so there is no single text. Each edition below is its own instrument, taken from the government's own copy (the Balochistan edition is our unofficial compilation of its amending instruments). This page lays them side by side; it is a reading aid, not a consolidated law: open the edition for the authoritative text.</p>
+    <p class="muted small">Words are compared with the federal edition; words not found in the federal section are marked. A difference can be an amendment or only a different print (spelling, a typing slip kept as printed).</p>
+    <h2>The editions</h2>
+    <div class="tbl-wrap"><table class="cmp"><thead><tr><th>Edition</th><th>Up to</th><th>Amending instruments found</th><th>Status</th></tr></thead><tbody>${edRows}</tbody></table></div>
+    <h2>Sections</h2>
+    <p class="muted small">Click a differing section to see the edition's wording.</p>
+    <div class="tbl-wrap"><table class="cmp"><thead><tr><th>Section</th><th>Heading</th>${eds.map(([, n]) => `<th>${e(n)}</th>`).join('')}</tr></thead><tbody>${secRows}</tbody></table></div>
+    <h2>Schedule I: rates by article</h2>
+    <p class="muted small">Editions whose Schedule I is set out as a table (the Punjab Schedule is text only: open its edition). Article numbers are those printed in each edition; check each rate against the edition and its amending Finance Acts.</p>
+    <div class="tbl-wrap"><table class="cmp"><thead><tr><th>Article</th><th>Instrument</th>${schedEds.map(([, n]) => `<th>${e(n)}</th>`).join('')}</tr></thead><tbody>${artRows}</tbody></table></div>
+  </section>`,
+        })
+      );
+    }
+  }
+
+  // ---------- Legal sources directory (data/sources-directory.json) ----------
+  {
+    const f = path.join(dataDir || path.join(ROOT, 'data'), 'sources-directory.json');
+    if (fs.existsSync(f)) {
+      const d = JSON.parse(fs.readFileSync(f, 'utf8'));
+      const groups = new Map();
+      for (const x of d.sources) { if (!groups.has(x.jurisdiction)) groups.set(x.jurisdiction, []); groups.get(x.jurisdiction).push(x); }
+      const kindLabel = { official: 'Official', legislature: 'Legislature', regulator: 'Regulator', court: 'Court', archive: 'Archive', aggregator: 'Not official', commentary: 'Commentary only' };
+      write(
+        'legal-sources.html',
+        layout({
+          title: `Legal sources — ${site.name}`,
+          description: 'Where the laws, rules and regulations in this library come from, and the official sites that could supply more.',
+          base: '',
+          page: 'legal-sources',
+          body: `
+  <section class="prose wide">
+    <h1>Legal sources</h1>
+    <p>The websites of Pakistan's legislatures, governments and regulators that publish law, with what each holds, whether it answers an automated request (checked ${e(dLong(d.checked))}) and how the library uses it. Law text is taken only from official sources; sites marked "Not official" or "Commentary only" are used to find the official file, never as the text.</p>
+    ${[...groups.entries()].map(([g, list]) => `<h2>${e(g)}</h2><div class="tbl-wrap"><table class="cmp"><thead><tr><th>Site</th><th>Kind</th><th>What it holds</th><th>Reach</th><th>In this library</th></tr></thead><tbody>${list.map((x) => `<tr><th scope="row"><a href="${e(x.url)}" target="_blank" rel="noopener">${e(x.name)}</a><br><span class="muted small">${e(x.host)}</span></th><td>${e(kindLabel[x.kind] || x.kind)}</td><td class="small">${e(x.covers)}</td><td class="small">${e(x.reach)}</td><td class="small">${e(x.use)}</td></tr>`).join('')}</tbody></table></div>`).join('')}
+  </section>`,
+        })
+      );
+    }
   }
 
   // ---------- 404, robots.txt, sitemap.xml ----------
