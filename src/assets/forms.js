@@ -38,7 +38,7 @@
   function score(r, p) {
     if (kind && r.ty !== kind) return -1000;
     if (itype && r.it !== itype) return -1000;
-    if (law && r.i !== law) return -1000;
+    if (law && ('|' + law + '|').indexOf('|' + r.i + '|') < 0) return -1000;
     if (p.ty && !kind && r.ty !== p.ty) return -1000;
     var hay = r._h, s = 0, i;
     for (i = 0; i < p.words.length; i++) {
@@ -151,10 +151,16 @@
   function lawTitle(id) { for (var k = 0; k < lawOpts.length; k++) if (lawOpts[k][1] === id) return lawOpts[k][0]; return ''; }
   function fillLaws() {
     if (!lawIn) return;
-    var seen = {}; lawOpts = [];
-    rows.forEach(function (r) { if ((!itype || r.it === itype) && !seen[r.i]) { seen[r.i] = 1; lawOpts.push([r.lt, r.i]); } });
+    var seen = {}, byTitle = {}; lawOpts = [];
+    // one entry per title: a law and the separate table of its forms (e.g. the Companies (Court) Rules, 1997) are listed once
+    rows.forEach(function (r) {
+      if (itype && r.it !== itype) return;
+      var o = byTitle[r.lt];
+      if (!o) { o = byTitle[r.lt] = [r.lt, r.i]; lawOpts.push(o); seen[r.i] = 1; }
+      else if (('|' + o[1] + '|').indexOf('|' + r.i + '|') < 0) { o[1] += '|' + r.i; seen[r.i] = 1; }
+    });
     lawOpts.sort(function (a, b) { return a[0].localeCompare(b[0]); });
-    if (law && !seen[law]) law = '';
+    if (law && !seen[law.split('|')[0]]) law = '';
     lawIn.value = law ? lawTitle(law) : '';
     if (lawClear) lawClear.hidden = !law;
   }

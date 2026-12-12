@@ -6,15 +6,15 @@ Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, 
 
 | State | Instruments |
 |---|---|
-| no amendment recorded | 142 |
+| no amendment recorded | 149 |
 | amended | 89 |
 | repealed | 37 |
 
 | Issue | Instruments |
 |---|---|
-| edition-date-unknown | 76 |
+| edition-date-unknown | 83 |
+| unverified | 10 |
 | amendments-pending | 8 |
-| unverified | 3 |
 
 ## Instruments needing action
 
@@ -268,6 +268,7 @@ Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, 
 | The Balochistan Finance Act, 2018 | Balochistan Act VII of 2018 2018-05-28 | As published by the Government of Baloch | no amendment recorded | — | — | — |
 | The Balochistan Finance Act, 2019 | Balochistan Act V of 2019 2019-07-01 | As published by the Government of Baloch | no amendment recorded | — | — | — |
 | The Balochistan Stamp (Valuation Tables in respect of Land) Rules, 2013 | Notification No. 90-Stamps/BOR, 5 March 2015 2015-03-05 | As published by the Government of Baloch | no amendment recorded | — | — | — |
+| The Balochistan e-Stamp Rules, 2021 | No. 90-Stamps/BOR of 2021 2022-03-28 | As published on the Balochistan Code (do | no amendment recorded | — | — | — |
 | The Khyber Pakhtunkhwa Finance Act, 2025 | Khyber Pakhtunkhwa Act No. XVIII of 2025 2025-07-01 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
 | The Punjab Trusts Act, 2020 | Act XXI of 2020 2020-09-10 | As published on Punjab Laws Online (chec | no amendment recorded | — | — | — |
 | The Sindh Finance (Amendment) Act, 2015 (Act XXV) | Sindh Act No. XXV of 2015 2015-05-18 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
@@ -279,7 +280,12 @@ Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, 
 | The Sindh Trusts Act, 2020 | Sindh Act No. XXIX of 2020 2020-09-28 | As given in the 2025 printed edition, wi | no amendment recorded | — | — | — |
 | The Sindh Trusts Rules, 2020 | No. SO I (Ind) Misc/1 2020-10-01 | As given in the 2025 printed edition, in | no amendment recorded | — | — | — |
 | The Sindh e-Stamp Rules, 2020 | No. CIS/R&T-13-II(2019)/BOR/2020 2020-09-29 | As given in the 2026 printed edition | no amendment recorded | — | — | — |
+| The Stamp (Balochistan 2nd Amendment) Ordinance, 2002 | Balochistan Ordinance VIII of 2002 2002-04-08 | As published on the Balochistan Code (do | no amendment recorded | — | — | — |
 | The Stamp (Balochistan Amendment) Act, 2006 | Balochistan Act II of 2006 2006-11-13 | As published by the Government of Baloch | no amendment recorded | — | — | — |
+| The Stamp (Balochistan Amendment) Ordinance, 1959 | West Pakistan Ordinance XLVI of 1959 1959-08-15 | As published on the Balochistan Code (do | no amendment recorded | — | — | — |
+| The Stamp (Balochistan Amendment) Ordinance, 1983 | Balochistan Ordinance XIV of 1983 1983-09-04 | As published on the Balochistan Code (do | no amendment recorded | — | — | — |
+| The Stamp (Balochistan Amendment) Ordinance, 1985 | Balochistan Ordinance I of 1985 1985-01-14 | As published on the Balochistan Code (do | no amendment recorded | — | — | — |
+| The Stamp (Balochistan Amendment) Ordinance, 2002 | Balochistan Ordinance III of 2002 2002-03-04 | As published on the Balochistan Code (do | no amendment recorded | — | — | — |
 | The Stamp (Sindh Amendment) Act, 2020 | Sindh Act No. X of 2020 2020-07-07 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
 | The Stamp (Sindh Amendment) Act, 2023 | Sindh Act No. XXVI of 2023 2023-08-05 | As published by the Provincial Assembly  | no amendment recorded | — | — | — |
 | The Stamp (West Pakistan Amendment) Act, 1964 | W.P. Act II of 1964 1964-03-07 | As published by the Government of Baloch | no amendment recorded | — | — | — |
@@ -287,6 +293,7 @@ Made by `tools/lifecycle.py` on 2026-12-12 (shown on the site as the Inspector, 
 | The Stamp Act, 1899 (Punjab edition) | Act II of 1899 1899-01-27 | As published on Punjab Laws Online (chec | no amendment recorded | — | — | — |
 | The Stamp Act, 1899 (Sindh edition) | Act II of 1899 1899-01-27 | As given in the 2026 printed edition, th | amended | Sindh Finance Act, 2006, Sindh Finance Act, 2024 | — | — |
 | The Stamp Act, 1899 (federal edition) | Act II of 1899 1899-01-27 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
+| The Stamps (Balochistan Amendment) Ordinance, 2001 | Balochistan Ordinance IV of 2001 2001-03-09 | As published on the Balochistan Code (do | no amendment recorded | — | — | — |
 | The Trusts Act, 1882 | Act II of 1882 1882-01-13 | As given in the 2025 printed edition | amended | — | The Punjab Trusts Act, 2020 112 (part) | — |
 | Third Party Administrators for Health Insurance Regulations, 2014 | Securities and Exchange Commission of Pakistan 2014 | As published on SECP's website | no amendment recorded | — | — | — |
 | Third Schedule to the Companies Act, 2017 (Classification of Companies) | Updated to 29 December 2025 2017 | 29 December 2025 | no amendment recorded | — | — | — |
