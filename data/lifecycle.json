@@ -2,6 +2,99 @@
  "generated": "2026-12-13",
  "instruments": [
   {
+   "id": "agricultural-produce-cess-act-1940",
+   "title": "The Agricultural Produce Cess Act, 1940",
+   "type": "act",
+   "number": "Act XXVII of 1940",
+   "made": "1940-04-15",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
+   "id": "agricultural-produce-grading-and-marketing-act-1937",
+   "title": "The Agricultural Produce (Grading and Marketing) Act, 1937",
+   "type": "act",
+   "number": "Act I of 1937",
+   "made": "1937-02-24",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
+   "id": "agriculturists-loans-act-1884",
+   "title": "The Agriculturists Loans Act, 1884",
+   "type": "act",
+   "number": "Act XII of 1884",
+   "made": "1884-07-24",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "aml-act-2010",
    "title": "Anti-Money Laundering Act, 2010",
    "type": "act",
@@ -108,6 +201,37 @@
    "issues": [],
    "categories": [
     "aml"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
+   "id": "asian-development-bank-ordinance-1971",
+   "title": "The Asian Development Bank Ordinance, 1971",
+   "type": "ordinance",
+   "number": "Ordinance IX of 1971",
+   "made": "1971-04-16",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
    ],
    "parent": "",
    "aliases": []
@@ -714,6 +838,37 @@
    ]
   },
   {
+   "id": "bankers-books-evidence-act-1891",
+   "title": "The Bankers' Books Evidence Act, 1891",
+   "type": "act",
+   "number": "Act XVIII of 1891",
+   "made": "1891-10-01",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "banking-companies-ordinance-1962",
    "title": "Banking Companies Ordinance, 1962",
    "type": "act",
@@ -1196,6 +1351,37 @@
     "BCO 1962",
     "Banking Companies Ordinance"
    ]
+  },
+  {
+   "id": "banking-tribunals-validation-of-orders-act-1994",
+   "title": "The Banking Tribunals (Validation of Orders) Act, 1994",
+   "type": "act",
+   "number": "Act V of 1994",
+   "made": "1994-12-01",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "banks-nationalization-act-1974",
@@ -1811,6 +1997,37 @@
     "CD Regulations 2016",
     "Central Depositories Regulations"
    ]
+  },
+  {
+   "id": "central-excise-duty-on-sugar-validation-ordinance-1979",
+   "title": "The Central Excise Duty on Sugar (Validation) Ordinance, 1979",
+   "type": "ordinance",
+   "number": "Ordinance XXXIV of 1979",
+   "made": "1979-07-16",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "centralized-customer-protection-compensation-fund-regulations-2017",
@@ -3267,8 +3484,15 @@
     {
      "by": "foreign-companies-regulations-2018",
      "provision": "17",
-     "partial": false,
+     "partial": true,
      "date": "2018-10-05"
+    },
+    {
+     "by": "",
+     "text": "regulation 45(1)(a) of the Companies (General Provisions and Forms) Regulations, 2018",
+     "provision": "",
+     "partial": false,
+     "date": ""
     }
    ],
    "replaces": [],
@@ -8366,6 +8590,37 @@
    ]
   },
   {
+   "id": "dekkhan-agriculturists-relief-act-1879",
+   "title": "The Dekkhan Agriculturists   Relief Act, 1879",
+   "type": "act",
+   "number": "Act XVII of 1879",
+   "made": "1879-10-29",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "deposit-protection-corporation-act-2016",
    "title": "Deposit Protection Corporation Act, 2016",
    "type": "act",
@@ -8885,6 +9140,68 @@
     "EPZ SROs",
     "EPZA standing orders"
    ]
+  },
+  {
+   "id": "establishment-of-the-federal-bank-for-cooperatives-and-regulation-of-cooperative",
+   "title": "The Establishment of the Federal Bank for Cooperatives and Regulation of cooperative Banking Act, 1977(Repeal by Act XXVi of 2018 s.2)",
+   "type": "act",
+   "number": "Act IX of 1977",
+   "made": "1977-01-09",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
+   "id": "excise-spirits-act-1863",
+   "title": "The Excise (Spirits) Act, 1863",
+   "type": "act",
+   "number": "Act XVI of 1863",
+   "made": "1863-03-10",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "federal-excise-act-2005",
@@ -10083,9 +10400,7 @@
      "date": "2025-03-26"
     }
    ],
-   "replaces": [
-    "companies-general-provisions-forms-rules-1985"
-   ],
+   "replaces": [],
    "amendments": [
     {
      "by": "S.R.O. 926(I)/2020",
@@ -10118,6 +10433,37 @@
    "aliases": [
     "Foreign Companies Regulations"
    ]
+  },
+  {
+   "id": "foreign-currency-accounts-protection-ordinance-2001",
+   "title": "The Foreign Currency Accounts (Protection) Ordinance, 2001",
+   "type": "ordinance",
+   "number": "Ordinance L of 2001",
+   "made": "2001-09-28",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "foreign-exchange-manual",
@@ -10168,6 +10514,37 @@
     "FERA 1947",
     "Foreign Exchange Regulation Act"
    ]
+  },
+  {
+   "id": "foreign-private-investment-promotion-and-protection-act-1976",
+   "title": "The Foreign Private Investment (Promotion and Protection) Act, 1976",
+   "type": "act",
+   "number": "Act XLII of 1976",
+   "made": "1976",
+   "madeHow": "year from its number",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "futures-brokers-regulations-2018",
@@ -10538,6 +10915,68 @@
     "ip"
    ],
    "parent": "geographical-indications-act-2020",
+   "aliases": []
+  },
+  {
+   "id": "government-savings-banks-act-1873",
+   "title": "The Government Savings Banks Act, 1873",
+   "type": "act",
+   "number": "Act V of 1873",
+   "made": "1873-01-28",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
+   "id": "government-trading-taxation-act-1926",
+   "title": "The Government Trading Taxation Act, 1926",
+   "type": "act",
+   "number": "Act III of 1926",
+   "made": "1926-02-24",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
    "aliases": []
   },
   {
@@ -15249,6 +15688,37 @@
    ]
   },
   {
+   "id": "industrial-development-bank-of-pakistan-reorganization-and-conversion-act-2011",
+   "title": "The Industrial Development Bank of Pakistan (Reorganization and Conversion) Act, 2011",
+   "type": "act",
+   "number": "Act XII of 2011",
+   "made": "2011-05-14",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "inland-revenue-reward-rules-2016",
    "title": "Inland Revenue Reward Rules, 2016",
    "type": "rules",
@@ -15794,6 +16264,37 @@
    "aliases": []
   },
   {
+   "id": "islamic-development-bank-ordinance-1978",
+   "title": "The Islamic Development Bank Ordinance, 1978",
+   "type": "ordinance",
+   "number": "Ordinance VI of 1978",
+   "made": "1978-02-22",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "joint-inspection-regulations-2015",
    "title": "Joint Inspection Regulations, 2015",
    "type": "regulations",
@@ -16178,6 +16679,99 @@
    "aliases": [
     "KP Finance Ordinance 2002"
    ]
+  },
+  {
+   "id": "land-acquisition-mines-act-1885",
+   "title": "The Land Acquisition (Mines) Act, 1885",
+   "type": "act",
+   "number": "Act XVIII of 1885",
+   "made": "1885-10-16",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
+   "id": "land-control-karachi-division-act-1952",
+   "title": "The Land Control (Karachi Division) Act, 1952",
+   "type": "act",
+   "number": "Act XI of 1952",
+   "made": "1952-04-15",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
+   "id": "land-improvement-loans-act-1883",
+   "title": "The Land Improvement Loans Act, 1883",
+   "type": "act",
+   "number": "Act XIX of 1883",
+   "made": "1883-10-12",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "layout-designs-integrated-circuits-ordinance-2000",
@@ -16715,6 +17309,37 @@
    ]
   },
   {
+   "id": "medical-and-dental-degrees-ordinance-1982",
+   "title": "The Medical and Dental Degrees Ordinance, 1982",
+   "type": "ordinance",
+   "number": "Ordinance XXVI of 1982",
+   "made": "1982-10-31",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "microfinance-institutions-ordinance-2001",
    "title": "Microfinance Institutions Ordinance, 2001",
    "type": "act",
@@ -16753,6 +17378,37 @@
    "aliases": [
     "MFI Ordinance"
    ]
+  },
+  {
+   "id": "mines-maternity-benefit-act-1941",
+   "title": "The Mines Maternity Benefit Act, 1941",
+   "type": "act",
+   "number": "Act XIX of 1941",
+   "made": "1941-11-26",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "modaraba-companies-rules-1981",
@@ -16950,6 +17606,37 @@
    "aliases": []
   },
   {
+   "id": "municipal-taxation-act-1881",
+   "title": "The Municipal Taxation Act, 1881",
+   "type": "act",
+   "number": "Act XI of 1881",
+   "made": "1881-02-25",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "national-accountability-ordinance-1999",
    "title": "National Accountability Ordinance, 1999",
    "type": "act",
@@ -16972,6 +17659,37 @@
    "aliases": [
     "NAB Ordinance"
    ]
+  },
+  {
+   "id": "national-bank-of-pakistan-nbp-ordinance-1949",
+   "title": "The National Bank of Pakistan (NBP) Ordinance, 1949",
+   "type": "ordinance",
+   "number": "Ordinance XIX of 1949",
+   "made": "1949-11-09",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "nbfc-notified-entities-regulations-2008",
@@ -17770,6 +18488,37 @@
    "aliases": []
   },
   {
+   "id": "nepra-benchmarks-for-tariff-determination-guidelines-2018",
+   "title": "NEPRA (Benchmarks for Tariff Determination) Guidelines, 2018",
+   "type": "notification",
+   "number": "",
+   "made": "2018",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
    "id": "nepra-competitive-bidding-tariff-approval-procedure-regulations-2008",
    "title": "NEPRA Competitive Bidding Tariff (Approval Procedure) Regulations, 2008",
    "type": "regulations",
@@ -17932,6 +18681,130 @@
    "made": "2022-03-28",
    "madeHow": "",
    "edition": "As published by the regulator (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-consumer-service-manual-2025-revised",
+   "title": "NEPRA Consumer Service Manual, 2025 (revised)",
+   "type": "notification",
+   "number": "",
+   "made": "2025",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-consumer-service-manual-january-2021",
+   "title": "NEPRA Consumer Service Manual, January 2021",
+   "type": "notification",
+   "number": "",
+   "made": "2021",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-cppa-g-commercial-code-nepra-2018-edition",
+   "title": "CPPA-G Commercial Code (NEPRA, 2018 edition)",
+   "type": "regulations",
+   "number": "",
+   "made": "2018",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-distribution-code-2005",
+   "title": "NEPRA Distribution Code, 2005",
+   "type": "regulations",
+   "number": "",
+   "made": "2005",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
    "editionDate": "",
    "status": "in-force",
    "state": "no amendment recorded",
@@ -18266,6 +19139,130 @@
    "aliases": []
   },
   {
+   "id": "nepra-guidelines-for-determination-of-consumer-end-tariff-methodology-and-process-2015",
+   "title": "NEPRA Guidelines for Determination of Consumer End Tariff (Methodology and Process), 2015",
+   "type": "notification",
+   "number": "",
+   "made": "2015",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-guidelines-for-procurement-of-coal-on-spot-basis",
+   "title": "NEPRA Guidelines for Procurement of Coal on Spot Basis",
+   "type": "notification",
+   "number": "",
+   "made": "",
+   "madeHow": "",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-guidelines-for-selection-of-engineering-procurement-and-construction-contractor",
+   "title": "NEPRA Guidelines for Selection of Engineering Procurement and Construction Contractor",
+   "type": "notification",
+   "number": "",
+   "made": "",
+   "madeHow": "",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-guidelines-for-the-methodology-and-process-for-determination-of-revenue-requirem",
+   "title": "NEPRA Guidelines for the Methodology and Process for Determination of Revenue Requirement and Use of System Charges",
+   "type": "notification",
+   "number": "",
+   "made": "",
+   "madeHow": "",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
    "id": "nepra-import-of-electric-power-regulations",
    "title": "NEPRA (Import of Electric Power) Regulations, 2017",
    "type": "regulations",
@@ -18545,6 +19542,68 @@
    "aliases": []
   },
   {
+   "id": "nepra-market-commercial-code-2022",
+   "title": "NEPRA Market Commercial Code, 2022",
+   "type": "regulations",
+   "number": "",
+   "made": "2022",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-market-commercial-code-2025",
+   "title": "NEPRA Market Commercial Code, 2025",
+   "type": "regulations",
+   "number": "",
+   "made": "2025",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
    "id": "nepra-market-operator-registration-standards-and-procedure-rules-2015",
    "title": "NEPRA (Market Operator Registration, Standards and Procedure) Rules, 2015",
    "type": "rules",
@@ -18583,6 +19642,37 @@
    "made": "2022-07-06",
    "madeHow": "",
    "edition": "As published by the regulator (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-ntdc-the-grid-code-june-2005-with-addenda-i-and-ii",
+   "title": "NTDC The Grid Code, June 2005 (with Addenda I and II)",
+   "type": "regulations",
+   "number": "",
+   "made": "2005",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
    "editionDate": "",
    "status": "in-force",
    "state": "no amendment recorded",
@@ -18762,6 +19852,37 @@
    "aliases": []
   },
   {
+   "id": "nepra-power-safety-code-2026",
+   "title": "NEPRA Power Safety Code, 2026",
+   "type": "regulations",
+   "number": "",
+   "made": "2026",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
    "id": "nepra-procedure-for-filing-appeal-before-the-authority-regulations-2012",
    "title": "NEPRA (Procedure for filing appeal before the Authority) Regulations, 2012",
    "type": "regulations",
@@ -18917,6 +20038,37 @@
    "aliases": []
   },
   {
+   "id": "nepra-sale-of-electric-power-by-renewable-energy-companies-guidelines-2015",
+   "title": "NEPRA (Sale of Electric Power by Renewable Energy Companies) Guidelines, 2015",
+   "type": "notification",
+   "number": "",
+   "made": "2015",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
    "id": "nepra-security-of-information-technology-and-operational-technology-regulations-2022",
    "title": "NEPRA (Security of Information Technology and Operational Technology) Regulations, 2022",
    "type": "regulations",
@@ -18924,6 +20076,130 @@
    "made": "2022-09-06",
    "madeHow": "",
    "edition": "As published by the regulator (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-selection-of-operation-and-maintenance-contractors-by-generation-companies-guide",
+   "title": "NEPRA (Selection of Operation and Maintenance Contractors by Generation Companies) Guidelines, 2021",
+   "type": "notification",
+   "number": "",
+   "made": "2021",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-social-investment-guidelines-2021",
+   "title": "NEPRA Social Investment Guidelines, 2021",
+   "type": "notification",
+   "number": "",
+   "made": "2021",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-special-purpose-agent-code",
+   "title": "NEPRA Special Purpose Agent Code",
+   "type": "regulations",
+   "number": "",
+   "made": "",
+   "madeHow": "",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
+   "id": "nepra-standard-operating-procedures-for-inspection-examination-and-provision-of-copies",
+   "title": "NEPRA Standard Operating Procedures for Inspection, Examination and Provision of Copies of Documents, 2015",
+   "type": "notification",
+   "number": "",
+   "made": "2015",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
    "editionDate": "",
    "status": "in-force",
    "state": "no amendment recorded",
@@ -19103,6 +20379,37 @@
    "aliases": []
   },
   {
+   "id": "nepra-the-grid-code-2023",
+   "title": "The Grid Code, 2023",
+   "type": "regulations",
+   "number": "",
+   "made": "2023",
+   "madeHow": "year in its title",
+   "edition": "As published by NEPRA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "nepra-act-1997",
+   "aliases": []
+  },
+  {
    "id": "nepra-uniform-system-of-accounts-rules-2009",
    "title": "NEPRA (Uniform System of Accounts) Rules, 2009",
    "type": "rules",
@@ -19227,11 +20534,173 @@
    "aliases": []
   },
   {
+   "id": "non-performing-assets-and-rehabilitation-of-industrial-undertaking-legal-proceed",
+   "title": "The Non-Performing Assets and Rehabilitation of Industrial Undertaking (Legal Proceedings) Ordinance, 2000",
+   "type": "ordinance",
+   "number": "Ordinance LVIII of 2000",
+   "made": "2000-11-17",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "ogra-complaint-resolution-procedure-2003",
    "title": "Complaint Resolution Procedure, 2003",
    "type": "regulations",
    "number": "",
    "made": "2003",
+   "madeHow": "year in its title",
+   "edition": "As published by the regulator (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "ogra-ordinance-2002",
+   "aliases": []
+  },
+  {
+   "id": "ogra-lpg-production-and-distribution-rules-2001",
+   "title": "The Liquefied Petroleum Gas (Production and Distribution) Rules, 2001",
+   "type": "rules",
+   "number": "",
+   "made": "2001",
+   "madeHow": "year in its title",
+   "edition": "As published by the regulator (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "amended",
+   "replacedBy": "",
+   "repealedBy": [
+    {
+     "by": "ogra-ordinance-2002",
+     "provision": "24",
+     "partial": true,
+     "date": ""
+    }
+   ],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "ogra-ordinance-2002",
+   "aliases": []
+  },
+  {
+   "id": "ogra-natural-gas-distribution-standards-2004",
+   "title": "Natural Gas Distribution Technical Standards Regulations, 2004",
+   "type": "regulations",
+   "number": "",
+   "made": "2004",
+   "madeHow": "year in its title",
+   "edition": "As published by the regulator (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "ogra-ordinance-2002",
+   "aliases": []
+  },
+  {
+   "id": "ogra-natural-gas-measurement-technical-standards-regulations-2019",
+   "title": "OGRA Natural Gas Measurement (Technical Standards) Regulations, 2019",
+   "type": "regulations",
+   "number": "",
+   "made": "2019",
+   "madeHow": "year in its title",
+   "edition": "As published by the regulator (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "ogra-ordinance-2002",
+   "aliases": []
+  },
+  {
+   "id": "ogra-natural-gas-transmission-standards-2004",
+   "title": "Natural Gas Transmission Technical Standards Regulations, 2004",
+   "type": "regulations",
+   "number": "",
+   "made": "2004",
    "madeHow": "year in its title",
    "edition": "As published by the regulator (downloaded 13 Dec 2026)",
    "editionDate": "",
@@ -19322,6 +20791,68 @@
    ]
   },
   {
+   "id": "ogra-pakistan-gas-network-code",
+   "title": "Pakistan Gas Network Code (updated version of 16 July 2026)",
+   "type": "regulations",
+   "number": "",
+   "made": "2026",
+   "madeHow": "year in its title",
+   "edition": "As published by the regulator (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "ogra-ordinance-2002",
+   "aliases": []
+  },
+  {
+   "id": "ogra-performance-and-service-standards-2019",
+   "title": "OGRA Performance and Service Standards (2019)",
+   "type": "regulations",
+   "number": "",
+   "made": "2019",
+   "madeHow": "year in its title",
+   "edition": "As published by the regulator (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "ogra-ordinance-2002",
+   "aliases": []
+  },
+  {
    "id": "ogra-procedure-for-appeals-regulations-2024",
    "title": "The Oil & Gas Regulatory Authority's (Procedure for Appeals) Regulations, 2024",
    "type": "regulations",
@@ -19399,6 +20930,68 @@
    "aliases": [
     "Oversight Regulations 2020"
    ]
+  },
+  {
+   "id": "pakistan-banking-and-finance-services-commission-act-1992",
+   "title": "The Pakistan Banking and Finance Services Commission Act, 1992",
+   "type": "act",
+   "number": "Act XIII of 1992",
+   "made": "1992-12-01",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
+   "id": "pakistan-banking-prevention-of-default-and-evasion-of-labilities-ordinance-1947",
+   "title": "The Pakistan Banking (Prevention of Default and Evasion of labilities) Ordinance, 1947",
+   "type": "ordinance",
+   "number": "Ordinance V of 1947",
+   "made": "1947-12-15",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "pakistan-coinage-act-1906",
@@ -19860,6 +21453,37 @@
    ]
   },
   {
+   "id": "protection-of-communal-properties-of-minorities-ordinance-2001",
+   "title": "The Protection of Communal Properties of Minorities Ordinance, 2001",
+   "type": "ordinance",
+   "number": "Ordinance V of 2002",
+   "made": "2002",
+   "madeHow": "year from its number",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "protection-of-economic-reforms-act-1992",
    "title": "Protection of Economic Reforms Act, 1992",
    "type": "act",
@@ -19900,6 +21524,37 @@
    "aliases": [
     "PERA 1992"
    ]
+  },
+  {
+   "id": "provisional-collection-of-taxes-act-1931",
+   "title": "The Provisional Collection of Taxes Act, 1931",
+   "type": "act",
+   "number": "Act XVI of 1931",
+   "made": "1931-09-28",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "prudential-regulations-agriculture-financing",
@@ -20158,6 +21813,99 @@
    "aliases": []
   },
   {
+   "id": "pta-access-promotion-regulations-2005",
+   "title": "Access Promotion Regulations, 2005",
+   "type": "regulations",
+   "number": "",
+   "made": "2005",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-access-promotion-rules-2004",
+   "title": "Access Promotion Rules, 2004",
+   "type": "rules",
+   "number": "",
+   "made": "2004",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-accounting-separation-regulations-2007",
+   "title": "Accounting Separation Regulations, 2007",
+   "type": "regulations",
+   "number": "",
+   "made": "2007",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
    "id": "pta-appellate-tribunal-act-2024",
    "title": "The Pakistan Telecommunication Appellate Tribunal Act, 2024",
    "type": "act",
@@ -20186,6 +21934,936 @@
     "energy"
    ],
    "parent": "",
+   "aliases": []
+  },
+  {
+   "id": "pta-cellular-mobile-network-quality-of-service-qos-regulations-2021",
+   "title": "Cellular Mobile Network Quality of Service (QoS) Regulations, 2021",
+   "type": "regulations",
+   "number": "",
+   "made": "2021",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-class-licensing-and-registration-regulations-2007",
+   "title": "Class Licensing and Registration Regulations, 2007",
+   "type": "regulations",
+   "number": "",
+   "made": "2007",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-critical-telecom-data-and-infrastructure-security-regulations",
+   "title": "Critical Telecom Data and Infrastructure Security Regulations",
+   "type": "regulations",
+   "number": "",
+   "made": "",
+   "madeHow": "",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-data-retention-of-internet-extended-to-public-wifi-hotspots-regulations-2018",
+   "title": "Data Retention of Internet extended to Public WiFi-Hotspots Regulations, 2018",
+   "type": "regulations",
+   "number": "",
+   "made": "2018",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-fixed-broadband-quality-of-service-qos-regulations-2022",
+   "title": "Fixed Broadband Quality of Service (QoS) Regulations, 2022",
+   "type": "regulations",
+   "number": "",
+   "made": "2022",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-fixed-line-tariff-regulations-2004",
+   "title": "Fixed Line Tariff Regulations, 2004",
+   "type": "regulations",
+   "number": "",
+   "made": "2004",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-functions-power-regulations-2006",
+   "title": "Pakistan Telecommunication Authority Functions & Power Regulations, 2006",
+   "type": "regulations",
+   "number": "",
+   "made": "2006",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-interconnection-dispute-resolution-regulations-2004",
+   "title": "Interconnection Dispute Resolution Regulations, 2004",
+   "type": "regulations",
+   "number": "",
+   "made": "2004",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-ip-white-listing-regulations-2024",
+   "title": "IP White Listing Regulations, 2024",
+   "type": "regulations",
+   "number": "",
+   "made": "2024",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-mobile-device-identification-registration-blocking-regulations-2017",
+   "title": "Mobile Device Identification, Registration & Blocking Regulations, 2017",
+   "type": "regulations",
+   "number": "",
+   "made": "2017",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-mobile-device-manufacturing-mdm-regulations-2021",
+   "title": "Mobile Device Manufacturing (MDM) Regulations, 2021",
+   "type": "regulations",
+   "number": "",
+   "made": "2021",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-mobile-number-portability-regulations-2005",
+   "title": "Mobile Number Portability Regulations, 2005",
+   "type": "regulations",
+   "number": "",
+   "made": "2005",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-mobile-phone-repeaters-technical-standards-and-operations-regulations-2020",
+   "title": "Mobile Phone Repeaters Technical Standards and Operations Regulations, 2020",
+   "type": "regulations",
+   "number": "",
+   "made": "2020",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-mobile-virtual-network-operation-mvno-regulations-2012",
+   "title": "Mobile Virtual Network Operation (MVNO) Regulations, 2012",
+   "type": "regulations",
+   "number": "",
+   "made": "2012",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-monitoring-and-reconciliation-of-telephony-traffic-regulations-2010",
+   "title": "Monitoring and Reconciliation of Telephony Traffic Regulations, 2010",
+   "type": "regulations",
+   "number": "",
+   "made": "2010",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-number-allocation-administration-regulations-2018",
+   "title": "Number Allocation & Administration Regulations, 2018",
+   "type": "regulations",
+   "number": "",
+   "made": "2018",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-pakistan-telecommunication-rules-2000",
+   "title": "Pakistan Telecommunication Rules, 2000",
+   "type": "rules",
+   "number": "",
+   "made": "2000",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-protection-from-health-related-effects-of-radio-base-station-antenna-regulations",
+   "title": "Protection from Health Related Effects of Radio Base Station Antenna Regulations, 2008",
+   "type": "regulations",
+   "number": "",
+   "made": "2008",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-protection-from-spam-unsolicited-fraudulent-and-obnoxious-communication-regulati",
+   "title": "Protection from SPAM, Unsolicited fraudulent and obnoxious communication Regulations, 2009",
+   "type": "regulations",
+   "number": "",
+   "made": "2009",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-regulations-for-technical-implementation-of-mobile-banking-2016",
+   "title": "Regulations for Technical Implementation of Mobile Banking, 2016",
+   "type": "regulations",
+   "number": "",
+   "made": "2016",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-removal-and-blocking-of-unlawful-online-content-procedure-oversight-and-safeguar",
+   "title": "Removal and Blocking of Unlawful Online Content (Procedure, Oversight and Safeguards) Rules",
+   "type": "rules",
+   "number": "",
+   "made": "",
+   "madeHow": "",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-research-and-development-fund-rules-2006",
+   "title": "Research and Development Fund Rules, 2006",
+   "type": "rules",
+   "number": "",
+   "made": "2006",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-subscribers-antecedents-verification-regulations-2015",
+   "title": "Subscribers Antecedents Verification Regulations, 2015",
+   "type": "regulations",
+   "number": "",
+   "made": "2015",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-tariff-for-cellular-mobile-telecommunication-services-regulations-2025",
+   "title": "Tariff for Cellular Mobile Telecommunication Services Regulations,2025",
+   "type": "regulations",
+   "number": "",
+   "made": "2025",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-telecom-consumers-protection-regulations-2009",
+   "title": "Telecom Consumers Protection Regulations 2009",
+   "type": "regulations",
+   "number": "",
+   "made": "2009",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-telecomm-and-terminal-equipment-installer-regulations-2012",
+   "title": "Telecomm and Terminal Equipment Installer Regulations, 2012",
+   "type": "regulations",
+   "number": "",
+   "made": "2012",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-telecommunication-equipments-standards-regulations-2024",
+   "title": "Telecommunication Equipments Standards Regulations,2024",
+   "type": "regulations",
+   "number": "",
+   "made": "2024",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-telecommunication-system-clock-time-date-synchronization-regulations-2010",
+   "title": "Telecommunication System Clock, Time & Date Synchronization Regulations, 2010",
+   "type": "regulations",
+   "number": "",
+   "made": "2010",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-type-approval-technical-standards-regulations-2021",
+   "title": "Type Approval Technical Standards Regulations, 2021",
+   "type": "regulations",
+   "number": "",
+   "made": "2021",
+   "madeHow": "year in its title",
+   "edition": "PTA's compiled copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
+   "aliases": []
+  },
+  {
+   "id": "pta-universal-service-fund-rules-2006",
+   "title": "Universal Service Fund Rules, 2006",
+   "type": "rules",
+   "number": "",
+   "made": "2006",
+   "madeHow": "year in its title",
+   "edition": "As published by the PTA (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "energy"
+   ],
+   "parent": "pakistan-telecommunication-reorganization-act-1996",
    "aliases": []
   },
   {
@@ -20840,6 +23518,37 @@
    ]
   },
   {
+   "id": "railways-local-authorities-taxation-act-1941",
+   "title": "The Railways (Local Authorities, Taxation) Act, 1941",
+   "type": "act",
+   "number": "Act XXV of 1941",
+   "made": "1941-11-26",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "registered-designs-ordinance-2000",
    "title": "Registered Designs Ordinance, 2000",
    "type": "act",
@@ -21182,6 +23891,37 @@
    "aliases": [
     "Reporting and Disclosure Regulations"
    ]
+  },
+  {
+   "id": "requisitioned-land-continuance-of-powers-ordinance-1969",
+   "title": "The Requisitioned Land (Continuance of Powers) Ordinance, 1969",
+   "type": "ordinance",
+   "number": "Ordinance II of 1969",
+   "made": "1969-02-17",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "research-analyst-regulations-2015",
@@ -26723,6 +29463,37 @@
    "aliases": []
   },
   {
+   "id": "sindh-revenue-jurisdiction-act-1876",
+   "title": "The Sindh Revenue Jurisdiction Act, 1876",
+   "type": "act",
+   "number": "Act X of 1876",
+   "made": "1876-03-28",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "sindh-trusts-act-2020",
    "title": "The Sindh Trusts Act, 2020",
    "type": "act",
@@ -28775,6 +31546,58 @@
      ]
     },
     {
+     "by": "The Stamp (Second Sindh Amendment) Ordinance, 2002 (Sindh Ordinance No. XXIV of 2002)",
+     "date": "2002-08-01",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "as the Ordinance states"
+     ],
+     "sources": [
+      "the amending instrument is held in this library"
+     ]
+    },
+    {
+     "by": "The Stamp (Third Sindh Amendment) Ordinance, 2002 (Sindh Ordinance No. XXVIII of 2002)",
+     "date": "2002-09-03",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "as the Ordinance states"
+     ],
+     "sources": [
+      "the amending instrument is held in this library"
+     ]
+    },
+    {
+     "by": "The Stamp (Fourth Sindh Amendment) Ordinance, 2002 (Sindh Ordinance No. XXXIV of 2002)",
+     "date": "2002-10-09",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "as the Ordinance states"
+     ],
+     "sources": [
+      "the amending instrument is held in this library"
+     ]
+    },
+    {
+     "by": "The Stamp (Fifth Sindh Amendment) Ordinance, 2002 (Sindh Ordinance No. XLVII of 2002)",
+     "date": "2002-11-23",
+     "kinds": [
+      "amended"
+     ],
+     "where": [
+      "as the Ordinance states"
+     ],
+     "sources": [
+      "the amending instrument is held in this library"
+     ]
+    },
+    {
      "by": "The Sindh Finance Act, 2004 (Sindh Act No. IX of 2004)",
      "date": "2004-07-07",
      "kinds": [
@@ -29355,6 +32178,114 @@
    "aliases": []
   },
   {
+   "id": "stamp-sindh-fifth-amendment-ordinance-2002",
+   "title": "The Stamp (Fifth Sindh Amendment) Ordinance, 2002",
+   "type": "ordinance",
+   "number": "Sindh Ordinance No. XLVII of 2002",
+   "made": "2002-11-23",
+   "madeHow": "",
+   "edition": "As enacted — Sindh Code file, archived copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
+   "id": "stamp-sindh-fourth-amendment-ordinance-2002",
+   "title": "The Stamp (Fourth Sindh Amendment) Ordinance, 2002",
+   "type": "ordinance",
+   "number": "Sindh Ordinance No. XXXIV of 2002",
+   "made": "2002-10-09",
+   "madeHow": "",
+   "edition": "As enacted — Sindh Code file, archived copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
+   "id": "stamp-sindh-second-amendment-ordinance-2002",
+   "title": "The Stamp (Second Sindh Amendment) Ordinance, 2002",
+   "type": "ordinance",
+   "number": "Sindh Ordinance No. XXIV of 2002",
+   "made": "2002-08-01",
+   "madeHow": "",
+   "edition": "As enacted — Sindh Code file, archived copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
+   "id": "stamp-sindh-third-amendment-ordinance-2002",
+   "title": "The Stamp (Third Sindh Amendment) Ordinance, 2002",
+   "type": "ordinance",
+   "number": "Sindh Ordinance No. XXVIII of 2002",
+   "made": "2002-09-03",
+   "madeHow": "",
+   "edition": "As enacted — Sindh Code file, archived copy (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "stamp-west-pakistan-amendment-act-1964",
    "title": "The Stamp (West Pakistan Amendment) Act, 1964",
    "type": "act",
@@ -29406,6 +32337,37 @@
    "aliases": [
     "Stamps Balochistan Amendment Ordinance 2001"
    ]
+  },
+  {
+   "id": "staple-cotton-excise-duty-ordinance-1978",
+   "title": "The Staple Cotton (Excise Duty) Ordinance, 1978",
+   "type": "ordinance",
+   "number": "Ordinance XXX of 1978",
+   "made": "1978-06-25",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "tax"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "state-bank-of-pakistan-act-1956",
@@ -29651,6 +32613,37 @@
    "aliases": [
     "SBP Act"
    ]
+  },
+  {
+   "id": "stock-exchange-corporatisation-demutualization-and-integration-act-2012",
+   "title": "The Stock Exchange (Corporatisation, Demutualization and Integration) Act, 2012",
+   "type": "act",
+   "number": "Act XV of 2012",
+   "made": "2012-05-09",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "banking"
+   ],
+   "parent": "",
+   "aliases": []
   },
   {
    "id": "stock-exchange-members-eligibility-rules-2001",
@@ -30533,6 +33526,37 @@
    ]
   },
   {
+   "id": "waste-lands-claims-act-1863",
+   "title": "The Waste Lands (Claims) Act, 1863",
+   "type": "act",
+   "number": "Act XXIII of 1863",
+   "made": "1863-03-10",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
+  },
+  {
    "id": "west-pakistan-finance-act-1965",
    "title": "The West Pakistan Finance Act, 1965",
    "type": "act",
@@ -30579,6 +33603,37 @@
    "aliases": [
     "West Pakistan Finance Ordinance 1969"
    ]
+  },
+  {
+   "id": "zakat-and-ushr-ordinance-1980",
+   "title": "The Zakat and Ushr Ordinance, 1980",
+   "type": "ordinance",
+   "number": "Ordinance XVIII of 1980",
+   "made": "1980-06-20",
+   "madeHow": "",
+   "edition": "As published on Pakistan Code (downloaded 13 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "property"
+   ],
+   "parent": "",
+   "aliases": []
   }
  ]
 }

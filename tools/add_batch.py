@@ -28,7 +28,10 @@ for it in spec["items"]:
     if only and i not in only: continue
     if i in have: print("exists", i); continue
     pdf = ROOT / f"sources/pdf/{i}.pdf"
-    r = run("curl", "-s", "-m", "120", "-L", "-A", "Mozilla/5.0", "-o", str(pdf), it["url"], "-w", "%{http_code}")
+    if it.get("local"):
+        shutil.copy(it["local"], pdf); r = subprocess.CompletedProcess([], 0, "200", "")
+    else:
+        r = run("curl", "-s", "-m", "120", "-L", "-A", "Mozilla/5.0", "-o", str(pdf), it.get("fetch", it["url"]), "-w", "%{http_code}")
     if r.stdout.strip() != "200" or pdf.stat().st_size < 3000 or open(pdf, "rb").read(4) != b"%PDF":
         print("DOWNLOAD FAILED", i, r.stdout); pdf.unlink(missing_ok=True); continue
     label = it.get("label") or "As published by the regulator (downloaded 13 Dec 2026)"

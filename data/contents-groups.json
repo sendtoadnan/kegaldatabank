@@ -380,7 +380,11 @@
         "stamp-sind-amendment-ordinance-1981",
         "stamp-sind-amendment-ordinance-1984",
         "stamp-sindh-amendment-ordinance-2000",
-        "stamp-sindh-amendment-ordinance-2001"
+        "stamp-sindh-amendment-ordinance-2001",
+        "stamp-sindh-second-amendment-ordinance-2002",
+        "stamp-sindh-third-amendment-ordinance-2002",
+        "stamp-sindh-fourth-amendment-ordinance-2002",
+        "stamp-sindh-fifth-amendment-ordinance-2002"
       ]
     },
     {
@@ -494,7 +498,26 @@
         "nepra-prosumer-regulations-2026",
         "nepra-concurrence-regulations-2026",
         "nepra-technical-standards-for-grid-connectivity-regulations-2026",
-        "nepra-performance-standards-distribution-regulations-2026"
+        "nepra-performance-standards-distribution-regulations-2026",
+        "nepra-standard-operating-procedures-for-inspection-examination-and-provision-of-copies",
+        "nepra-sale-of-electric-power-by-renewable-energy-companies-guidelines-2015",
+        "nepra-guidelines-for-determination-of-consumer-end-tariff-methodology-and-process-2015",
+        "nepra-guidelines-for-the-methodology-and-process-for-determination-of-revenue-requirem",
+        "nepra-guidelines-for-selection-of-engineering-procurement-and-construction-contractor",
+        "nepra-benchmarks-for-tariff-determination-guidelines-2018",
+        "nepra-selection-of-operation-and-maintenance-contractors-by-generation-companies-guide",
+        "nepra-social-investment-guidelines-2021",
+        "nepra-guidelines-for-procurement-of-coal-on-spot-basis",
+        "nepra-distribution-code-2005",
+        "nepra-the-grid-code-2023",
+        "nepra-ntdc-the-grid-code-june-2005-with-addenda-i-and-ii",
+        "nepra-special-purpose-agent-code",
+        "nepra-cppa-g-commercial-code-nepra-2018-edition",
+        "nepra-power-safety-code-2026",
+        "nepra-market-commercial-code-2025",
+        "nepra-market-commercial-code-2022",
+        "nepra-consumer-service-manual-january-2021",
+        "nepra-consumer-service-manual-2025-revised"
       ]
     },
     {
@@ -505,7 +528,13 @@
         "ogra-procedure-for-appeals-regulations-2024",
         "ogra-natural-gas-well-head-price-regulations-2009",
         "ogra-complaint-resolution-procedure-2003",
-        "ogra-ordinance-2002"
+        "ogra-ordinance-2002",
+        "ogra-lpg-production-and-distribution-rules-2001",
+        "ogra-natural-gas-measurement-technical-standards-regulations-2019",
+        "ogra-performance-and-service-standards-2019",
+        "ogra-natural-gas-distribution-standards-2004",
+        "ogra-natural-gas-transmission-standards-2004",
+        "ogra-pakistan-gas-network-code"
       ]
     },
     {
@@ -517,7 +546,96 @@
         "pta-appellate-tribunal-act-2024",
         "prevention-of-electronic-crimes-act-2016",
         "prevention-of-electronic-crimes-amendment-act-2023",
-        "prevention-of-electronic-crimes-amendment-act-2025"
+        "prevention-of-electronic-crimes-amendment-act-2025",
+        "pta-accounting-separation-regulations-2007",
+        "pta-fixed-broadband-quality-of-service-qos-regulations-2022",
+        "pta-cellular-mobile-network-quality-of-service-qos-regulations-2021",
+        "pta-class-licensing-and-registration-regulations-2007",
+        "pta-critical-telecom-data-and-infrastructure-security-regulations",
+        "pta-data-retention-of-internet-extended-to-public-wifi-hotspots-regulations-2018",
+        "pta-fixed-line-tariff-regulations-2004",
+        "pta-interconnection-dispute-resolution-regulations-2004",
+        "pta-mobile-device-identification-registration-blocking-regulations-2017",
+        "pta-mobile-device-manufacturing-mdm-regulations-2021",
+        "pta-mobile-number-portability-regulations-2005",
+        "pta-mobile-phone-repeaters-technical-standards-and-operations-regulations-2020",
+        "pta-mobile-virtual-network-operation-mvno-regulations-2012",
+        "pta-monitoring-and-reconciliation-of-telephony-traffic-regulations-2010",
+        "pta-number-allocation-administration-regulations-2018",
+        "pta-protection-from-health-related-effects-of-radio-base-station-antenna-regulations",
+        "pta-protection-from-spam-unsolicited-fraudulent-and-obnoxious-communication-regulati",
+        "pta-functions-power-regulations-2006",
+        "pta-regulations-for-technical-implementation-of-mobile-banking-2016",
+        "pta-subscribers-antecedents-verification-regulations-2015",
+        "pta-telecom-consumers-protection-regulations-2009",
+        "pta-telecommunication-system-clock-time-date-synchronization-regulations-2010",
+        "pta-telecomm-and-terminal-equipment-installer-regulations-2012",
+        "pta-type-approval-technical-standards-regulations-2021",
+        "pta-ip-white-listing-regulations-2024",
+        "pta-tariff-for-cellular-mobile-telecommunication-services-regulations-2025",
+        "pta-telecommunication-equipments-standards-regulations-2024",
+        "pta-pakistan-telecommunication-rules-2000",
+        "pta-removal-and-blocking-of-unlawful-online-content-procedure-oversight-and-safeguar",
+        "pta-research-and-development-fund-rules-2006",
+        "pta-universal-service-fund-rules-2006",
+        "pta-access-promotion-rules-2004",
+        "pta-access-promotion-regulations-2005"
+      ]
+    },
+    {
+      "id": "federal-banking-finance-other",
+      "name": "More federal banking and finance laws",
+      "intro": "Federal Acts and ordinances on banks, banking tribunals, development banks and savings, from the Pakistan Code.",
+      "items": [
+        "asian-development-bank-ordinance-1971",
+        "bankers-books-evidence-act-1891",
+        "establishment-of-the-federal-bank-for-cooperatives-and-regulation-of-cooperative",
+        "foreign-currency-accounts-protection-ordinance-2001",
+        "foreign-private-investment-promotion-and-protection-act-1976",
+        "government-savings-banks-act-1873",
+        "industrial-development-bank-of-pakistan-reorganization-and-conversion-act-2011",
+        "islamic-development-bank-ordinance-1978",
+        "national-bank-of-pakistan-nbp-ordinance-1949",
+        "non-performing-assets-and-rehabilitation-of-industrial-undertaking-legal-proceed",
+        "pakistan-banking-prevention-of-default-and-evasion-of-labilities-ordinance-1947",
+        "pakistan-banking-and-finance-services-commission-act-1992",
+        "stock-exchange-corporatisation-demutualization-and-integration-act-2012",
+        "banking-tribunals-validation-of-orders-act-1994"
+      ]
+    },
+    {
+      "id": "federal-fiscal-other",
+      "name": "More federal taxation and excise laws",
+      "intro": "Older and special federal taxation and excise Acts and ordinances, from the Pakistan Code.",
+      "items": [
+        "excise-spirits-act-1863",
+        "medical-and-dental-degrees-ordinance-1982",
+        "mines-maternity-benefit-act-1941",
+        "municipal-taxation-act-1881",
+        "provisional-collection-of-taxes-act-1931",
+        "railways-local-authorities-taxation-act-1941",
+        "staple-cotton-excise-duty-ordinance-1978",
+        "central-excise-duty-on-sugar-validation-ordinance-1979",
+        "government-trading-taxation-act-1926"
+      ]
+    },
+    {
+      "id": "federal-land-agri-other",
+      "name": "Federal land, agriculture and revenue laws",
+      "intro": "Federal Acts and ordinances on land, agricultural loans and produce, and revenue jurisdiction, from the Pakistan Code.",
+      "items": [
+        "agricultural-produce-grading-and-marketing-act-1937",
+        "agricultural-produce-cess-act-1940",
+        "dekkhan-agriculturists-relief-act-1879",
+        "land-acquisition-mines-act-1885",
+        "land-control-karachi-division-act-1952",
+        "land-improvement-loans-act-1883",
+        "requisitioned-land-continuance-of-powers-ordinance-1969",
+        "sindh-revenue-jurisdiction-act-1876",
+        "waste-lands-claims-act-1863",
+        "zakat-and-ushr-ordinance-1980",
+        "agriculturists-loans-act-1884",
+        "protection-of-communal-properties-of-minorities-ordinance-2001"
       ]
     }
   ]

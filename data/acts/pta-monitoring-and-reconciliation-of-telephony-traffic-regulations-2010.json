@@ -1,0 +1,137 @@
+{
+ "id": "pta-monitoring-and-reconciliation-of-telephony-traffic-regulations-2010",
+ "title": "Monitoring and Reconciliation of Telephony Traffic Regulations, 2010",
+ "number": "",
+ "type": "regulations",
+ "unit": "Regulation",
+ "categories": [
+  "energy"
+ ],
+ "aliases": [],
+ "enacted": "",
+ "amendedUpToLabel": "As published by the PTA (downloaded 13 Dec 2026)",
+ "status": "in-force",
+ "source": {
+  "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
+  "url": "https://www.pta.gov.pk/assets/media/monitoring-telephony-traffic-reg-070510.pdf"
+ },
+ "sourcePdf": "pta-monitoring-and-reconciliation-of-telephony-traffic-regulations-2010.pdf",
+ "verification": {
+  "status": "unverified",
+  "note": "Added from the regulator's own file; not yet checked line by line."
+ },
+ "parts": [
+  {
+   "heading": "Part 1 — Preliminary",
+   "sections": [
+    {
+     "no": "1",
+     "title": "Short Title and Commencement",
+     "page": 1,
+     "text": [
+      "(1) These regulations shall be called as \"Monitoring and Reconciliation of Telephony Traffic Regulations, 2010\".",
+      "(2) . They shall come into force from the date of gazette notification.",
+      "(545) [2241(2010)/Ex. Gaz.] [PART Il"
+     ]
+    },
+    {
+     "no": "2",
+     "title": "Scope and Applicability",
+     "page": 2,
+     "text": [
+      "For the purpose ofomonitoring the information passing through the processing equipment and accessories associated with the Licensee(s) and Access Providers networks for verification of authorized use, reconciliation of total traffic terminated on the network of the Licensees to measure and record for billing verification, detect & controlling grey traffic, and determine the quality of licensed services, these regulations shall apply on all Licensees and Access Providers."
+     ]
+    },
+    {
+     "no": "3",
+     "title": "Definitions",
+     "page": 2,
+     "text": [
+      "(1) In these Regulations unless there is anything repugnant in the subject or context:",
+      ">(a) \"Act\" means the Pakistan Telecommunication (Re-organization) Act, 1996 (XVII of 1996);",
+      ">(b) \"Authority\" means the Pakistan Telecommunication Authority established under section 3 of the Act;",
+      ">(c) \"Access Provider\" means a local loop (fixed and wireless) license, and cellular mobile licensee;",
+      ">(d) \"Landing Station License\" means an authorization granted by the Authority to establish, maintain and operate private or public landing station at å location approved by the Authority to which it connects Pakistan directly or indirectly with foreign countries or territories whether through land, sea or satellite in Pakistan;",
+      ">(e) \"Licensee(s)\" for the purpose of these regulations the licensee means LDI, Infrastructure and /or Landing Station license, where applicable;",
+      ">(f) \"Long Distance and International (LDI)\" means a person licensed under the Act to establish, maintain and operate a public fixed switched network for the provision of nation-wide long distance and international telephony service;",
+      ">(g) \"Monitoring Systems)\" means a system which includes such equipment and/ or accessories to be installed and deployed for the purpose of monitoring traffic links and also differentiating between type of information streams (voice or data), essential for regulating all telecom landing station licensees and services to be provided by the landing station licensee;",
+      ">>(i) \"Probe\" means a device used to monitor, detect and segregate traffic (voice and data) with respect to speed, links, formats, signaling information and protocols and additionally be able to control undesired traffic;",
+      ">(k) \"PTA\" means Pakistan Telecommunication Authority;",
+      "(1) \"Rules\" means the rules issued by the Federal Government under section 57 of the Act;",
+      ">(m) \"Regulations\" means all regulations issued by the Authority from time to time which includes these regulations; and",
+      ">(n) \"Systems)\" means a system which includes but not limited to hardware, software, firmware, peripherals, cables, connectors and internal and external interfaces to be installed and deployed! for the monitoring, aggregating, measuring and reconciling of traffic, monitoring and controlling of grey traffic, removal of asymmetry, billing and quality of the licensed service.",
+      "(2) Words and expression used but not defined herein shall bear the meaning given thereto in the Act or the Rules. MONITORING SYSTEM(S) AND SYSTEM (S)"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Part II — Establishment, Administration And Features Of The",
+   "sections": [
+    {
+     "no": "4",
+     "title": "Establishment",
+     "page": 3,
+     "text": [
+      "and' Administration of a Syster by Licensee(s).—(1) Each LDI licensee and Access Provider shall establish the System at its own cost in accordance with these regulations as determined and required by the Authority from time to time at the PTA designated premises.",
+      "(2) . Subject to the mutual consent in writing of all, operational and non-operational LDI licensees or Acçess Providers or some operational LDI licensees or Access Providers as the case may be, for procuring, establishing, deploying and maintaining of the System, the Authority may allow deployment of such System collectively on the basis of a cost effective solution :",
+      "Provided that the term collectively shall not include the mutual arrangement amongst LDI and Access Providers for deployment of the System.",
+      "(3) Subject to the approval of the Authority of mutual arrangement given in sub-regulation (2) above, the LDI licensees or Access Providers not part of the arrangement shall be allowed to enter in that agreement or arrangement at any stage with the terms and condition agreed among them. ¡PART II",
+      "(4) Any dispute amongst the LDI licensees or the Access Providers on the terms and conditions of the system referred to in sub-regulation (2) above, which may adversely effect the operation of the System, shall be referred to the Authority for decision, which shall be binding on them.",
+      "(5) All landing station and infrastructure licensee(s) shall establish a Monitoring System with its interface to the Authority, on its own cost for the purpose of monitoring of telecommunication traffic (voice and data) within one hundred and twenty (120) days of the notification of these regulations:",
+      "Provided that the Authority may allow the Landing Station Licensee to enter into an arrangement with the LDI collective System formed under sub-regulation . (2) to deploy a combined System, in accordance with the territorial limits specified in its license as a cost effective solution:",
+      "Provided further that the arrangement must be mutual and in writing between the Landing Station licensee and the LDI collective System.",
+      "(6) Any Monitoring system or System deployed under sub-regulation (2) and subi-regulation (5) above shall comprise the mandatory feature of monitoring links, and controlling grey traffic with the minimum of the following features and shall ensure compatibility to provide such information as required by the Authority, where applicable:",
+      ">(a) Capability to monitor, control, measure and record traffic in real-time;",
+      ">(b) Capability for complete signaling record, including but not limited for billing;",
+      ">(c) Capability to accurately measure the quality of service;",
+      ">(d) A complete list of the Pakistani customers and their details; and",
+      ">(e) Complete details of capacity leased by the licensee(s) to their customers.",
+      "(7) . No person, except the Authority shall be allowed to monitor, reconcile or block any traffic directly or indirectly either on their own network or that of the other network in the manner prescribed in these regulations, without prior written approval of the Authority. PARTI Obligations on the licensee(s).-(1) LDI licensees shall ensure"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Part III — Obligation On The Licensees",
+   "sections": [
+    {
+     "no": "5",
+     "title": "",
+     "page": 5,
+     "text": [
+      "full accounting of international traffic on all Access Płoviders' networks.",
+      "(2) . The Monitoring system(s) and the System(s) shall be capable of identifying, analyzing and reconciling all data and voice signaling information in a clear and transparent manner for identification of the total traffic irrespective of the path taken in each direction by the traffic in such format and with such features as required by the Authority.",
+      "(3) All networks shall have probes placed on all links carrying telephony traffic.",
+      "(4) The Authority may provide the LDI licensee and the Access Provider their relevant traffic details of communication through their networks, if deemed appropriate.",
+      "(5) The Licensee(s) and Access Provider shall be responsible to maintain, repair, upgrade system (hardware, system software, cables, internal and external interfaces, application software, firmware, etc), modify and enhance the capability of the Monitoring system or the System (s) promptly and efficiently and insert or add such other system as and when required by the Authority.",
+      "(6) The Licensee(s) and Access Provider shalt ensure that signaling information is uncompressed, unencrypted, and not formatted in a manner which the installed monitoring system is unable to decipher using installed capabilities.",
+      "(7) In case it is not possible to monitor the signaling information of some traffic at the Probe and the Authority has agreed to let the traffic pass through, the required signaling information shall be extended from the Licensee(s) and Access Provider(s) network's premises, at their own cost, including but not limited to the required format conversions, hauling of data to the Authority designated location, and installation of additional equipment to achieve information as specified in subregulation (6) above. The Licensee(s) and Access Provider(s) shall provide access to the",
+      "(8) authorized representatives of the Authority for obtaining information directly through the system of any traffic routed though their network as and when required by the Authority. [PART Il",
+      "(9) All information and interfaces provided by the Licensee(s) and Access Provider(s) shall be in original form and without any modifications, and information passed on should be readable in the manner prescribed by the Authority from time to time.",
+      "(10) All Licensee(s) and Access Provider(s) shall provide a scalable Monitoring System or the Systems) to ensure modifications to meet the evolving policies, standards, formats, directions, Rules and Regulations of the Authority.",
+      "(11) Failure to fulfill financial obligations arising out of the mutual arrangement under sub-regulation (2) of regulation 4 or under sub-regulation (5) of regulation 4 of these Regulations, the following actions may be initiated by the Authority:",
+      ">(i) Restriction of future extension and/or expansion of the traffic links and/or capacity of the Licensee(s) and Access Provider(s);",
+      ">>(li) Suspension of the switches/circuits/ traffic links of the Licensee(s) and Access Providers proportionate to the relative pending financial obligation; and",
+      ">>(ili) Suspension of the facilitation extended to the Licensee(s) or Access Provider(s) under sub-regulation (2) of regulation 4, following which a separate System shall be established under sub-regulation (1) of regulation 4 within sixty (60) days of suspension of facilitation shall be established separately."
+     ]
+    },
+    {
+     "no": "6",
+     "title": "Repeal and savings",
+     "page": 6,
+     "text": [
+      "The Monitoring and Reconciliation of International Telephony Traffic Regulations, 2008, are hereby repealed:",
+      "Provided that all orders, directives, notifications and/or actions under the Monitoring and Reconciliation of International Telephony Traffic Regulations, 2008 shall be deemed always to have been made, taken, issued law fully and validly unless amended, withdrawn, rescinded, or annulled by a person or authority competent to do so under these regulations. [No. 63/Regs/PTA/08/95.] 'ERUM LATIF, Deputy Director (Law & Regulations)"
+     ]
+    }
+   ]
+  }
+ ],
+ "editionNote": "The PTA's copy of the original instrument as listed on its page; any amendments listed beside it there are separate files and are not worked in.",
+ "jurisdiction": "Federal",
+ "parent": "pakistan-telecommunication-reorganization-act-1996",
+ "preamble": "",
+ "schedules": [],
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 6 (number not in the scan)."
+}

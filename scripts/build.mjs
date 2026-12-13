@@ -2128,6 +2128,13 @@ ${body}
   <section class="prose wide">
     <h1>Legal sources</h1>
     <p>The websites of Pakistan's legislatures, governments and regulators that publish law, with what each holds, whether it answers an automated request (checked ${e(dLong(d.checked))}) and how the library uses it. Law text is taken only from official sources; sites marked "Not official" or "Commentary only" are used to find the official file, never as the text.</p>
+    ${(() => {
+      const gf = path.join(dataDir || path.join(ROOT, 'data'), 'pakistan-code-gaps.json');
+      if (!fs.existsSync(gf)) return '';
+      const gd = JSON.parse(fs.readFileSync(gf, 'utf8')); const byc = new Map();
+      for (const x of gd.missing) { const c = x.category || 'Other'; if (!byc.has(c)) byc.set(c, []); byc.get(c).push(x); }
+      return `<h2>Federal laws not yet in the library</h2><p>The Pakistan Code lists ${gd.pakistan_code_total.toLocaleString('en-GB')} federal laws in force; about ${gd.missing.length.toLocaleString('en-GB')} of them have no instrument here yet (matched by title, checked ${e(dLong(gd.checked))}). Each links to its Pakistan Code page, where the official PDF is.</p><p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button></p>${[...byc.entries()].sort((a, b) => b[1].length - a[1].length).map(([c, l]) => `<details class="fold" data-fold="closed"><summary><h3 class="sched-h">${e(c)} <span class="muted small">(${l.length})</span></h3></summary><ul class="act-list">${l.sort((a, b) => a.title.localeCompare(b.title)).map((x) => `<li class="act-row"><a href="${e(x.url)}" target="_blank" rel="noopener">${e(x.title)}</a> <span class="muted small">${e(x.number)}${x.date ? ', ' + e(x.date.replace(/\.$/, '')) : ''}</span></li>`).join('')}</ul></details>`).join('')}`;
+    })()}
     ${[...groups.entries()].map(([g, list]) => `<h2>${e(g)}</h2><div class="tbl-wrap"><table class="cmp"><thead><tr><th>Site</th><th>Kind</th><th>What it holds</th><th>Reach</th><th>In this library</th></tr></thead><tbody>${list.map((x) => `<tr><th scope="row"><a href="${e(x.url)}" target="_blank" rel="noopener">${e(x.name)}</a><br><span class="muted small">${e(x.host)}</span></th><td>${e(kindLabel[x.kind] || x.kind)}</td><td class="small">${e(x.covers)}</td><td class="small">${e(x.reach)}</td><td class="small">${e(x.use)}</td></tr>`).join('')}</tbody></table></div>`).join('')}
   </section>`,
         })

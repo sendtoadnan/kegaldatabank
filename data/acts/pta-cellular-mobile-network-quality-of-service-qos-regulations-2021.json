@@ -1,0 +1,240 @@
+{
+ "id": "pta-cellular-mobile-network-quality-of-service-qos-regulations-2021",
+ "title": "Cellular Mobile Network Quality of Service (QoS) Regulations, 2021",
+ "number": "",
+ "type": "regulations",
+ "unit": "Regulation",
+ "categories": [
+  "energy"
+ ],
+ "aliases": [],
+ "enacted": "",
+ "amendedUpToLabel": "As published by the PTA (downloaded 13 Dec 2026)",
+ "status": "in-force",
+ "source": {
+  "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
+  "url": "https://www.pta.gov.pk/assets/media/cellular_mobile_qos_reg_2021_10092021.pdf"
+ },
+ "sourcePdf": "pta-cellular-mobile-network-quality-of-service-qos-regulations-2021.pdf",
+ "verification": {
+  "status": "unverified",
+  "note": "Added from the regulator's own file; not yet checked line by line."
+ },
+ "parts": [
+  {
+   "heading": "Part I — Preliminary",
+   "sections": [
+    {
+     "no": "1",
+     "title": "SHORT TITLE AND COMMENCEMENT",
+     "page": 1,
+     "text": [
+      "(1) . These Regulations shall be called the Cellular Mobile Network Quality of Service (QoS) Regulations, 2021.",
+      "(2) . These regulations shall come into force from the date of gazette notification:",
+      "(1365) [1123(2021)/Ex. Gaz.] •",
+      "(3) . With the gazette notification of these Regulations, earlier GPRS/EDGE Service (QoS) Standards Regulations, 2010, Cellular Mobile Network Quality of Service Regulations 2011 and Cellular Mobile Network Quality of Service (Amendments) Regulations 2012 shall stand repealed."
+     ]
+    },
+    {
+     "no": "2",
+     "title": "SCOPE AND APPLICABILITY",
+     "page": 2,
+     "text": [
+      "(1) . These regulations shall apply to all Cellular Mobile Communication Service and Next Generation Mobile Service Licensees for the purpose of identifying the minimum quality of service standards and associated measurement, reporting and record keeping of Mobile Network Coverage, Voice, SMS and Mobile Broadband Service. DEFINITIONS",
+      "(1) . In these regulations, unless the context otherwise requires:",
+      ">(a) . 'Act' means the Pakistan Telecommunication (Re-organization) Act, 1996;",
+      ">(b) . \"Authority' means the Pakistan Telecommunication Authority established under subsection (1) of section 3 of the",
+      ">(c) . 'Circuit Switched Fall Back (CSFB)' is a technology whereby voice and SMS services are delivered to 4G devices through the use of 2G or 3G circuit-switched network.",
+      ">(d) . \"License' means an authorization granted by the Authority for the establishment, operation or maintenance of any telecommunication system or provision of any telecommunication service; \"Licensee means the grantee or holder of a möbile communication service and Next Generation Mobile Service licenses to which these regulations apply;",
+      ">(f) . 'Mobile Broadband Service' means an access to the open Internet that provide download speeds of at least 1 Mbit/s (i.e. applicable after two years from the date of gazette notification of these , Regulations) through technologies standardized for 3G (e.g. WCDMA, HSPAt etc.), 4G and advanced generation(s) (e.g. LTE and LTE-Advanced etc.), and excludes lower-speed technologies (such as GPRS; EDGE and CDMA IXRTT etc.)",
+      ">(g) . 'Mobile Communication Service' means a wireless based telecommunications service where the terminal equipment may be connected to the telecommunications system by wireless means and used while in motion;",
+      ">(h) . 'Next Generation Mobile Service' means the Mobile Communication Services offered through technologies standardized for 3G, 4G and advanced generation(s)",
+      "(1) : 'Quality of Service' means the main indicator of the performance of a Mobile Communications Service and Next Generation Mobile Service Licensees' and of the degree to which the performance conforms with the standards of such quality of service as specified in these regulations and the license for the specified parameters; and",
+      ">(i) . \"Regulations' means all or any regulations issued from time to time by the Authority;",
+      ">>(k) . 'Voice over LTE' or 'VoLTE' means voice calls established, maintained and released using Internet Protocol",
+      ">>>(IP) Multi-Media Sub-System (IMS)..",
+      "(2) . Words and expressions used but not defined in these regulations shall have the meanings respectively assigned to them in the Act or the rules or the regulations, as the case may be."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Part II — Measurement, Reporting And Record Keeping",
+   "sections": [
+    {
+     "no": "4",
+     "title": "QUALITY OF SERVICE PARAMETERS",
+     "page": 3,
+     "text": [
+      "(1) . Compliance Reports are required to be submitted in respect of Quality of Service Parameters defined in these Regulations.",
+      "(2) . Every Mobile Communications Service and Next Generation Mobile Service licensee shall at all times meet or exceed the minimum requirements of quality of service specified in their respective Licenses and in these regulations, as follows:",
+      ">(a) . Voice Calls",
+      "(1) . Network Accessibility & Network Downtime Network Accessibility. The probability that mobile services are available to an end customer by display of the network indicator on the mobile test equipment throughout the entire duration of the samples\" Benchmark Network Accessibility should be ≥ 99% Measurement Network Accessibility (%) = [1 - Percentage of time mobile device is reporting \"No Service\" or \"Emergency\" as served technology during the drive test duration].",
+      "(1) . \"No Service\" or \"Emergency\" is the period mobile services are neither available to an end customer nor display of the network indicator on the mobile equipment. Network Downtime \"The probability that mobile services are not available to end customer': Benchmark Network Down-time should be ≤1% Measurement Network downtime (%) = (Total Time Network is Unavailable / Total Time of Network Measurement) * 100",
+      "(1) . Network downtime shall be measured from Network Management System (NMS) of the operator as average of one month either across all the outdoor sites deployed by the operator throughput the country or any other area ie. District, Tehsil or surveyed area etc., provided by the Authority.",
+      "(2) . It shall be reported separately for 2G, 3G and 4G sites.",
+      ">(ii) . Call Setup Success Rate Call Setup Success Rate \"The probability that the end customer successfully access the mobile service when requested if it is offered by display of the network indicator on the mobile equipment\" Benchmark Call Setup Success Rate should be ≥ 98% Measurement Call Setup Success Rate (%) = (Number of Successfully Established Calls / Total Number of Call Attempts) × 100%",
+      "(1) . Successfully Established Calls shall include Completed Calls and Established but Dropped Calls.",
+      "(2) . Attempts include Completed, Dropped and Failed Calls.",
+      ">(iii) . Call Setup Time \"The time between sending of complele call initiation information by the caller (A-party) and in return receipt. of call setup notification\" Benchmark Call Setup Time should be < 7.5 Seconds. (including Circuit Switched Fall Back (CSFB) time) Measurement Call Setup Time =t2-tl whereas, t2= point of time where connect. is established (B-party) (e.g. alerting or subscriber busy is detected by test equipment) and tl = point of time when send button on mobile equipment (A-party) is pressed.",
+      "(1) . Time duration shall be measured as per following:",
+      ">(i) . GSM: From Timestamp of \"Channel Request\" message to Timestamp of \"Alerting\" message",
+      ">(ii) . UMTS; From Timestamp of \"RRC Connection. Request\" message to Timestamp of \"Alerting\" message.",
+      ">(iii) . LTE CSFB: From Timestamp of \"LTE-RRC Connection Request\" and if not available then (EMM Extended Service Request) to Timestamp of \"Alerting\" message",
+      "(2) . In case of VOLTE service, Time duration should be measured between Timestamp of SIP \"INVITE\" to Timestamp of SIP \"200 OK (INVITE)\" message.",
+      ">(iv) . Call Completion Ratio & Call Drop Rate Call Completion Ratio \"The probability that a service, obtained, will continue to be provided under given conditions for a given time duration or until deliberately terminated by either A-party or B-party\": Benchmark' Call Completion Ratio should be > 98% Measurement Call Completion Ratio (%) = (Total No. of End User Intentionally Terminated Calls /Total Number of Successfully Established Calls) x100",
+      ">>(I) . Successfully Established Calls shall include Completed Calls and Established but Dropped Calls Call Drop Rate \"The probability that a service, once obtained, will neither continue for a given time duration nor deliberately terminated by either A-party or B-party\": Benchmark Call Drop Rate < 2% Measurement Call Drop Rate (%) = (Total Number of Dropped Calls / Total Number of Successfully Established Calls) x 100%",
+      "(1) . Successfully Established Calls shall include Completed Calls and Established but Dropped Calls",
+      ">(v) . End-to-End Speech Quality \"The degree of speech quality that a listener perceives at the terminal with a talker at the other end\": Benchmark Mean Opinion Score (MOS) should be > 3",
+      "(1) . Measurement will be based on Perceptual Objective Listening Quality Analysis (POLQA) Algorithm (ITU-T P863) or ITU MOS standards as adopted by the Authority.",
+      "(2) . Measurement will be based on the POLOA Version 2.4/Super"
+     ]
+    },
+    {
+     "no": "5",
+     "title": "Wideband or latest version of ITU",
+     "page": 7,
+     "text": [
+      "T P.863 to achieve the correct relative service quality between VoLTE, HD Voice and legacy narrowband telephony.",
+      "(3) . Average MOS values shall be considered for each direction of communication for the duration of the testing for each designated area under testing.",
+      ">(b) . Short Messaging Service (SMS)",
+      ">>(i) . SMS Success Rate - Mobile Originated \"Probability that the short message service is delivered successfully, end-to end when requested and display of the relevant information on the mobile equipment\". Benchmark SMS Success Rate should be ≥ 99%. Measurement SMS Success Rate (%) = (Total Number of Successful SMS / Total Number of SMS Attempts) × 100%",
+      ">>(ii) : End-to-End SMS Delivery Time \"The time between sending a short message from a mobile terminal (A-Party) and receiving the very same short message at intended mobile terminal (B-Party)\": Benchmark End-to-End SMS Delivery Time should be ≤ 12 seconds",
+      ">(c) . Next Generațion Mobile Service / Mobile Broadband Service",
+      ">>(i) . Download User Data Throughput \"Download User Data Throughput is measure of the average data rates in the downlink on the test mobile equipment during the testing session.\" Benchmark Technology Download User Applicability Pakistan Applicability AJ&K and Data Throughput Existing After One (O1) year from the effective date of these >2Mbps Regulations After One (01) year from After two (02) years from > 3Mbps the effective date of these the effective date of these Regulations Regulations After Two (02) years After four (04) years from > 4Mbps from the effective date of the effective date of these these Regulations Regulations After One (01) year from After One (01) year from > 512 Kbps the effective date of these ¡the effective date of these 3G Regulations Regulations After Two (02) years After Three (03) years from > IMbps from the effective date of the effective date of these these Regulations Regulations",
+      ">>(i) . Upload User Data Throughput \"Upload User Data Throughput is measure of the average data rates in the Uplink on the test mobile equipment during the testing session.\" Benchmark Upload User Data Technology Applicability Pakistan Applicability AJ & K and Throughput GB After One (01) year from the After two (02) years from > 768 Kbps effective date of these the effective date of these Regulations Regulations After Two (02) years from the After four (04)years from > 1 Mbps effective date these the effective date of these Regulations Regulations Affer One (01) year from the After One (01) year from > 128 Kbps effective date these the effective date of these Regulations Regulations 3G After Two (02) years from the Affer Three (03) years from > 256 Kbps effective date these the effective date of these Regulations Regulations",
+      ">(ill) . Latency \"Latency is the round trip time for data packets from mobile handset to any local/global/international server decided by the Authority and back to the sending endpoint\" Benchmark",
+      "(1) . Latency < 75 milliseconds (4G)",
+      "(2) . Latency < 150 milliseconds (3G)",
+      ">(iv) . Webpage Loading Time \"Time required for loading a website is known as Webpage Loading Time.\" Benchmark Webpage Loading Time should be < 5 Seconds Measurement",
+      "(1) . Measured by loading different webpages and recording the amount of time that this page takes to load.",
+      ">(d) . Mobile Network Coverage",
+      ">>(i) Signal Strength \"Signal reception is the signal strength received by a mobile phone from a cellular network that shows level of network coverage at any particular location (i.e. Excellent, Good or Poor Coverage)\". Benchmark",
+      "(1) . In 4G network a minimum outdoor signal strength ie. Reference Signal Receive Power (RSRP) of -100 dBm must be achievable with 90% confidence.",
+      "(2) . In 3G network a minimum outdoor signal strength ie. Received Signal Code Power (RSCP) of -100 dBm must be achievable with 90% confidence.",
+      "(3) . In 2G network a minimum outdoor signal strength i.e. Received Signal Level (RXLEV) of - 90 dBm must be achievable with 90% confidence. 1374 THE GAZETTE QF PAKISTAN, EXTRA., SEPTEMBER 09, 2021 [PART I| MEASUREMENT, REPORTING AND RECORD KEEPING TASKS",
+      "(1) . For each quality of service standard that is reportable for a service, and for each reporting period, Licensee shall perform the following measurement, reporting and record keeping:",
+      ">(a) . To monitor the quality of telecommunication service being provided by the Licensee and adherence 1o the criteria laid down in the License and Regulations, each Licensee shall conduct end-to-end drive tests and surveys at intervals as required by the Authority. The Licensee shall procure the test instruments and equipment as and when required for the purpose.",
+      ">(b) . The tests and surveys shall be so designed as to give the overall as well as the detailed picture of the network, of the Quality of Service provided by the Licensee with fifteen (15) days prior intimation to the Authority.",
+      ">(c) . The Authority may specify the nature and procedure of quality tests and surveys, and may issue directions in this respect, to which the Licensee shall comply. The Licensee shall, furnish the results of the quality tests and surveys to the Authority, for each quarter in such form and manner as the Authority may specify:",
+      "Provided that the information for the applicable quarter shall be submitted by the Licensee within thirty (30) days after the close of the reporting quarter. The Authority may call for such special quality tests and surveys and reports thereon, as it may deem appropriate, and the Licensee shall comply with the directives of the Authority in this regard",
+      ">(e) . The Authority may if deemed necessary, depute its own representatives) to be present at the quality tests and surveys carried out by the Licensee. (). The Licensee shall maintain record of the said quality tests and surveys, in such form and manner as the Authority may specify. This record shall at all times be open to inspection and audit by the Authority or officer of the Authority, with or without notice to the Licensee. Such record shall be retained for a period of three years.",
+      ">(g) . Unless otherwise stated in these regulations, the reporting periods, which are periods of time over which measurements are taken and recorded shall be one month starting on Ist January of the applicable calendar year or as the Authority may from time to time specify. The Licensee shall consolidate and maintain the reports for each month and submit the record on a quarterly basis. PART I!] Part-Ill MONITORING BY THE AUTHORITY"
+     ]
+    },
+    {
+     "no": "6",
+     "title": "INSPECTIONS AND PERFORMANCE AUDIT FOR QUALITY OF",
+     "page": 11,
+     "text": [
+      "SERVICE",
+      "(1) . The Authority shall conduct inspections, surveys, tests or carry out surprise checks as specified in Annex-A through its designated officers or nduct performance audit for Quality of Service of the Licensee fro ne to time to ensure that users of telecommunication services get su Queliny of senice sandard as lic love in these Resuations and the",
+      "(2) . The inspections may be carried out with or without the representative of the Licensee.",
+      "(3) . The Licensee shall extend full co-operation and provide all assistance to the inspecting officer (s) in carrying out the tests and surveys, including provision of test instruments, technical support, unhindered access to the Licensee's premises, and make available network management system and records, i.e. electronic or manual or both, whenever required by such officer.",
+      "(4) . The Authority may engage, if circumstances so require, third party/ consultants to conduct quality of service audit.",
+      "(5) . The inspecting officer shall prepare an inspection report of the quality of service inspection, also comprising the shortfalls, if any, observed during such inspection.",
+      "(6) . This report shall be provided to the Licensee in the format as specified in these regulations as Annex-B.",
+      "(7) . The Licensee shall immediately carryout Root Cause Analysis, take all remedial measures to remove the shortfalls identified in the inspection réport and submit compliance report within thirty (30) days of the issuance of the inspection report in confirmation that all stated short falls have been removed.",
+      "(8) . The compliance report shall consist of following:",
+      ">(a) . Detailed Root Cause Analysis of the degraded QoS KPIs, consisting of investigation of each abnormal event and patch wise examination where QoS KPI found degraded.",
+      ">(b) . Details of the problematic cells or area impacting the Qos KPI along with the steps taken to resolve the issue. 1376 THE GAŻETTE OF PAKISTAN, EXTRA., SEPTEMBER 09, 2021 [PART II",
+      ">(c) The Confirmatory Testing to be performed on the identified Cells/Areas. Multiple tests will be performed to confirm the resolution of the identified issues only.",
+      ">>(i) A new testing in overall city, without resolution of the identified issue at particular location will not be considered as . compliance",
+      ">>(ii) Compliance Report to include the log files and/or any other supporting evidences/OSS KPIs.",
+      "(9) . The Authority shall provide the opportunity to remove the shortfalls scout only nes categor for andrea an iny enset on",
+      "(10) . The Authority shall measure the performance of the Licensees using modes for collection of data or documents, including but not limited to surprise drive tests etc. The main aspects of the methodology for taking measurements through drive tests shall be as specified in Annex-A to these regulations. The Authority may review or define new thresholds as and when required."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Part IV — \" Miscellaneous",
+   "sections": [
+    {
+     "no": "7",
+     "title": "NETWORK PERFORMANCE SCORE",
+     "page": 12,
+     "text": [
+      "(1) . The Authority may engage, or direct Licensees to jointly engage, if circumstances so require, third party/ consultants, to conduct quality of service audit as per ETSI TR 103 559 recommendations and submit Network Performance Score (NPS) Report.",
+      "(2) . The Report shall be published for the information of general public as well as shared with Licensees to take corrective measures and improve its overall network ranking."
+     ]
+    },
+    {
+     "no": "8",
+     "title": "PUBLICATION OF QUALITY OF SERVICE REPORTS",
+     "page": 12,
+     "text": [
+      "(1) . Without prejudice to anything contained or any action required under these regulations, the Authority may publish such survey results, service audit results, and/ or rating of Licensees for information of general public with or without additional notes or comments on its website and / or in any other form or manner, as it consider appropriate.",
+      "(2) . For each parameter that is reportable for a service, for each reporting area and for each reporting period, measurements as published by the Authority under this regulation shall be set out in the format comprising the following information for each Licensee:",
+      ">(a) The name of service;",
+      ">(b) An identification of the reporting area for which the measurements were taken;",
+      ">(c) The measurements submitted by the Licensee or measured by the Authority;",
+      ">(d) An indication of any larget for the parameter and service that has not been reached by the Licensee;",
+      ">(e) In case of joint testing with representative of Licensee, any explanatory remarks by the Licensee, if accepted by the Authority, including but limited to remarks about changes in operational conditions that could not have reasonably been foreseen by the Licensee; and ( Any other information or comparison of service quality that the Authority determines to be appropriate possibly including information to help consumers to assess the performance of Licensees."
+     ]
+    },
+    {
+     "no": "9",
+     "title": "PROVISION OF INFORMATION",
+     "page": 13,
+     "text": [
+      ". (1). All Licensees shall ensure the provision of complete information to the authority regarding any aspect of any provision under these regulations as and when required by the Authority."
+     ]
+    },
+    {
+     "no": "10",
+     "title": "Annex",
+     "page": 14,
+     "text": [
+      "A DRIVE TEST/SURVEY MEASUREMENT METHDOLOGY 1. VOICE CALLS, SMS & NEXT GENRATION MOBILE SERVICE",
+      "(a) : Cities i. Karachi ii. Tier -1 (Federal and Provincial Capital Cities except Karachi) ili. Tier -2 (All Divisional HQs Cities) iv. Tier. -3 (All Other Cities)",
+      "(b) . Towns",
+      "(c) . Roads i. Motorways ii. National & Provincial Highways ili. Inter City Roads 2."
+     ]
+    },
+    {
+     "no": "11",
+     "title": "PERCENTAGE OF ON",
+     "page": 14,
+     "text": [
+      "NET & OFF-NET CALLS/SMS",
+      "(a) . All ON-NET, or",
+      "(b) . Percentage of ON-NET & OFF- NET A AND B PARTY ' (a). A-Party (Originating Number) - Moving continuously during Drive Test",
+      "(b) . B-Party (Terminating Number) - Moving or Static 4. CALL/SMS WINDOW",
+      "(a) . Call/SMS Window",
+      "(b) . Pause between Calls CONDUCT OF SURVEY",
+      "(a) . PTA will carry out survey independent of Cellular Mobile Service Licensees.",
+      "(b) . The testing shall be carried using different scenarios. Any combination of ON-NET, OFF-NET Calls, SMS and Mobile Broadband Data Testing shall be used. 6. CITY COVERAGE",
+      "(a) Licensee shall be required to share the coverage maps in both Mapinfo and Google Earth format or any other format as desired by • the Authority.",
+      "(b) . Drive test/ survey shall be carried out in such a way that it highlights coverage differences in the results. Any Licensee shall get benefit for better coverage in any particular area in comparison to other Licensee which do not have presence or weak coverage for the said area. Аппех-в CELLULAR MOBILE SERVICE LICENSEES QUALITY OF SERVICE SURVEY INSPECTION REPORT Name of Operator:-"
+     ]
+    },
+    {
+     "no": "12",
+     "title": "Part",
+     "page": 16,
+     "text": [
+      "A General information City/Town/Road Date Survey Timing Number of Samples Data Tests Voice Calls SMS 3G 4G Part-B Drive Test / Survey Results Minimum Target Results Key Performance Indicator Network Accessibility ≥ 99% (Network Downtime) (≤ 1%) Call Setup Success Rate ≥ 98% Call Setup Time < 7.5 Seconds Call Drop Rate <2% (Call Completion Ratio) $ 98%) Mean Opinion Score > 3 (Average A2B, Average BA). SMS Success Rate ≥ 99%"
+     ]
+    },
+    {
+     "no": "13",
+     "title": "End-to",
+     "page": 16,
+     "text": [
+      "End SMS Delivery Time ≤ 12 Seconds Download User Data ≥ 2Mbps, ≥ 3Mbps or 4Mbps (4G) (as Th applicable) Throughput ≥ 512 Kbps or 1Mbps (3G) (as applicable) Upload User Data ≥ 768 Kbps or 1Mbps (4G) (as applicable) Throughput ≥ 128 Kbps or 256 Kbps (30 (as applicable) < 75 miliseconds (4G) Latency < 150 milliseconds (3G) Webpage Loading Time < 5 Seconds RSRP 100dBm with 90% Confidence Signal Strength RSCP -100dBm with 90% Confidence RxLev -90dBm with 90% Confidence ERUM LITIF. Director (Law & Regulations),"
+     ]
+    }
+   ]
+  }
+ ],
+ "editionNote": "The PTA's copy of the original instrument as listed on its page; any amendments listed beside it there are separate files and are not worked in.",
+ "jurisdiction": "Federal",
+ "parent": "pakistan-telecommunication-reorganization-act-1996",
+ "preamble": "",
+ "schedules": [],
+ "numberingGaps": [
+  3
+ ],
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 3, 5 (number not in the scan), 10 (number not in the scan), 11 (number not in the scan), 12 (number not in the scan), 13 (number not in the scan)."
+}

@@ -8,7 +8,7 @@
    "jurisdiction": "Federal",
    "kind": "official",
    "covers": "Every federal Act, ordinance, rules and regulation, with PDFs (was returning HTTP 500 on 12 Dec; reachable 13 Dec)",
-   "use": "In library: federal Stamp Act, Trusts Act, three parent Acts. Candidate: sweep for other federal laws missing from the library.",
+   "use": "In library: federal Stamp Act, Trusts Act, three parent Acts and 38 older federal banking, taxation and land Acts. About 880 more federal laws are listed on legal-sources.html under \"Federal laws not yet in the library\".",
    "reach": "reachable",
    "url": "https://pakistancode.gov.pk/"
   },
@@ -118,7 +118,7 @@
    "jurisdiction": "Federal",
    "kind": "regulator",
    "covers": "Electric power laws, rules, regulations",
-   "use": "In library: the NEPRA Act (updated to Dec 2021), 19 rules and about 30 regulations from its Legal page (Unverified). Not yet: codes (Grid Code, Distribution Code), guidelines, manuals.",
+   "use": "In library: the NEPRA Act (updated to Dec 2021), 19 rules, about 30 regulations, 9 guidelines, 8 codes and 2 manuals, the main file of each folder on its Legal page (Unverified). Not worked in: the amending notifications listed beside them.",
    "reach": "reachable",
    "url": "https://nepra.org.pk/"
   },
@@ -128,7 +128,7 @@
    "jurisdiction": "Federal",
    "kind": "regulator",
    "covers": "Oil and gas laws, rules",
-   "use": "In library: OGRA Ordinance 2002 (amended to March 2022) and three regulations. Not yet: other rules and codes.",
+   "use": "In library: OGRA Ordinance 2002 (amended to March 2022), 3 regulations, the LPG Rules 2001, 4 technical and service standards and the Pakistan Gas Network Code. Not found as files on OGRA's site: its other rules (the Rules page is script-driven).",
    "reach": "reachable",
    "url": "https://ogra.org.pk/"
   },
@@ -138,7 +138,7 @@
    "jurisdiction": "Federal",
    "kind": "regulator",
    "covers": "Telecom laws, rules, regulations",
-   "use": "In library: the PTA Act 1996 (to 2024), Appellate Tribunal Act 2024, PECA 2016 and its 2023 and 2025 amendments. Not yet: PTA's rules and regulations.",
+   "use": "In library: the PTA Act 1996 (to 2024), Appellate Tribunal Act 2024, PECA 2016 with its 2023 and 2025 amendments, 5 rules and 28 regulations (PTA's compiled copy where it publishes one).",
    "reach": "reachable",
    "url": "https://pta.gov.pk/"
   },
