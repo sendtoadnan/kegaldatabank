@@ -1,4 +1,4 @@
-import test from 'node:test';
+import test, { after } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -37,6 +37,15 @@ test('citation and anchors', () => {
 });
 
 // a large law's later Parts are separate files (part-N.html), fetched when opened: read the page together with them
+// One build of the whole site, shared by every test that reads it and removed at the end: the site is about 2 GB, so a build per test
+// filled the disk of the Netlify build (ENOSPC, 13 Dec 2026).
+let shared = null;
+function sharedBuild() {
+  if (!shared) { const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-')); shared = { outDir, result: build({ outDir }) }; }
+  return shared;
+}
+after(() => { if (shared) fs.rmSync(shared.outDir, { recursive: true, force: true }); });
+
 function pageWithParts(outDir, rel) {
   const dir = path.join(outDir, rel);
   let html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
@@ -45,8 +54,7 @@ function pageWithParts(outDir, rel) {
 }
 
 test('build writes pages, search index and offline cache', () => {
-  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-'));
-  const { files, index } = build({ outDir });
+  const { outDir, result: { files, index } } = sharedBuild();
   for (const f of ['index.html', 'search.html', 'shelf.html', 'about.html', 'search-index.json', 'sw.js', 'manifest.webmanifest', 'assets/app.js', 'assets/styles.css']) {
     assert.ok(files.includes(f), `missing ${f}`);
   }
@@ -173,7 +181,6 @@ test('build writes pages, search index and offline cache', () => {
     const insp = fs.readFileSync(path.join(outDir, 'inspector.html'), 'utf8');
     assert.match(insp, /role="tab" id="tab-notif"/);
   }
-  fs.rmSync(outDir, { recursive: true, force: true });
 });
 
 test('importer turns statute text into provisions', () => {
@@ -304,18 +311,15 @@ test('update check reads listing pages saved from a browser', async () => {
 });
 
 test('search by meaning covers every passage', () => {
-  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-'));
-  const { aiMissing, files } = build({ outDir });
+  const { outDir, result: { aiMissing, files } } = sharedBuild();
   assert.equal(aiMissing, 0, 'text changed: run npm run build, then node make_vectors.mjs in tools/ai');
   assert.ok(files.includes('ai-vectors.bin') && files.includes('ai-passages.json'));
   const meta = JSON.parse(fs.readFileSync(path.join(outDir, 'ai-passages.json'), 'utf8'));
   assert.equal(fs.statSync(path.join(outDir, 'ai-vectors.bin')).size, meta.prov.length * meta.dims);
-  fs.rmSync(outDir, { recursive: true, force: true });
 });
 
 test('Find a form lists the forms of every law, including those that were once missing', () => {
-  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-forms-'));
-  build({ outDir });
+  const { outDir } = sharedBuild();
   const idx = JSON.parse(fs.readFileSync(path.join(outDir, 'forms-index.json'), 'utf8'));
   assert.ok(idx.rows.length > 500, 'forms index is populated');
   for (const no of ['ee2', 'ee3', 'ee4']) assert.ok(idx.rows.some((r) => r.i === 'companies-easy-exit-regulations-2014' && r.nk === no), `Easy Exit form ${no} is listed`);
@@ -326,8 +330,7 @@ test('Find a form lists the forms of every law, including those that were once m
 });
 
 test('Companies Act register entries are linked to the library or to Notifications, not reported as missing', () => {
-  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ldb-reg-'));
-  build({ outDir });
+  const { outDir } = sharedBuild();
   const rel = fs.readFileSync(path.join(outDir, 'acts/companies-act-2017/related.html'), 'utf8');
   assert.doesNotMatch(rel, /Not in library yet/, 'the old blunt wording is gone');
   assert.match(rel, /In Notifications/);
