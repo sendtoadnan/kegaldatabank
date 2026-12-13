@@ -1,0 +1,85 @@
+{
+ "_about": "Repeals that tools/lifecycle.py finds in the text of an instrument but which are conditional, partial or false matches, checked by hand 13 Dec 2026. The target is then shown as partly repealed, not as repealed.",
+ "partial": [
+  {
+   "target": "agricultural-pesticides-ordinance-1971",
+   "by": "national-agri-trade-and-food-safety-authority-act-2026",
+   "reason": "section 34 lets the Federal Government notify which of these laws are repealed: not a present repeal"
+  },
+  {
+   "target": "pakistan-plant-quarantine-act-1976",
+   "by": "national-agri-trade-and-food-safety-authority-act-2026",
+   "reason": "same: repeal only on notification"
+  },
+  {
+   "target": "pakistan-animal-quarantine-import-and-export-of-animals-and-animal-products-ordinance-1979",
+   "by": "national-agri-trade-and-food-safety-authority-act-2026",
+   "reason": "same: repeal only on notification"
+  },
+  {
+   "target": "civil-aviation-ordinance-1960",
+   "by": "pakistan-airports-authority-act-2023",
+   "reason": "repealed only on the commencement of both 2023 Acts"
+  },
+  {
+   "target": "pakistan-civil-aviation-authority-ordinance-1982",
+   "by": "pakistan-airports-authority-act-2023",
+   "reason": "repealed only on the commencement of both 2023 Acts"
+  },
+  {
+   "target": "employees-social-insurance-ordinance-1962",
+   "by": "provincial-employees-social-security-ordinance-1965",
+   "reason": "repealed only in its application to West Pakistan"
+  },
+  {
+   "target": "general-clauses-act-1897",
+   "by": "pakistan-international-airline-corporation-suspension-of-trade-unions-and-existing-agreements-act-2025",
+   "reason": "a mention of the General Clauses Act, not a repeal of it"
+  },
+  {
+   "target": "hindu-women-s-rights-to-property-act-1937",
+   "by": "west-pakistan-hindu-women-s-rights-to-agricultural-land-ordinance-1959",
+   "reason": "repeals only provincial enactments and amendments made to the 1937 Act"
+  },
+  {
+   "target": "imports-and-exports-control-act-1950",
+   "by": "trade-dispute-resolution-act-2022",
+   "reason": "repeals only sections 5A, 5B and 5C"
+  },
+  {
+   "target": "transfer-of-property-act-1882",
+   "by": "marine-insurance-act-2018",
+   "reason": "repeals only sections 130A and 135A"
+  },
+  {
+   "target": "pakistan-airports-authority-act-2023",
+   "by": "pakistan-civil-aviation-act-2023",
+   "reason": "a mention of the other 2023 Act, not a repeal of it"
+  },
+  {
+   "target": "pakistan-civil-aviation-act-2023",
+   "by": "pakistan-airports-authority-act-2023",
+   "reason": "a mention of the other 2023 Act, not a repeal of it"
+  },
+  {
+   "target": "police-act-1861",
+   "by": "police-order-2002",
+   "reason": "section 185 repeals the Act, but the Pakistan Code still lists it in force: its application needs checking"
+  },
+  {
+   "target": "general-clauses-act-1897",
+   "by": "pakistan-international-airline-corporation-suspension-of-trade-unions-and-existi",
+   "reason": "a mention of the General Clauses Act, not a repeal of it"
+  },
+  {
+   "target": "civil-aviation-ordinance-1960",
+   "by": "pakistan-civil-aviation-act-2023",
+   "reason": "repealed only on the commencement of both 2023 Acts"
+  },
+  {
+   "target": "pakistan-animal-quarantine-import-and-export-of-animals-and-animal-products-ordi",
+   "by": "national-agri-trade-and-food-safety-authority-act-2026",
+   "reason": "section 34 lets the Federal Government notify which of these laws are repealed: not a present repeal"
+  }
+ ]
+}

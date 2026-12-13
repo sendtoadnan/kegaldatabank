@@ -7,7 +7,7 @@ spec.json: {"base": "<existing library id to copy manifest fields from>", "group
 For each item: download the PDF (curl) to sources/pdf/<id>.pdf, add the manifest entry and a stub act JSON, read it into provisions with
 tools/pdf_to_sections.py (page by page when the sections come out empty or out of order), and finish with tools/finalize_instrument.py.
 Everything is left Unverified. Run lifecycle, schedule text, vectors, build and tests afterwards."""
-import json, subprocess, sys, copy, shutil
+import json, subprocess, sys, copy, shutil, fcntl, os
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 spec = json.load(open(sys.argv[1]))
@@ -16,6 +16,16 @@ man = json.load(open(ROOT / "sources/manifest.json")); ents = man["instruments"]
 base = next(x for x in ents if x["id"] == spec["base"])
 abase = json.load(open(ROOT / f"data/acts/{spec['base']}.json"))
 have = {x["id"] for x in ents}
+SKIP_HAVE = True
+LOCK = open(ROOT / "sources/.add_batch.lock", "w")
+class locked:
+    def __enter__(self): fcntl.flock(LOCK, fcntl.LOCK_EX)
+    def __exit__(self, *a): fcntl.flock(LOCK, fcntl.LOCK_UN)
+def append_manifest(m):
+    with locked():
+        man2 = json.load(open(ROOT / "sources/manifest.json")); e2 = man2["instruments"] if "instruments" in man2 else man2
+        if not any(x["id"] == m["id"] for x in e2): e2.append(m)
+        tmp = ROOT / "sources/manifest.json.tmp"; json.dump(man2, open(tmp, "w"), ensure_ascii=False, indent=2); open(tmp, "a").write("\n"); os.replace(tmp, ROOT / "sources/manifest.json")
 def run(*a):
     return subprocess.run(a, cwd=ROOT, capture_output=True, text=True)
 def ok(i):
@@ -43,19 +53,21 @@ for it in spec["items"]:
     if it.get("parent"): m["parent"] = it["parent"]
     m["watch"] = {"page": spec.get("watch", ""), "manual": True}
     m.pop("pdfOnly", None); m["pdfOnly"] = True
-    ents.append(m)
+    if pdf.stat().st_size > 40_000_000:
+        m["pdfUrl"] = it["url"]; m["remotePdf"] = True
+    append_manifest(m)
     a = copy.deepcopy(abase)
     for k in ("caution", "sourcePdfUrl", "numberingGaps", "lastAmended", "parent", "replacedBy", "preamble", "schedules"): a.pop(k, None)
     a.update(id=i, title=m["title"], number=m["number"], type=m["type"], unit=m["unit"], categories=m["categories"], aliases=m["aliases"], enacted=m["enacted"],
              amendedUpToLabel=label, source=m["source"], sourcePdf=f"{i}.pdf", editionNote=m["editionNote"], jurisdiction=m["jurisdiction"], status="in-force")
     a["verification"] = {"status": "unverified"}; a["parts"] = 0; a["pdfOnly"] = True
+    if m.get("remotePdf"): a["sourcePdfUrl"] = it["url"]
     if it.get("parent"): a["parent"] = it["parent"]
     json.dump(a, open(ROOT / f"data/acts/{i}.json", "w"), ensure_ascii=False, indent=1); open(ROOT / f"data/acts/{i}.json", "a").write("\n")
-    json.dump(man, open(ROOT / "sources/manifest.json", "w"), ensure_ascii=False, indent=2); open(ROOT / "sources/manifest.json", "a").write("\n")
     run("python3", "tools/pdf_to_sections.py", i, "--apply")
     mode = "sections"
     if not ok(i):
         run("python3", "tools/pdf_to_sections.py", i, "--pages", "--apply"); mode = "pages"
         if not ok(i): print("READ FAILED", i); continue
-    f = run("python3", "tools/finalize_instrument.py", i, "--group", spec["group"])
+    with locked(): f = run("python3", "tools/finalize_instrument.py", i, "--group", spec["group"])
     print(i, mode, f.stdout.strip().splitlines()[-1] if f.stdout.strip() else f.stderr[-200:])

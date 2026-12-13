@@ -193,6 +193,12 @@ def main():
     if ap.exists():
         for e in json.loads(ap.read_text())["entries"]: AMENDS.setdefault(e["target"], []).append(e)
     out, issues_all = {}, []
+    # hand-checked exceptions (data/lifecycle-overrides.json): a repeal the text names that is conditional, partial or a false match of a title
+    ovp = ROOT / "data/lifecycle-overrides.json"
+    if ovp.exists():
+        for o in json.loads(ovp.read_text())["partial"]:
+            for r in repealed_by.get(o["target"], []):
+                if r["by"] == o["by"]: r["partial"] = True
     for k, a in acts.items():
         ev = {}
         def add(ref, d, kind, where, source):
