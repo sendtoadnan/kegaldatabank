@@ -94,3 +94,10 @@ Known and left alone: the 30 MB `search-index.json` is cached by the service wor
 
 ### After the merge (live site, 2 Dec 2026)
 PR #44 merged (8f88a9b); the live site passes the same 42 end-to-end checks. Lighthouse on the live site: SEO 100, accessibility 100, performance 98 to 100 (mobile) and 100 (desktop), layout shift 0. Best Practices stays 93: Netlify injects `/.netlify/scripts/hud` into every page and that script runs an inline script our policy blocks (one console error, not from our code). Allowing it would mean weakening the policy, so it is left blocked; switching off Netlify's injected overlay in the site settings would restore 100.
+
+### 14 Dec 2026 (3,731 instruments, designs and Jurisdiction page)
+- Links: 4,606 pages, 0 broken, 0 bad anchors (29 anchors on `stamp-act-compare.html` pointed at `#s-9A`; ids are lower case: fixed).
+- axe-core WCAG 2.2 AA: 0 violations on Index, Jurisdiction, Library and a law page in Classic, Chambers, Harbour and High contrast, light and dark.
+- End-to-end: 42 of 42 (one run in two showed one failure that did not repeat).
+- Lighthouse (local server, no compression): home mobile 56 to 79 and desktop 80 to 99 after the long lists were made to load when opened; accessibility, best practice and SEO 100. Index (1.8 MB) and Jurisdiction (1.4 MB) pages still score 56-57 mobile locally; Netlify compresses them.
+

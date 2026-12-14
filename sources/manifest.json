@@ -101252,5 +101252,32 @@
     "pdfOnly": true,
     "pdfUrl": "https://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000385.pdf",
     "remotePdf": true
+  },
+  {
+    "id": "sindh-the-west-pakistan-essential-articles-control-sind-amendment-act-1972",
+    "file": "_remote/sindh-the-west-pakistan-essential-articles-control-sind-amendment-act-1972.pdf",
+    "title": "The West Pakistan Essential Articles (control) (sind Amendment) Act, 1972 (Sindh)",
+    "number": "Sindh Act XVI of 1972",
+    "type": "act",
+    "unit": "Section",
+    "categories": [
+      "provincial-laws"
+    ],
+    "aliases": [],
+    "enacted": "1972-12-08",
+    "source": {
+      "name": "Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive",
+      "url": "https://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000627.pdf"
+    },
+    "amendedUpToLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 13 Dec 2026)",
+    "jurisdiction": "Sindh",
+    "editionNote": "From Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive, which lists it as in force; number and year as listed there.",
+    "watch": {
+      "page": "https://www.pas.gov.pk/acts",
+      "manual": true
+    },
+    "pdfOnly": true,
+    "pdfUrl": "https://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000627.pdf",
+    "remotePdf": true
   }
 ]

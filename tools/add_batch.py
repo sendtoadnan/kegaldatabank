@@ -7,7 +7,7 @@ spec.json: {"base": "<existing library id to copy manifest fields from>", "group
 For each item: download the PDF (curl) to sources/pdf/<id>.pdf, add the manifest entry and a stub act JSON, read it into provisions with
 tools/pdf_to_sections.py (page by page when the sections come out empty or out of order), and finish with tools/finalize_instrument.py.
 Everything is left Unverified. Run lifecycle, schedule text, vectors, build and tests afterwards."""
-import json, subprocess, sys, copy, shutil, fcntl, os
+import json, subprocess, sys, copy, shutil, fcntl, os, re
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 spec = json.load(open(sys.argv[1]))
@@ -63,7 +63,7 @@ for it in spec["items"]:
     a.update(id=i, title=m["title"], number=m["number"], type=m["type"], unit=m["unit"], categories=m["categories"], aliases=m["aliases"], enacted=m["enacted"],
              amendedUpToLabel=label, source=m["source"], sourcePdf=(rd + "/" if rd else "") + f"{i}.pdf", editionNote=m["editionNote"], jurisdiction=m["jurisdiction"], status="in-force")
     a["verification"] = {"status": "unverified"}; a["parts"] = 0; a["pdfOnly"] = True
-    if m.get("remotePdf"): a["sourcePdfUrl"] = it["url"]
+    if m.get("remotePdf"): a["sourcePdfUrl"] = re.sub(r"^http://", "https://", it["url"])
     if it.get("parent"): a["parent"] = it["parent"]
     json.dump(a, open(ROOT / f"data/acts/{i}.json", "w"), ensure_ascii=False, indent=1); open(ROOT / f"data/acts/{i}.json", "a").write("\n")
     run("python3", "tools/pdf_to_sections.py", i, "--apply")

@@ -372,3 +372,16 @@ test('schedule search text matches each instrument\'s schedules and new instrume
   // a verified instrument names who checked it (or the editor's declaration): no tool may mark text verified on its own
   for (const a of acts) if (a.verification?.status === 'verified') assert.ok(a.verification.verifiedBy, `${a.id}: verified without verifiedBy`);
 });
+
+test('Jurisdiction page lists every instrument once, Acts before rules; design dropdown and lazy home lists are present', () => {
+  const { outDir } = sharedBuild();
+  const { acts } = loadLibrary();
+  const j = fs.readFileSync(path.join(outDir, 'jurisdictions.html'), 'utf8');
+  for (const a of acts) assert.equal(j.split(`href="acts/${a.id}/index.html"`).length - 1, 1, `${a.id} is not listed exactly once on the Jurisdiction page`);
+  for (const name of ['Federal', 'Punjab', 'Sindh', 'Khyber Pakhtunkhwa', 'Balochistan']) assert.ok(j.includes(`>${name} <span`), `${name} section missing`);
+  const idx = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
+  assert.match(idx, /id="skin-select"/);
+  for (const v of ['chambers', 'harbour', 'contrast']) assert.ok(idx.includes(`value="${v}"`), `design ${v} missing`);
+  assert.ok(idx.includes('class="cat-lazy"') && fs.existsSync(path.join(outDir, 'cat-fragments/federal-laws.json')), 'long home lists are fetched on opening');
+  assert.ok(idx.length < 600000, 'the home page stays light');
+});

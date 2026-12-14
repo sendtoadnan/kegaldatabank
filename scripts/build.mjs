@@ -435,6 +435,11 @@ ${body}
         } else {
           inner = `<ul class="act-list">${principal.map((a) => rowFor(a, list)).join('')}</ul>`;
         }
+        // A very long area (the federal and provincial codes) is fetched when its fold is first opened, so the home page stays light.
+        if (list.length > 150) {
+          write(`cat-fragments/${c.id}.json`, JSON.stringify({ html: inner }));
+          inner = `<div class="cat-lazy" data-src="${base}cat-fragments/${c.id}.json"><p class="muted">Loading the list…</p><noscript><p><a href="${base}contents.html">Open the Index</a> or <a href="${base}jurisdictions.html">the Jurisdiction page</a> for this list.</p></noscript></div>`;
+        }
         return `
     <details class="category fold" id="cat-${c.id}" data-fold="closed">
       <summary class="cat-sum"><h2>${e(c.name)} <span class="count">${list.length}</span></h2></summary>
@@ -2102,7 +2107,7 @@ ${body}
         const cells = eds.map(([id], i) => {
           const s = secMap.get(id).get(k);
           if (!s) return `<td class="cmp-none" title="Not in this edition">—</td>`;
-          const link = `<a href="acts/${id}/index.html#s-${e(String(s.no))}">${e(String(s.no))}</a>`;
+          const link = `<a href="acts/${id}/index.html#s-${e(String(s.no).toLowerCase())}">${e(String(s.no))}</a>`;
           if (i === 0) return `<td class="cmp-base">${link}</td>`;
           if (!base) return `<td class="cmp-only">${link} <span class="muted small">only here</span></td>`;
           const r = sim(s.words, base.words);
@@ -2208,7 +2213,7 @@ ${body}
 
   // The service worker precaches the app shell and search index; instrument pages and PDFs
   // are cached as they are opened, so everything a reader has used stays available offline.
-  const precache = [...new Set(written)].filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && !f.startsWith('assets/ai/') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && (!f.startsWith('notifications/') || f === 'notifications/lifecycle.json') && f !== 'suggest-more.json' && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/') && f !== 'jurisdictions.html');
+  const precache = [...new Set(written)].filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && !f.startsWith('assets/ai/') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && (!f.startsWith('notifications/') || f === 'notifications/lifecycle.json') && f !== 'suggest-more.json' && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/') && !f.startsWith('cat-fragments/') && f !== 'jurisdictions.html');
   const version = crypto.createHash('sha256').update(precache.map((f) => f + fs.statSync(path.join(outDir, f)).size).join('|')).update(JSON.stringify(index)).digest('hex').slice(0, 12);
   const sw = fs.readFileSync(path.join(ROOT, 'src', 'sw.template.js'), 'utf8').replace('__VERSION__', version).replace('__PRECACHE__', JSON.stringify(precache.map((f) => `./${f}`)));
   write('sw.js', sw);

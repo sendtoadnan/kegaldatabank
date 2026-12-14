@@ -6,14 +6,14 @@ Made by `tools/lifecycle.py` on 2026-12-14 (shown on the site as the Inspector, 
 
 | State | Instruments |
 |---|---|
-| no amendment recorded | 3484 |
+| no amendment recorded | 3485 |
 | amended | 204 |
 | repealed | 42 |
 
 | Issue | Instruments |
 |---|---|
-| edition-date-unknown | 3464 |
-| unverified | 3448 |
+| edition-date-unknown | 3465 |
+| unverified | 3449 |
 | amendments-pending | 8 |
 
 ## Instruments needing action
@@ -3485,6 +3485,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The West Pakistan Entertainments Duty (sind Second Amendment) Act, 1974 (Sindh) | Sindh Act XV of 1974 1974-11-09 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The West Pakistan Entertainments Duty Act, 1958 (Khyber Pakhtunkhwa) |  1958-04-23 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
 | The West Pakistan Epidemic Diseases Act, 1958 | Act XXXVI of 1958 1958-04-30 | As published on Pakistan Code (downloade | amended | — | The sindh epidemic diseases Act, 2015 (Sindh) 2 (part) | — |
+| The West Pakistan Essential Articles (control) (sind Amendment) Act, 1972 (Sindh) | Sindh Act XVI of 1972 1972-12-08 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The West Pakistan Essential Services (Maintenance) Act, 1958 | Act XXXIV of 1958 1958-04-25 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The West Pakistan Essential Services (Maintenance) Act, 1958. (Khyber Pakhtunkhwa) |  1958-04-24 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
 | The West Pakistan Essential Services (maintenance) (sind Amendment) Act, 1973 (Sindh) | Sindh Act III of 1973 1973-06-29 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |

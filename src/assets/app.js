@@ -146,6 +146,23 @@
     return re.test(text);
   }
 
+  // ---------- long home-page lists are fetched when their fold is first opened ----------
+  function loadLazy(box) {
+    if (!box || box.dataset.state) return;
+    box.dataset.state = 'loading';
+    fetch(box.dataset.src)
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { box.innerHTML = j.html; box.dataset.state = 'done'; })
+      .catch(function () { box.dataset.state = ''; box.innerHTML = '<p class="muted">The list could not be loaded. Try again, or use the <a href="contents.html">Index</a>.</p>'; });
+  }
+  document.querySelectorAll('details.category').forEach(function (d) {
+    var box = d.querySelector('.cat-lazy');
+    if (!box) return;
+    d.addEventListener('toggle', function () { if (d.open) loadLazy(box); });
+    if (d.open) loadLazy(box);
+  });
+  if (location.hash && /^#cat-/.test(location.hash)) { var tgt = document.getElementById(location.hash.slice(1)); if (tgt && tgt.tagName === 'DETAILS') { tgt.open = true; } }
+
   // ---------- design (skin) and browser colour ----------
   function syncBrowserColour() {
     try {

@@ -12,6 +12,7 @@ let total = 0; const seen = new Map();
 for (const path of pages) for (const theme of ['light', 'dark']) {
   const p = await browser.newPage(); await p.setViewport({ width: 1280, height: 900 });
   await p.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: theme }]);
+  if (process.env.SKIN) await p.evaluateOnNewDocument((k) => { try { localStorage.setItem('ldb-skin', k); } catch (_) {} }, process.env.SKIN);
   await p.goto(base + path, { waitUntil: 'load', timeout: 60000 }); await new Promise((r) => setTimeout(r, 1500));
   await p.evaluate(axeSrc);
   const r = await p.evaluate(() => axe.run(document, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'] } }));
