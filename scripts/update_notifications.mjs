@@ -1,6 +1,9 @@
 #!/usr/bin/env node
 // Daily update of the Notifications from regulators' websites.
-// usage: node scripts/update_notifications.mjs [--dry] [--only feed-id,feed-id] [--days 120]
+// usage: node scripts/update_notifications.mjs [--dry] [--only feed-id,feed-id] [--days 120] [--saved <folder>] [--local]
+// --local: read only the feeds that the cloud job cannot (cloud:false, e.g. OGRA) and the manual ones from --saved.
+// --saved: for pages that refuse scripts (feeds marked "manual") read what the editor saved from their own browser:
+//   <folder>/<feed id>.json  = [{"url":"...","text":"..."}]  or  <folder>/<feed id>.html (the saved listing page).
 //
 // For every feed in data/notifications-feeds.json the listing page is fetched and every link to a document
 // (pdf, doc, docx, xls, xlsx, zip or a /download/ link) is read with the text of its link. A link the library has
@@ -12,14 +15,23 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { spawnSync } from 'node:child_process';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+// PTA's server leaves out an intermediate certificate: certs/extra-ca.pem holds it (certificate checking stays on).
+const EXTRA_CA = path.join(ROOT, 'certs/extra-ca.pem');
+if (!process.env.NODE_EXTRA_CA_CERTS && fs.existsSync(EXTRA_CA) && !process.env.LDB_NO_REEXEC) {
+  const r = spawnSync(process.execPath, [fileURLToPath(import.meta.url), ...process.argv.slice(2)], { stdio: 'inherit', env: { ...process.env, NODE_EXTRA_CA_CERTS: EXTRA_CA, LDB_NO_REEXEC: '1' } });
+  process.exit(r.status ?? 1);
+}
 const args = process.argv.slice(2);
 const flag = (k) => args.includes(k);
 const opt = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
 const DRY = flag('--dry');
 const ONLY = opt('--only', '') ? opt('--only', '').split(',') : null;
 const RECENT_DAYS = Number(opt('--days', 120));
+const SAVED = opt('--saved', '');
+const LOCAL = flag('--local');
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/notifications-feeds.json'), 'utf8'));
@@ -108,25 +120,75 @@ for (const f of fs.readdirSync(path.join(ROOT, 'data/acts'))) {
 }
 const lawsIn = (title) => [...new Set(lawRx.filter(([rx]) => rx.test(title)).map(([, id]) => id))].slice(0, 3);
 
+const libUrls = new Set();
+for (const f of fs.readdirSync(path.join(ROOT, 'data/acts'))) { const a = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/acts', f), 'utf8')); for (const u of [a.sourcePdfUrl, a.pdfUrl]) if (u) libUrls.add(normUrl(u)); }
+const tidy = (t) => {
+  t = t.replace(/^\d{4}-\d{2}-\d{2}[\s_-]*/, '').replace(/\s+(new|final|latest)$/i, '').replace(/\s+/g, ' ').trim();
+  if (!/[A-Z]/.test(t)) t = t.replace(/\b([a-z])/g, (m) => m.toUpperCase()).replace(/\bOf\b|\bThe\b|\bAnd\b|\bFor\b|\bIn\b/g, (m) => m.toLowerCase()).replace(/^./, (m) => m.toUpperCase());
+  return t;
+};
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 const hash = (s) => { let h = 5381; for (const c of s) h = ((h << 5) + h + c.charCodeAt(0)) >>> 0; return h.toString(36).slice(0, 5); };
+
+const pkDate = (ms) => new Date(ms + 5 * 3600e3).toISOString().slice(0, 10);
+const msDate = (v) => { const m = /Date\((-?\d+)\)/.exec(v || ''); return m ? pkDate(Number(m[1])) : ''; };
+async function postJson(url, form, referer) {
+  let last;
+  for (let i = 0; i < 3; i++) {
+    try {
+  const r = await fetch(url, { method: 'POST', headers: { 'user-agent': 'Mozilla/5.0 (compatible; LegalDatabankUpdater/1.0)', 'x-requested-with': 'XMLHttpRequest', 'content-type': 'application/x-www-form-urlencoded; charset=UTF-8', ...(referer ? { referer } : {}) }, body: new URLSearchParams(form).toString() });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return JSON.parse(await r.text());
+    } catch (e) { last = e; await new Promise((res) => setTimeout(res, 2000 * (i + 1))); }
+  }
+  throw last;
+}
+const FBR_LAW = { Customs: 'customs-act-1969', 'Sales Tax': 'sales-tax-act-1990', 'Income Tax': 'income-tax-ordinance-2001', 'Federal Excise': 'federal-excise-act-2005' };
+// FBR's own lists: the page's script posts to these endpoints (SROs by department; orders and circulars by category id)
+async function fbrDocs(feed) {
+  const out = [];
+  if (feed.type === 'fbr-sro') {
+    for (const dep of feed.departments) {
+      const j = await postJson('https://www.fbr.gov.pk/Home/LoadSROs', { draw: 1, start: 0, length: 150, 'search[value]': '', 'search[regex]': 'false', 'order[0][column]': 2, 'order[0][dir]': 'desc', 'columns[0][data]': 'SRONumber', 'columns[0][name]': 'SRONumber', 'columns[0][searchable]': 'true', 'columns[0][orderable]': 'true', 'columns[0][search][value]': '', 'columns[0][search][regex]': 'false', 'columns[2][data]': 'CreationDate', 'columns[2][name]': 'CreationDate', 'columns[2][searchable]': 'true', 'columns[2][orderable]': 'true', 'columns[2][search][value]': '', 'columns[2][search][regex]': 'false', department: dep }, 'https://www.fbr.gov.pk/ShowSROs?Department=' + encodeURIComponent(dep));
+      for (const x of j.data || []) out.push({ url: x.UploadedFile1, text: clean(x.Title || ''), raw: '', file: baseName(x.UploadedFile1), date: msDate(x.CreationDate), no: x.SRONumber || '', kind: 'sro', dept: dep, laws: FBR_LAW[dep] ? [FBR_LAW[dep]] : [] });
+    }
+  } else {
+    for (const [cat, [label, kind, dept]] of Object.entries(feed.categories)) {
+      const j = await postJson('https://www.fbr.gov.pk/Home/ShowOrdersFiltered', { CategoryID: cat, Parent: 'true' }, 'https://www.fbr.gov.pk/orders');
+      for (const x of j.data || []) out.push({ url: x.UploadedFile1, text: clean(x.DocumentTitle || ''), raw: '', file: baseName(x.UploadedFile1), date: msDate(x.CreationDate), no: x.DocumentNumber || '', kind, dept, laws: FBR_LAW[dept] ? [FBR_LAW[dept]] : [], label });
+    }
+  }
+  return out.filter((d) => d.url && /^https?:/.test(d.url));
+}
+// what the editor saved from their own browser for a page that refuses scripts
+function savedDocs(feed) {
+  const base = path.resolve(SAVED, feed.id);
+  if (fs.existsSync(base + '.json')) return JSON.parse(fs.readFileSync(base + '.json', 'utf8')).map((x) => { let u = x.url; try { u = new URL(x.url, feed.url).toString(); } catch {} return { url: u, text: clean(x.text || ''), raw: clean(x.text || ''), file: baseName(u).replace(/\.[a-z0-9]+$/i, ''), folder: '', date: /^\d{2}\/\d{2}\/\d{4}$/.test(x.date || '') ? x.date.split('/').reverse().join('-') : (x.date || '') }; });
+  if (fs.existsSync(base + '.html')) return extract(fs.readFileSync(base + '.html', 'utf8'), feed.url);
+  return null;
+}
 
 const status = { checked: TODAY, feeds: [] };
 const byReg = new Map();
 const loadReg = (reg) => {
   if (!byReg.has(reg)) {
     const f = path.join(ROOT, 'data/notifications', reg + '.json');
-    byReg.set(reg, { file: f, rows: fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : [], added: 0 });
+    const txt = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '';
+    byReg.set(reg, { file: f, rows: txt ? JSON.parse(txt) : [], added: 0, compact: txt ? txt.trim().split('\n').length === 1 : false }); // keep the layout each file already has
   }
   return byReg.get(reg);
 };
 
 for (const feed of cfg.feeds) {
   if (ONLY && !ONLY.includes(feed.id)) continue;
+  if (LOCAL && !(feed.cloud === false || feed.manual)) continue;
   const st = { id: feed.id, reg: feed.reg, name: feed.name, url: feed.url, ok: false, listed: 0, added: 0 };
   try {
-    const html = await fetchText(feed.url);
-    let docs = extract(html, feed.url);
+    if (feed.cloud === false && process.env.GITHUB_ACTIONS) { st.skipped = true; st.ok = true; st.note = "runs on the editor's Mac (the site refuses GitHub's servers)"; status.feeds.push(st); console.log(`skip  ${feed.id.padEnd(22)} (cloud blocked: local run only)`); continue; }
+    let docs;
+    if (feed.type === 'fbr-sro' || feed.type === 'fbr-orders') docs = await fbrDocs(feed);
+    else if (feed.manual) { docs = SAVED ? savedDocs(feed) : null; if (!docs) { st.skipped = true; st.ok = true; st.note = "needs a page saved from the editor's browser"; status.feeds.push(st); console.log(`skip  ${feed.id.padEnd(22)} (manual: ${SAVED ? 'no saved file' : 'no --saved folder'})`); continue; } }
+    else docs = extract(await fetchText(feed.url), feed.url);
     if (feed.exclude) { const ex = new RegExp(feed.exclude, 'i'); docs = docs.filter((d) => !ex.test(d.text + ' ' + d.file)); }
     if (feed.include) { const rx = new RegExp(feed.include, 'i'); docs = docs.filter((d) => rx.test(d.text + ' ' + decodeURIComponent(d.url))); }
     st.listed = docs.length;
@@ -142,18 +204,18 @@ for (const feed of cfg.feeds) {
       const key = normUrl(d.url);
       const isNew = !seen.has(key);
       seen.add(key);
-      if (!isNew || known.has(key) || knownNames.has(baseName(d.url))) continue;
+      if (!isNew || known.has(key) || libUrls.has(key) || knownNames.has(baseName(d.url))) continue;
       const hay = d.text + ' ' + d.file + ' ' + decodeURIComponent(d.url);
-      const date = findDate(d.raw || '') || findDate(d.text) || findDate(d.file) || findDate(decodeURIComponent(d.url));
+      const date = d.date || findDate(d.raw || '') || findDate(d.text) || findDate(d.file) || findDate(decodeURIComponent(d.url));
       if (first && !(date && date >= cutoff)) continue; // first read of a feed: only recent, dated items
-      let title = d.text.replace(/\s*[-–]\s*$/, '').slice(0, 300);
+      let title = tidy(d.text.replace(/\s*[-–]\s*$/, '')).slice(0, 300);
       if (feed.titleFromPath && d.folder) title = `${title.replace(/^sro\b/i, 'S.R.O.')} (${d.folder})`.slice(0, 300);
       const row = {
-        id: `${feed.reg}-${slug(title) || 'document'}-${hash(key)}`, reg: feed.reg, kind: guessKind(hay, feed.kind), no: findSro(hay), date,
-        title, dept: NAMES[feed.reg] || feed.reg, src: d.url, srcl: `${NAMES[feed.reg] || feed.reg} website`, fname: baseName(d.url), url: d.url,
-        laws: lawsIn(title), origin: [], affects: [], refs: [], tags: ['Added automatically'], added: TODAY, feed: feed.id
+        id: `${feed.reg}-${slug(title) || 'document'}-${hash(key)}`, reg: feed.reg, kind: d.kind || guessKind(hay, feed.kind), no: d.no || findSro(hay), date,
+        title, dept: d.dept || NAMES[feed.reg] || feed.reg, src: d.url, srcl: `${NAMES[feed.reg] || feed.reg} website`, fname: baseName(d.url), url: d.url,
+        laws: [...new Set([...(d.laws || []), ...lawsIn(title)])], origin: [], affects: [], refs: [], tags: ['Added automatically'], year: date ? Number(date.slice(0, 4)) : undefined, added: TODAY, feed: feed.id
       };
-      if (reg.rows.some((r) => r.id === row.id)) continue;
+      if (reg.rows.some((r) => r.id === row.id || (r.date === row.date && (r.title || '').toLowerCase() === title.toLowerCase()))) continue;
       reg.rows.push(row); reg.added++; st.added++; known.add(key);
     }
     state.feeds[feed.id] = { first: fs0.first, last: TODAY, seen: [...seen].sort() };
@@ -169,10 +231,10 @@ if (!DRY) {
   for (const reg of byReg.values()) {
     if (!reg.added) continue;
     reg.rows.sort((a, b) => (b.date || '').localeCompare(a.date || '') || (a.title || '').localeCompare(b.title || ''));
-    fs.writeFileSync(reg.file, JSON.stringify(reg.rows, null, 1) + '\n');
+    fs.writeFileSync(reg.file, reg.compact ? JSON.stringify(reg.rows) : JSON.stringify(reg.rows, null, 1) + '\n');
   }
   fs.writeFileSync(statePath, JSON.stringify(state, null, 1) + '\n');
   fs.writeFileSync(path.join(ROOT, 'data/notification-feed-status.json'), JSON.stringify(status, null, 1) + '\n');
   fs.writeFileSync(path.join(ROOT, 'update-notifications-report.md'), `# Notifications update ${TODAY}\n\n${status.feeds.map((f) => `- ${f.ok ? 'ok' : '**failed**'} ${f.name}: ${f.listed} listed, ${f.added} new${f.error ? ' (' + f.error + ')' : ''}`).join('\n')}\n`);
 }
-process.exit(status.feeds.length && status.feeds.every((f) => !f.ok) ? 1 : 0);
+process.exit(status.feeds.length && status.feeds.every((f) => !f.ok && !f.skipped) ? 1 : 0);

@@ -1,9 +1,11 @@
 name: Update notifications from regulator websites
 
 # Every day, read the regulator pages listed in data/notifications-feeds.json. A document that is new on one of them is
-# added to data/notifications/<regulator>.json (linked to the regulator's own file, not hosted).
-# New items go to ONE rolling pull request (branch auto/notifications-update); nothing is merged or published
-# until the editor merges it. A day with nothing new changes nothing and costs no deploy.
+# added to data/notifications/<regulator>.json (linked to the regulator's own file, not hosted). When something is new
+# the full test suite runs on the result and, if it passes, the update is committed straight to main (the editor's
+# instruction of 14 Dec 2026: merge the daily updates automatically). If the tests fail, nothing is published: the
+# update goes to a pull request (branch auto/notifications-update) and the run is marked failed.
+# A day with nothing new changes nothing and costs no deploy.
 on:
   schedule:
     - cron: '23 2 * * *' # 02:23 UTC = 07:23 in Pakistan
@@ -18,6 +20,10 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: notifications-daily
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -28,11 +34,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Read the regulator pages
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then flag="--dry"; else flag=""; fi
           node scripts/update_notifications.mjs $flag | tee notifications-run.log
-      - name: Open or update the rolling pull request
+      - name: Test, then publish to main (or open a pull request if the tests fail)
         if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -42,17 +51,29 @@ jobs:
           if [ -z "$(git status --porcelain data/notifications data/notifications-feed-state.json)" ]; then
             echo "Nothing new."; exit 0
           fi
-          branch=auto/notifications-update
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B "$branch"
-          git add data/notifications data/notifications-feed-state.json data/notification-feed-status.json
+          # a new amending notification changes the "later amendments" notice of the law it names, and the Inspector
+          python3 tools/later_amendments.py --apply
+          python3 tools/lifecycle.py --write
+          git add data/notifications data/notifications-feed-state.json data/notification-feed-status.json data/acts data/lifecycle.json docs/LIFECYCLE_REPORT.md
           git commit -m "Notifications: new documents found on regulator websites ($(date -u +%F))"
-          git push --force origin "$branch"
-          body="New documents found by the daily read of the regulator pages. They link to the regulator's own files; titles, dates and S.R.O. numbers are as the pages print them and the text has not been read. Merge when you have looked at them.\n\n$(cat update-notifications-report.md)"
+          if npm test; then
+            git pull --rebase origin "${{ github.event.repository.default_branch }}" || true
+            if git push origin "HEAD:${{ github.event.repository.default_branch }}"; then
+              echo "Published to main."; exit 0
+            fi
+            echo "::warning::Could not push to main (branch protection?). Opening a pull request instead."
+          else
+            echo "::error::Tests failed on the updated notifications. Nothing was published."
+          fi
+          branch=auto/notifications-update
+          git push --force origin "HEAD:refs/heads/$branch"
+          body="New documents found by the daily read of the regulator pages. They link to the regulator's own files; titles, dates and S.R.O. numbers are as the pages print them. This one was not published automatically (see the run log).\n\n$(cat update-notifications-report.md)"
           existing=$(gh pr list --head "$branch" --state open --json number --jq '.[0].number')
           if [ -n "$existing" ]; then
             gh pr edit "$existing" --body "$(printf "$body")"
           else
             gh pr create --base "${{ github.event.repository.default_branch }}" --head "$branch" --title "Notifications: new documents from regulator websites" --body "$(printf "$body")"
           fi
+          exit 1
