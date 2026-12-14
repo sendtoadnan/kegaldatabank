@@ -1,0 +1,97 @@
+{
+ "_about": "Regulator pages read every day by scripts/update_notifications.mjs. A link to a document that is new on one of these pages is added to data/notifications/<reg>.json as a notification (title, date and S.R.O. number as printed; linked to the regulator's own file, never hosted, text not read). The first run of a feed only records what the page already lists (and adds items dated in the last 120 days). Pages that block scripts (SECP, State Bank, CDC, Competition Commission, IPO, FBR's search) are not here: they are added from the editor's browser (tools/notifications_build.py). Not automated: PTA (its server sends an incomplete certificate chain, so a script cannot verify it), and the sites named above.",
+ "regs": {
+  "nepra": {
+   "short": "NEPRA",
+   "full": "National Electric Power Regulatory Authority",
+   "site": "https://nepra.org.pk"
+  },
+  "ogra": {
+   "short": "OGRA",
+   "full": "Oil and Gas Regulatory Authority",
+   "site": "https://www.ogra.org.pk"
+  }
+ },
+ "feeds": [
+  {
+   "id": "fmu-circulars",
+   "reg": "fmu",
+   "name": "FMU circulars",
+   "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-circulars/",
+   "kind": "circular"
+  },
+  {
+   "id": "fmu-notifications",
+   "reg": "fmu",
+   "name": "FMU gazette notifications",
+   "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-notifications/",
+   "kind": "notification"
+  },
+  {
+   "id": "fmu-guidelines",
+   "reg": "fmu",
+   "name": "FMU regulations and guidelines",
+   "url": "https://www.fmu.gov.pk/fmu-regulations-guidelines/",
+   "kind": "guideline"
+  },
+  {
+   "id": "fmu-other-guidelines",
+   "reg": "fmu",
+   "name": "FMU other regulations and guidelines",
+   "url": "https://www.fmu.gov.pk/circulars-notifications/other-guidelines-regulations/",
+   "kind": "guideline"
+  },
+  {
+   "id": "fmu-other-circulars",
+   "reg": "fmu",
+   "name": "FMU other agencies' circulars and notifications",
+   "url": "https://www.fmu.gov.pk/other-circulars-notifications/",
+   "kind": "circular"
+  },
+  {
+   "id": "epza-sros",
+   "reg": "epza",
+   "name": "EPZA SROs",
+   "url": "https://epza.gov.pk/sros/",
+   "kind": "notification"
+  },
+  {
+   "id": "psx-legal",
+   "reg": "psx",
+   "name": "PSX legal framework",
+   "url": "https://www.psx.com.pk/psx/regulations/legal-framework",
+   "kind": "notice",
+   "exclude": "Disclosure Under Clause|EXCHANGE \\d"
+  },
+  {
+   "id": "nepra-legal",
+   "reg": "nepra",
+   "name": "NEPRA legislation page (S.R.O.s and notifications under each rule and regulation)",
+   "url": "https://nepra.org.pk/Legal.php",
+   "kind": "notification",
+   "include": "SRO|S\\.R\\.O|notification",
+   "titleFromPath": true
+  },
+  {
+   "id": "ogra-rules",
+   "reg": "ogra",
+   "name": "OGRA rules",
+   "url": "https://www.ogra.org.pk/oil-9",
+   "kind": "rules"
+  },
+  {
+   "id": "ogra-regulations",
+   "reg": "ogra",
+   "name": "OGRA regulations",
+   "url": "https://www.ogra.org.pk/regulations-2",
+   "kind": "regulations"
+  },
+  {
+   "id": "ogra-fee-charges",
+   "reg": "ogra",
+   "name": "OGRA fee and charges rules",
+   "url": "https://ogra.org.pk/fee-and-charges",
+   "kind": "rules"
+  }
+ ]
+}

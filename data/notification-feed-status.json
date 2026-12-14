@@ -1,0 +1,104 @@
+{
+ "checked": "2026-12-14",
+ "feeds": [
+  {
+   "id": "fmu-circulars",
+   "reg": "fmu",
+   "name": "FMU circulars",
+   "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-circulars/",
+   "ok": true,
+   "listed": 61,
+   "added": 1
+  },
+  {
+   "id": "fmu-notifications",
+   "reg": "fmu",
+   "name": "FMU gazette notifications",
+   "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-notifications/",
+   "ok": true,
+   "listed": 22,
+   "added": 0
+  },
+  {
+   "id": "fmu-guidelines",
+   "reg": "fmu",
+   "name": "FMU regulations and guidelines",
+   "url": "https://www.fmu.gov.pk/fmu-regulations-guidelines/",
+   "ok": true,
+   "listed": 16,
+   "added": 0
+  },
+  {
+   "id": "fmu-other-guidelines",
+   "reg": "fmu",
+   "name": "FMU other regulations and guidelines",
+   "url": "https://www.fmu.gov.pk/circulars-notifications/other-guidelines-regulations/",
+   "ok": true,
+   "listed": 12,
+   "added": 0
+  },
+  {
+   "id": "fmu-other-circulars",
+   "reg": "fmu",
+   "name": "FMU other agencies' circulars and notifications",
+   "url": "https://www.fmu.gov.pk/other-circulars-notifications/",
+   "ok": true,
+   "listed": 14,
+   "added": 0
+  },
+  {
+   "id": "epza-sros",
+   "reg": "epza",
+   "name": "EPZA SROs",
+   "url": "https://epza.gov.pk/sros/",
+   "ok": true,
+   "listed": 7,
+   "added": 0
+  },
+  {
+   "id": "psx-legal",
+   "reg": "psx",
+   "name": "PSX legal framework",
+   "url": "https://www.psx.com.pk/psx/regulations/legal-framework",
+   "ok": true,
+   "listed": 205,
+   "added": 0
+  },
+  {
+   "id": "nepra-legal",
+   "reg": "nepra",
+   "name": "NEPRA legislation page (S.R.O.s and notifications under each rule and regulation)",
+   "url": "https://nepra.org.pk/Legal.php",
+   "ok": true,
+   "listed": 79,
+   "added": 1
+  },
+  {
+   "id": "ogra-rules",
+   "reg": "ogra",
+   "name": "OGRA rules",
+   "url": "https://www.ogra.org.pk/oil-9",
+   "ok": true,
+   "listed": 7,
+   "added": 0
+  },
+  {
+   "id": "ogra-regulations",
+   "reg": "ogra",
+   "name": "OGRA regulations",
+   "url": "https://www.ogra.org.pk/regulations-2",
+   "ok": true,
+   "listed": 12,
+   "added": 0
+  },
+  {
+   "id": "ogra-fee-charges",
+   "reg": "ogra",
+   "name": "OGRA fee and charges rules",
+   "url": "https://ogra.org.pk/fee-and-charges",
+   "ok": true,
+   "listed": 1,
+   "added": 0
+  }
+ ]
+}
