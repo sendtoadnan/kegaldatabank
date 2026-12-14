@@ -14,7 +14,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/3-Reg/3.14%20NEPRA%20%28Supply%20of%20Electric%20Power%29%20Regulations%2C%202015/SRO%201134%28I%292015%20Nepra%20Supply%20of%20Electric%20Power%20Regulations%202015.pdf"
  },
- "sourcePdf": "nepra-supply-of-electric-power-regulations-2015.pdf",
+ "sourcePdf": "_remote/nepra-supply-of-electric-power-regulations-2015.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -238,5 +238,6 @@
  "parent": "nepra-act-1997",
  "preamble": "",
  "schedules": [],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/3-Reg/3.14%20NEPRA%20%28Supply%20of%20Electric%20Power%29%20Regulations%2C%202015/SRO%201134%28I%292015%20Nepra%20Supply%20of%20Electric%20Power%20Regulations%202015.pdf"
 }

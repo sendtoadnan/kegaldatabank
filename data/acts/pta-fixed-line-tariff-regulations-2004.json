@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/fixed-line-tariff.pdf"
  },
- "sourcePdf": "pta-fixed-line-tariff-regulations-2004.pdf",
+ "sourcePdf": "_remote/pta-fixed-line-tariff-regulations-2004.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -397,5 +397,6 @@
    "page": 11
   }
  ],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/fixed-line-tariff.pdf"
 }

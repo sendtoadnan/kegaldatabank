@@ -15,7 +15,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/3-Reg/3.6%20NEPRA%20Interim%20Power%20Procurement%20%28Procedure%20%26%20Standards%29%20Regulations%2C%202005/NEPRA%20Interim%20Power%20Procurement%20%28Procedure%20and%20Standards%29%20Regulations%202005%20along%20with%20all%20amendments.pdf"
  },
- "sourcePdf": "nepra-interim-power-procurement-procedure-standards-regulations-2005.pdf",
+ "sourcePdf": "_remote/nepra-interim-power-procurement-procedure-standards-regulations-2005.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -480,5 +480,6 @@
    "page": 8
   }
  ],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 9 (number not in the scan)."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 9 (number not in the scan).",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/3-Reg/3.6%20NEPRA%20Interim%20Power%20Procurement%20%28Procedure%20%26%20Standards%29%20Regulations%2C%202005/NEPRA%20Interim%20Power%20Procurement%20%28Procedure%20and%20Standards%29%20Regulations%202005%20along%20with%20all%20amendments.pdf"
 }

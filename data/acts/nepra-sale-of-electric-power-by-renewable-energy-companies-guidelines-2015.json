@@ -15,7 +15,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/5-Guidelines/5.2%20NEPRA%20%28Sale%20of%20Electric%20Power%20by%20Renewable%20Energy%20Companies%29%20Guidelines%2C%202015/SALE%20OF%20ELECTRIC%20POWER%20BY%20RENEWABLE%20COMPANIES%29.pdf"
  },
- "sourcePdf": "nepra-sale-of-electric-power-by-renewable-energy-companies-guidelines-2015.pdf",
+ "sourcePdf": "_remote/nepra-sale-of-electric-power-by-renewable-energy-companies-guidelines-2015.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -71,5 +71,6 @@
  "parent": "nepra-act-1997",
  "preamble": "",
  "schedules": [],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/5-Guidelines/5.2%20NEPRA%20%28Sale%20of%20Electric%20Power%20by%20Renewable%20Energy%20Companies%29%20Guidelines%2C%202015/SALE%20OF%20ELECTRIC%20POWER%20BY%20RENEWABLE%20COMPANIES%29.pdf"
 }

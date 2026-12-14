@@ -14,7 +14,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/3-Reg/3.17%20IMPORT%20OF%20ELECTRIC%20POWER/Notification%20%28SRO%20549%28I%292017%29%20Import%20Electric%20Power%20Regulations%2C%202017.pdf"
  },
- "sourcePdf": "nepra-import-of-electric-power-regulations.pdf",
+ "sourcePdf": "_remote/nepra-import-of-electric-power-regulations.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -115,5 +115,6 @@
  "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
  "numberingGaps": [
   1
- ]
+ ],
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/3-Reg/3.17%20IMPORT%20OF%20ELECTRIC%20POWER/Notification%20%28SRO%20549%28I%292017%29%20Import%20Electric%20Power%20Regulations%2C%202017.pdf"
 }

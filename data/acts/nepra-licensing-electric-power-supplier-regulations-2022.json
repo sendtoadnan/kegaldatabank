@@ -15,7 +15,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/3-Reg/3.23%20NEPRA%20Licensing%20%28Electric%20Power%20Supplier%29%20Regulations%2C%202022/S.R.O%20446%28I%292022%20dated%2028-03-2022.pdf"
  },
- "sourcePdf": "nepra-licensing-electric-power-supplier-regulations-2022.pdf",
+ "sourcePdf": "_remote/nepra-licensing-electric-power-supplier-regulations-2022.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -348,5 +348,6 @@
  "parent": "nepra-act-1997",
  "preamble": "",
  "schedules": [],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 11 (number not in the scan)."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 11 (number not in the scan).",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/3-Reg/3.23%20NEPRA%20Licensing%20%28Electric%20Power%20Supplier%29%20Regulations%2C%202022/S.R.O%20446%28I%292022%20dated%2028-03-2022.pdf"
 }

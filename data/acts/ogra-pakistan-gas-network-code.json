@@ -15,7 +15,7 @@
   "name": "Oil and Gas Regulatory Authority (ogra.org.pk)",
   "url": "https://ogra.org.pk/download/18652"
  },
- "sourcePdf": "ogra-pakistan-gas-network-code.pdf",
+ "sourcePdf": "_remote/ogra-pakistan-gas-network-code.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -1388,5 +1388,6 @@
  "parent": "ogra-ordinance-2002",
  "preamble": "Pakistan Gas Network Code-updated version (16.07.2026) PAKISTAN GAS NETWORK CODE FOR USE OF GAS PIPELINE TRANSPORTATION SYSTEM Pakistan Gas Network Code-updated version (16.07.2026) Table of Contents Gas Transportation Network Code ........................................................................................ 6 SCOPE AND APPLICATION ........................................................................................................ 6 Article 1. DEFINITIONS AND INTERPRETATION ...................................................... 7 Article 2. CAPACITY ........................................................................................................ 17 Figure 1 – Schematic explaining capacity booking by volume and energy equivalence .......... 17 2.1 Transportation Obligation ................................................................................................ 17 2.2 Capacity Provision ............................................................................................................. 18 2.3 Capacity Allocation Methodology .................................................................................... 18 2.4 Capacity Application and Allocation ............................................................................... 19 2.5 Capacity Overruns ............................................................................................................ 19 Figure 2 – Schematic showing principle of capacity overruns ..................",
  "schedules": [],
- "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://ogra.org.pk/download/18652"
 }

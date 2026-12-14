@@ -19,7 +19,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/1-Act/2022/1.%20%5BUpdated%5D%20NEPRA%20Act%20All%20Amendments%20incorporated%20upto%20december%202021.pdf"
  },
- "sourcePdf": "nepra-act-1997.pdf",
+ "sourcePdf": "_remote/nepra-act-1997.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -1063,5 +1063,6 @@
   46,
   48
  ],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 15, 29, 31, 46, 48."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 15, 29, 31, 46, 48.",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/1-Act/2022/1.%20%5BUpdated%5D%20NEPRA%20Act%20All%20Amendments%20incorporated%20upto%20december%202021.pdf"
 }

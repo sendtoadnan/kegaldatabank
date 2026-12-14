@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/monitoring-telephony-traffic-reg-070510.pdf"
  },
- "sourcePdf": "pta-monitoring-and-reconciliation-of-telephony-traffic-regulations-2010.pdf",
+ "sourcePdf": "_remote/pta-monitoring-and-reconciliation-of-telephony-traffic-regulations-2010.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -133,5 +133,6 @@
  "parent": "pakistan-telecommunication-reorganization-act-1996",
  "preamble": "",
  "schedules": [],
- "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 6 (number not in the scan)."
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 6 (number not in the scan).",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/monitoring-telephony-traffic-reg-070510.pdf"
 }

@@ -15,7 +15,7 @@
   "name": "Provincial Assembly of Balochistan",
   "url": "https://pabalochistan.gov.pk/storage/4073/2021-04-02_07_25_39_c2dbf.pdf"
  },
- "sourcePdf": "balochistan-finance-act-1995.pdf",
+ "sourcePdf": "_remote/balochistan-finance-act-1995.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -141,5 +141,6 @@
  ],
  "editionNote": "Section 2 amends Schedule I to the Stamp Act, 1899 in Balochistan (Articles 1 and others); Schedule I was substituted again by the Balochistan Finance Act 2019.",
  "schedules": [],
- "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://pabalochistan.gov.pk/storage/4073/2021-04-02_07_25_39_c2dbf.pdf"
 }

@@ -15,7 +15,7 @@
   "name": "Provincial Assembly of Balochistan",
   "url": "https://pabalochistan.gov.pk/storage/4002/2019-10-10_22_58_14_b250a.pdf"
  },
- "sourcePdf": "balochistan-finance-act-2013.pdf",
+ "sourcePdf": "_remote/balochistan-finance-act-2013.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -189,5 +189,6 @@
  ],
  "editionNote": "Section 2 substitutes section 27-A of the Stamp Act, 1899 in Balochistan (value of immovable property, valuation tables); in force from 1 July 2013. A scan read by text recognition.",
  "schedules": [],
- "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://pabalochistan.gov.pk/storage/4002/2019-10-10_22_58_14_b250a.pdf"
 }

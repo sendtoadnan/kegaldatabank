@@ -15,7 +15,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/5-Guidelines/5.6%20NEPRA%20%28Benchmarks%20for%20Tariff%20Determination%29%20Guidelines%202018/SRO%20763%20%28I%292018%2019-06-2018.pdf"
  },
- "sourcePdf": "nepra-benchmarks-for-tariff-determination-guidelines-2018.pdf",
+ "sourcePdf": "_remote/nepra-benchmarks-for-tariff-determination-guidelines-2018.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -178,5 +178,6 @@
  "parent": "nepra-act-1997",
  "preamble": "",
  "schedules": [],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 12 (number not in the scan)."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 12 (number not in the scan).",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/5-Guidelines/5.6%20NEPRA%20%28Benchmarks%20for%20Tariff%20Determination%29%20Guidelines%202018/SRO%20763%20%28I%292018%2019-06-2018.pdf"
 }

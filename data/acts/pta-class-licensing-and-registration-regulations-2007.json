@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/2026-11-20-Class_Licensing_Registration_Regulations_2007_Consolidated_new.pdf"
  },
- "sourcePdf": "pta-class-licensing-and-registration-regulations-2007.pdf",
+ "sourcePdf": "_remote/pta-class-licensing-and-registration-regulations-2007.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -1781,5 +1781,6 @@
    "page": 47
   }
  ],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/2026-11-20-Class_Licensing_Registration_Regulations_2007_Consolidated_new.pdf"
 }

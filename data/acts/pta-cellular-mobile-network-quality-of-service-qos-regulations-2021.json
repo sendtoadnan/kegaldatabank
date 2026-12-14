@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/cellular_mobile_qos_reg_2021_10092021.pdf"
  },
- "sourcePdf": "pta-cellular-mobile-network-quality-of-service-qos-regulations-2021.pdf",
+ "sourcePdf": "_remote/pta-cellular-mobile-network-quality-of-service-qos-regulations-2021.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -236,5 +236,6 @@
  "numberingGaps": [
   3
  ],
- "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 3, 5 (number not in the scan), 10 (number not in the scan), 11 (number not in the scan), 12 (number not in the scan), 13 (number not in the scan)."
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 3, 5 (number not in the scan), 10 (number not in the scan), 11 (number not in the scan), 12 (number not in the scan), 13 (number not in the scan).",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/cellular_mobile_qos_reg_2021_10092021.pdf"
 }

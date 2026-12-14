@@ -15,7 +15,7 @@
   "name": "Oil and Gas Regulatory Authority (ogra.org.pk)",
   "url": "https://ogra.org.pk/download/3577?lang=en"
  },
- "sourcePdf": "ogra-natural-gas-distribution-standards-2004.pdf",
+ "sourcePdf": "_remote/ogra-natural-gas-distribution-standards-2004.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -235,5 +235,6 @@
  "parent": "ogra-ordinance-2002",
  "preamble": "",
  "schedules": [],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 6 (number not in the scan), 7 (number not in the scan), 8 (number not in the scan), 9 (number not in the scan), 10 (number not in the scan), 11 (number not in the scan), 12 (number not in the scan), 13 (number not in the scan), 14 (number not in the scan), 15 (number not in the scan), 16 (number not in the scan), 17 (number not in the scan), 18 (number not in the scan)."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 6 (number not in the scan), 7 (number not in the scan), 8 (number not in the scan), 9 (number not in the scan), 10 (number not in the scan), 11 (number not in the scan), 12 (number not in the scan), 13 (number not in the scan), 14 (number not in the scan), 15 (number not in the scan), 16 (number not in the scan), 17 (number not in the scan), 18 (number not in the scan).",
+ "sourcePdfUrl": "https://ogra.org.pk/download/3577?lang=en"
 }

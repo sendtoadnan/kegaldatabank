@@ -15,7 +15,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/5-Guidelines/5.8%20Social%20Investment%20Guidelines%202021/Social%20Investment%20Guidelines%20S.R.O%201459%28I%29-2021%20dated%2011-11-2021.pdf"
  },
- "sourcePdf": "nepra-social-investment-guidelines-2021.pdf",
+ "sourcePdf": "_remote/nepra-social-investment-guidelines-2021.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -85,5 +85,6 @@
  "parent": "nepra-act-1997",
  "preamble": "",
  "schedules": [],
- "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/5-Guidelines/5.8%20Social%20Investment%20Guidelines%202021/Social%20Investment%20Guidelines%20S.R.O%201459%28I%29-2021%20dated%2011-11-2021.pdf"
 }

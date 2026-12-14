@@ -15,7 +15,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/2-Rules/2.15%20The%20Eligibility%20Criteria%20%28Electric%20power%20Trader%20Licences%29%20Rules%2C%202023/The%20Eligibility%20Criteria%20%28Electric%20power%20Trader%20Licences%29%20Rules%2C%202023%20%28SRO%201112%28I%29-2023%29.PDF"
  },
- "sourcePdf": "nepra-eligibility-criteria-electric-power-trader-licences-rules-2023.pdf",
+ "sourcePdf": "_remote/nepra-eligibility-criteria-electric-power-trader-licences-rules-2023.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -190,5 +190,6 @@
    "page": 5
   }
  ],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/2-Rules/2.15%20The%20Eligibility%20Criteria%20%28Electric%20power%20Trader%20Licences%29%20Rules%2C%202023/The%20Eligibility%20Criteria%20%28Electric%20power%20Trader%20Licences%29%20Rules%2C%202023%20%28SRO%201112%28I%29-2023%29.PDF"
 }

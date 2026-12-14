@@ -22,7 +22,7 @@
  "parent": "stamp-act-1899-punjab",
  "editionNote": "The rules made under section 74 of the Stamp Act, 1899 for the Punjab (supply, sale and accounts of non-judicial and court-fee stamps), from the Board of Revenue Punjab's own library copy (27 pages, text layer).",
  "status": "in-force",
- "sourcePdf": "punjab-stamp-rules-1934.pdf",
+ "sourcePdf": "_remote/punjab-stamp-rules-1934.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -457,5 +457,6 @@
   }
  ],
  "schedules": [],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 36 (number not in the scan)."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 36 (number not in the scan).",
+ "sourcePdfUrl": "https://digitallibrary.punjab.gov.pk/items/b76cbfe5-60d7-47dc-a237-e73e44e0154b/full"
 }

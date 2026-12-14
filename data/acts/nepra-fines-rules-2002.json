@@ -15,7 +15,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/2-Rules/2.5%20NEPRA%20%28Fines%29%20Rules%2C%202002/Fines%20Rules%202002.pdf"
  },
- "sourcePdf": "nepra-fines-rules-2002.pdf",
+ "sourcePdf": "_remote/nepra-fines-rules-2002.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -364,5 +364,6 @@
    "page": 10
   }
  ],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/2-Rules/2.5%20NEPRA%20%28Fines%29%20Rules%2C%202002/Fines%20Rules%202002.pdf"
 }

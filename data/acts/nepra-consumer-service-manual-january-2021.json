@@ -15,7 +15,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/7-Manuals/7.1.2%20Consumer%20Service%20Manual%20-%20January%202021%20with%20clarification.PDF"
  },
- "sourcePdf": "nepra-consumer-service-manual-january-2021.pdf",
+ "sourcePdf": "_remote/nepra-consumer-service-manual-january-2021.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -1528,5 +1528,6 @@
   16,
   17
  ],
- "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/7-Manuals/7.1.2%20Consumer%20Service%20Manual%20-%20January%202021%20with%20clarification.PDF"
 }

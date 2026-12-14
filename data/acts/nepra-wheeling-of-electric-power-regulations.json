@@ -14,7 +14,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/3-Reg/3.16%20NEPRA%20%20Wheeling%20of%20Electric%20Power%20Regulations/SRO%20549%28I%292016.pdf"
  },
- "sourcePdf": "nepra-wheeling-of-electric-power-regulations.pdf",
+ "sourcePdf": "_remote/nepra-wheeling-of-electric-power-regulations.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -356,5 +356,6 @@
    "page": 11
   }
  ],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/3-Reg/3.16%20NEPRA%20%20Wheeling%20of%20Electric%20Power%20Regulations/SRO%20549%28I%292016.pdf"
 }

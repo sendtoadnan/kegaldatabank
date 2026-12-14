@@ -14,7 +14,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/2-Rules/2.1%20NEPRA%20Tariff%20Standards%20and%20Procedure%20Rules%2C%201998/NEPRA%20%28Tariff%20Standards%20and%20Procedure%29%20Rules%201998%20along%20with%20all%20amendments.pdf"
  },
- "sourcePdf": "nepra-tariff-standards-and-procedure-rules-1998.pdf",
+ "sourcePdf": "_remote/nepra-tariff-standards-and-procedure-rules-1998.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -462,5 +462,6 @@
  "parent": "nepra-act-1997",
  "preamble": "",
  "schedules": [],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 28 (number not in the scan)."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 28 (number not in the scan).",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/2-Rules/2.1%20NEPRA%20Tariff%20Standards%20and%20Procedure%20Rules%2C%201998/NEPRA%20%28Tariff%20Standards%20and%20Procedure%29%20Rules%201998%20along%20with%20all%20amendments.pdf"
 }

@@ -19,7 +19,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/2025-04-07-PECA---2016.pdf"
  },
- "sourcePdf": "prevention-of-electronic-crimes-act-2016.pdf",
+ "sourcePdf": "_remote/prevention-of-electronic-crimes-act-2016.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -499,5 +499,6 @@
  "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
  "numberingGaps": [
   1
- ]
+ ],
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/2025-04-07-PECA---2016.pdf"
 }

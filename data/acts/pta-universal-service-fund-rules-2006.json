@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/usf_fund_rules_2006_24012022.pdf"
  },
- "sourcePdf": "pta-universal-service-fund-rules-2006.pdf",
+ "sourcePdf": "_remote/pta-universal-service-fund-rules-2006.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -430,5 +430,6 @@
   20,
   27
  ],
- "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 1 (number not in the scan), 5 (number not in the scan), 6-9, 14-15, 20, 27, 29 (number not in the scan)."
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 1 (number not in the scan), 5 (number not in the scan), 6-9, 14-15, 20, 27, 29 (number not in the scan).",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/usf_fund_rules_2006_24012022.pdf"
 }

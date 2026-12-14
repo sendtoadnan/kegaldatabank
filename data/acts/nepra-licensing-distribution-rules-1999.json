@@ -14,7 +14,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/2-Rules/2.2%20NEPRA%20Licensing%20%28Distribution%29%20Rules%2C%201999/Licensing%20%28Distribution%29%20Rules%201999.pdf"
  },
- "sourcePdf": "nepra-licensing-distribution-rules-1999.pdf",
+ "sourcePdf": "_remote/nepra-licensing-distribution-rules-1999.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -366,5 +366,6 @@
  "parent": "nepra-act-1997",
  "preamble": "",
  "schedules": [],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/2-Rules/2.2%20NEPRA%20Licensing%20%28Distribution%29%20Rules%2C%201999/Licensing%20%28Distribution%29%20Rules%201999.pdf"
 }

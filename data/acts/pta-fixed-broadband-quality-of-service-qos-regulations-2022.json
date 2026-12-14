@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/2026-11-20-Broadband-QoS-Regulations-2022-Consolidated_new.pdf"
  },
- "sourcePdf": "pta-fixed-broadband-quality-of-service-qos-regulations-2022.pdf",
+ "sourcePdf": "_remote/pta-fixed-broadband-quality-of-service-qos-regulations-2022.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -258,5 +258,6 @@
  "parent": "pakistan-telecommunication-reorganization-act-1996",
  "preamble": "",
  "schedules": [],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/2026-11-20-Broadband-QoS-Regulations-2022-Consolidated_new.pdf"
 }

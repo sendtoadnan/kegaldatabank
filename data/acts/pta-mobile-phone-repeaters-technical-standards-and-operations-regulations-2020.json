@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/notification_mobile_repeaters_reg_17092021.pdf"
  },
- "sourcePdf": "pta-mobile-phone-repeaters-technical-standards-and-operations-regulations-2020.pdf",
+ "sourcePdf": "_remote/pta-mobile-phone-repeaters-technical-standards-and-operations-regulations-2020.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -153,5 +153,6 @@
  "parent": "pakistan-telecommunication-reorganization-act-1996",
  "preamble": "",
  "schedules": [],
- "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/notification_mobile_repeaters_reg_17092021.pdf"
 }

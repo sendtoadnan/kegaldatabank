@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/2026-11-20-Type_Approval_Technical_Standards_Regulations_2021_Consolidated-(1)_new.pdf"
  },
- "sourcePdf": "pta-type-approval-technical-standards-regulations-2021.pdf",
+ "sourcePdf": "_remote/pta-type-approval-technical-standards-regulations-2021.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -245,5 +245,6 @@
  "parent": "pakistan-telecommunication-reorganization-act-1996",
  "preamble": "",
  "schedules": [],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 17 (number not in the scan)."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 17 (number not in the scan).",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/2026-11-20-Type_Approval_Technical_Standards_Regulations_2021_Consolidated-(1)_new.pdf"
 }

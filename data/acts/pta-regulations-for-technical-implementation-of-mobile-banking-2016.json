@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/2026-11-20-Technical_Implementation_of_Mobile_Banking_Regulations_2016_Consolidated_new.pdf"
  },
- "sourcePdf": "pta-regulations-for-technical-implementation-of-mobile-banking-2016.pdf",
+ "sourcePdf": "_remote/pta-regulations-for-technical-implementation-of-mobile-banking-2016.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -315,5 +315,6 @@
  "numberingGaps": [
   1,
   2
- ]
+ ],
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/2026-11-20-Technical_Implementation_of_Mobile_Banking_Regulations_2016_Consolidated_new.pdf"
 }

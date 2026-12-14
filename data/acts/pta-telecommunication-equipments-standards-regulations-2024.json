@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/Telecommunication%20Equipments%20Standards%20Regulations-2024.pdf"
  },
- "sourcePdf": "pta-telecommunication-equipments-standards-regulations-2024.pdf",
+ "sourcePdf": "_remote/pta-telecommunication-equipments-standards-regulations-2024.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -193,5 +193,6 @@
  "parent": "pakistan-telecommunication-reorganization-act-1996",
  "preamble": "",
  "schedules": [],
- "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 7 (number not in the scan), 8 (number not in the scan), 9 (number not in the scan)."
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 7 (number not in the scan), 8 (number not in the scan), 9 (number not in the scan).",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/Telecommunication%20Equipments%20Standards%20Regulations-2024.pdf"
 }

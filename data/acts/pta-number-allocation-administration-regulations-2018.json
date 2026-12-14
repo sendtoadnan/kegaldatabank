@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/2026-11-20-Number_Allocation_Administration_Regulations_2018_Consolidated-(1)_new.pdf"
  },
- "sourcePdf": "pta-number-allocation-administration-regulations-2018.pdf",
+ "sourcePdf": "_remote/pta-number-allocation-administration-regulations-2018.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -645,5 +645,6 @@
  "numberingGaps": [
   1,
   2
- ]
+ ],
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/2026-11-20-Number_Allocation_Administration_Regulations_2018_Consolidated-(1)_new.pdf"
 }

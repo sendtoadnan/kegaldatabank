@@ -15,7 +15,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/2-Rules/2.7%20NEPRA%20Performance%20Standards%20%28Transmission%29%20Rules%2C%202005/Performance%20Standards%20%28Transmission%29%20Rules%202005.pdf"
  },
- "sourcePdf": "nepra-performance-standards-transmission-rules-2005.pdf",
+ "sourcePdf": "_remote/nepra-performance-standards-transmission-rules-2005.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -311,5 +311,6 @@
    "page": 7
   }
  ],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/2-Rules/2.7%20NEPRA%20Performance%20Standards%20%28Transmission%29%20Rules%2C%202005/Performance%20Standards%20%28Transmission%29%20Rules%202005.pdf"
 }

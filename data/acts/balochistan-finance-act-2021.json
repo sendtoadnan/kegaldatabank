@@ -18,7 +18,7 @@
   "name": "Balochistan Provincial Assembly (pabalochistan.gov.pk)",
   "url": "https://pabalochistan.gov.pk/storage/4215/2021-07-16_11_08_44_2fc71.pdf"
  },
- "sourcePdf": "balochistan-finance-act-2021.pdf",
+ "sourcePdf": "_remote/balochistan-finance-act-2021.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -171,5 +171,6 @@
  ],
  "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
  "editionNote": "Amends the Stamp Act, 1899 in Balochistan (section 2: definitions of duly stamped, e-stamp, impressed stamp and others, and a new sub-article): in force in the areas and on the dates the Board of Revenue notifies in the Gazette; the Act is otherwise in force from 1 July 2021. Assented to 29 June 2021.",
- "schedules": []
+ "schedules": [],
+ "sourcePdfUrl": "https://pabalochistan.gov.pk/storage/4215/2021-07-16_11_08_44_2fc71.pdf"
 }

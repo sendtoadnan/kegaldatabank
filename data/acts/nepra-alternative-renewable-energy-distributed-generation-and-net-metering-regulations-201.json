@@ -14,7 +14,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/3-Reg/3.13%20NEPRA%20%28Alternative%20%26%20Renewable%20Energy%29%20Distributed%20Generation%20and%20Net%20Metering%20Regulations%2C%202015/NOTIFICATION%20SRO%20892%20-2015.pdf"
  },
- "sourcePdf": "nepra-alternative-renewable-energy-distributed-generation-and-net-metering-regulations-201.pdf",
+ "sourcePdf": "_remote/nepra-alternative-renewable-energy-distributed-generation-and-net-metering-regulations-201.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -330,5 +330,6 @@
   8,
   9
  ],
- "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/3-Reg/3.13%20NEPRA%20%28Alternative%20%26%20Renewable%20Energy%29%20Distributed%20Generation%20and%20Net%20Metering%20Regulations%2C%202015/NOTIFICATION%20SRO%20892%20-2015.pdf"
 }

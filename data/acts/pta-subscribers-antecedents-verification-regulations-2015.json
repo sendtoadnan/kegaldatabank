@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/2026-11-20-Subscribers-Antecedents-Verification-Regulations.pdf"
  },
- "sourcePdf": "pta-subscribers-antecedents-verification-regulations-2015.pdf",
+ "sourcePdf": "_remote/pta-subscribers-antecedents-verification-regulations-2015.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -351,5 +351,6 @@
  "parent": "pakistan-telecommunication-reorganization-act-1996",
  "preamble": "",
  "schedules": [],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 21 (number not in the scan), 22 (number not in the scan), 23 (number not in the scan)."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 21 (number not in the scan), 22 (number not in the scan), 23 (number not in the scan).",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/2026-11-20-Subscribers-Antecedents-Verification-Regulations.pdf"
 }

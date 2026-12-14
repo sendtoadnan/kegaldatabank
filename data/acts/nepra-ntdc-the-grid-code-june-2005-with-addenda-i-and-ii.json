@@ -15,7 +15,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/6-Codes/6.2%20NTDC%20The%20Grid%20Code%20June%202005%20with%20Grid%20Code%20Addendum%20No.%20I%20%26%20II/Grid%20Code%202005.pdf"
  },
- "sourcePdf": "nepra-ntdc-the-grid-code-june-2005-with-addenda-i-and-ii.pdf",
+ "sourcePdf": "_remote/nepra-ntdc-the-grid-code-june-2005-with-addenda-i-and-ii.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -8654,5 +8654,6 @@
   6,
   10
  ],
- "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/6-Codes/6.2%20NTDC%20The%20Grid%20Code%20June%202005%20with%20Grid%20Code%20Addendum%20No.%20I%20%26%20II/Grid%20Code%202005.pdf"
 }

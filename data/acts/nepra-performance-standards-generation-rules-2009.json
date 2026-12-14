@@ -14,7 +14,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/2-Rules/2.8%20NEPRA%20Performance%20Standards%20%28Generation%29%20Rules%2C%202009/Performance%20Standards%20%28Generation%29%20Rules%202009%20-%20SRO%201005-I-2009.pdf"
  },
- "sourcePdf": "nepra-performance-standards-generation-rules-2009.pdf",
+ "sourcePdf": "_remote/nepra-performance-standards-generation-rules-2009.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -278,5 +278,6 @@
    "page": 5
   }
  ],
- "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 1 (number not in the scan)."
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 1 (number not in the scan).",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/2-Rules/2.8%20NEPRA%20Performance%20Standards%20%28Generation%29%20Rules%2C%202009/Performance%20Standards%20%28Generation%29%20Rules%202009%20-%20SRO%201005-I-2009.pdf"
 }

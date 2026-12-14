@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/Pakistan%20Telecom%20Rules%202000.pdf"
  },
- "sourcePdf": "pta-pakistan-telecommunication-rules-2000.pdf",
+ "sourcePdf": "_remote/pta-pakistan-telecommunication-rules-2000.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -1478,5 +1478,6 @@
  "numberingGaps": [
   55,
   57
- ]
+ ],
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/Pakistan%20Telecom%20Rules%202000.pdf"
 }

@@ -15,7 +15,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/4-SOPs/Standard%20Operating%20Procedures%20SOPs%20for%20Inspection%2C%20Examination%20and%20Provision%20of%20Copies%20of%20Documents%2C%202015.pdf"
  },
- "sourcePdf": "nepra-standard-operating-procedures-for-inspection-examination-and-provision-of-copies.pdf",
+ "sourcePdf": "_remote/nepra-standard-operating-procedures-for-inspection-examination-and-provision-of-copies.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -213,5 +213,6 @@
  "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
  "numberingGaps": [
   1
- ]
+ ],
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/4-SOPs/Standard%20Operating%20Procedures%20SOPs%20for%20Inspection%2C%20Examination%20and%20Provision%20of%20Copies%20of%20Documents%2C%202015.pdf"
 }

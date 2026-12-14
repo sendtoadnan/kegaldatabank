@@ -16,7 +16,7 @@
   "name": "Oil and Gas Regulatory Authority (ogra.org.pk)",
   "url": "https://ogra.org.pk/download/10015"
  },
- "sourcePdf": "ogra-ordinance-2002.pdf",
+ "sourcePdf": "_remote/ogra-ordinance-2002.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -614,5 +614,6 @@
   30,
   31,
   32
- ]
+ ],
+ "sourcePdfUrl": "https://ogra.org.pk/download/10015"
 }

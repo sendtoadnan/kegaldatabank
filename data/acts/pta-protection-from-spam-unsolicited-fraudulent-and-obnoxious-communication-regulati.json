@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/2026-11-20-Protection_from_SPAM_Regulations_2009_Consolidated_new.pdf"
  },
- "sourcePdf": "pta-protection-from-spam-unsolicited-fraudulent-and-obnoxious-communication-regulati.pdf",
+ "sourcePdf": "_remote/pta-protection-from-spam-unsolicited-fraudulent-and-obnoxious-communication-regulati.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -319,5 +319,6 @@
   7,
   8
  ],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 7-8."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 7-8.",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/2026-11-20-Protection_from_SPAM_Regulations_2009_Consolidated_new.pdf"
 }

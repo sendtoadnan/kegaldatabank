@@ -14,7 +14,7 @@
   "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
   "url": "https://nepra.org.pk/Legislation/3-Reg/3.4%20NEPRA%20%28Resolution%20of%20Disputes%20between%20Independent%20Power%20Producers%20and%20other%20Licensees%29%20Regulations%2C%202003/Resolution%20of%20Disputes%2C%202003.pdf"
  },
- "sourcePdf": "nepra-resolution-of-disputes-between-independent-power-producers-and-other-licensees-regul.pdf",
+ "sourcePdf": "_remote/nepra-resolution-of-disputes-between-independent-power-producers-and-other-licensees-regul.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -59,5 +59,6 @@
  "parent": "nepra-act-1997",
  "preamble": "",
  "schedules": [],
- "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 3 (number not in the scan)."
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 3 (number not in the scan).",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/3-Reg/3.4%20NEPRA%20%28Resolution%20of%20Disputes%20between%20Independent%20Power%20Producers%20and%20other%20Licensees%29%20Regulations%2C%202003/Resolution%20of%20Disputes%2C%202003.pdf"
 }

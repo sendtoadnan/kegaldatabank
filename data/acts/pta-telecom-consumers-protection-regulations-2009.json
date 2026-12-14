@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/2026-11-20-Telecom_Consumers_Protection_Regulations_2009_Consolidated_new.pdf"
  },
- "sourcePdf": "pta-telecom-consumers-protection-regulations-2009.pdf",
+ "sourcePdf": "_remote/pta-telecom-consumers-protection-regulations-2009.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -342,5 +342,6 @@
   18,
   20
  ],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 7-8, 11 (number not in the scan), 12 (number not in the scan), 13-16, 18, 20."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 7-8, 11 (number not in the scan), 12 (number not in the scan), 13-16, 18, 20.",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/2026-11-20-Telecom_Consumers_Protection_Regulations_2009_Consolidated_new.pdf"
 }

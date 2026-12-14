@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/number-portability.pdf"
  },
- "sourcePdf": "pta-mobile-number-portability-regulations-2005.pdf",
+ "sourcePdf": "_remote/pta-mobile-number-portability-regulations-2005.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -374,5 +374,6 @@
  "parent": "pakistan-telecommunication-reorganization-act-1996",
  "preamble": "",
  "schedules": [],
- "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 2 (number not in the scan)."
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 2 (number not in the scan).",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/number-portability.pdf"
 }

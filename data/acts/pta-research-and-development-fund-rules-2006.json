@@ -15,7 +15,7 @@
   "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
   "url": "https://www.pta.gov.pk/assets/media/research_and_development_fund_rules_2006_24012022.pdf"
  },
- "sourcePdf": "pta-research-and-development-fund-rules-2006.pdf",
+ "sourcePdf": "_remote/pta-research-and-development-fund-rules-2006.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -200,5 +200,6 @@
  "numberingGaps": [
   5
  ],
- "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 3 (number not in the scan), 5, 7 (number not in the scan), 8 (number not in the scan), 9 (number not in the scan)."
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 3 (number not in the scan), 5, 7 (number not in the scan), 8 (number not in the scan), 9 (number not in the scan).",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/research_and_development_fund_rules_2006_24012022.pdf"
 }

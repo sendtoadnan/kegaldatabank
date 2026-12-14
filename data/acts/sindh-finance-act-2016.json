@@ -17,7 +17,7 @@
   "name": "Sindh Code, Law Department (sindhlaws.gov.pk), copy held by the Internet Archive",
   "url": "https://sindhlaws.gov.pk/setup/publications/PUB-16-000035.pdf"
  },
- "sourcePdf": "sindh-finance-act-2016.pdf",
+ "sourcePdf": "_remote/sindh-finance-act-2016.pdf",
  "verification": {
   "status": "unverified",
   "note": "Added from the regulator's own file; not yet checked line by line."
@@ -191,5 +191,6 @@
  ],
  "editionNote": "Passed 26 June 2016, assented to by the Governor 18 July 2016, published 21 July 2016. Section 2 amends sections 31 and 73 and the Schedule (Articles 7, 8, 19 and others) of the Stamp Act, 1899 in its application to Sindh. A scan read by text recognition.",
  "schedules": [],
- "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated."
+ "caution": "Page-by-page reading version: the document's layout (tables, columns, annexures) could not be split into provisions reliably, so each PDF page is one reading unit; use the PDF for exact layout and tables. Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://sindhlaws.gov.pk/setup/publications/PUB-16-000035.pdf"
 }
