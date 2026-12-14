@@ -9,7 +9,7 @@ fitz.TOOLS.mupdf_display_errors(False)
 ROOT = Path(__file__).resolve().parent.parent
 VOCR = os.path.expanduser("~/Library/Caches/kegaldatabank-ocr/vocr")
 for i in sys.argv[1:]:
-    p = ROOT / f"data/acts/{i}.json"; a = json.load(open(p)); d = fitz.open(ROOT / f"sources/pdf/{i}.pdf"); secs = []; used_ocr = False
+    p = ROOT / f"data/acts/{i}.json"; a = json.load(open(p)); d = fitz.open(ROOT / "sources/pdf" / a.get("sourcePdf", f"{i}.pdf")); secs = []; used_ocr = False
     for k, pg in enumerate(d, 1):
         txt = pg.get_text()
         if len(txt.strip()) < 30:

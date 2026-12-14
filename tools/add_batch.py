@@ -37,7 +37,9 @@ for it in spec["items"]:
     i = it["id"]
     if only and i not in only: continue
     if i in have: print("exists", i); continue
-    pdf = ROOT / f"sources/pdf/{i}.pdf"
+    rd = spec.get("remote_dir")
+    if spec.get("delay"): import time; time.sleep(spec["delay"])
+    pdf = ROOT / ("sources/pdf/" + (rd + "/" if rd else "") + f"{i}.pdf"); pdf.parent.mkdir(parents=True, exist_ok=True)
     if it.get("local"):
         shutil.copy(it["local"], pdf); r = subprocess.CompletedProcess([], 0, "200", "")
     else:
@@ -46,20 +48,20 @@ for it in spec["items"]:
         print("DOWNLOAD FAILED", i, r.stdout); pdf.unlink(missing_ok=True); continue
     label = it.get("label") or "As published by the regulator (downloaded 13 Dec 2026)"
     m = copy.deepcopy(base)
-    m.update(id=i, file=f"{i}.pdf", title=it["title"], number=it.get("number", ""), type=it.get("type", "rules"), unit=it.get("unit", "Rule"),
+    m.update(id=i, file=(rd + "/" if rd else "") + f"{i}.pdf", title=it["title"], number=it.get("number", ""), type=it.get("type", "rules"), unit=it.get("unit", "Rule"),
              categories=[spec["category"]], aliases=it.get("aliases", []), enacted=it.get("enacted", ""), amendedUpToLabel=label,
              source={"name": it.get("source_name", spec.get("source_name", "")), "url": it["url"]}, editionNote=it.get("note", ""), jurisdiction=spec.get("jurisdiction", "Federal"))
     m.pop("parent", None)
     if it.get("parent"): m["parent"] = it["parent"]
     m["watch"] = {"page": spec.get("watch", ""), "manual": True}
     m.pop("pdfOnly", None); m["pdfOnly"] = True
-    if pdf.stat().st_size > 40_000_000:
+    if rd or pdf.stat().st_size > 40_000_000:
         m["pdfUrl"] = it["url"]; m["remotePdf"] = True
     append_manifest(m)
     a = copy.deepcopy(abase)
     for k in ("caution", "sourcePdfUrl", "numberingGaps", "lastAmended", "parent", "replacedBy", "preamble", "schedules"): a.pop(k, None)
     a.update(id=i, title=m["title"], number=m["number"], type=m["type"], unit=m["unit"], categories=m["categories"], aliases=m["aliases"], enacted=m["enacted"],
-             amendedUpToLabel=label, source=m["source"], sourcePdf=f"{i}.pdf", editionNote=m["editionNote"], jurisdiction=m["jurisdiction"], status="in-force")
+             amendedUpToLabel=label, source=m["source"], sourcePdf=(rd + "/" if rd else "") + f"{i}.pdf", editionNote=m["editionNote"], jurisdiction=m["jurisdiction"], status="in-force")
     a["verification"] = {"status": "unverified"}; a["parts"] = 0; a["pdfOnly"] = True
     if m.get("remotePdf"): a["sourcePdfUrl"] = it["url"]
     if it.get("parent"): a["parent"] = it["parent"]

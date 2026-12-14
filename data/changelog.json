@@ -2,6 +2,12 @@
  "_about": "What changed in the library, newest first. Shown on the Workspace page and the home page. Each entry: date (YYYY-MM-DD), kind (New | Updated | Checked | Forms), text, optional act (instrument id) to link to.",
  "entries": [
   {
+   "date": "2026-12-14",
+   "kind": "New",
+   "text": "Provincial laws added from the provinces' own sites: Punjab, Khyber Pakhtunkhwa, Balochistan and Sindh (about 2,300 Acts, ordinances and rules), grouped on the Index by province. All Unverified; many are scans read by text recognition.",
+   "act": "police-order-2002"
+  },
+  {
    "date": "2026-12-13",
    "kind": "New",
    "text": "All the federal laws the Pakistan Code lists in force (about 830 more Acts, ordinances, orders and rules) added from its own PDFs, grouped on the Index by the Code's categories; five older ordinances found repealed by later Acts are shown as repealed. All Unverified.",
