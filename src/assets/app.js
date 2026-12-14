@@ -146,6 +146,30 @@
     return re.test(text);
   }
 
+  // ---------- design (skin) and browser colour ----------
+  function syncBrowserColour() {
+    try {
+      var m = document.querySelector('meta[name="theme-color"]');
+      var c = getComputedStyle(document.documentElement).getPropertyValue('--surface').trim();
+      if (m && c) m.setAttribute('content', c);
+    } catch (_) {}
+  }
+  var skinSel = document.getElementById('skin-select');
+  if (skinSel) {
+    skinSel.value = document.documentElement.dataset.skin || '';
+    skinSel.addEventListener('change', function () {
+      var v = skinSel.value;
+      if (v) document.documentElement.dataset.skin = v;
+      else delete document.documentElement.dataset.skin;
+      try {
+        if (v) localStorage.setItem('ldb-skin', v);
+        else localStorage.removeItem('ldb-skin');
+      } catch (_) {}
+      syncBrowserColour();
+    });
+  }
+  syncBrowserColour();
+
   // ---------- theme ----------
   var themeBtn = document.getElementById('theme-toggle');
   if (themeBtn) {
@@ -157,6 +181,7 @@
       try {
         localStorage.setItem('ldb-theme', next);
       } catch (_) {}
+      syncBrowserColour();
     });
   }
 

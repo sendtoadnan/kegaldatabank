@@ -208,7 +208,7 @@
    "jurisdiction": "Punjab",
    "kind": "official",
    "covers": "Consolidated Punjab Acts with amendment footnotes (lawspdf/N.pdf)",
-   "use": "In library: Punjab Stamp Act edition.",
+   "use": "In library: about 650 Punjab Acts, ordinances and rules from its alphabetical list (added 14 Dec 2026, Unverified, linked not hosted), and the Punjab Stamp Act edition.",
    "reach": "reachable",
    "url": "https://punjablaws.gov.pk/"
   },
@@ -278,7 +278,7 @@
    "jurisdiction": "Sindh",
    "kind": "official",
    "covers": "Every Sindh Act and rule as PDFs (PUB-NEW-NN-NNNNNN.pdf); refuses connections from this Mac and the fetch service",
-   "use": "Reached through the Internet Archive copy (web.archive.org); see docs/SOURCES_STRATEGY.md.",
+   "use": "In library: older Sindh Acts and ordinances from the Internet Archive copy (web.archive.org), about 500 added 13-14 Dec 2026, Unverified; some of its files were not downloadable (rate limit, 404) and are listed in docs/TODO.md row 177. See docs/SOURCES_STRATEGY.md.",
    "reach": "refuses connection",
    "url": "https://sindhlaws.gov.pk/"
   },
@@ -288,7 +288,7 @@
    "jurisdiction": "Sindh",
    "kind": "legislature",
    "covers": "Acts by assembly tenure (/acts/<tenure>; /acts/details/<tenure>/<id> links the PDF)",
-   "use": "In library: Sindh Finance Acts, Stamp amendments, Trusts Acts.",
+   "use": "In library: Sindh Finance Acts, Stamp amendments, Trusts Acts and the Acts of 2018 onward from its list (added 14 Dec 2026, Unverified, linked not hosted).",
    "reach": "reachable",
    "url": "https://pas.gov.pk/"
   },
@@ -358,7 +358,7 @@
    "jurisdiction": "Khyber Pakhtunkhwa",
    "kind": "official",
    "covers": "Every KP Act, rule, notification (search URL /homepage/list_all_law_and_rule/<base64>/15/<offset>)",
-   "use": "In library: KP Stamp Act, Stamp Rules, 16 Finance Acts.",
+   "use": "In library: about 550 KP Acts, ordinances and rules from its list (added 14 Dec 2026, Unverified, linked not hosted), the KP Stamp Act, Stamp Rules and 16 Finance Acts.",
    "reach": "reachable",
    "url": "https://kpcode.kp.gov.pk/"
   },
@@ -418,7 +418,7 @@
    "jurisdiction": "Balochistan",
    "kind": "legislature",
    "covers": "Acts as passed, with PDF links (/acts lists every Finance Act from 1972)",
-   "use": "In library: Balochistan Finance Acts 1994-2026.",
+   "use": "In library: Balochistan Finance Acts 1994-2026 and about 410 Acts as passed (added 14 Dec 2026, Unverified, linked not hosted).",
    "reach": "reachable",
    "url": "https://pabalochistan.gov.pk/"
   },
