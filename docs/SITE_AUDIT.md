@@ -101,3 +101,7 @@ PR #44 merged (8f88a9b); the live site passes the same 42 end-to-end checks. Lig
 - End-to-end: 42 of 42 (one run in two showed one failure that did not repeat).
 - Lighthouse (local server, no compression): home mobile 56 to 79 and desktop 80 to 99 after the long lists were made to load when opened; accessibility, best practice and SEO 100. Index (1.8 MB) and Jurisdiction (1.4 MB) pages still score 56-57 mobile locally; Netlify compresses them.
 
+
+### Live site, 14 Dec 2026 (after PR #52)
+- 42 of 42 end-to-end checks; axe 0 violations (all default pages, light and dark); Lighthouse live: accessibility 100, best practice 93 (Netlify's injected script), performance mobile 86-97, desktop 90-100; SEO 91 on some runs (robots.txt audit flaky, file valid).
+- New-feature checks (Jurisdiction page, Index buttons and order, designs, lazy lists, search, palette): pass. Fault found and fixed in PR #53: Jurisdiction page overflowed by 164 px at 375 px wide (summary table not in a scroll box).
