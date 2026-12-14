@@ -44,6 +44,21 @@
       "id": "property",
       "name": "Stamp Duty, Property & Trusts",
       "description": "Stamp duty, e-stamping and property valuation, and trusts: the Stamp Act 1899 as it applies in each province, the stamp rules, and the Sindh Trusts Act 2020."
+    },
+    {
+      "id": "energy",
+      "name": "Energy & Utilities",
+      "description": "Electric power, oil and gas, telecommunications: the regulators' Acts, rules, regulations and codes."
+    },
+    {
+      "id": "federal-laws",
+      "name": "Other federal laws",
+      "description": "Federal Acts, ordinances and orders on other subjects, taken from the Pakistan Code."
+    },
+    {
+      "id": "provincial-laws",
+      "name": "Provincial laws",
+      "description": "Acts, ordinances and rules of the Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan, from the provinces' own law sites."
     }
   ]
 }

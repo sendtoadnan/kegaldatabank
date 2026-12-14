@@ -175,6 +175,7 @@ def main():
                     if not re.match(r"^[^.;]{0,160}?\b(shall|is|are)\b[^.;]{0,40}\b(stand\s+)?(hereby\s+)?(repealed|rescinded|cease)", after) and not re.search(r"(following|these)[^.;]{0,60}(shall|stand)[^.;]{0,30}repealed[^.;]*$", tn[max(0, m.start() - 600):m.start()]):
                         continue
                     part = bool(re.match(r"^[^.;]{0,40}\b(section|clause|regulation|rule|sub-section|sub-regulation|sub-rule)\s+\(?[0-9ivxl]+", after)) or bool(re.search(r"(clause|section|sub-section|regulation|rule)\s+[\w()]+\s+of\s+(section\s+\w+\s+of\s+)?(the\s+)?$", tn[max(0, m.start() - 60):m.start()]))
+                    part = part or bool(re.search(r"repealed\s+to\s+the\s+extent", after))   # "shall stand repealed to the extent that …": a partial repeal
                     part = part or (str(acts[k].get("jurisdiction") or "") in ("Punjab", "Sindh", "Balochistan", "Khyber Pakhtunkhwa") and str(acts[j].get("jurisdiction") or "").startswith("Pakistan"))   # a province repealing a federal Act repeals it there only
                     repealed_by.setdefault(j, []).append({"by": k, "provision": s["no"], "partial": part, "date": acts[k].get("enacted") or ""})
                     break
@@ -192,6 +193,12 @@ def main():
     if ap.exists():
         for e in json.loads(ap.read_text())["entries"]: AMENDS.setdefault(e["target"], []).append(e)
     out, issues_all = {}, []
+    # hand-checked exceptions (data/lifecycle-overrides.json): a repeal the text names that is conditional, partial or a false match of a title
+    ovp = ROOT / "data/lifecycle-overrides.json"
+    if ovp.exists():
+        for o in json.loads(ovp.read_text())["partial"]:
+            for r in repealed_by.get(o["target"], []):
+                if r["by"] == o["by"]: r["partial"] = True
     for k, a in acts.items():
         ev = {}
         def add(ref, d, kind, where, source):

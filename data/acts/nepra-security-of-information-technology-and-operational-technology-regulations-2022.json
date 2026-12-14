@@ -1,0 +1,240 @@
+{
+ "id": "nepra-security-of-information-technology-and-operational-technology-regulations-2022",
+ "title": "NEPRA (Security of Information Technology and Operational Technology) Regulations, 2022",
+ "number": "",
+ "type": "regulations",
+ "unit": "Regulation",
+ "categories": [
+  "energy"
+ ],
+ "aliases": [],
+ "enacted": "2022-09-06",
+ "amendedUpToLabel": "As published by the regulator (downloaded 13 Dec 2026)",
+ "status": "in-force",
+ "source": {
+  "name": "National Electric Power Regulatory Authority (nepra.org.pk)",
+  "url": "https://nepra.org.pk/Legislation/3-Reg/3.30%20%20NEPRA%20Security%20of%20Information%20Technology%20and%20Operational%20Technology%20Regulations%202022/D-7000%20S.R.O%201708%20%28I%29-20-22022%20dated%2006-09-2022.PDF"
+ },
+ "sourcePdf": "_remote/nepra-security-of-information-technology-and-operational-technology-regulations-2022.pdf",
+ "verification": {
+  "status": "unverified",
+  "note": "Added from the regulator's own file; not yet checked line by line."
+ },
+ "parts": [
+  {
+   "heading": "Provisions",
+   "sections": [
+    {
+     "no": "1",
+     "title": "Short title and commencement",
+     "page": 1,
+     "text": [
+      "(1) These regulations shall be called the National Electric Power Regulatory Authority (Security of Information Technology and Operational Technology) Regulations, 2022.",
+      "(2) These regulations shall come into force at once."
+     ]
+    },
+    {
+     "no": "2",
+     "title": "Scope",
+     "page": 1,
+     "text": [
+      "(1) These regulations set the minimum standaras for compliance by the licensees, registered persons and generation companies in the interest of ensuring safe and reliable electric power services, and establishes the necessary trust among the consumers and the stakeholders of the power sector.",
+      "(2) It shall be responsibility of every licensee, registration holder, generation company and consumer to ensure that its information systems are properly maintained and safeguarded against unauthorized access.",
+      "(3) Any licensee, registration holder, generation company or consumer connected to the national grid, shall ensure that sufficient safeguards are established in its system to prevent any damage to the critical infrastructure information system or data of national grid or system of another user of the national grid."
+     ]
+    },
+    {
+     "no": "3",
+     "title": "Definitions",
+     "page": 1,
+     "text": [
+      "(1) In these regulations, unless there is anything repugnant in the subject or context.—",
+      ">(a) 'Act\" means the Regulation of Generation, Transmission and Distribution of Electric Power Act, 1997 (Act No. XL of 1997) as amended from time to time;",
+      ">(b) \"access device\" means any device that may enable access to the system or any part thereof;",
+      ">(c) \"computer emergency response team of power sector\" (Power CERT) means a computer emergency response team designated under section 49 of the Prevention of Electronic Crimes Act, 2016 (Act No. XL of 2016) by the Federal Page lof 10 Government for responding to any threats or attacks on information systems of the power sector:",
+      "Provided that till such time the Federal Government notifies the Power CERT, the Authority may notify a Power CERT under these regulations;",
+      ">(d) \"critical infrastructure in power sector\" includes any infrastructure of a licensee connected with the national grid, the loss or compromise of which could result in major detrimental impact on the availability, integrity, reliability or delivery of electric power services including those services, whose integrity, if compromised, could result in significant loss of life or property;",
+      ">(e) \"critical infrastructure information system or data\" means an information system, programme or data that supports or performs a function with respect to a critical infrastructure;",
+      ">(f) \"identity theft prevention\" means any arrangement developed and implemented in order to identify, prevent and mitigate identity thefts in compliance with these regulations;",
+      ">(g) \"Information Technology and Operational Technology assets\" (IT and OT assets) include any data, information system, solution or device of a generation company connected to the grid, a licensee or registration holder that controls or enables control of its own or another licensee's network or machines;",
+      ">(h) \"Intrusion Detection System\" (IDS) means network security applications and appliances which monitor events occurring in a computer system or network in order to identify violations, malicious activity and suspicious patterns that may indicate a network or system attack from someone attempting to break into or compromise a system;",
+      ">(i) \"Intrusion Prevention System\" (IPS) means an extension of IDS, which in addition to performing intrusion detection also attempts to stop possible incidents;",
+      ">(j) \"least privilege principle\" means the security architecture that is designed in a way where each entity is granted the minimum system resources and authorizations needed by the entity to perform its functions;",
+      ">(k) \"licensee\" means any person who has been granted a licence under the Act;",
+      ">>(I) \"security breach\" means any incident that results in unauthorized access of systems, applications, data, services, networks and/or devices;",
+      ">(m) \"Security Operation Control\" (SOC) means a team of technical experts designated by the relevant licensee to respond to a threat or attack on its information systems; Page 2 of 10",
+      ">(n) \"security controls\" means the formal arrangements made to avoid, counteract and minimize security risks identified by a licensee in its Security Risk Assessment exercise including preventive, detective and corrective arrangements to mitigate security risks to protect licensee's systems; and",
+      ">(o) \"security objectives\" means series of statements that describe licensee's intent to safeguard itself from internal or external threats.",
+      "(2) Words and expressions used but not defined in these regulations shall have the same meanings as assigned to them in the Act."
+     ]
+    },
+    {
+     "no": "4",
+     "title": "IT and OT assets security policy",
+     "page": 3,
+     "text": [
+      "(1) Every licensee, registration holder and a generation company connected to national grid shall develop or adopt, implement and regularly review (at least once in every three years) and update IT and OT assets security policy, manuals and related standard operating procedures.",
+      "(2) The IT and OT assets security policy and manuals of a licensee, registration holder and generation company shall:",
+      ">(a) define and put in place appropriate management structure with required skills and qualifications for developing, maintaining, reviewing, and updating the information security framework, and particularly hire qualified cyber security individuals and appoint Chief Information Security Officer (CISO);",
+      ">(b) provide for maintenance of inventory and categorization of IT and OT assets;",
+      ">(c) provide for enhancement of security of IT and OT assets, particularly critical infrastructure;",
+      ">(d) provide mechanisms to protect its systems from unauthorized access, to ensure integrity, confidentiality and authenticity of data and systems;",
+      ">(e) provide guidelines for acquisition of information technology IT and OT assets;",
+      ">(f) contain prOvisions for reliability and availability of information systems and data and maintaining operational effectiveness;",
+      ">(g) provide for accountability by incorporation of standard operating procedures, policies and controls to enable traceability of all operations and identification of the system user at the relevant time;",
+      ">(h) provide for formulation, roles and responsibilities of the Sac;",
+      ">>(I) provide the requirements for regular monitoring of security controls, responding to the security incidents, mitigating the risks and vulnerabilities in IT and OT assets;",
+      ">(j) provide for patch and change management;",
+      ">(k) provide for conducting regular audits, security risk assessment and management thereof;",
+      ">>(I) adequately cover any gaps identified by it through a gap analysis and enable appropriate controls; Page 3 of 10",
+      ">(m) provide requirements and processes for evaluating employees, contractors and other relevant stakeholders for potential risks;",
+      ">(n) define a business continuity plan to ensure service continuity iii case of any incident;",
+      ">(o) provide for data disposal procedures and requirements that avoid any unauthorized access or use of such data;",
+      ">(p) promote a culture of cyber-security awareness within the organization and channels for training and awareness of the employees and contractors;",
+      ">(q) provide for establishment of channels of communications for sharing of any critical information relating to a threat to the power sector:",
+      "Provided that it shall be ensured that any information shared in this regard is kept confidential;",
+      ">(r) provide mechanism for seamlessly implementing the guidelines from PowerCert and/or the Authority;",
+      ">(s) reporting of any significant threat or attack in real time to the Authority's designated officer and PowerCERT; and",
+      ">(t) provide for implementation of any other guidelines or directives issued by the Authority or PowerCERT in the interest of ensuring protection of power sector in general and any part thereof in particular."
+     ]
+    },
+    {
+     "no": "5",
+     "title": "Security controls implementation and improvement",
+     "page": 4,
+     "text": [
+      "(1) The licensee shall ensure that appropriate security arrangements and security controls to protect IT and OT assets (such as systems, applications, networks, data, and information and communication systems) are in place. The licensee shall develop a set of controls as per the instructions issued by the Authority or the PowerCERT and the relevant international standards, the Security Risk Assessment document, and commensurate with the risk levels to meet the control objectives.",
+      "(2) The minimum requirements with regard to the security controls shall be as follows:.",
+      ">(a) Access Rights Management: Users' access rights shall be appropriate and commensurate with their job functions and shall be periodically reviewed keeping in view the risk ranking of the systems, data and applications as outlined in Security Risk Assessment document. Changes in Access Rights shall be based on personal or systems change and shall only be applied after due authorization while ensuring proper implementation of \"least privilege principle\".",
+      ">(b) Operating Systems Controls: Necessary Operating Systems' controls shall be implemented to ensure that access is physically and logically secured by ensuring that privileged access is restricted, regularly monitored and periodically audited. Page 4 of 10",
+      ">(c) Remote Access: Remote access to high-risk IT and OT assets shall only be granted after management's approval in writing and shall be subject to regular audits. Remote access shall also be based on strong authentication and encryption to secure communications:",
+      "Provided that a licensee, registration holder or a generation company shall not allow remote access to any critical infrastructure in the power sector, from a country that is considered hostile towards Pakistan.",
+      ">(d) Physical Access: Licensees shall ensure that physical access to different systems, segments and data sites is restricted, regularly monitored and duly logged.",
+      ">(e) IT and OT Network Security: IT and OT networks shall be secured through layered security approach.",
+      ">(f) Firewalls: Firewalls shall be deployed between different security domains, virtual local area networks (VLAN), segments and zones to control network traffic. Firewalls selection and deployment policy shall be devised according to the characteristics of network (i.e., traffic volume, and risk classification of IT and OT assets).",
+      ">(g) IDS/IPS: Network Intrusion Detection Systems (IDS) and Intrusion Prevention Systems (IPS) shall be deployed between different security domains as per their risk classification.",
+      ">(h) Identity Theft Prevention: Licensee shall develop and implement a proactive Identity Theft Prevention Program which includes procedures for identification of information to be protected, and threats due to thefts and frauds as well as methods for responding appropriately to identified threats.",
+      ">>(I) Encryption: Access, storage and data communication shall be encrypted using reliable encryption methods, industry encryption standards and tools to strengthen the security of communications and sensitive payment data in accordance with the relevant laws.",
+      ">(j) Traceability: Traceability of operations performed on IT and OT assets shall be ensured.",
+      ">(k) Data Backup: Regular backup of important data, transactions and software shall be ensured.",
+      ">>(I) Training: Relevant employees of the licensee shall have appropriate knowledge and background to perform their tasks. Regular trainings shall be arranged to keep employees aware of the security risks, security controls and security control monitoring mechanisms. Employees shall be regularly updated Page 5 of 10 about the changes in internal policies and procedures to ensure operational effectiveness."
+     ]
+    },
+    {
+     "no": "6",
+     "title": "Conducting regular security risk assessment! vulnerability assessment",
+     "page": 6,
+     "text": [
+      "(1) The licensee shall conduct and document a formal Security Risk I Vulnerability Assessment for Information Security Assets (IT and OT) with a view of identifying, estimating and prioritizing risks to which its operations are exposed due to information security vulnerabilities. The control testing shall be based on the controls mentioned in the relevant international standards. The Board of Directors or a Committee of the Board authorized by the Board of Directors shall review the risk / vulnerability assessment document and take steps to mitigate any risks and vulnerabilities identified.",
+      "(2) The risk I vulnerability assessment shall cover the following aspects as a minimum requirement:",
+      ">(a) a current and detailed description of licensee's business and technological environment and existing security measures in place including identification of location, systems and methods for maintaining information;",
+      ">(b) an identification of information and the information systems to be protected specifically;",
+      ">(c) classification and ranking (high, medium, low) of the sensitive systems, applications in order of their importance and based on the assessment of threats and vulnerabilities or risk assessment;",
+      ">(d) assessment of potential threats and vulnerabilities to security and integrity of data, information systems and applications;",
+      ">(e) an evaluation of existing Security Controls' effectiveness against each threat and vulnerability;",
+      ">(f) the security and contractual responsibilities of Service Providers (SPs), including customers who have access to the licensee's systems and data;",
+      ">(g) compliance, concentration, operational, country and legal risks shall be assessed by the licensees before entering into the contract, while managing information security outsourcing arrangements with the SPs;",
+      ">(h) the Security Risk / Vulnerability Assessment shall be carried out at least once a year; however, in case of a major security breach, significant changes to the infrastructure and introduction of a new product or service, an immediate review of risk assessment shall be carried out. Further, in case of a major security breach, risk assessment review shall include a detailed analysis of the factors that cause such security breaches."
+     ]
+    },
+    {
+     "no": "7",
+     "title": "Integrity, confidentiality and authenticity of data",
+     "page": 6,
+     "text": [
+      "(1) It shall be the responsibility of the licensee providing data to another licensee or stakeholder of power sector to ensure that the data is free from any errors, access to data is provided to only ithorized persons and there is a mechanism in place to ensure data is authentic. Page 6 of 10",
+      "(2) The national grid company and the licensees or generation companies connected with it shall put in place mechanism for any critical data validation."
+     ]
+    },
+    {
+     "no": "8",
+     "title": "Authority mandated audit and risk assessment",
+     "page": 7,
+     "text": [
+      "The Authority may, for reasons to be recorded in writing, order a special audit and/or risk assessment with such objectives as may be deemed appropriate in respect of any licensee, registration holder and generation company including any interconnection between the stakeholders of the power sector."
+     ]
+    },
+    {
+     "no": "9",
+     "title": "Monitoring and computer incident response",
+     "page": 7,
+     "text": [
+      "(1) A generation company connected to the national grid, a licensee or a registration holder shall ensure that approved mechanisms for monitorization of security controls and any computer incident in line with the relevant best practices are in place.",
+      "(2) A generation company connected to the national grid, a licensee or a registration holder shall develop and shall have in place incident management plan to tackle immediately any incident at the organizational level by the organizational CERT to ensure that an organizational incident is properly addressed and does not spread to or impact other licensees or stakeholders of the power sectors.",
+      "(3) A generation company connected to the national grid, a licensee or a registration holder shall develop and implement a formally approved mechanism for the monitoring of Security Controls. An analysis of the effectiveness of existing or proposed Security Controls Monitoring methods shall be part of this monitoring mechanism. Licensee shall ensure that at the minimum the following aspects are covered in the Security Controls Monitoring and Response mechanism:",
+      ">(a) monitoring of its network activity by collecting and analyzing the host and network data related to security events such as, including but not limited to, privileged access to sensitive operating systems, configuration changes, and access to critical applications etc;",
+      ">(b) methods for proactive monitoring of IDS/IPS and for responding to security breaches shall be listed in detail in the monitoring mechanism. A rapid response team shall be nominated and made responsible to respond immediately in case of a security breach;",
+      ">(c) monitoring and reporting mechanism of Authentication Controls shall be formally documented and approved by the senior management and implemented accordingly;",
+      ">(d) procedures and time required for restoration of licensee's systems shall be part of Security Controls Monitoring and Response process;",
+      ">(e) use of self-assessments, penetration testing, and independent security audits shall commensurate with the systems' complexity and risk exposures; Page 7 of 10",
+      ">(f) identification and listing of licensee's policy violations, unauthorized configuration changes and other conditions which can potentially increase the risk of security breaches; and",
+      ">(g) procedures to ensure the monitoring of logs and audit trails on regular and predefined periodic basis shall be developed. The security logs and audit trials for IT and OT assets controls shall be retained for a period of five years."
+     ]
+    },
+    {
+     "no": "10",
+     "title": "Awareness and training",
+     "page": 8,
+     "text": [
+      "(1) A formal awareness and training program regarding information security threats and safeguards to minimize frauds and identity theft risks shall be developed and implemented by the licensees.",
+      "(2) This program shall cover the following aspects at the minimum:",
+      ">(a) an explanation of liabilities, roles and responsibilities of licensee as well as its customers and users for using IT and OT products and services offered by the licensee;",
+      ">(b) compliance with the disclosure requirements under the applicable laws;",
+      ">(c) contact details of help desk that might be needed in case of any information security issues;",
+      ">(d) procedure for re-authentication user profile updating;",
+      ">(e) complaint handling process including dispute resolution mechanism related to IT and OT Assets;",
+      ">(f) regular issuance of guidelines to customers and users on regular basis as required for mitigating the latest risks associated with IT and OT assets; and",
+      ">(g) regular review and evaluation of the awareness and training programs by the management."
+     ]
+    },
+    {
+     "no": "11",
+     "title": "Regulatory reporting requirements",
+     "page": 8,
+     "text": [
+      "(1) These regulations are subject to all the relevant laws, rules and regulations issued by the Authority from time-to-time. All the licensees, registration holders and generation companies connected to the grid shall ensure that:",
+      ">(a) all established security breaches shall be reported to the Authority. The incident and analysis reports of security breaches shall be furnished on quarterly basis as per the Schedule;",
+      ">(b) impact of security breach on licensee's business, systems, applications, users, and customers as well as dependent IT and OT assets shall also be submitted; and",
+      ">(c) a common mechanism for transfer of information, ranking of incidents level to be reported, the frequency of reporting and the use of relevant tools shall be adopted in consultation with the PowerCert.",
+      "(2) Any incident involving a security breach or threat shall be reported to the Authority immediately but not later than seventy-two hours from the first knowledge of the incident. 0 ER R Page 8 of 10"
+     ]
+    },
+    {
+     "no": "12",
+     "title": "PowerCert",
+     "page": 9,
+     "text": [
+      "(1) The Authority may notify a set of relevant experts from amongst the licensees, generation companies, registration holders, academia and power sector professionals to act as PowerCert under these regulations.",
+      "(2) PowerCert shall be responsible for performing following functions:",
+      ">(a) issuing guidelines, threat advisories and possible remedial or protective measures to be adopted by the Licensees, registration holder or generation companies;",
+      ">(b) coordination with the national CERT (if any) established by the Federal Government for enhancing overall security of IT and OT assets of the power sector; and",
+      ">(c) any other function assigned by the Authority in consultation with the relevant licensees, registration holders and generation companies."
+     ]
+    },
+    {
+     "no": "13",
+     "title": "Communications",
+     "page": 9,
+     "text": [
+      "Any communication required to be made to the Authority under these regulations shall be addressed to the Registrar of the Authority unless the Authority nominates any other officer for this purpose. Page 9 of 10 Schedule See Regulation 11 Details of Established Security Breaches in IT and OT Name of the licensee: For the Quarter Ending: Sr. No. Incident Impact Analysis Remarks (further details, if any) Analysis Source of security breach discovered Nature of security breach Reasons for the occurrence of security breach Action(s) taken to rectif' the Security Breaches Asset Affected Impact of security breach Syed Safeer Hussain Registrar Page 10 of 10 National Electric Power Regulatory Authority Islamic Republic of Pakistan NEPRA Tower, G-511 (East), Near MNA Hostel, Islamabad Phone: 9206500, Fax: 2600026 Website: www.nepra.orci.Dk, Email: infoänepra.orQ.IDk REGISTRAR No. NEPRA/LA(Legislation.)INRG-38//)OVD The Manager Printing Corporation of Pakistan Press"
+     ]
+    },
+    {
+     "no": "14",
+     "title": "Shahrah-e",
+     "page": 11,
+     "text": [
+      "Suharwardi Islarnabad September , 2022 Subject: PRINTING OF NOTIFICATION REGARI)ING NATIONAL ELECTRIC POWER REGULATORY AUTHORITY (SECURITY OF INFORMATION TECHNOLOGY AND OPERATIONAL TECHNOLOGY) REGULATIONS. 2022 In exercise of the powers conferred by section 47 of the Regulation of Generation, Transmission and Distribution of Electric Power Act, 1997 (Act No. XL of 1997) read with all other enabling provisions thereof; enclosed please find herewith a notification regarding \"National Electric Power Regulatory Authority ('Security of Information Technology and Operational Technology) Regulations, 2022\" for immediate publication in the official Gazette of Pakistan 2. Please provide thirty five (35) copies of the notification/SRO to this office for information and record after its publication. End: 1. Notification (10 Pages) 2. Soft Copy (01 CD) (Syed Safeer Hussain)"
+     ]
+    }
+   ]
+  }
+ ],
+ "editionNote": "From NEPRA's legislation page (folder 3.30); the main file as listed there. Amending notifications listed beside it on NEPRA's page are separate files and may not be worked into this text.",
+ "jurisdiction": "Federal",
+ "parent": "nepra-act-1997",
+ "preamble": "",
+ "schedules": [],
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 14 (number not in the scan).",
+ "sourcePdfUrl": "https://nepra.org.pk/Legislation/3-Reg/3.30%20%20NEPRA%20Security%20of%20Information%20Technology%20and%20Operational%20Technology%20Regulations%202022/D-7000%20S.R.O%201708%20%28I%29-20-22022%20dated%2006-09-2022.PDF"
+}

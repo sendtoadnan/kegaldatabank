@@ -1,0 +1,1499 @@
+{
+ "id": "pta-critical-telecom-data-and-infrastructure-security-regulations",
+ "title": "Critical Telecom Data and Infrastructure Security Regulations",
+ "number": "",
+ "type": "regulations",
+ "unit": "Regulation",
+ "categories": [
+  "energy"
+ ],
+ "aliases": [],
+ "enacted": "",
+ "amendedUpToLabel": "As published by the PTA (downloaded 13 Dec 2026)",
+ "status": "in-force",
+ "source": {
+  "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
+  "url": "https://www.pta.gov.pk/assets/media/CTDISR-2025.pdf"
+ },
+ "sourcePdf": "_remote/pta-critical-telecom-data-and-infrastructure-security-regulations.pdf",
+ "verification": {
+  "status": "unverified",
+  "note": "Added from the regulator's own file; not yet checked line by line."
+ },
+ "parts": [
+  {
+   "heading": "Chapter I — Preliminary",
+   "sections": [
+    {
+     "no": "1",
+     "title": "Short Title and Commencement",
+     "page": 1,
+     "text": [
+      "(1) These Regulations shall be called the \"Critical Telecom Data and Infrastructure Security Regulations 2025*",
+      "(2) These Regulations shall come into force from the date of gazette notification. 3809(1-89) (2730 (2025)/Ex. Gaz.] 3809(2) [PART I!"
+     ]
+    },
+    {
+     "no": "2",
+     "title": "Definitions",
+     "page": 2,
+     "text": [
+      "(1) In these Regulations, unless there is anything repugnant in the subject or context:",
+      ">(a) \"Act\" means the Pakistan Telecommunication (Re-organization) Act, 1996 (XVII of 1996):",
+      ">(b) \"Authority\" means the Pakistan Telecommunication Authority established under Section 3 of the Act;",
+      ">(c) \"Authorized officer\" for the purpose of these Regulations means the officers)/official(s) of Cyber Vigilance Division authorized by the Authority under these Regulations;",
+      ">(d) \"Access Control\" means to ensure that access to assets is either authorized or restricted based on business and security requirements;",
+      ">(e) \"Access privilege\" means the level of access granted to a user, program, or process or the act of granting those privileges:",
+      ">(f) \"Accountability\" means the obligation of a person to be answerable for his actions and decisions, particularly in relation to the protection of information assets, supported by mechanisms such as audit trails, logging, and non-repudiation to ensure that actions can be traced and attributed appropriately;",
+      ">(g) \"Acquisition\" means a systematic and controlled process of planning, designing, developing, testing, and procuring hardware, software, systems, services, or technologies, including their modification or enhancement, for deployment in organizational or critical operational environments;",
+      ">(h) \"Asset\" means any data, record, knowledge, personnel, hardware. software, system, service, process, or facility that has value to the organization and contributes to the achievement of its business objectives. For regulatory purposes, an asset shall include both tangible (c.g., humans, hardware, firmware, computing platform, network device, or other technology component etc.) or intangible (c.g., data, information, software, application, virtual machines, capability, function, service, trademark, copyright, patent, intellectual property, image, or reputation etc.), whether physical or digital, that require appropriate protection to preserve confidentiality, integrity, and availability;",
+      "(1) \"Asset Owner\" means a person designated with primary accountability for the overall management, protection, and proper 3809(3) utilization of an asset, including safeguarding its value and ensuring its authorized usc:",
+      ">(i) \"Asset Custodian\" means a person responsible for the day-to-day handling, operational management, and physical custody of the asset in accordance with the directions of the asset owner;",
+      ">>(k) \"Assurance\" means the process of providing confidence that information and information systems are protected and risks are effectively managed in relation to their collection, processing, storage, emission, conveyance, switching, reception and transmission, including the systems, services, and processes supporting these activities;",
+      "(1) \"Audit Log\" (also referred to as an audit trail) ricans a chronological record of system, network, application, or user activities that provides verifiable evidence of events related to the operation, use, and processing of information systems. Audit logs shall be maintained to ensure accountability, enable forensic investigations, facilitate anomaly detection, and provide traccability for security, compliance, and opcrational assurance;",
+      ">(m) \"Authentication\" means the process of verifying and validating a claimed identity, typically through one or more factors, including: something you know (e.g. password or PIN etc.), something you have (e.g., smart card, token, or mobile device etc.), or something you are (c.g., biometric characteristic such as fingerprint, face, or iris cte.):",
+      ">(n) \"Authorization\" for the purpose of these Regulations means the process of granting or denying a user, process, or device access rights and privileges to resources, data, or functions within a system, based on approved policies. It occurs after successful identification and authentication;",
+      ">(o) \"Availability\" means the property of information, systems, or services being accessible and usable upon demand by an authorized user, whenever required;",
+      ">(p) \"Best Practices\" means techniques, methods, processes, activities, incentives, or rewards that are believed to be more effective at delivering a particular outcome than any other technique, method, process, etc. when applied to a particular condition or circumstance;",
+      ">(g) \"Business Continuity Plan (BCP)\" means a documented and approved process which enables an organization to respond, recover, 3809(4) resume, and restore operations to a pre-defined level following a disruption, ensuring continuity of critical business functions;",
+      ">(r) \"Business Impact Analysis (BIA) means a systematic process used to assess and evaluate the potential effects of interruptions or disruptions on critical business functions and the organization as a whole. It identifies the short-term and long-term impacts of interruptions or disruptions, such as financial loss, reputational damage, and service delivery challenges, providing a basis for prioritizing recovery strategies and resource allocation;",
+      ">>(S) \"Bring Your Own Device (BYOD) means bring your own technology (BYOT), bring your own phone (BYOP), and bring your own Personal Computer (BYOPC), refers to the policy of permitting employees to bring personally owned devices (laptops, tablets, and smart phones) to their workplace, and to use those devices to access privileged company information and applications;",
+      ">(t) \"CDR Data\" includes data relating to a communication indicating its origin, destination, route, time, size, duration or type of service;",
+      ">(u) \"Change Management\" means a structured process for managing and controlling modifications within the information processing environment. Its primary objectives are to minimize risks associated with changes, while enhancing the stability and reliability of systems as adjustments are introduced. The change management framework ensures that every change is formally requested, approved, planned, tested, scheduled, communicated. implemented, documented, and reviewed after completion:",
+      ">>(V) \"Classification\" means assigning categories to assets based on predefined criteria. In information security, classification is used to categorize information assets in terms of sensitivity to proteet these from unauthorized access, use, disclosure, disruption, modification or destruction;",
+      ">>(W) \"Classified Data\" means information or data designated by an organization as sensitive, confidential, or secret, requiring its protection to ensure confidentiality, integrity, and availability. Access to such data is restricted and granted only to authorized persons, processes, or parties; \"Cloud Computing\" means a model for enabling ubiquitous, convenient, on-demand network access to a shared pool of configurable computing resources (e.g., networks, servers, storage, PART IL] 3809(5) applications, and services) that can be rapidly provisioned and released with minimal management effort or service provider interaction;",
+      ">(y) \"Cloud Security\" means the comprehensive framework of policies, processes, technologies, and controls established to ensure the protection of data, applications, services, and the underlying infrastructure within cloud computing environments. It encompasses all measures, standards, and best practices necessary to implement and maintain a secure cloud architecture across service models such as Software as a Service (SaaS). Platform as a Service (PaaS), and Infrastructure as a Service (laaS) etc:",
+      ">(z) \"Cloud Service Provider\" means a third-party company that offers components of cloud computing such as infrastructure, software, storage, application, etc;",
+      ">(aa) \"Computer Emergency Response Team (CERT)\" means a team designated under these Regulations to respond to any threat or attack on information system or information services:",
+      ">(bb) \"Confidentiality\" means the assurance that information assets are not disclosed, made available, or otherwise accessible to any person, process, or system except those duly authorized, in accordance with the assigned classification level of such assets;",
+      ">(cc) \"Configuration Management\" means the systematic process of identifying, documenting, and managing all configuration items, including hardware, software, network components, and rolated IT assets, within an information or telecommunications system/ equipment. The objective is to maintain integrity, consistency, and traceability of configurations throughout the asset lifecycle, whether for a single server, network element, or an entire information and telecommunication infrastructure:",
+      ">(dd) \"Critical Information (CI)\" means any information, including but not limited to personally identifiable information (PID. subscriber information, CDR data, audit logs, and any data, system, or asset, whether in physical or digital form, that is vital to the operation, confidentiality. integrity, availability or resilience of the information, information system or services:",
+      ">(ee) \"Critical Information Infrastructure (CI)\" for the purpose of these Regulations means any element of infrastructure including but not limited to information, critical information, assets, facilities, security systems and devices, networks, processes, information 3809(6) systems or information services, that is vital to the operation, confidentiality, integrity, availability or resilience of the information, information system or services;",
+      ">(ff) \"Critical Incident\" means any major event or occurrence, including but not limited to a complete system outage, cyberattack, data breach, ransomware infection, or any other incident that significantly disrupts essential telecommunication services, compromises customer data, large-scale distributed denial of service (DDoS), or poses a serious threat to the confidentiality, integrity, or availability of information and telecommunication systems equipment and/or services. Such incidents require immediate escalation, coordinated cross-functional response, and activation of emergency protocols, including the involvement of senior management and designated authorities;",
+      ">(gg) \"Cryptography\" means the discipline that embodies the principles, means, and methods for the transformation of data in order to hide their semantic content, prevent their unauthorized use, or prevent their undetected modification:",
+      ">(hh) \"Cyber Drill\" means a structured and controlled exercise in which an organization simulates cyberattacks, information security incidents, or other forms of disruption, with the objective of testing and evaluating its capacity to detect. respond to, and recover from such incidents;",
+      ">(li) \"Cybersecurity\" for the purpose of these Regulations means protecting information, data, system, network, infrastructure, and operational technology systems from unauthorized access, use, exposure, disruption, modification, destruction and unintentional or accidental damages;",
+      ">>(i) \"Data Breach\" means an incident involving unauthorized copying, transmission, viewing, theft, or use of sensitive, protected, or confidential information, such as Cl, by a person not authorized to access it;",
+      ">(kk) \"Data Center\" means a facility used to house computer systems and associated components, such as telecommunication and storage systems. It also includes Point of Presence (PoP), Point of Interconnects (Pol), and Network Operation Center (NOC) etc;",
+      "(11) \"Data Masking\" means a process of systematically removing or replacing a data element with a substitute value, in such a way that analytic utility is not preserved, for example, replacing a phone number with asterisks or a pseudonym etc; 3809(7)",
+      ">(mm) \"Disaster\" means a sudden, unplanned, and significant disruptive event that causes major disruption or complete failure of critical operations, services, or infrastructure. Disasters can result from natural causes (c.g., carthquakes, floods), technical failures (c.g.. system crashes, power outages), or human-induced events (e.g.. cyberattacks, sabotage, fire etc.):",
+      ">(nn) \"Eavesdropping\" means unauthorized interception, monitoring. or access to information and telecommunications signals, network traffic, or data transmissions by any person, system, or process. with the intent or effect of compromising the confidentiality. integrity, or privacy of communication:",
+      "(00) \"Evidence\" means including but not limited to any material. record, audit log. data, or information, whether physical, electronic. or digital, that may be relied upon to establish, verify, or demonstrate the occurrence, nature, scopc, or impact of an intrusion, breach, or information security event/ incident affecting any information or telecommunication system, equiprent, or service. For regulatory, investigative, and audit purposes, \"Evidence\" includes any document, record, or digital artifact that is duly identified, collected, preserved, and analyzed; (Pp) \"External Party\" means any person or entity that engages with the Licensee through a business, operational. or service relationship and has. or may be granted, access to the Licensee's infermation. information systems, networks, or its assets. External parties may include but are not limited to service providers, vendors, suppliers. customers, partners, alliances, contractors, consultants, and other third parties, whether such engagement is based on a contractual arrangement, memorandum of understanding, partnership, or any non-contractual association;",
+      ">(qq) \"Framework\" means a structured set of guidelines, policies, and processes designed to address complex issues of information security. It establishes principles, practices, and governance mechanisms that provide overarching direction and guidance for ensuring the confidentiality, integrity, availability, and resilience of information and telecommunication system, cquipment and services: (гг) \"High Severity Incident\" means any information security incident that results in the compromise of confidentiality, integrity, or availability of information, and causes significant, though not complete, disruption of services, or poses limited but escalating security risks if not promptly contained. Such incidents may include regional service outages, sustained or targeted distributed 3809(8) denial of service (DDoS) attacks causing service degradation, unauthorized access attempts with potential system impact, or data leakage arising from system or configuration vulnerabilities;",
+      ">>(SS) \"Incidents or Information Security Incidents\" means any event, or series of related events, that actually compromises, or poses a credible threat of compromising the confidentiality, integrity, or malices. This shall malide, yare not emirk o, minen ot access, security breaches, malware or ransomware infections. denial-of-service (DoS/DDoS) attacks, data exfiltration or leakage, misconfigurations leading to exposure, or system/service disruptions, violates applicable information security policies, laws, rules, regulations, directions, guidelines, or security procedures etc. Incident may be intentional or accidental;",
+      ">(tt) \"Information\" for the purpose of these Regulations means text, message, data, voice, sound, database, video, signals, software, computer programs, or any forms of intelligence as defined under the Pakistan Telecommunication (Reorganization) Act, 1996 (XVII of 1996) and codes including object code and source code;",
+      ">(uu) \"Information Exchange\" means the act of giving and receiving information or data or transmission and transfer of classified information (digital, electronic or physical) internally within the organization, or externally with any external parties;",
+      ">(vv) \"Information Security Event\" means any identified occurrence in an organization's ICT infrastructure's (system, service or network) state indicating a possible breach of information security policies or failure of controls, or a previously unknown situation that can compromise its confidentiality, integrity or availability: (wW) \"Information Leakage\" means the unauthorized disclosure, transmission, or exposure of sensitive or confidential information to person not permitted to access it;",
+      ">>(xx) \"Information Security\" means the preservation of the confidentiality, integrity, and availability of information irrespective of its form (spoken, written, physical, digital or clectronic). In addition, it may also include other properties such as authenticity, accountability, non-repudiation, and reliability. It encompasses controls and practices in physical security, personnel security, and supplier security, as well as the protection through cybersecurity; 3809(9)",
+      ">(yy) \"Information Security Awareness\" means the level of knowledge, understanding, and recognition of information security risks, threats, policies, and best practices by all stakeholders. including employees, management, and external parties, with the objective of fostering a culture of security and ensuring responsible behavior in handling information and telecommunication systems:",
+      ">(zz) \"Information Service\" for the purpose of these Regalations, means a service consisting in the emission, conveyance, switching or reception of any intelligence within, or into, or from, Pakistan by any electrical, electro-magnetic, electronic, optical or optioelectronic system, whether or not the intelligence is subjected to re-arrangement. computation or any other process in the course of the service including but not limited to creating. generating. sending, receiving, storing, reproducing, displaying, recording: (aaa) \"Information System\" for the purpose of these Regulations. means any electrical, electromagnetic, electronic, optical or optioelectronic system for the emission, conveyance, switching or reception of any intelligence within, or into, or from, Pakistan. whether or not that intelligence is subjected to re-arrangement. computation or any other process in the course of operation of the system including but not limited to creating, generating, sending receiving, storing, reproducing, displaying, recording, and includes a cable transmission system, a cable television transmission system and terminal equipment; (bbb) \"Insider Threat\" means a threat that an insider will use her/his authorized access, wittingly or unwittingly, to compromise to the security of organizational operations and assets. This threat can include damage through espionage, terrorism. unauthorized disclosure of information, destruction of information system and information service, or through the loss or degradation of organizational resources or capabilities:",
+      ">(ccc) \"Integrity\" for the purpose of these Regulations means guarding against improper information modification or destruction, and includes ensuring information non-repudiation and authenticity: (ddd) \"License\" for the purpose of these Regulations means and includes an authorization granted by the Authority for the establishment. operation or maintenance of any telecommunication system or provision of any telecommunication service etc: (eee) \"Licensee\" means the grantee or holder of a license; 3809(10) (fif) \"Malware\" means any malicious or harmful software code designed, developed, or deployed to disrupt, damage, infiltrate, or gain unauthorized access to information systems, networks, or data. This includes, but is not limited to, viruses, worms, trojan horses, spyware, adware with malicious intent, crime-ware, rootkits, ransomware, and other unwanted or hostile software; (ggg) \"Need to Know\" means a security principle under which access to information, systems, or resources is strictly limited to persons who have a demonstrated and legitimate requirement for such access in order to perform their official duties or assigned responsibilities; (hhh) \"Non-Repudiation\" means a security property that provides undeniable proof of the origin, integrity, delivery, and receipt of data, communication, or a transaction, such that the sender cannot deny having sent it and the recipient cannot deny having received it. This assurance is achieved through mechanisms such as digital signatures, secure logging, time-stamping, or other cryptographic methods etc:",
+      ">>(iii) \"Person\" for the purpose of these Regulations means and includes both natural and juristic persons;",
+      ">>>(JI) \"Personally Identifiable Information (PI)\" means any information relating to an identified or identifiable natural person; an identifiable natural person is one who can be identified, directly or indirectly, in particular by reference to an identifier such as a name, an identification number, location data, an online identifier or to one or more factors specific 1o the physical, physiological, genetic, mental, economic, cultural or social identity of that natural person;",
+      "Explanation: 1. Name, Father / Mother Name, Address, Photo, CNIC Number/ Passport Number / Registration number, Biometric, Iris etc. 2. Call Data Record (CDR), IP address details, Phone number/ MSISDN, IMEI, IMSI. 3. NTN Number, Postal Code. (kkk) \"Policy\" means a formal, documented set of principles, rules, established and approved by an organization for protecting information, information system and services, to govern its 3809(11) decision-making and behavior in specific areas such as information security policy, asset management policy etc; (III) \"Privacy\" means the right of a person to control the collection, use, disclosure, and protection of his/her personal data and an assurance that the confidentiality of, and access to, personal data is protected: (mmm) \"Process/Procedure\" means an approved document; adjunct to policy and written to give step-by-step directions on how to carry out or implement the policy statements such as, access control procedures etc: (nnn) \"Recovery Point Objective (RPO)\" means the maximum acceptable amount of data loss, measured in time, that an organization can tolerate for an information system or service failure in the event of an incident and disasters. It is the point in time to which data must be recovered after an outage;",
+      "(000) \"Recovery Time Objective (RTO)\" means the maximum acceptable duration of time within which an information system or service, must be restored after a major incident or disaster, to avoid unacceptable impact on business operations; (PPp) \"Residual Risks\" means the portion of risk that remains after the application of risk treatment measures or mitigation controls, which is formally reviewed, acknowledged, and accepted by the management or other competent authority;",
+      "(999) \"Risk\" means the chance or possibility of harm, damage, or loss;",
+      ">(rr) \"Risk Acceptance\" means an informed decision to accept the consequences and likelihood of a particular risk; (sss) \"Risk Analysis\" means the process of identifying, evaluating, and assessing potential threats and vulnerabilities that could negatively impact an organization's assets, information and information systems and services. It involves estimating the likelihood and potential impact of various risks to determine their severity and to support informed decision-making; (ttt) \"Risk Assessment\" means the process of evaluating and comparing the level of risk; (unu) \"Risk Owner\" means any person with the accountability and authority to manage a specific risk;",
+      ">(vv) \"Risk Management\" means the application of a systematic process for identification, analysis, treatment, monitoring, mitigation and acceptance of risk; (www) \"Risk Treatment\" the process of selecting and implementing appropriate measures to modify identified risks, aiming to reduce them to an acceptable level in line with the organization's risk appetite and regulatory requirements:",
+      ">(xxx) \"Secure Area\" means a physically protected location with controlled and restricted access, established to prevent unauthorized entry and to protect critical infrastructure, information systems, and sensitive data from loss, theft, damage, or compromise; (yyY) \"Security Breach\" means any incident including unauthorized access, disclosure, alteration, modification, destruction, or loss of information, information systems, or information services which may compromise its confidentiality, integrity, or availability; (2z7) \"Security Control or Security Measure\" means any administrative, technical, or physical measure, both technical and non-technical. implemented to protect information, information systems, or information services against threats, vulnerabilities, or unauthorized access to ensure its confidentiality, integrity, and availability: (aaaa) \"Security Operation Center (SOC)\" means a centralized function within an organization which includes people, processes and technology to continuously monitor and improve an organization's security posture while preventing, deteeting, analyzing, and responding to information security incidents: (bbbb) \"Stakeholder\" means a person or a group (internal or external) that have an interest in, is affected by, or can influence an organization's operations, decisions, or outcomes;",
+      ">(cccc) \"Subscriber Information\" for the purpose of these Regulations means any information held in any form by a Licensee relating to a subscriber other than CDR data; (dddd) \"Threat\" means any potential cause of an unwanted incident that may result in harm to information, information systems, or information services by compromising their confidentiality, integrity, or availability; (eeee) \"Threat Intelligence\" means the process of identifying and analyzing information related to cyber threats. The term threat intelligence' can refer to the data collected on a potential threat or the process of gathering, processing, and analyzing that data to better understand threats; PART 11] 3809(13)",
+      ">(ff) \"User\" means any person or (system) process, authorized to access an information, information system or information services: (gggg) \"Vulnerability\" means a weakness in an asset that can be exploited i.e. the existence of exploitable weakness in hardware or software of information systems that can result in adverse functioning other than the intended function: and (hhhh) \"Zero Trust Approach\" means a cybersecurity framework based on the principle of \"never trust. always verify: wherein no user, device. system, or service is granted inherent trust, whether inside or outside the network perimeter. Access is determined dynamically through continuous authentication, authorization, and monitoring, applying least-privileged access controls and context-aware policies, in line with recognized international standards such as NIST, ISO, and ITU's recommendations."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Part II — )",
+   "sections": [
+    {
+     "no": "3",
+     "title": "Scope and Applicability",
+     "page": 13,
+     "text": [
+      "(1) These Regulations shall apply to all Licensees for the security of Critical Information Infrastructure (CIl) in accordance with the provisions of these Regulations. CHAPTER-I INFORMATION SECURITY MANAGEMENT AND GOVERNANCE"
+     ]
+    },
+    {
+     "no": "4",
+     "title": "Roles and Responsibilities of Information Security",
+     "page": 13,
+     "text": [
+      "(1) Each Licensee shall define and document. roles and responsibilities related to information security to ensure clarity in individual roles, accountability, segregation of duties, and to prevent any conflict of interest.",
+      "(2) At a minimum, the roles and responsibilities of the following positions/teams shall be defined and maintained that includes but not limited to:",
+      ">(a) Chief Executive Officer (CEO): Overall accountability for establishing, maintaining, and overseeing the organization's information security governance and ensuring compliance with these Regulations, and international standards etc.",
+      ">(b) Chief Information Security Officer (CISO): Responsible for developing, implementing, and managing the information security program, including risk management, incident response, and continuous improvement of the security posture, etc.",
+      ">(c) Chief Technology Officer / Head of IT: Responsible for implementing secure technologies, infrastructure, and systems in 3809(14) line with information security policies, while ensuring coordination with the CISO to integrate security into technology operations, etc.",
+      ">(d) Heads of Departments (HODs): Responsible for implementing information security controls and ensuring compliance within their respective departments, including supporting awareness and training initiatives, etc.",
+      ">(e) Information Security Team: Responsible for executing day-today security operations, monitoring, threat detection, incident response, vulnerability management, and supporting compliance activities, etc.",
+      ">(f) All Employees: Required to comply with information security policies, participate in security awareness and training programs. and report suspected security incidents or violations promptly etc.",
+      ">(g) Internal Audit Team: Responsible for independently assessing the adequacy and effectiveness of information security controls policies, and processes, and reporting findings to the Information Security Steering Committee, established for this purpose."
+     ]
+    },
+    {
+     "no": "5",
+     "title": "Information Security Steering Committee (ISSC)",
+     "page": 14,
+     "text": [
+      "(1) Each Licensee shall constitute an ISSC, chaired by CEO, comprising members who are the functional heads of respective divisions/business units, including but not limited to the Chief Operating Officer (COO), Chief Information Officer (CIO), Chief Technology Officer (CTO), Chief Information Security Officer (CISO), and Head of Compliance etc.",
+      "(2) The ISSC shall have the following roles and responsibilities:",
+      ">(a) To supervise, monitor, and ensure the effective implementation of these Regulations, and its associated controls across the organization;",
+      ">(b) To conduct periodic reviews of the implementation status of these Regulations, as well as the effectiveness of information security controls and objectives;",
+      ">(c) To review, approve, and oversee the periodic update and implementation of information security policies and procedures within the organization;",
+      ">(d) To ensure that appropriate information security methodologies and practices are embedded within all business processes, including any new projects, initiatives, or functions: 3809(15)",
+      ">(e) To review internal and external audit findings relating to these Regulations, and to ensure that corrective and preventive actions are undertaken within thirty (30) days of receipt of the audit report;",
+      ">(f) To review and approve the organization's information security risk assessment methodology, and to establish criteria for acceptable levels of information security risk;",
+      ">(g) To ensure the provision of adequate financial, technical, and human resources for the implementation, operation, and continual improvement of the information security program:",
+      ">(h) To make recommendations/decisions for corrective and preventive measures, guided by the risk assessment approach;",
+      ">(i) To review reported information-security incidents and the adequacy of corresponding response measures; To oversee and ensure the timely implementation of the committee's approved recommendations/decisions;",
+      ">(k) To ensure that information security requirements are incorporated into contractual obligations and project management processes of the organization; and",
+      "(1) To review and approve risk treatment plans, including acceptance of residual risks, for implementation across the organization."
+     ]
+    },
+    {
+     "no": "6",
+     "title": "Information Security Policy",
+     "page": 15,
+     "text": [
+      "(1) Each Licensee shall develop, approve, disseminate and maintain an organization-wide Information Security Policy setting out the fundamental principles for safeguarding all information and organizational asset.",
+      "(2) The Licensee shall ensure that the Information Security Policy:",
+      ">(a) Is formally approved by the ISSC;",
+      ">(b) Is published and communicated to all employees and relevant external parties; and",
+      ">(c) Remains readily accessible to stakeholders for reference and compliance.",
+      "(3) Each Licensee shall ensure that the Information Security Policy is subject to a formal review at least once a year, or earlier where organizational, technological, or regulatory changes so require. All updates and revisions shall:",
+      ">(a) Be submitted to the ISSC; and",
+      ">(b) Take effect only upon approval by the Committee."
+     ]
+    },
+    {
+     "no": "7",
+     "title": "Technical and Operational Policies",
+     "page": 16,
+     "text": [
+      "(1) Each Licensee shall develop, approve, disseminate, and maintain a comprehensive set of technical and operational information security policies. Such policies shall include but not limited to:",
+      ">(a) Define the required security protection measures and controls, based on the outcomes of risk assessments; and",
+      ">(b) Clearly assign responsibilities to all stakeholders for safeguarding information assets associated with their respective business processes: 2) Each Licensee shall supplement its technical and operationa olicies with detailed procedures and guidelines specifvino the implementatio mechanisms of such policies.",
+      "(3) Each Licensee shall ensure that its information security related policies are formally reviewed and approved at least once a year, or carlier where circumstances so require, to ensure their continued effectiveness in addressing emerging information security and cyber threats and in minimizing risks to organizational information assets.",
+      "(4) Any deviations, violations, or non-compliance with the approved information security policies shall be promptly reported to the CISO and the ISSC for review and corrective action."
+     ]
+    },
+    {
+     "no": "8",
+     "title": "Information Security Awareness and Training",
+     "page": 16,
+     "text": [
+      "(1) Each Licensee shall design, develop and implement a continuous and regular information security awareness program, structured in accordance with job functions and organizational divisions, comprising targeted awareness activities consistent with the Licensee's information security policies.",
+      "(2) Licensee shall ensure that all personnel are provided with basic information security training and awareness covering information security principles and the organization's policy requirements. Such training shall form part of induction for new employees, be conducted upon material changes to information systems, and be repeated at periodic intervals, as deemed appropriate. PART lI] 3809(17)",
+      "(3) Licensee shall organize periodic, but not less than bi-annual. information security training sessions for employees engaged in the implementation of the information security program or management system within their respective functional areas. Such sessions shall be delivered by skilled and competent resources.",
+      "(4) Licensee shall prepare and maintain information security awareness materials designed to educate users on organizational security policies, highlight security risks associated with business operations, and emphasize risk reduction measures.",
+      "(5) Licensee shall conduct security awareness surveys on regular basis (at least once in a year) to evaluate the effectiveness of training, measure the level of awareness amongst personnel and relevant external parties, identify common deficiencies in understanding of information security concepts. and incorporate improvements into the awareness program.",
+      "(6) Licensee shall maintain documented records of all information security training and awareness sessions, including attendance records for a minimum of two (2) years, together with details of content or agenda covered during cach training or simulation exercise.",
+      "(7) Licensee shall determine the appropriate mode of delivery for training (including but not limited to classroom sessions, online training or software-based tools), taking into account the specific requirements of the organization.",
+      "(8) Licensec shall, in addition, utilize its website, public portals. programs and initiatives to promote information security awareness amongst the general public and relevant stakcholders."
+     ]
+    },
+    {
+     "no": "9",
+     "title": "Confidentiality Agreements",
+     "page": 17,
+     "text": [
+      "(1) Each Licensee shall prepare and implement a non-disclosure or confidentiality agreement to be executed by all employees and relevant external parties. Such agreements shall be reviewed at least once every two (2) years and shall specifically provide for the protection of organizational information against both internal and external disclosure, with particular emphasis on the \"need-to-know\" principle.",
+      "(2) Licensee shall ensure that all personnel are educated and made aware of their obligations of confidentiality, including the risks and potential impact of information Icakage whether written, verbal, or otherwise on the organization."
+     ]
+    },
+    {
+     "no": "10",
+     "title": "Contact with Authorities, Relevant Stakeholders and Information",
+     "page": 17,
+     "text": [
+      "Groups.— (1) Each Licensee shall identify, compile, and maintain an updated contact list of emergency services (c.g., Police, Fire Brigade) and other relevant authorities (eg. nICERT), to ensure prompt engagement in the event of emergencies, information security incidents, or breaches.",
+      "(2) Licensee shall maintain active interactions with, and where appropriate, obtain membership in recognized information security forums, associations, and interest groups for the purpose of remaining informed of current developments, best practices, and emerging threats in the field of information security. CHAPTER-II ASSET MANAGEMENT"
+     ]
+    },
+    {
+     "no": "11",
+     "title": "Asset Management",
+     "page": 18,
+     "text": [
+      "(1) Each Licensee shall develop, approve, disseminate, and maintain an organization-wide Asset Management Policy, along with supporting procedures and frameworks, in alignment with ISO/TEC 27001 and ISO/IEC 27002 etc. The policy shall ensure systematic identification, classification, ownership assignment, management, and protection of all assets.",
+      "(2) Licensee shall document, and maintain a comprehensive register of all assets, including Critical Information Infrastructure (CI), covering information, data, and associated information processing / operational facilities and components across the organization.",
+      "(3) The Asset Register shall, at a minimum, capture and maintain the following attributes, organized into key categories:",
+      ">(a) Identification & Classification: Asset ID, Asset Name/Description, Asset Type, Classification, Business Function;",
+      ">(b) Ownership & Custodianship: Asset Owner, Custodian/Responsible Person:",
+      ">(c) Location: Physical Location, Logical Network Location;",
+      ">(d) Lifecycle Information: Date of Acquisition, End-of-Support (EOS), End-of-Life (EOL), Decommissioning Plan, Current Status (c.g., active, inactive, retired):",
+      ">(e) Value & Risk: Asset Valuc, Risk Rating;",
+      ">(f) Security & Data Management: Associated Security Controls, Type of Data Stored or Processed, Backup and Recovery Status; and",
+      ">(g) Dependencies & Licensing: Linked Systems/Dependencies, Licensing or Warranty Information. 3809(19)",
+      "(4) Each Licensee shall identify and establish CIl as part of its Asset Management Procedures, ensuring the implementation of appropriate administrative, technical, and physical security controls to safeguard its confidentiality, integrity, and availability.",
+      "(5) Asset Register shall be reviewed, reconciled, and updated at regular intervals (at least annually, or upon significant changes), and shall remain subject to internal audits and regulatory inspections to ensure completeness, accuracy, and compliance."
+     ]
+    },
+    {
+     "no": "12",
+     "title": "Asset Ownership/Custodianship",
+     "page": 19,
+     "text": [
+      "(I) Each Licensee shall incorporate the principle of asset ownership/custodianship within its asset management register and information management practices. All identified information and assets (e.g., business processes, services, applications. information systems, or datasets) must be explicitly assigned to both owner and custodian.",
+      ">(2) The designated owner of information and assets shall be responsible for ensuring that asset are properly classified in accordance with their sensitivity and criticality.",
+      ">(3) The designated owner shall further be responsible for defining appropriate access controls for the information and asset and ensuring that access rights are periodically reviewed in line with the assigned classification level and the Licensee's access control policy.",
+      ">(4) The designated custodian shall be responsible for carrying out dayto-day operational tasks related to the management, handling, and safeguarding of the information and asset."
+     ]
+    },
+    {
+     "no": "13",
+     "title": "Asset Classification",
+     "page": 19,
+     "text": [
+      "(1) Each Licensee shall develop, approve, disseminate, and maintain Asset Classification Policy and related procedures.",
+      "(2) Define and implement an information classification schemc/process and asset classification to be used within the organization based on intormation and asset criticality, sensitivity, value, and protection requirements, etc.",
+      "(3) Asset shall be classified as Critical, High, Medium, and Low. Catastrophic, i.e. can result in extreme safety threats, extreme Critical financial damage, or complete business halt. Severe disruption of essential services, high financial camages High etc., safety threats 3809(20) [PART Il Noticeable Operational issues but manageable or medium level Medium financial damages, limited safety threats. Low Minimal operational effect, tolerable financial impact."
+     ]
+    },
+    {
+     "no": "14",
+     "title": "Asset Labeling, and Handling",
+     "page": 20,
+     "text": [
+      "(1) Each Licensee shall establish, approve, implement, and maintain labeling and handling controls for all assets, whether physical, digital or otherwise, in accordance with the classification levels prescribed under these Regulations, Such controls shall, inter alia, address the requirements for secure handling, storage, distribution, transfer, transmission, EOS, EOL, disposal, and decommissioning of such assets.",
+      "(2) Each Licensee shall develop, disseminate, and maintain documented procedures for the labeling and handling of assets, consistent with international best practices including ISO/IEC 27001, ISO/IEC 27002, NIST standards, and relevant ITO-T Recommendations, or as may be notified by the Authority from time to time.",
+      "(3) The Licensee shall ensure that all personnel, contractors, and external parties having access to such assets are made aware of and comply with the labeling and handling procedures, and that appropriate audit records are maintained to demonstrate compliance."
+     ]
+    },
+    {
+     "no": "15",
+     "title": "Disposal of Critical Information and Asset",
+     "page": 20,
+     "text": [
+      "(1) Each Licensee shall establish, approve, implement, and maintain documented procedures for the secure disposal of critical information and asset. including but not limited to physical, digital, logical media or otherwise.",
+      "(2) Prior to disposal, the Licensee shall identify, document, and implement appropriate safety and security measures, including but not limited to overwriting, zeroization, degaussing, shredding, physical destruction, or other industry-recognized sanitization techniques, commensurate with the value. criticality, sensitivity, and classification of the information or asset concerned.",
+      "(3) The Licensee shall designate owner and custodian responsible for authorizing and supervising the disposal of assets and shall ensure that disposal activities are conducted in accordance with international standards such as ISO, NIST and relevant ITU-T recommendations or as may be notified by the Authority.",
+      "(4) The Licensee shall maintain complete and auditable records of all disposal activities, particularly those involving classified or critical information and assets, in line with the approved information and asset classification scheme and shall make such records available to the Authority upon request. 3809(21)",
+      "(5) Where disposal is outsourced to external parties, including but not limited to vendors, contractors, and service providers, the Licensee shall ensure, through binding contractual arrangements and oversight mechanisms, that such external parties comply with the Licensee's disposal procedures and applicable international standards."
+     ]
+    },
+    {
+     "no": "16",
+     "title": "Acceptable use of Asset",
+     "page": 21,
+     "text": [
+      "(1) Each Licensee shall establish. approve, implement, and maintain an Acceptable Use Policy (AUP), which shall set out clear binding and enforceable rules governing the authorized use of the Licensee's assets, including but not limited to: information systems. networks, databases, user accounts, e-mail, internet access, mobile devices, telecommunication equipment, passwords, and related resources deployed within the Licensee's environment."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter IV — Information Security Risk Management",
+   "sections": [
+    {
+     "no": "17",
+     "title": "Risk Assessment Methodology and Planning",
+     "page": 21,
+     "text": [
+      "(1) Each Licensee shall develop, approve, disseminate, and maintain a comprehensive organizationwide Risk Management Policy, and associated procedures or framework to identify and manage both internal and external party risks.",
+      "(2) Each Licensee shall establish, approve, implement, and maintain a formal Risk Assessment Methodology, consistent with the requirements of the organization's risk management policy and internationally recognized standards such as ISO 27005 or 31000, NIST, ITU-T recommendations or as may be notified by the Authority.",
+      "(3) The Risk Assessment Methodology shall, include but not limited to:",
+      ">(a) Clearly define the roles, responsibilities, and accountabilities of all key stakeholders, including senior management, the CISO, departmental heads, system owners, and where applicable, external parties;",
+      ">(b) Prescribe a periodic risk assessment cycle, to be conducted at least annually, or earlier where triggered by material changes in technology, infrastructure, or business operations, or upon direction of the Authority:",
+      ">(c) Establish and document criteria for determining acceptable risks, taking into account the Licensee's risk appetite. business objectives, and regulatory obligations; 3809(22) [PARTI!",
+      ">(d) Incorporate a structured risk matrix to evaluate, measure, and categorize risks based on their likelihood and potential impact on confidentiality, integrity, availability, and regulatory compliance. The risk matrix shall guide prioritization of mitigation measures and resource allocation;",
+      ">(e) Define the scope of risk assessments, including critical business processes, systems, data assets, and external party dependencies relevant to the Licensee's operations and to CIl;",
+      ">(t) Mandate the identification, collection, analysis, and evaluation of threat, vulnerabilities, relevant to assets and systems as part of the risk assessment;",
+      ">(g) Require the development and maintenance of a Risk Register, to document identificd risks, their assessed severity, treatment plans, and monitoring outcomes. The risk register shall be updated regularly and made available to the Authority on request; and",
+      ">(h) Arrange periodic awareness sessions and capacity-building programs to ensure that management, employees, and relevant external parties understand the objectives, methodology, and outcomes of the risk assessment process."
+     ]
+    },
+    {
+     "no": "18",
+     "title": "Risk Assessment",
+     "page": 22,
+     "text": [
+      "(1) Each Licensee shall conduct. update, and maintain comprehensive Risk Assessment in accordance with its formally approved Risk Assessment Methodology developed under Regulation 17 of these Regulations. Such assessments shall be undertaken on a periodic basis, and additionally upon significant changes in technology, systems, processes, or as directed by the Authority.",
+      "(2) Licensee shall perform detailed Risk Analysis to Identity threats. vulnerabilities, and potential impacts on assets, systems, networks, and CII. Risks shall be prioritized using a documented risk matrix, based on their likelihood and potential impact. in order to determine treatment measures and appropriate security controls.",
+      "(3) Each Licensee shall determine and explicitly define acceptable risks, calculate residual risks and tolerances in line with its approved Risk Assessment Methodology, organizational risk appetite, and regulatory obligations.",
+      "(4) Results of each risk assessment shall be fully documented, including identified risks, assessed impact, proposed treatment measures, and status of mitigation. Any risks categorized as High or Critical shall require 3809(23) explicit review and approval by the Licensee's ISSC, with appropriate oversight and reporting to senior management.",
+      "(5) The Authority may, at its discretion, require submission of a Licensee's risk assessment records, including treatment plans for high and critical risks, for review and compliance verification."
+     ]
+    },
+    {
+     "no": "19",
+     "title": "Risk Treatment and Mitigation",
+     "page": 23,
+     "text": [
+      "(1) Each Licensee shall develop, approve, document, and maintain a Risk Treatment and Mitigation Plan. consistent with its approved risk assessment methodology under Regulation 17 to address risks identified under Regulation 18.",
+      "(2) Licensee shall determine and adopt appropriate risk treatment strategies, including but not limited to risk mitigation, risk avoidance, risk transfer and risk acceptance, based on the nature, impact, and criticality of the identified risks, particularly those affecting CIl.",
+      "(3) All critical and high-risk treatment plans and associated security controls shall require prior authorization and approval by the Licensee's ISSC",
+      "(4) The designated risk owner shall be accountable for ensuring the implementation of the approved risk treatment measures, in accordance with organizational policies and regulatory requirements. The risk owner shall coordinate with relevant technical and operational teams for execution of mitigation actions and controls.",
+      "(5) The Licensee shall establish processes to periodically review, test, and monitor the effectiveness of the implemented mitigation controls. Ineffective controls shall be escalated for corrective action, with revisions to the treatment plan as required.",
+      "(6) PTA reserves the right to;",
+      ">(a) Require submission of a Licensee's risk treatment plans and evidence of implemented controls for regulatory verification: Direct additional mitigation measures where identified risks pose a threat to national security, public interest, or the resilience of CIl: and",
+      ">(c) Impose compliance audits where deemed necessary."
+     ]
+    },
+    {
+     "no": "20",
+     "title": "Risk Acceptance",
+     "page": 23,
+     "text": [
+      "(1) Each Licensee shall formally document all risks that remain untreated or partially treated, including Critical, High, Medium, and residual risks, with appropriate justification, consistent with the approved risk assessment and treatment methodology under these Regulations. 3809(24)",
+      "(2) No risk categorized as Critical or High may be accepted without prior review and formal approval of the ISSC (or equivalent governance body)."
+     ]
+    },
+    {
+     "no": "21",
+     "title": "External Parties' Risk, Security and Service Management",
+     "page": 24,
+     "text": [
+      "(1) Each Licensee shall identify, document, and assess information security risks arising from relationships with third parties, including but not limited to customers, franchises, retailers, external service providers, business consultants. temporary employees, outsourcing partners, and cloud service providers particularly where such parties have access to, or are engaged in the processing or management of CIl or related data.",
+      "(2) Licensee shall develop and enforce formal agreements or contracts with all relevant external parties, incorporating mandatory information security provisions that safeguard the confidentiality, integrity, and availability of information systems and data, in conformity with these Regulations.",
+      "(3) Licensee shall ensure that all external service providers, contractors, and vendors execute formal Non-Disclosure Agreements (NDAs) prior to obtaining access to any sensitive information, systems, or facilities associated with the Licensee's operations.",
+      "(4) External service providers shall be held contractually accountable for any security breaches, data loss, or service disruptions resulting from deficiencies in their supply chain or failure to adopt adequate controls. Such contractual agreements must explicitly stipulate the responsibilities, obligations, and associated liabilities of the third party.",
+      "(5) Each external service provider shall implement and maintain security controls relevant to the nature and sensitivity of the services rendered. Such controls shall align with applicable industry best practices and prevailing regulatory requirements.",
+      "(6) Licensee shall monitor, review, and audit on a regular basis the services and related deliverables provided by external parties, to ensure continued compliance with contractual and regulatory obligations.",
+      "(7) Vendor and Supply Chain Security.—Each Licensee shall: —",
+      ">(a) Ensure that all equipment, software, and services procured from third parties comply with these Regulations and any security requirements issued by the Authority: and",
+      ">(b) Conduct due diligence and risk assessments of vendors, including foreign equipment suppliers, prior to procurement or deployment of telecom infrastructure: 3809(25)",
+      "(8) The Authority reserves the right to restrict or prohibit the procurement or use of any equipment, software, or service on national security grounds.",
+      "(9) The Authority may issue directives from time to time prescribing minimum security standards and protocols to be adopted by the Licensees."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter V — Incident Management",
+   "sections": [
+    {
+     "no": "22",
+     "title": "Incident Management Planning",
+     "page": 25,
+     "text": [
+      "(1) Each Licensee shall develop, approve, disseminate, and maintain documented Incident Management Policy and Procedures covering the detection, reporting, handling. mitigation, and recovery of information security incidents. Such policy shall include a requirement to report all Critical and High severity incidents to the Authority through nTSOC/nTCERT.",
+      "(2) Each Licensee shall define and implement a structured Incident Management Procedure, which shall include, but not limited to:",
+      ">(a) Assessing and categorizing incidents based on severity and potential impact, together with defined response and resolution timelines:",
+      ">(b) Classifying incidents into Critical, High. Medium, and Low categories;",
+      ">(c) Appointing qualified and, where applicable, industry-certified incident responders:",
+      ">(d) Reporting of Critical and High severity incidents to the Authority through the nTSOC/nTCERT; and",
+      ">(e) Maintaining detailed records of all incidents, including timelines of actions taken, evidence preserved, and remediation performed.",
+      "(3) Each Licensee shall establish and maintain a competent Incident Response Team (IRT) responsible for managing information security incidents. The IRT shall:",
+      ">(a) Possess adequate knowledge, expertise, and training in incident handling processes;",
+      ">(b) Develop and periodically update incident management plans and response procedures; 3809(26)",
+      ">(c) Promptly investigate reported incidents and determine their root cause.",
+      ">(d) Communicate incident reports, action plans, and status updates to relevant internal and external stakeholders;",
+      ">(e) Ensure proper preservation, protection, and chain-of-custody of digital and physical evidence collected during incident investigations; and",
+      ">(f) Record and incorporate lessons learned, including the identification of process gaps and improvement measures, into future incident response procedures.",
+      "(4) Each Licensee shall ensure that all IRT members receive specialized training, professional certification, periodic awareness sessions, and continuous professional development necessary for the effective handling of information security incidents.",
+      "(5) Each Licensee shall develop, maintain, and periodically execute test procedures, simulations, or tabletop exercises to verify the effectiveness of its incident management processes. Post-testing analysis shall be documented, and additional security controls shall be identified and implemented to prevent recurrence of similar incidents."
+     ]
+    },
+    {
+     "no": "23",
+     "title": "Information Security Incident Reporting and Escalation",
+     "page": 26,
+     "text": [
+      "(1) Each Licensee shall establish, implement, and maintain a documented Incident Reporting and Escalation Procedure to ensure the timely notification and escalation of Critical and High severity information security incidents to the Authority in accordance with applicable Regulations.",
+      "(2) All employees, contractors, external party service providers, or other authorized users who access or process the Licensee's information, whether IT or non-lT, shall be under a mandatory obligation to promptly report any observed, detected, or suspected information security incident, breach, or system weakness to the designated Incident Response Team (IRT) / Information Security Team.",
+      "(3) All Critical and High severity incidents or data breaches that materially affect the confidentiality, integrity, or availability of assets, information systems, information services or customer data shall be reported to the Authority within twenty-four (24) hours of detection, via the nTSOC, nTCERT, and official electronic communication channels (e.g., designated PTA email). PART I! 3809(27)",
+      "(4) Licensees shall ensure that preliminary notification contains sufficient information to enable the Authority and nCERT to assess the potential scale, impact, and urgency of the incident.",
+      "(5) Further to the preliminary report, the Licensee shall submit a comprehensive incident report to the Authority (through nTCERT) within five (5) working days of the initial notification. Such report shall, at a minimum, include:",
+      ">(a) Description and categorization of the incident;",
+      ">(b) Root cause analysis;",
+      ">(c) Categories and volume of data, services, or systems affected:",
+      ">(d) Immediate containment and remedial measures undertaken;",
+      ">(e) Potential impact on subscribers, other related organizations, or national security: and",
+      ">(f) Measures planned or implemented to prevent recurrence.",
+      "(6) In the event of a security incident or data breach, the Licensee shall make available without undue delay all relevant data, system logs, traffic records, and related information required by the Authority and/or nCERT te support investigation, containment, and recovery efforts. The Licensee shall ensure that evidence is preserved in accordance with recognized forensic standards and chain-of-custody requirements as per applicable requirements.",
+      "(7) The Authority, through nCERT or its designated representatives or its certified third party audit firms, may conduct remote or on-site evaluations. inspections, or forensic investigations at the Licensce's premises or data centers to verify the nature, impact, and handling of reported incidents. Licensees shall provide full cooperation, access, and support during such regulatory oversight activities.",
+      "(8) Where failure on the part of the Licensee to report a security incident or data breach within the prescribed timeline as set forth under regulation 23 above, the submission of incomplete, inaccurate, or misleading information, or failure to submit a comprehensive incident report in accordance with these regulatory requirements, shall be consider grave non-compliance of these Regulations."
+     ]
+    },
+    {
+     "no": "24",
+     "title": "Evidence Gathering Process",
+     "page": 27,
+     "text": [
+      "(1) Each Licensee shall define and implement a process to identify, collect, retain and preserve all evidences related to information security incidents. Each Licensee shall develop, approve, disseminate, and maintain a documented Evidence Gathering and Preservation Procedure that governs the identification, collection, retention, handling, storage, and preservation of evidence relating to information security incidents or data breaches.",
+      "(2) The process shall extend to digital, physical, and documentary evidence, including but not limited to:",
+      ">(a) Network logs, system logs, traffic records, and audit trails:",
+      ">(b) Configuration files, access control logs, and authentication records;",
+      ">(c) Removable media, backup devices, and storage systems;",
+      ">(d) Correspondence and communications relevant to the incident; and",
+      ">(e) Forensic images of affected systems, applications, or databases.",
+      "(3) Evidence collection shall only be carried out by authorized and trained personnel within the Licensee's Information Security or Incident Response Team, duly designated for such funetion. Licensees shall assign clear accountability for evidence handling, ensuring compliance with confidentiality and integrity requirements.",
+      "(4) All evidences relating to information security incidents shall be securely retained for a period of not less than three (3) years, or such longer period as may be directed by the Authority from time to time.",
+      "(5) Where a Licensee's systems or services are hosted on third-party Data Centers or Cloud Service Providers (laaS, PaaS, SaaS), the Licensee shall ensure through contractual and technical arrangements that such providers comply with these Regulations, including evidence preservation, retention, and secure handover to the Licensee or as deemed by the Authority."
+     ]
+    },
+    {
+     "no": "25",
+     "title": "Information Security Incidents and Threat Intelligence",
+     "page": 28,
+     "text": [
+      "Repository — (1) Each Licensee shall establish, maintain, and regularly update a centralized repository for the recording and management of all information security incidents, whether IT or non-IT in nature. The repository shall include, at a minimum:",
+      "(a) Classification and type of incident;",
+      "(b) Date and time of detection, reporting, response, and resolution; 3809(29)",
+      "(c) Impact assessment on systems, services, or data;",
+      "(d) Corrective and preventive measures taken; and",
+      "(e) A post-incident analysis report, including root cause and lessons learned",
+      ">(2) Each Licensee shall develop and maintain a threat intelligence repository to collect, analyze, and disseminate intelligence regarding cybersecurity incidents, attack patterns, vulnerabilities, and emerging threats. This repository shall be continuously updated from multiple internal and external sources, including but not limited to:",
+      "(a) Commercial and/or open-source threat intelligence feeds;",
+      "(b) Government entities and sectoral CERTs; and",
+      "(c) Collaborative industry information-sharing forums and associations.",
+      ">(3) Each Licensee shall ensure timely submission of relevant threat intelligence reports, incident trends, and vulnerability information to the Authority through nTCERT in the format and frequency as may be prescribed by the Authority."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter VI — Access Control",
+   "sections": [
+    {
+     "no": "26",
+     "title": "Access Control Management Policy/ Procedure",
+     "page": 29,
+     "text": [
+      "(1) Each Licensee shall develop, approve, disseminate, and periodically review an Access Control Policy that establishes the principles, objectives, and requirements governing access to all organizational information systems, networks, data, and physical or logical resources. The policy shall be based on the principle of least privilege and zero-trust architecture, ensuring that access is granted strictly on a \"need-to-know/ need-to-use and least privilege basis.",
+      "(2) Each Licensee shall develop, implement, disseminate, and maintain detailed Access Control Procedures providing technical and opcrational guidance including but not limited to authentication and authorization processes, prescribe approval, review, and revocation mechanisms for user acecss rights in accordance with access control policy.",
+      "(3) Each Licensee shall establish and maintain a secure, centralized repository containing records of all access control configurations, authorizations, changes, and approvals. 3809(30) [PART Il"
+     ]
+    },
+    {
+     "no": "27",
+     "title": "Logical Access Control",
+     "page": 30,
+     "text": [
+      "(1) User Access Control.— Each Licensee shall, at a minimum:",
+      ">(a) Define, document, and implement formal procedures for user registration, de-registration, modification, disabling, and removal of access privileges, including role changes and terminations;",
+      ">(b) Establish and enforce a standardized, organization-wide user identification (User ID) convention to ensure consistency and accountability:",
+      ">(c) Assign each user a unique User ID for business purposes only, ensuring shared or generic IDs are prohibited;",
+      ">(d) Implement robust authentication mechanisms (including multifactor authentication where applicable) to validate user identities for both on-site and remote access:",
+      ">(c) Develop, approve, disseminate, and enforce an Authentication and Password Management Policy, which shall specify: i. Secure credential allocation procedures: ii. User responsibilities in safeguarding credentials; ili. Complexity, rotation, and expiry requirements for passwords/ keys; and iv. Restrictions on password reuse or sharing",
+      ">(f) Categorize users requiring elevated or special access privileges and ensure that: i. Access is supported by a valid and approved authorization; ii. Access rights are linked to defined business functions and intended system usage; ill. Additional attributes (e.g., clearance level, role, or necessity) are verified; iv. Privileged accounts are used strictly for their intended purpose, protected by additional authentication mechanisms; and v. Detail record of privileged user accounts is maintained PART I! 3809(31)",
+      ">(g) Maintain comprehensive and up-to-date records of all user and external-party access rights, with continuous monitoring of such rights to detect anomalies or misuse;",
+      ">(h) Restrict and minimize the number of special high privileged accounts:",
+      ">(i) Implement independent security monitoring and logging controls for all privileged accounts, ensuring that privileged user activities are continuously logged, regularly reviewed. and subject to periodic audit; G) Define and implement a proper process for creating temporary accounts and employ automated temporary accounts termination:",
+      ">(k) Establish and enforce a formal process for the creation of temporary accounts, ensuring that: i. Automated controls terminate such accounts upon expiry; and ii. Temporary access is time-bound and purpose-specific.",
+      "(1) Allocate access privileges strictly based on contextual risk assessments, incorporating least-privilege enforcement, segregation of duties, and zero-trust verification mechanisms to prevent assumed trust; and",
+      ">(m) Implement a periodic review and re-authorization process for all user and external party access rights, with review frequency defined by organizational risk assessment, and revoke or adjust rights where unjustified.",
+      "(2) Network Access Control.— Each Licensee shall:",
+      ">(a) Develop, approve, disseminate, and maintain a Network Access Control (NAC) Procedure, which shall: i. Define accessible networks and network services within the organization; ii. Establish a formal authorization process for granting, modifying, or revoking access to network resources; ili. Specify roles and responsibilities for network access authorization and monitoring; and 3809(32) iv. Review at least annually, or earlier if require, to ensure continuing adequacy.",
+      ">(b) Establish and enforce documented procedures for: i. Authorizing, activating, modifying, and terminating all network connections, including those used by employees, contractors, vendors, and external parties; ii. Ensuring that unauthorized or orphaned connections are promptly identified and terminated; and iii. Maintaining a centralized record/log of all active and historical network connections.",
+      ">(c) Implement appropriate technical tools and mechanisms (e.g., Network Access Control systems, endpoint security, or equivalent solutions) to: i. Detect, identify, and authenticate devices seeking to connect to the organization's network; ii. Restrict or quarantine non-compliant or unauthorized devices; and iii. Enforce multi-factor authentication (MFA), where applicable.",
+      ">(d) Establish and enforce controls to: i. Manage and restrict access to configuration ports of all network devices and equipment: ii. Ensure that such ports are disabled by default unless required for operational purposes; and iii. Monitor and log all access to configuration ports, subject to periodic audit.",
+      ">(e) Implement segregation controls to separate and protect different network environments, including but not limited to: i. Internal enterprise networks; ii. External/public-facing networks; iii. Wireless networks; PARTIE 2809(33) iv. Voice-over-IP (VolP) and IP telephony networks: and V. Data center or cloud-based environments. (f Network segregation shall be achieved through firewalls. VLANs, access control lists, and Zero Trust Network Access or other equivalent mechanisms.",
+      ">(g) Implement and maintain security and operational controls for all network connections outside the organization's direct control. including interconnections with cloud providers, data centers, partners, or international networks. Such controls shall include, at a minimum: i. Strong encryption (e.g., TLS. IPsec, VPNs); ii. Continuous monitoring of data flows; ili. Explicit contractual requirements with third parties on network security; and iv. Periodic security assessments and penetration testing of external connectivity.",
+      "(3) Operating System (OS) Access Control.— Each Licensee shall:",
+      ">(a) Implement and maintain robust OS access controls to ensure the confidentiality, integrity, and availability of information systems, in accordance with the principle of least privilege and the Zero Trust security model;",
+      ">(b) Enforce organization-wide authentication mechanisms, incorporating multi-factor authentication (MFA), where feasible, especially for privileged and remote access. Each user shall be assigned a unique user identifier (User ID), and appropriate authentication mechanisms shall be applied to verify identity prior to granting OS access;",
+      ">(c) Ensure that use of generic or shared user IDs shall be strictly prohibited;",
+      ">(d) Access and Session Management shall include but not limited to: All OS access shall be managed and controlled through secure log-on processes, incorporating authentication controls commensurate with the sensitivity of the system: 3809(34) il. Session time-out controls shall be configured to automatically log off or lock inactive sessions after a pre-defined period; 111. Account lock-out policies shall be enforced to prevent brute force or repeated unauthorized access attempts; and Restricted connection times for critical information systems and applications, in accordance with business and security requirements.",
+      "(4) Applications Access Control.— Each Licensee shall ensure that:",
+      ">(a) Access to applications is granted strictly on the basis of job responsibilities, business necessity, and documented approval under the Licensee's access control policy and procedures:",
+      ">(b) Applications must enforce role-based or attribute-based access controls (RBAC/ABAC) to prevent unauthorized use or privilege escalation;",
+      ">(c) All requests for access, modification, or revocation be formally documented, approved, and recorded",
+      ">(d) Critical information systems and applications, including those supporting CIl, shall be subject to physical and/or logical segregation, ensuring isolation from non-critical environments; and",
+      ">(e) Licensees shall implement segregated development, testing, and production environments to reduce the risk of unauthorized changes or accidental disruption.",
+      "(5) Remote Access Security.— Each Licensee shall:",
+      ">(a) Develop, disseminate, and periodically update a Remote Access Security Policy, covering both remote working and remote system connectivity:",
+      ">(b) Ensure that policy is supplemented with detailed Standard Operating Procedures (SOPs) specifying secure connectivity mechanisms (including but not limited to Virtual Private Networks), the permissible use of personal devices (BYOD), secure communications standards, and user responsibilities;",
+      ">(c) Restrict remote access to authorized and registered devices only. All remote users be authenticated using robust mechanisms, 3809(35) including MFA and prohibit unauthorized, chained, or nested VPN connections unless explicitly approved by the CISO with recorded justification;",
+      ">(d) Enforce geo-fencing controls (IP-based or GPS, where technically feasible), with all remote access sessions logged, preserved, and protected for a minimum period of one (I) year, to support incident investigations, regulatory inspections, and forensic analysis:",
+      ">(e) Context-aware whitelisting mechanisms be implemented, including but not limited to: i. Permitted time windows for remote access; ii. Mandatory use of authorized devices only: iii. Enforeement of MFA; and iv. Deployment of anomaly detection and behavioral analytics to flag and block unusual access patterns.",
+      ">(t) Ensure that adequate security controls are implemented on the VPN clients, such as authentication, encryption, anti-virus software, personal firewalls, session timeout, and content filtering etc;",
+      ">(g) Ensure that VPN clients and remote access software incorporate end-to-end encryption, session time-out controls, antivirus protection, personal firewalls, and content filtering mechanisms;",
+      ">(h) Ensure that remote users are provided access strictly limited to those services and systems for which they are explicitly authorized; and",
+      ">(i) Ensure that all remote access connections, including administrative or privileged sessions, are continuously monitored, logged, and subject to periodic independent review and audit.",
+      "(6) Mobile Computing.— Each Licensee shall:",
+      ">(a) Develop, disseminate, and periodically review a Mobile Computing Security Policy, covering the acceptable and secure use of mobile devices, laptops, tablets, smartphones, and related communication facilities. The Policy shall extend to all categories of users, including employees, contractors, and external party users, and 3809(36) [PART H shall clearly prescribe restrictions, obligations, and penalties for misuse:",
+      ">(b) Implement adequate technical and organizational measures to secure mobile computing facilities, including but not limited to: i. Mandatory encryption of sensitive and confidential information stored or transmitted via portable devices; i. Secure handling, custody, and physical protection of mobile and portable devices: ili. Implementation of remote disabling, wiping, or lockout mechanisms in the event of device loss, theft, or compromise; iv. Establishment of secure and reliable data backup procedures for portable devices; and v. Restriction on the use of devices strictly to authorized users, subject to implementation of robust authentication and security controls.",
+      ">(c) Incorporate the aspect of BYOD in Mobile Computing Security Policy to regulate the use of personally owned devices for official purposes. This shall include, at minimum: i. Security requirements for devices connecting to the organizational network or inforination systems; ii. Rules governing storage, access, and processing of organizational data on personal devices; ili. Measures to address the loss, theft, or compromise of BYOD devices; and iv. Provisions for device registration, authorization, and periodic compliance checks.",
+      "(7) . Wireless Access Management.— Each Licensee shall:",
+      ">(a) Develop, disseminate, implement, and periodically review a Wireless Network Access Policy governing the secure deployment, configuration, and use of wireless access technologies within the organization. The Policy shall explicitly define authorization requirements, user responsibilities, technical safeguards, and prohibitions against unauthorized or insecure wireless access; 3809(37)",
+      ">(b) Ensure that no wireless connection to the Licensee's information systems, network, or services is established without formal prior authorization by the designated authority within the organization;",
+      ">(c) Implement robust authentication mechanisms (including Multi- Factor Authentication where applicable) for validating user identity prior to granting wireless access;",
+      ">(d) Ensure that wireless access privileges are restricted to the minimum level necessary, based on job responsibilities and business justification, in accordance with the Licensee's Aceess Control Policy; and",
+      ">(e) Establish continuous monitoring of wireless connections, maintain comprehensive logs of access and activity, and subject such logs to periodic review and independent audit to detect. investigate, and mitigate unauthorized or anomalous access attempts."
+     ]
+    },
+    {
+     "no": "28",
+     "title": "Physical Access Controls",
+     "page": 37,
+     "text": [
+      "(1) Physical Access Control Policy and Procedure.— Each Licensee shall:",
+      ">(a) Develop, disseminate. implement, and periodically review a Physical Access Control Policy addressing the organization's requirements for securing all facilities, including but not limited to buildings, offices, rooms, data centers, and other critical arcas housing information processing resources;",
+      ">(b) Ensure that policy shall be supplemented by a detailed Physical Access Control Procedure, prescribing the technical, administrative, and operational safeguards to be implemented, including authorization process, access cards based on job role, biometries, CCTV, and monitoring systems etc;",
+      ">(c) Ensure that no person shall be granted physical access to a facility containing information processing resources without formal authorization from the designated approving authority. Such authorization shall be role-based, documented, and periodically reviewed:",
+      ">(d) Classify its physical facilities into security zones, at a minimum including: i. Green Zone: - such as general office space with limited security restrictions; 3809(38) il. Orange Zone: - secure working areas (including offices), containing sensitive organizational assets; and iii. Red Zone - Restricted and highly secured areas housing mission-critical assets such as data centers, core network rooms, and security operation facilities etc.",
+      ">(e) Implement graduated access control measures proportionate to the criticality of each zone, including but not limited to escort requirements, biometric verification. surveillance, and logging of all access to Red Zones; and",
+      ">(f) Establish mechanisms for continuous monitoring of physical access, maintain detailed logs of all entry and exit activities in Orange and Red Zones, and subject such logs to periodic review and audit.",
+      "(2) Physical Security Controls.— Each Licensee shall:",
+      ">(a) Establish and enforce appropriate physical security controls at all entry and exit points of its facilities, ensuring that access is restricted to duly authorized personnel only;",
+      ">(b) Implement verification mechanisms to ensure that only employees and external parties with documented authorization may enter sensitive or restricted areas, including information processing facilities, data centers, switching rooms, and other critical premises:",
+      ">(c) Continuously monitor and control physical access to sensitive premises through automated or manual means, including the use of security guards, electronic access systems, or equivalent measures;",
+      ">(d) Safeguard all physical access mechanisms, including but not limited to keys, access cards, and biometric devices, against unauthorized use, duplication, or tampering. An up-to-date inventory of all physical access devices shall be maintained and periodically reconciled with issued authorizations;",
+      ">(e) Establish a physical logbook and/on electronic audit trail for all employees, visitors, and contractors accessing secure areas. Such logs shall be reviewed by the designated security authority at least on a monthly basis, or more frequently where required by the criticality of the facility; and",
+      ">(f) Deploy Closed-Cireuit Television (CCTV) systems covering all sensitive areas with zero blind spots, ensuring comprehensive 3809(39) surveillance of employees, visitors, and service providers within the premises. CCTV systems shall be configured to record continuously and be subject to periodic functionality checks. CCTV footage shall be backed up in real time and stored securely for a minimum retention period of thirty (30) days, unless otherwise directed by the Authority from time to time."
+     ]
+    },
+    {
+     "no": "29",
+     "title": "Visitor and Third",
+     "page": 39,
+     "text": [
+      "Party Access Control.- (1) Each Licensee shall ensure that no visitor, contractor, vendor, or external party service provider is granted physical or logical access to organizational facilities, information systems, or data assets without formal prior authorization based strictly on the principle of necessity (\"need-to-know\") and documented approval.",
+      "(2) Establish and maintain comprehensive logs of all logical and physical access granted to visitors or third parties, including the identity of the individual, purpose of access, arcas/systems accessed, entry and exit times, and the name of the authorizing officer and maintain such records for a minimum period of one (1) year, unless otherwise directed by the Authority. Such logs shall be reviewed on a periodic basis and anomalies shall he reported to the ISSC.",
+      "(3) Implement strict security measures to prevent unauthorized entry to sensitive areas, including but not limited to information processing facilities. delivery and loading areas, maintenance entry points, and any other areas vulnerable to unauthorized access.",
+      "(4) Visitors and external service providers shall be continuously escorted and supervised when granted access to classified or restricted areas. including but not limited to Orange Zones and Red Zones, as defined under the Licensee's physical security classification.",
+      "(5) All external parties, contractors, or outsourced personnel granted access to facilities or systems shall be required to comply with the Licensee's Information Security Policy, physical access procedures, and regulatory obligations. Such individuals shall be held liable and accountable for any violations, breaches, or compromises of information security resulting from their access."
+     ]
+    },
+    {
+     "no": "30",
+     "title": "Information and Documents Access Control",
+     "page": 39,
+     "text": [
+      "(I) Each Licensee shall develop, approve, disseminate, implement, and periodically review Document Control Policy that clearly defines classification levels. handling requirements, and retention periods for various categories of information and records. Policy shall be supported by documented procedures and guidelines for the creation, distribution, use, archiving, and retrieval of documents. 3809(40) [PARTH",
+      ">(2) Implement appropriate administrative, technical, and physical security controls to ensure that all critical documents, whether in hard copy or electronic format, including records, files, correspondence, agreements, logs, and regulatory submissions, are protected against loss, damage, unauthorized access, disclosure, modification, or misuse.",
+      ">(3) Maintain a secure archiving and records management system (electronic or physical) ensuring integrity, authenticity, and availability of records throughout their prescribed retention period",
+      ">(4) Establish and enforce procedures for the secure disposal or destruction of documents and records, whether hard copy or electronic, in a manner that prevents unauthorized recovery or reconstruction. Records of disposal, including document type, method of destruction, authorization reference, and responsible officer, shall be maintained for audit and inspection by the Authority as and when required."
+     ]
+    },
+    {
+     "no": "31",
+     "title": "Access Control Audit and Review",
+     "page": 40,
+     "text": [
+      "(1) Each Licensee shall ensure that all information systems, services, applications, and platforms handling critical data incorporate comprehensive audit trail mechanisms. sufficient to record, retain, and reconstruct activities related to user access. authentication, authorization, and administrative actions.",
+      "(2) Maintain complete, accurate, and tamper-proof logs of all logical and physical access to critical systems, databases, network resources, and secure facilities. Logs shall, at a minimum, capture details including user identification, date and time of access, resource accessed, type of activity, success/ failure status, and source of access (IP/MAC/device ID where applicable).",
+      "(3) All logs shall be retained for a minimum of one (1) year or such longer period as may be prescribed by the Authority from time to time.",
+      "(4) Conduet a formal review of logical and physical access control lists at least once biannually or quarterly, or at such intervals as directed by the Authority from time to time."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter VII — Operation, Systems And Communication Management",
+   "sections": [
+    {
+     "no": "32",
+     "title": "Operations Management",
+     "page": 40,
+     "text": [
+      "(1) Technology and Operations Capacity Management.— Each Licensee shall:",
+      ">(a) Develop, approve, disseminate and maintain a documented Capacity Management Policy, setting out the principles, objectives, and procedures for ensuring adequate capacity of information processing systems and technology infrastructure; 3809(41)",
+      ">(b) Anticipate, plan. and provision adequate resources to maintain availability, resilience, and reliability of information systems and related components: and",
+      ">(c) Conduct an annual review and projection of capacity requirements. integrating business growth, user demand, and technological developments, and take corrective or preventive measures where necessary.",
+      "(2) Documentation of Operational Procedures.— Each Licensee shall:",
+      ">(a) Develop maintain, and periodically review Standard Operating Procedures (SOPs) governing the functioning of all information processing systems, including details of inputs, outputs, processes, and interdependencies; Document and maintain an up-to-date Baseline Configuration Manual documenting essential system components, configurations. and interconnections;",
+      ">(c) Develop, document and disseminate cybersecurity standards and guidelines for procurement and development of information systems, applications, and related components, ensuring integration of security-by-design principles; and",
+      ">(d) All operational documentation shall be subject to access restrictions. confidentiality safeguards, and a clearly defined distribution protocol, ensuring availability only to duly authorized personnel",
+      "(3) Change Management.— Each Licensee shall:",
+      ">(a) Develop, approve, disseminate, and enforce a Change Management Policy, assigning clear roles and responsibilities across business, IT. systems operations and security functions;",
+      ">(b) Such policy shall be supplemented with a formal Change and Configuration Management Procedure, prescribing implementation steps, escalation channels, and compliance requirements;",
+      ">(c) Ensure that every proposed change includes, at a minimum: i. A written description of the required change: 3809(42) ii. Documented testing and implementation plans; ili. A formal risk assessment analyzing operational and security impact; iv. Official authorization by designated approving authority, including notice to all relevant stakeholders; and V. A documented rollback/recovery process in the event of unsuccessful or adverse implementation.",
+      "(4) Segregation of Duties.— Each Licensee shall establish and maintain documented controls for segregation of duties, ensuring that no single individual has unilateral authority over critical functions, processes, or assets. thereby mitigating the risk of fraud, error, unauthorized modification, or misuse.",
+      "(5) Separation of Operational Facilities.— Each Licensee shall:",
+      ">(a) Segregate development, testing, and production environments, ensuring that unauthorized or untested changes cannot adversely affect live systems;",
+      ">(b) Allocate and maintain secure computing environments for critical information systems, applying enhanced physical and logical safeguards;",
+      "(6) Information Systems Deployment.— Each Licensee shall:",
+      ">(a) Develop, approve, disseminate and maintain a documented policy and procedure for the acquisition, deployment and upgrade of information systems, mandating baseline security controls prior to acceptance or production deployment; and",
+      ">(b) Ensure that all new or modified systems shall undergo appropriate security testing, including vulnerability assessment and penetration testing, both during development and prior to deployment. Such testing shall be repeated periodically to ensure continued compliance with security requirements."
+     ]
+    },
+    {
+     "no": "33",
+     "title": "Insider Threats and Unauthorized Disclosure of Critical",
+     "page": 42,
+     "text": [
+      "Information (CI).— (1) Insider Threat Management.— Each Licensee shall:",
+      "(a) Establish, implement, and maintain a documented Insider Threat Management Policy to detect, deter, and respond to internal misuse, abuse, or compromise of access privileges that could affect CI or CII. Such program shall include: 3809(43) i. Continuous monitoring of user activity: ii. Deployment of behavior analytics: and ili. Enforcement of predefined thresholds to identify aromalous activities by employees or external parties.",
+      ">(2) Role-based Access Controls.— Each Licensee shall:",
+      "(a) Enforce Role-Based Access Control (RBAC), ensuring that individuals are granted access solely to the data, systems, and resources necessary for the performance of their official duties, in accordance with the access control policy and principle of least privilege: and",
+      "(b) Ensure that all privileged or high-level accounts shall be subject to Privileged Access Management (PAM) or equivalent controls, including session logging, activity monitoring, and periodic access reviews.",
+      ">(3) Unauthorized Disclosure of CI.— Each Licensee shall:",
+      "(a) Treat any unauthorized disclosure, sale, transfer, or misuse of subscriber data or operational Cl, including but not limited to Call! IP Detail Records (C/IP-DRs), location data, Personally Identifiable Information (PIl), or metadata, by internal personnel as a major security breach. Such incidents shall be reported to the Authority immediately upon detection and to the concerned LEA after confirmation;",
+      "(b) Ensure that any employee or external party personnel found engaged in unauthorized access, disclosure, sale, profiling. surveillance, spamming, phishing, data leakage, or any other form of misuse of CI/CIl shall: i. Be subject to internal disciplinary action under the Licensee's policies; and ii. Be reported without any delay to the Authority and the relevant law enforcement agencies (LEA) for prosecution under applicable laws, including data protection laws, cybercrime laws, and other statutory instruments.",
+      ">(4) Whistleblower Protection.— Each Licensee shall establish a Whistleblower Protection Mechanism to encourage internal reporting of suspicious activity, insider threat behavior, or data breaches. Such mechanism shall ensure protection of the whistleblower from retaliation or adverse consequences.",
+      ">(5) Audit and Logging of Data Access. — Each Licensee shall:",
+      "(a) Ensure that all access to Cl repositories, including retrieval, modification, deletion, or export, shall be logged in a tamper-proof, immutable format. Such logs shall be retained for a minimum of one (1) year or such longer period as may be prescribed by the Authority:",
+      "(b) Establish log correlation mechanisms to identify insider threat indicators, including but not limited to: i. Mass or bulk downloads; ii. Off-hours access; i11. Unusual remote or geo-atypical access; and iv. Any attempt to privilege escalation.",
+      ">(6) Background Verification and Security Awareness.— Each Licensees shall:",
+      "(a) Conduct thorough pre-employment and ongoing background verification of employees assigned to sensitive roles, including verification of employment history, criminal records, and other relevant checks;",
+      "(b) Ensure that all employees undergo mandatory security awareness training upon enrollment and at least biannually thercafter, covering: i. Data protection obligations; ii. Insider threat risks; ili. Legal and disciplinary consequences of non-compliance; and iv. Secure handling of sensitive CI",
+      ">(7) External Party Security Obligations.— Each Licensees shall: 3809(45)",
+      "(a) Ensure that all external vendors, contractors, and service providers accessing CII, equipment, or data are contractually bound to comply with the same security obligations imposed on internal personnel: and",
+      "(b) Ensure that access granted to exteral party personnel is limited in scope, monitored in real time, time-bound, and revoked immediately upon completion of assigned tasks or termination of contract and maintain a record of all such extermal party access.",
+      ">(8) Regulatory Oversight and Reporting — Each Licensee shall:",
+      "(a) Prepare and submit an Annual Insider Threat Compliance Report to the Authority, containing: i. Details of detected insider threat incidents: ii. Mitigation and disciplinary actions taken; ill. Outcomes of insider threat monitoring and analytics; and iv. Updates on security training, background verification, and vendor compliance.",
+      "(b) The Authority reserves the right to ask for additional reports, conduct independent audits, or carry out inspections where deemed necessary to ensure compliance."
+     ]
+    },
+    {
+     "no": "34",
+     "title": "Protection Against Malware",
+     "page": 45,
+     "text": [
+      "(1) Each Licensee shall develop. approve, disseminate, implement, and periodically update a Malware Protection Policy prescribing preventive, detective, and recovery measures against malware and related malicious code. applicable across its entire information and telecommunications infrastructure.",
+      "(2) Conduct periodic awareness and training programs for employees, contractors, and other authorized users on the significance of malware protection and adherence to established security protocols.",
+      "(3) Deploy organization-wide technical controls, (systems and software) for malware scanning, detection, removal, and repair te ensure protection of information systems and telecommunication infrastructure.",
+      "(4) Ensure implementation of Endpoint Detection and Response (EDR) or equivalent mechanisms to enable host-level monitoring, attribution, and timely response to malware-related incidents. 3809(46)",
+      "(5) Perform periodic scans of all information systems and ensure realtime scanning of files obtained from external sources at the time of download, access, execution, or transfer.",
+      "(6) Automate the anti-virus/anti-malware software configurations, updates and operations among all users and employees.",
+      "(7) Establish and maintain reliable channels for receiving, analyzing, and disseminating timely intelligence on newly identified malware threats. vulnerabilities, and remediation techniques.",
+      "(8) Develop and implement proper continuity and recovery plans/ procedures to recover from malware attacks."
+     ]
+    },
+    {
+     "no": "35",
+     "title": "Network Security",
+     "page": 46,
+     "text": [
+      "(1) Each Licensee shall develop, approve, implement, and maintain a Network Security Policy that includes documented processes for managing and controlling network. critical business information systems, and external networks or information systems including responsibilities. baseline security controls and escalation protocols.",
+      "(2) Ensure clock synchronization across all networking devices with a trusted reference source (e.g., Coordinated Universal Time - UTC), in accordance with Telecommunication System Clock Time and Data Synchronization Regulations, 2010 and shall continuously monitor synchronization accuracy to facilitate forensic investigations and incident response.",
+      "(3) Implement adequate security controls to ensure the confidentiality, integrity, and availability of information in transit within internal networks and across external connections, and to prevent unauthorized interception, modification, or disclosure of such data.",
+      "(4) Network connections associated with inactive communication sessions shall be terminated automatically after a defined period of inactivity, as specified in the Licensee's security policy.",
+      "(5) Deploy appropriate safeguards, including state-of-the-art antidistributed denial of service (DDoS) solutions, to ensure high levels of network and service availability and to mitigate risks of service disruption.",
+      "(6) Monitor inbound and outbound traffic, ensuring that all traffic passes through secure web-content filters that protect against phishing, malware, and access to known malicious domains.",
+      "(7) Outbound communication shall be monitored for unauthorized encrypted data exfiltration, anomalous traffic patterns, and potential leakage of PART HI] 3809(47) Personally Identifiable Information (PID. Any suspected malicious traffic shall be quarantined or blocked without undue delay.",
+      "(8) All network devices shall be configured under a \"deny-all, permitby-exception\" policy. Licensees shall, at a minimum. implement Next Generation Firewalls and SS Firewall where applicable) to secure interconnections. All changes to configurations must be logged in accordance with the Licensce's Change Management Policy.",
+      "(9) Implement Domain Name System Security (DNSSE) for all authoritative DNS zones to prevent spoofing and ensure authenticity of DNS responses. DNSSEC performance statistics, including signed zone coverage and validation success rates, shall be monitored and anomalies promptly reported to the Authority.",
+      "(10) All local internet traffic shall be routed through local Internet Exchange Points (IXPs) to reduce latency and security risks. Routing policies shall prioritize IXPs for local traffic exchange.",
+      "(11) A minimum of 40% of total network traffic must utilize the IPv6 protocol to ensure compatibility and enhance security within the year of issuance of these Regulations. Operators are required to increase it by a minimum of 10% cach following years.",
+      "(12) Submit biannual reports to the Authority detailing:",
+      ">(a) The current percentage of IPv6 traffic;",
+      ">(b) Challenges encountered; and",
+      ">(c) Remedial measures adopted to ensure progressive compliance.",
+      "(13) Implement Resource Public Key Infrastructure (RPKI) to secure IP address space and prevent route hijacking by authenticating Border Gateway Protocol (BGP) announcements.",
+      "(14) Enforce BP route filtering, prefix-list validation, anc session monitoring to prevent route leaks, hijacks, and other routing anomalies.",
+      "(15) Maintain updated documentation of all network devices, interconnections, and IP configurations. Access to such documentation shall be strictly controlled and protected against unauthorized access.",
+      "(16) Apply robust logging and monitoring procedures to record all network security activities, ensuring logs are tamper-proof and retained for a minimum of one (1) year or as directed by the Authority. 3809(48)",
+      "(17) Define minimum security and compliance requirements, including service levels, for all outsourced or managed network/security services, and shall incorporate these obligations into contractual agreements with external parties.",
+      "(18) Ensure ongoing monitoring of users, devices, and traffic on its network, with particular focus on threats, malware, and anomalous activity, to strengthen its security posture and prevent data breaches."
+     ]
+    },
+    {
+     "no": "36",
+     "title": "Information Exchange Management",
+     "page": 48,
+     "text": [
+      "(1) Each Licensee shall develop, approve, disseminate, and maintain a documented Information Exchange Policy and associated procedures governing the exchange of information:",
+      ">(a) Internally within the organization; and",
+      ">(b) Externally with external parties. covering all modes of communication and incorporating security requirements commensurate with the classification and criticality of the information being exchanged.",
+      "(2) Where information is exchanged with external parties, the Licensee shall enter into formal written agreements which shall:",
+      ">(a) Specily confidentiality, integrity, and availability obligations;",
+      ">(b) Define non-disclosure, liability, and data protection requirements:",
+      ">(c) Allocate responsibilities for safeguarding exchanged information; and",
+      ">(d) Include provisions on breach notification, reporting, and remedies for unauthorized disclosure or misuse.",
+      "(3) Apply adequate security controls to ensure safe information exchange specifically while exchanging information through physical media such as labeling and liability, etc.",
+      "(4) Licensees shall implement adequate technical, physical, and administrative controls to ensure the secure exchange of information, including but not limited to:",
+      ">(a) Encryption of information transmissions;",
+      ">(b) Secure labeling and handling requirements for physical media; PART Il] 3809(49)",
+      ">(c) Liability allocation and chain-of-custody documentation: and",
+      ">(d) Retention and secure disposal procedures for exchanged information."
+     ]
+    },
+    {
+     "no": "37",
+     "title": "Electronic/Information Messaging/ Emails",
+     "page": 49,
+     "text": [
+      "(I) Each Licensee shall develop, approve, disseminate and maintain an Blectronic/Information Messaging/Email Policy. Such policy shall include:",
+      ">(a) Outline the permissible and prohibited uses of such systems.",
+      ">(b) Define roles and responsibilities of users and administrators.",
+      ">(c) Highlight risks associated with electronic / information communications. including but not limited to phishing. malware. spoofing, and unauthorized disclosure;",
+      ">(d) Archival and Retention aspects: i. Specify minimum and maximum retention periods; 11. Ensure compliance with statutory and regulatory requirements: ili. Maintain secure, tamper-proof archives; and iv. Provide for lawful retrieval, disclosure, and destruction procedures.",
+      ">(c) Mandate compliance with these Regulations and the directives of the Authority.",
+      ">>(2) Implement appropriate technical and organizational measures to ensure the confidentiality, integrity, and availability of electronic/information messaging and emails, including encryption in transit and at rest. secure transmission protocols, and redundancy mechanisms.",
+      ">>(3) Implement and enforce a mechanism requiring that all outgoing electronic/information messages/emails be automatically appended with a mandatory legal disclaimer, approved by the Licensee's legal or compliance function, addressing confidentiality, liability, and non-binding communications where applicable.",
+      ">>(4) Deploy advanced authentication mechanisms, including but not limited to multi-factor authentication (MFA), for secure access to email and messaging systems from public, untrusted, or external networks, and shall ensure the use of valid encryption certificates (e.g. TLS/SSL) for all associated domains.",
+      ">>(5) Deploy and continuously update advanced email security controls. including but not limited to:",
+      ">(a) Email Security Gateways;",
+      ">(b) Anti-Malware and Anti-Phishing filters;",
+      ">(c) Sender Policy Framework (SPF):",
+      ">(d) Domain Keys Identified Mail (DKIM):",
+      ">(e) Domain-based Message Authentication, Reporting and Conformance (DMARC);",
+      ">(f) Secure/Multipurpose Internet Mail Extensions (S/MIME);",
+      ">(g) Transport Layer Security (TLS); and",
+      ">(h) Data Loss Prevention (DLP) mechanisms.",
+      ">>(6) Implement non-repudiation mechanisms utilizing advanced encryption technologies, including but not limited to digital signatures, certificate-based identity verification, and audit trails, ensuring that the origin, integrity, and receipt of such communications cannot be denied."
+     ]
+    },
+    {
+     "no": "38",
+     "title": "Storage Media Management",
+     "page": 50,
+     "text": [
+      "(1) Each Licensee shall develop, approve, implement, and maintain a documented Storage Media Management Policy governing the lifecycle of all physical and electronic media containing information, including but not limited to: hard drives, portable storage devices, optical media, magnetic tapes, cloud-based storage, and any other removable or fixed storage medium.",
+      "(2) Licensee shall ensure that:",
+      ">(a) All storage media are protected against unauthorized access, alteration, loss, theft, or destruction;",
+      ">(b) Encryption and access control measures are applied to sensitive and critical information stored on media;",
+      ">(c) Handling, transportation, and transfer of media are conducted in a controlled and secure manner, with logs maintained; and",
+      ">(d) Media containing classified, critical, or personally identifiable information (PIl) are subject to heightened safeguards consistent with these Regulations and as directed by the Authority. 3809(5L)"
+     ]
+    },
+    {
+     "no": "39",
+     "title": "Monitoring and Logs Management",
+     "page": 51,
+     "text": [
+      "(1) Each Licensee shall enable and maintain audit logs for all information processing systems and applications. Such logs shall be subject to periodic review, and ensure that appropriate retention. integrity, and protection measures are applied in order to prevent loss, corruption, or unauthorized access. systems and application in rec manioring equiremental for al information business impact.",
+      "(3) Enable and maintain fault logging for all systems, including but not limited to networks, applications, servers, and databases, to capture and address system errors, failures, and anomalies.",
+      "(4) Deploy automated monitoring mechanisms, including but not limited to a Security Information and Event Management (SIEM) system. to detect and respond to unauthorized or malicious activities, connections, devices, and software, and to enable the initiation of appropriate preventive or cerrective actions.",
+      "(5) Ensure that event logs covering user activities, system exceptions, operational faults, and cybersecurity incidents are generated, securely stored, and subject to regular review for timely detection and mitigation of security risks.",
+      "(6) Implement a comprehensive set of customized SIEM use cases to enable proactive detection, correlation, and response to security threats affecting telecommunication and critical information infrastructure.",
+      "(7) SIEM use cases mandated under sub-regulation (6) shall, at a minimum, cover the following categories of threats:",
+      ">(a) Breaches of Personally Identifiable Information (PIT):",
+      ">(b) Malware and ransomware;",
+      ">(c) Distributed Denial of Service (DDoS) attacks;",
+      ">(d) Insider threats;",
+      ">(e) Privilege escalation;",
+      ">(f) Unauthorized remote access;",
+      ">(g) Brute-force attacks; 3809(52)",
+      ">(h) Suspicious file activity:",
+      "(1) Data extiltration; ) Web application attacks;",
+      ">(k) Abnormal network behavior;",
+      ">(l) System misconfigurations;",
+      ">(m) Violations of security policies;",
+      ">(n) Signaling System attacks (SS7, Diameter, NGMS core etc.) ;",
+      "(0) Sabotage and vandalism (Cutting fiber optics cables, damaging cell towers or datacenters);",
+      ">(p) Events from third-party and cloud systems; and",
+      "(9) Other evolving or emerging threats, including those identified through recognized threat intelligence feeds.",
+      "(8) Ensure that logs from all system levels including but not limited to networks, applications, servers, and databases etc. are aggregated, correlated, and analyzed in order to identify attack methods, vectors, and potential targets.",
+      "(9) Ensure that logging systems and log files are protected against unauthorized alteration, deletion, renaming, or manipulation of log contents, including dates and timestamps.",
+      "(10) All logging information shall be maintained for a minimum retention period of one (1) year, or as directed by the Authority from time to time. (I1) All information processing systems and applications shall implement time synchronization with an authoritative and accurate source, such as Coordinated Universal Time (UTC), in accordance with Telecommunication System Clock Time and Data Synchronization Regulations, 2010 to ensure the consistency and reliability of audit trails and forensic investigations."
+     ]
+    },
+    {
+     "no": "40",
+     "title": "SIEM Integration with National Telecom SOC (nTSOC)",
+     "page": 52,
+     "text": [
+      "(1) Each Licensee shall ensure the integration of its Security Information and Event Management (SIEM) solution with the National Telecom Security Operations Center (*ITSOC\"). All critical and high severity alerts shall be transmitted to nTSOC in real-time, without undue delay. 3809(53)",
+      "(2) For the purposes of sub-regulation (I), \"critical and high severity alerts\" shall include, but not be limited to, the following events:",
+      ">(a) Intrusion events;",
+      ">(b) Malware detection, including zero-day vulnerabilities (e.g., Log4Shell);",
+      ">(c) Virtual Private Network (VPN) access originating outside Pakistan:",
+      ">(d) Virus/Trojan detections that were not automatically blocked:",
+      ">(e) Brute-force login attempts;",
+      ">(f) Phishing attempts:",
+      ">(g) Off-hours login attempts;",
+      ">(h) Access attempts from prohibited or disallowed geolocations;",
+      ">(i) Unplanned server shutdowns or reboots; () SIEM integration status changes:",
+      ">(k) Login attempts using administrative or root credentials on production nodes;",
+      "(1) Creation, deletion, or modification of privileged user groups:",
+      ">(m) Peer-to-peer (P2P) traffic;",
+      ">(n) Unusual or unauthorized data transfers to external domains:",
+      ">(o) Transfer or attempted transfer of Personally Identifiable Information (PII) to external domains;",
+      ">(p) Signaling System attacks (SS7, Diameter, NGMS core ctc.) :",
+      ">(q) Sabotage and vandalism (cutting fiber optics cables, damaging cell towers or datacenters):",
+      ">(r) Copying or attempted copying of PIl to external storage devices;",
+      ">(s) Detection of suspicious or malicious attachments; 3809(54)",
+      "(1) Login failures on databases or PIl repositories:",
+      ">(u) Unauthorized account privilege changes; and",
+      ">>(V) . Direct access to deployed applications without use of a designated jump server",
+      "(3) Ensure that alerts (Critical & High) generated by all deployed security systems, including but not limited to Data Loss Prevention (DLP) solutions. Endpoint Detection and Response (EDR), firewalls, intrusion detection/prevention systems, and anti-DDoS solutions, are forwarded to nTSOC through either direct integration or an approved forwarding mechanism.",
+      "(4) Where planned maintenance activities may affect the availability of alerts, log visibility, or security monitering, the Licensee shall notify nTSOC at least twenty-four (24) hours in advance. Such notification shall include a detailed maintenance plan, estimated downtime, and proposed mitigation measures. All planned maintenance shall, to the extent practicable, be scheduled during offpeak hours.",
+      "(5) . Any unplanned technical outage impacting SIEM-to-nTSOC integration, or the Licensee's ability to generate or forward alerts, shall be reported to nTSOC immediately upon discovery. together with details of the incident and the expected resolution timeline.",
+      "(6) Conduct periodic reviews and technical assessments (Weekly) of its SIEM-to-nTSOC integration, to verify the accuracy of log forwarding, in order to ensure continued effectiveness and compliance.",
+      "(7) nTSOC shall have the right, at its discretion, to perform compliance checks on Licensees. Such checks may require the inclusion of additional use cases, as determined by nTSOC, and submission of evidence confirming:",
+      ">(a) - The active implementation of required use cases;",
+      ">(b) Visibility of relevant security logs; and",
+      ">(c) The timely forwarding of critical alerts.",
+      "(8) Ensure the integrity, confidentiality, and preservation of all logs and alert data forwarded to nTSOC. Such data shall be retained for a minimum period of twelve (12) months, or as directed by the Authority from time to time.",
+      "(9) All data transmissions between a Licensee's SIEM solution and nTSOC shall be conducted exclusively over secure, encrypted communication channels, in accordance with industry best practices and standards. 3309(55)"
+     ]
+    },
+    {
+     "no": "41",
+     "title": "Data Center Security",
+     "page": 55,
+     "text": [
+      "(1) Each Licensee shall cevelop, approve, implement, and periodically update a comprehensive Data Center Security Policy. Such policy shall address, inter alia, logical, physical, and environmental security measures necessary to ensure the protection of the Licensee's data centers and associated infrastructure.",
+      "(2) Implement multi-factor authentication mechanisms for all data center access. Authentication shall require at least two (2) distinct factors, such as knowledge-based credentials, possession tokens, or biometric verification.",
+      "(3) Maintain an up-to-date register of all authorized persons having logical or physical access to the data center, together with documented approval records and justifications for such access.",
+      "(4) Ensure that all entries and exits from the data center are logged with the date, time, identity of the individual, and purpose of visit. Both physical and logical access records shall be subject to periodic review and audit.",
+      "(5) Any installation, modification, or relocation of data center assets shall be formally approved. documented, and maintained as part of the Licensee's official records. Such records shall be subject to periodic independent review or as may be directed by the Authority from time to time.",
+      "(6) Ensure that all data centers are equipped with CCTV surveillance systems covering the entirety of the premises without blind spots. Recordings shall be retained for a minimum of thirty (30) days and backed up in real time at a secondary site, with a maximum RPO of twenty-four (24) hours.",
+      "(7) CCTV footage shall be securely backed up and preserved at a separate physical or logical location for no less than thirty (30) days. Real-time backup shall be maintained to ensure data preservation in the event of system failure.",
+      "(8) Equip all data centers with adequate fire suppression systems. temperature monitoring sensors, and cooling mechanisms, in accordance with international best practices.",
+      "(9) Power and data cables shall be properly segregated, labeled, and secured in a manner preventing interference or accidental disruption.",
+      "(10) Power distribution panels shall be placed at a reasonable and safe distance from other racks and equipment, ensuring segregation for safety and reliability. 3809(56)",
+      "(11) Each data center shall be equipped with at least one clearly marked emergency exit. Directional sign indicating the emergency exit shall be prominently displayed throughout the premises.",
+      "(12) Define and implement documented procedures for responding to emergencies within the data center, including but not limited to fire, flooding. electrical hazards, and security breaches.",
+      "(13) All data centers shall comply with and preferably tier rated on internationally recognized standard (e.g. TIA or Uptime etc.) and notified to the Authority, particularly in respect of telecommunications infrastructure requirements."
+     ]
+    },
+    {
+     "no": "42",
+     "title": "Data Security and Backup Strategies",
+     "page": 56,
+     "text": [
+      "(1) Data Protection.— Each Licensee shall:",
+      ">(a) Ensure the protection of Critical Information Infrastructure (CID against loss, destruction, alteration, unauthorized access, and unauthorized disclosure:",
+      ">(b) Ensure that all Cl at rest shall be secured to mitigate unauthorized disclosure, through encryption using industry-standard encryption algorithms, or apply compensatory controls as per industry best practices. All C1 transmitted over public networks shall be encrypted using secure communication protocols, including but not limited to TLS 1.2 or higher at the relevant time:",
+      ">(c) Implement hashing and checksum mechanisms to ensure the integrity of Cl during storage and transmission. State-of-the-art automated tools shall be employed for periodic verification of CI integrity;",
+      ">(d) Ensure that Cl is not processed, stored, or shared outside the territorial jurisdiction of Pakistan without the prior written approval of the Authority;",
+      ">(e) Establish documented processes for the use of data masking and synthetic data generation techniques, where Cl is shared with external parties for legitimate business purposes, the Licensce shall implement appropriate data masking or synthetic data techniques to mitigate risks of unauthorized disclosure; and",
+      ">(f) Implement adequate data privacy protection controls while deploying advanced technological solutions and automated response systems, including but not limited to chat-bots, large language models (LLMs), generative Al tools, or equivalent technologies, ensuring compliance with its data classification policy, risk assessment 3809(57) outcomes, and the applicable legal and regulatory framework. Uploading of sensitive data while using these technologies be avoided at all cost.",
+      "(2) Protection of Personal Identifiable Information (PIL) of Individuals and Corporate's Sensitive Data.— Each Licensee shall:",
+      ">(a) Develop, approve, disseminate, and maintain a comprehensive Data Privacy Policy covering the collection, processing, retention. transmission, disposal and protection of PIl of its customers. employees, and corporate-sensitive data, aligned with applicable legal and regulatory requirements. Licensee shall ensure that such policy is publicly available and communicated to all relevant stakeholders through effective channels;",
+      ">(b) Collect and retain only the minimum amount of PIl strictly necessary for legitimate business opcrations and regulatory compliance:",
+      ">(c) Obtain the explicit, informed, and verifiable consent of customers prior to the collection, processing. use. dissemination or disclosure of their PIl, except where otherwise required or permitted by law:",
+      ">(d) Develop, disseminate, and implement formal documented procedures to govern the lifecycle protection of PIl, which shall include, at a minimum: i. Maintaining an up-to-date inventory of all PIl collections, uses, and disclosures; ii. Conducting Privacy Impact Assessments (PIAs) and maintaining records of processing activities for all applicable systems: iii. Periodically reviewing and eliminating unnecessary PI collections; iv. Assigning and monitoring defined privacy roles and responsibilities across the organization; v. Encrypting PIl, Cl. and other sensitive data both at rest and in transit using industry-standard encryption mechanisms: VI. Preventing and detecting the use of unauthorized removable media; and 3809(58) vii. Ensuring secure destruction or sanitization of storage media containing PIl or sensitive data before reuse or disposal.",
+      ">(e) Develop, maintain, and implement a documented Data Breach Response Plan. In the event of a confirmed data breach involving PIl or sensitive data, the Licensee shall identify the affected individuals or entities and notify them within twenty-four (24) hours of discovery, providing details of the breach, its potential impact, and mitigation measures taken. Licensee shall also immediately report such breach to the Authority, along with incident details and remedial actions:",
+      ">(f) Ensure that all employees receive mandatory privacy awareness training at least once annually. Employees with direct responsibilities relating to PIl shall additionally receive rolespecific privacy training at least once annually, with records maintained for audit purposes;",
+      ">(g) Restrict and monitor access to PIl on a strict \"need-to-know\" and \"least-privilege\" basis. applying robust authentication and authorization controls over its collection, processing, and transmission;",
+      ">(h) Implement appropriate DLP mechanisms, monitoring tools, and accountability procedures to prevent, detect, and mitigate risks of unauthorized disclosure or exfiltration of PIl and sensitive data;",
+      "(1) Where PIl or sensitive data is shared with external parties, the Licensee shall apply appropriate protection techniques, including but not limited to data masking, pseudonymization, or cquivalent measures, in accordance with its data classification framework and risk assessments; and",
+      ">(i) Identify, comply with, and document all applicable laws, regulations, and contractual requirements governing the privacy and protection of PIl and sensitive data.",
+      "(3) Data Leakage Prevention.— Each Licensee shall:",
+      ">(a) Establish, implement, and maintain adequate technical and organizational measures to prevent, detect, and mitigate unauthorized disclosure, transmission, or exfiltration of sensitive information, including but not limited to PII, CIT, financial information, intellectual property, and source code; 3809(59)",
+      ">(b) Identify, classify, and label all categories of sensitive information in accordance with its information security and data classification framework, for the purpose of applying appropriate DLP controls:",
+      ">(c) Continuously monitor all potential channels of data leakage, including but not limited to: i. Electronic communications (e.g., email, instant messaging. collaboration tools); ii. File transfer mechanisms (e.g., FTP. cloud storage, peer-topeer applications); ili. Endpoint devices (c.g., laptops, desktops, mobile devices); and iv. Removable or portable storage media.",
+      ">(d) Deploy mechanisms to automatically block. quarantine, or otherwise prevent user actions or network transmissions that may result in the unauthorized exposure. transfer, or disclosure of sensitive information; and",
+      ">(e) Maintain logs of all data leakage incidents, attempted or successful. along with the corresponding preventive actions taken. Such logs shall be retained for audit purposes and made available to the Authority upon request.",
+      "(4) Data Backup.— Each Licensee shall:",
+      ">(a) Develop, approve, and maintain a comprehensive Data Backup Policy that governs the backup, retention, and recovery of organizational data, software, and systems. The Policy shall be aligned with license conditions and shall, at a minimum. provide for the retention of data for one (1) year or such longer period as may be prescribed by the Authority from time to time;",
+      ">(b) Develop, implement, and periodically update procedures for performing backups of information. software, and systems in accordance with the approved Backup Policy:",
+      ">>(C) Backup copies of information, software, and systems shall be maintained, tested, and validated at regular intervals to ensure recoverability, integrity, and usability in accordance with the Backup Policy; 3809(60)",
+      ">(d) All backups shall be protected through encryption and other appropriate security controls proportionate to the identified risks, in order to safeguard against unauthorized access, alteration, or disclosure;",
+      ">(e) Ensure that adequate backup facilities and mechanisms are in place to enable the full and timely recovery of essential information, software, and systems in the event of an incident, system failure, or loss of storage media;",
+      ">(f) Backup copies shall be stored at a secure, geographically separate, and remote location, sufficiently distant from the primary site so as to avoid damage from a disaster or other adverse event affecting the main site; and",
+      ">(g) Ensure that backup facilities and media have the same level of physical and environmental protection as is applied to the primary site, including but not limited to safeguards against fire, flood, temperature fluctuations, unauthorized access, and other environmental or physical nazards.",
+      "(5) Backup Testing and Restoration.— Each Licensee shall:",
+      ">(a) Establish, implement, and maintain a documented process for the periodic testing and restoration of all backup and storage media, to validate their integrity, recoverability, and usability. Such testing shall be conducted at least on a quarterly basis, and in no case less than once every six (06) months, unless otherwise directed by the Authority:",
+      ">(b) The testing process shall, at a minimum, include: i. Verification of data integrity; ii. Restoration of representative samples of critical data, applications, and systems; ili. Validation of encryption and decryption mechanisms: and iv. Confirmation of compliance with the Licensee's Backup Policy and Business Continuity/Disaster Recovery requirements.",
+      ">(c) Maintain comprehensive records of all backup testing and restoration activities, including test results, identified deficiencies, corrective measures taken, and timelines for remediation. 3809(61)",
+      "(6) Redundancy of Information Processing Facilities.— Each Licensee shall:",
+      ">(a) Identify, document, and maintain the requirements for availability. continuity, and resilience of its business services and information systems in line with license conditions, these Regulations and international best practices;",
+      ">(b) Design. implement, and operate redundancy in its information processing facilities to ensure that the defined availability requirements are met and that essential services remain operational in the event of system, network, or facility failure;",
+      ">(c) Licensee shall, at a minimum, consider and provide while implementing redundant systems: i. Redundancy at the Internet Service Provider (ISP) level; ii. Redundancy at the network level, including core, distribution. and access/transport layers; ill. Redundancy at the site level, including alternate data centers or disaster recovery sites; iv. Redundancy of power supply, including backup generators. UPS, and other measures; V. Redundancy at the application level, ensuring high availability of mission-critical applications; and vi. Redundancy at the system level, including servers, databases, and storage infrastructure."
+     ]
+    },
+    {
+     "no": "43",
+     "title": "Security Testing",
+     "page": 61,
+     "text": [
+      "(1) Each Licensee shall develop, approve. disseminate, and maintain a documented Vulnerability and Patch Management Policy. Such policy shall govern:",
+      ">(a) Conduct of vulnerability assessments across all telecom infrastructure, information systems, and applications:",
+      ">(b) Procedures for patch acquisition, evaluation, testing, and timely deployment; and",
+      ">(c) The assignment of roles, responsibilities, and escalation procedures to ensure compliance. 3809(62)",
+      "(2) Each Licensee shall conduct:",
+      ">(a) Vulnerability Assessments and/or Penetration Tests whether developed in-house or by authorized Audit Firms on its telecom infrastructure, information systems, and applications at least once every year; and",
+      ">(b) Secure Code Reviews of all applications (whether developed inhouse or by vendors) at least once annually or after any major update, to identify and remediate potential security flaws.",
+      "(3) All identified vulnerabilities shall be classified based on severity (c.g., critical, high, medium, low) and treated within 30 days of identification and maintain documented records of vulnerabilities identified, patches applied, and residual risks accepted."
+     ]
+    },
+    {
+     "no": "44",
+     "title": "Documentation Control",
+     "page": 62,
+     "text": [
+      "(1) Each Licensee shall develop, implement, disseminate, and maintain a documentation standard, governing the creation, maintenance, revision, distribution, and protection of all mandatory documentation required under these Regulations.",
+      "(2) All documents maintained by the Licensee shall, pursuant to these Regulations at a minimum, include the following clements:",
+      ">(a) Essential document information, including but not limited to title. version number, date of issuance, author, reviewers), approving authority, approval date, and record of distribution;",
+      ">(b) A complete revision history, identifying the nature of changes, version numbers, dates of revision, and responsible individuals;",
+      ">(c) Clearly defined scope and applicable references, including crossreferences to relevant clauses of these Regulations and its amendments from time to time:",
+      ">(d) Detailed policies, standard operating procedures (SOPs), or guidelines, as applicable, to ensure clarity and enforceability; and",
+      ">(e) Measures to ensure adequate protection of documents from unauthorized access, disclosure, alteration, misuse, or destruction, thereby preserving confidentiality, integrity, and availability.",
+      "(3) Any modification to official documentation shall be subject to a formal change-control process, requiring review, approval by the designated authority, and proper logging in the revision history. 3809(63)",
+      "(4) Ensure that controlled documents are distributed only to authorized personnel, and that outdated versions are withdrawn promptly to prevent misuse or confusion."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter VIII — Business Continuity Planning And Disaster Recovery",
+   "sections": [
+    {
+     "no": "45",
+     "title": "Business Continuity Policy",
+     "page": 63,
+     "text": [
+      "(1) Each Licensee shall develop, approve. implement, disseminate, and maintain a Business Continuity Policy appropriate to the purpose, size, and complexity of its operations. The policy shall:",
+      ">(a) Define the framework for business continuity objectives, recovery strategies, and resilience measures;",
+      ">(b) Identify critical infrastructure, systems, processes, and services;",
+      ">(c) Align with international best standards such as ISO/IEC 22301; and",
+      ">(d) Be documented, approved by senior management, communicated to all relevant stakeholders, and made available for regulatory review.",
+      "(2) Assign specific roles, responsibilities, and authorities for implementing and maintaining business continuity measures."
+     ]
+    },
+    {
+     "no": "46",
+     "title": "Business Impact Analysis (BIA)",
+     "page": 63,
+     "text": [
+      "(1) Each Licensee shall conduct and maintain a documented BIA to identify:",
+      ">(a) Critical services and business processes;",
+      ">(b) Detailed risk assessment; Recovery Time Objectives (ROs) and Recovery Point Objectives (RPOs); and",
+      ">(d) Dependencies on personnel, facilities, systems, vendors, and external parties.",
+      "(2) BIA shall be reviewed at least annually, or when there are significant operational or environmental changes to identify threats and vulnerabilities that may disrupt business operations, including but not limited to natural disasters, cyber-attacks, and supply chain failures."
+     ]
+    },
+    {
+     "no": "47",
+     "title": "Business Continuity Plan (BCP)",
+     "page": 63,
+     "text": [
+      "(1) Each Licensee shall establish a Business Continuity Planning Committee (BCPC) comprised of the respective Heads of Departments (HODs), or their designated representatives. 3809(64) The Committee shall have clearly defined objectives, roles, and responsibilities for developing, approving, maintaining, and overseeing the implementation of the BCP and Disaster Recovery (DR).",
+      "(2) Develop, maintain, and document a comprehensive BCP and associated procedures, which shall be based on a formally conducted BIA and include, at a minimum:",
+      ">(a) The purpose, objectives, and scope of the BCP:",
+      ">(b) Activation criteria and escalation procedures:",
+      ">(c) Step-by-step implementation processes;",
+      ">(d) Internal and external interdependencies;",
+      ">(c) Resource and logistics requirements;",
+      "(1) Measures to safeguard information, systems, and information assets during disruptions; and",
+      ">(g) Clearly defined Maximum Tolerable Period of Disruption (MPD) for each critical service or process.",
+      "(3) BCP and associated procedures address requirements for resilience, alternative processing arrangements, and recovery capability of all critical business and IT services and define guidelines, assigned responsibilities. operational procedures, internal and external communication mechanisms, and scenarios for testing and exercising the BCP. The procedures shall:",
+      ">(a) Provide specific and actionable steps to be undertaken immediately upon disruption;",
+      ">(b) Incorporate flexibility to adapt to changing internal and external conditions;",
+      ">(c) Focus on the impacts of incidents that may lead to service disruption;",
+      ">(d) Minimize business impact through timely and effective implementation of mitigation and recovery measures; and",
+      ">(e) Clearly assign roles and responsibilities for each task, ensuring accountability and oversight.",
+      "(4) Establish its business continuity process in a manner that ensures: 3809(65)",
+      ">(a) Minimizing disruption to critical business functions and processes:",
+      ">(b) Continuity of essential services during and after a disruptive event: and",
+      ">(c) Effective and timely recovery of normal operations with minimal adverse effect on customers, partners, and stakeholders."
+     ]
+    },
+    {
+     "no": "48",
+     "title": "Disaster Recovery",
+     "page": 65,
+     "text": [
+      "(1) Each Licensee shall develop, approve, implement, disseminate, and maintain a Disaster Recovery Plan (DRP) for the identified critical systems and applications, ensuring timely restoration of essential services in the event of disruption.",
+      "(2) Determine, document, and implement the appropriate disaster recovery scheme or strategy (hot site, warm site, cold site, cloud-based recovery. or hybrid solutions etc.) commensurate with the nature, criticality, and risk profile of the systems. 3) Conduct periodic testing, simulation, and exercises of the DRP at intervals not exceeding twelve (12) months, or at such shorter intervals as directed by the Authority. The results of such testing shall be documented reviewed, and used for continuous improvement of the DRP; and the Authority may require submission of such test reports for audit and compliance verification.",
+      "(4) Each Licensee shall, based on feasibility studies and subject to the nature and scale of its operations, establish and maintain one or more geographically separate Disaster Recovery Sites (DRS) to ensure resilience and continuity of critical business and information services during major disruptions."
+     ]
+    },
+    {
+     "no": "49",
+     "title": "BCP Test and Review",
+     "page": 65,
+     "text": [
+      "(1) Each Licensee shall ensure that its BCP is maintained as a living document and is subject to comprehensive testing and validation at least once every twelve (12) months, or at such intervals as may otherwise be directed by the Authority, in order to verify its adequacy, effectiveness, and alignment with the current operational, technical, and regulatory environment.",
+      "(2) Each Licensce shall, in addition to the testing mandated under subregulation (I), plan, organize, and execute regular cyber security drills and simulations designed to test the effectiveness of its resilience and response capabilities for CIL. Such drills shall be:",
+      ">(a) Conducted in line with emerging threat scenarios and industry best practices;",
+      ">(b) Documented with records of execution, outcomes, and identified gaps: and 3809(66) [PARTI",
+      ">(c) Used as input for the continuous improvement of the BCP and related disaster recovery measures. CHAPTER-IN INFORMATION SYSTEMS ACQUISITION, DEVELOPMENT AND MANAGEMENT"
+     ]
+    },
+    {
+     "no": "50",
+     "title": "Information Systems Acquisition, and Development",
+     "page": 66,
+     "text": [
+      "(1) Information Systems Acquisition, and Development.— Bach Licensee shall:",
+      ">(a) Develop, approve, disseminate and maintain a documented Information Systems Acquisition and Development Policy setting out the organization's requirements, responsibilities, and controls to ensure the security, confidentiality, integrity, availability, authenticity and compliance of all in-house developed and procured information systems, including but not limited to mobile applications, software solutions, APls etc;",
+      ">(b) Adopt a Security-by-Design approach, ensuring that systems, applications, and all associated components are conceived designed, acquired, developed, and implemented with security integrated from inception, incorporating appropriate preventive. detective, and corrective measures in accordance with industry best practices and regulatory requirements;",
+      "(2) Application Development/Deployment.— Each Licensee shall:",
+      ">(a) Adhere to a Secure Software Development Life Cycle (SSDLC) framework, mandating the integration of appropriate security controls at all phases of the software development process, including but not limited to requirement analysis, design, coding. testing, deployment, and maintenance. The SSDLC shall incorporate defined functional, technical, and assurance-based security requirements at every stage of the software lifecycle, including requirement gathering, design, coding, testing, deployment, maintenance, and retirement;",
+      ">(b) Define, disseminate, and maintain formally documented procedures for the secure deployment, distribution, provisioning, updating, and decommissioning of applications, including portable computing device applications, software interfaces, and third-party components such as Application Programming Interfaces (APIs) Such procedures shall include mechanisms for regular validation, patching, and monitoring to ensure that security controls remain effective throughout the application lifecycle; and 3809(67)",
+      ">(c) Ensure that all applications which process, transmit, emit, conveyed or store information over public networks are designed, implemented, and maintained in a manner that safeguards such information from fraudulent activity, unauthorized modification, interception, or disclosure, while ensuring confidentiality, integrity. availability, and authenticity of data."
+     ]
+    },
+    {
+     "no": "51",
+     "title": "Information Systems Security Requirements and Specifications",
+     "page": 67,
+     "text": [
+      "(1) Each Licensee shall define and document information security requirements in all business cases, requests for proposals (RFPs), contracts, and internal work requests pertaining to the procurement, acquisition, or in-house development of information systems. Such requirements shall include the incorporation of adequate security controls, and the allocation of sufficient financial, technical. and human resources to ensure their effective implementation.",
+      "(2) Develop. approve and maintain formal information systems design documents that explicitly incorporate security requirements across all relevant platforms, including but not limited to operating systems, browsers, mobile applications, and portable computing devices.",
+      "(3) Develop secure coding standards for the development of all information systems, software, mobile applications, and web applications. Such standards shall conform with recognized international best practices (eg. OWASP Top 10, SANS WE Top 25 etc.) and shall be mandatory for internal developers as well as external parties.",
+      "(4) Design document, and implement comprehensive security architecture for the acquisition, development, deployment, and operation of information systems. The architecture shall address, at a minimum:",
+      ">(a) Secure hosting environments, including data centers, cloud platforms, and hybrid systems;",
+      ">(b) Network security, including segmentation, access controls, and intrusion prevention;",
+      ">(c) Transmission and conveyance security, including encryption and integrity controls for data in transit;",
+      ">(d) Application security, including authentication, authorization, and session management; and",
+      ">(e) Integration with external party systems, ensuring interoperability without compromising security. 3809(68)",
+      "(5) Implement a formal configuration management process applicable throughout the design, development, implementation, testing, deployment, and operational phases of information systems. Such process shall ensure that:",
+      ">(a) Only authorized and tested configurations are applied;",
+      ">(b) Configuration changes are documented, reviewed, and approved before implementation;",
+      ">(c) System baselines are maintained and regularly updated; and",
+      ">(d) Misconfigurations are detected and remediated promptly."
+     ]
+    },
+    {
+     "no": "52",
+     "title": "Secure and Correct Processing of Information Systems",
+     "page": 68,
+     "text": [
+      "(1) Each Licensee shall conduct formal validation and testing to ensure the accuracy, completeness, and integrity of data inputs within all information systems and applications. Such testing shall be documented, repeatable, and subject to independent review.",
+      "(2) Identify validation checks, exception handling, and verification mechanisms into information systems and applications to detect, prevent, and record any loss of data integrity during processing. Such measures shall form an integral part of the system security specifications mandated under Regulation 51 above.",
+      "(3) Conduct systematic testing and validation procedures to ensure that the outputs of information systems and applications remain accurate, complete. and consistent with the intended inputs and processing logic. Output integrity controls shall be subject to periodic review and audit."
+     ]
+    },
+    {
+     "no": "53",
+     "title": "Securing Information Systems Files, Source Codes and Data",
+     "page": 68,
+     "text": [
+      "(1) Each Licensee shall establish and implement formal security controls governing the generation, usc, and disposal of testing data within information systems and applications. Where production data is used for testing purposes, such data shall be appropriately masked, anonymized, or pseudonymized to ensure that no Critical Information (CI), Personally Identifiable Information (PII), or other sensitive data is exposed, misused, or disclosed in contravention of these Regulations or license conditions.",
+      "(2) Implement and maintain striet access control mechanisms for information systems and application source codes, including but not limited to:",
+      ">(a) Role-based access control (RBAC) restricting access strietly to authorized personnel on a need-to-know and need-to-use basis; 3809(69)",
+      ">(b) Maintenance of audit trails/logs of all access, modifications, and versioning activities; and",
+      ">(c) Mandatory code integrity verification measures to prevent unauthorized changes, corruption, or insertion of malicious code."
+     ]
+    },
+    {
+     "no": "54",
+     "title": "Managing Changes in Software Development",
+     "page": 69,
+     "text": [
+      "(1) Each Licensee shall ensure that all changes to information systems and applications are systematically tested, validated, and verified to confirm operational stability, security compliance, and continuity of service in accordance with the change management policy. No change shall be migrated into production environments unless it has passed such validation procedures.",
+      "(2) Implement appropriate risk mitigation measures for changes applied to software packages, including but not limited to:",
+      ">(a) Version control and rollback capabilities:",
+      ">(b) Compatibility and regression testing; and",
+      ">(c) Documentation of all changes for audit and compliance review.",
+      "(3) Enforce adequate controls to prevent unauthorized disclosure. transfer, or leakage of information, whether in development, testing, staging, or production environments. Such measures shall include:",
+      ">(a) Data classification and segregation;",
+      ">(b) Encryption of sensitive data:",
+      ">(c) Restrictions on copying, downloading, or transferring data outside controlled environments; and",
+      ">(d) Monitoring and logging of all development activities.",
+      "(4) Where software development, maintenance, or related services are outsourced, the Licensee shall ensure that binding contractual and technical safeguards are in place to enforce compliance with these Regulation, including but not limited to:",
+      ">(a) Secure management of source code repositories, version control, and access rights;",
+      ">(b) Continuous security oversight during all stages of the project (design, development, testing, deployment, and maintenance);",
+      ">(c) Obligations on external parties to comply with Regulation 53 (Securing Information Systems Files, Source Codes and Data); and",
+      ">(d) Audit rights enabling the Licensee and/or the Authority to verify compliance of outsourced entities."
+     ]
+    },
+    {
+     "no": "55",
+     "title": "Security Testing",
+     "page": 70,
+     "text": [
+      "(1) Each Licensee shall conduct thorough security testing, including vulnerability assessment and penetration testing (VAPT) as well as source code review before and after the deployments or acquisition.",
+      "(2) No system, or software developed in-house or procured from an external party shall be deployed into production until it has undergone mandatory vulnerability assessments, penetration and testing, with a secure source code reviews where possible.",
+      "(3) Ensure that findings from such assessments are documented, remediated, and verified prior to approval for deployment, and that residual risks are formally accepted by CISO/CEO in writing."
+     ]
+    },
+    {
+     "no": "56",
+     "title": "Deployment of Information Systems / Applications",
+     "page": 70,
+     "text": [
+      "(1) Each Licensce shall ensure that no information system or application is deployed into the production environment unless and until:",
+      ">(a) Comprehensive functional, performance, and security testing has been successfully completed;",
+      ">(b) All identified high-risk vulnerabilities or critical defects have been remediated, validated, and formally closed; and",
+      ">(c) Deployment readiness has been documented in accordance with the Licensee's approved change management and quality assurance processes.",
+      "(2) Prior to deployment, each Licensee shall implement a mandatory Security Sign-Off Process, which shall include:",
+      ">(a) Formal verification and certification that adequate security controls (technical, administrative, and procedural have been properly implemented and are functioning effectively;",
+      ">(b) Written authorization by designated security and compliance officers of the Licensee; and",
+      ">(c) Retention of all approval records for inspection and audit by the Authority. 3809(71)",
+      "(3) Licensee shall establish governance controls ensuring that deployments:",
+      ">(a) Are performed by authorized personnel only;",
+      ">(b) Follow approved deployment procedures including rollback recovery mechanisms; and",
+      ">(c) Are logged, documented, and monitored for audit and compliance review."
+     ]
+    },
+    {
+     "no": "57",
+     "title": "Cryptographic Controls",
+     "page": 71,
+     "text": [
+      "(1) Each Licensee shall develop. approve, disseminate and maintain a formal Cryptographic Policy and Key Management Procedure, which shall:",
+      ">(a) Govern the secure use of cryptography across all organizational processes, including but not limited to the design, development, deployment, and maintenance of information systems, applications. and communication channels:",
+      ">(b) Be disseminated to all relevant personnel and external parties with clear roles, responsibilities, and enforcement mechanisms: and",
+      ">(c) Be reviewed and updated periodically, and upon the occurrence of any technological, regulatory, or threat landscape changes.",
+      "(2) Each Licensee shall ensure that:",
+      ">(a) All cryptographic keys are generated, stored, distributed, rotated, renewed, and retired in accordance with recognized international standards (NIST. ISO/TEC 11770, RFCs), and in consonance with the standard issued by Pakistan Standards and Quality Control Authority and as per directions of the Authority;",
+      ">(b) Appropriate administrative, technical. and physical controls are implemented to prevent unauthorized access, -disclosure. modification, destruction, or misuse of cryptographic keys:",
+      ">(c) Access to cryptographic keys is restricted to duly authorized personnel under the principle of least privilege; and",
+      ">(d) Cryptographic operations and key management activities are subject to logging, monitoring, and audit to ensure accountability and compliance."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter X — Environmental And Physical Security",
+   "sections": [
+    {
+     "no": "58",
+     "title": "Environmental/Physical Threats Protection Policy and",
+     "page": 72,
+     "text": [
+      "Procedure.- (1) Each Licensee shall develop, approve, implement, and maintain a documented Environmental and Physical Threats Protection Policy, which shall:",
+      "(a) Define the minimum security, safety, and environmental protection requirements applicable to the Licensee's facilities, data centers, network infrastructure, and other critical assets;",
+      "(b) Identify, assess, and address potential risks arising from natural hazards (e.g. fire, flood, carthquake, extreme weather) and manmade threats (c.g. power failures, equipment malfunction, sabotage, unauthorized physical intrusion); and",
+      "(c) Be communicated to all relevant employees, contractors, and external party service providers.",
+      ">(2) Develop, disseminate, and maintain documented procedures that operationalize the Environmental and Physical Threats Protection Policy, which shall include, inter alia:",
+      "(a) Specific technical and physical safeguards for fire detection and suppression, temperature and humidity control, power backup, water leakage prevention, and access restrictions;",
+      "(b) Emergency preparedness and response protocols to mitigate the impact of environmental or physical disruptions;",
+      "(c) Defined roles, responsibilities, and escalation procedures for relevant staff; and",
+      "(d) Regular review, testing, and updating of such procedures to ensure continued effectiveness in light of evolving threats."
+     ]
+    },
+    {
+     "no": "59",
+     "title": "Protection from Environmental Threats",
+     "page": 72,
+     "text": [
+      "(1) Each Licensee shall implement adequate protection controls against environmental threats, such as fire, floods, earthquakes, etc. to safeguard information processing facilities, data centers, and other critical infrastructure against environmental and physical PART Il) 3809(73) threats, including but not limited to fire. flood, earthquake, seismic activity, extreme weather events, and related hazards.",
+      "(2) Each Licensee shall:",
+      ">(a) Define and continuously monitor humidity and temperature levels within all information processing facilities, server rooms, and data centers to ensure compliance with industry-recognized standards; and",
+      ">(b) Implement automated alarms and alert mechanisms for any deviation from acceptable thresholds.",
+      "(3) Each Licensee shall deploy and maintain:",
+      ">(a) Adequate fire detection systems with real-time monitoring and carly warning capabilities:",
+      ">(b) Fire suppression systems appropriate to the nature of the facilities and equipment (c.g., clean agent systems for data centers, in lieu of water-based systems where applicable): and",
+      ">(c) Periodic inspection, testing, and certification of all fire protection systems in accordance with, building codes, and international standards including but not limited to ISO/TEC 14001, ISO/IEC 45001 ctc.",
+      "(4) Implement proper control for monitoring water leakage at the organization's premises and information processing facilities."
+     ]
+    },
+    {
+     "no": "60",
+     "title": "Secure Working Areas",
+     "page": 73,
+     "text": [
+      "(1) Each Licensee shall implement adequate physical security controls over offices, data centers, and other working areas, commensurate with their criticality and sensitivity, to prevent unauthorized physical access, damage, interference, or disruption.",
+      "(2) Licensee shall develop, approve, disseminate, and enforce a Clear Desk and Clcar Screen Policy, which shall:",
+      ">(a) Define users responsibilities for securing desks, working areas, and electronic devices (including but not limited to PCs, laptops, printers, and multifunction devices);",
+      ">(b) Require the protection of sensitive documents, removable media, and electronic files when unattended; and",
+      ">(c) Mandate the locking or secure termination of user sessions on computers and other devices when left unattended.",
+      "(3) Implement appropriate access control and monitoring mechanisms at delivery bays, loading areas, and other physical entry/exit points where a risk of unauthorized access exist. Such controls shall include, inter alia:",
+      ">(a) Surveillance systems (e.g., CCTV);",
+      ">(b) Authentication/verification of personnel entering through such points;",
+      ">(c) Restriction of access to authorized personnel only; and",
+      ">(d) Maintenance of access logs and incident response procedures."
+     ]
+    },
+    {
+     "no": "61",
+     "title": "Securing Equipment",
+     "page": 74,
+     "text": [
+      "(1) Each Licensee shall develop, approve, disseminate, and maintain an Equipment Handling and Maintenance Policy governing the lawful and secure use, handling, storage, maintenance, movement, and disposal of information processing equipment, consistent with industry best practices and international standards.",
+      "(2) Ensure that all information systems and related assets are installed and operated in secure, access-controlled, and environmentally protected locations, commensurate with their criticality and sensitivity.",
+      "(3) Implement physical and technical safeguards to protect power equipment and cabling supporting information processing facilities from damage, interference, or unauthorized tampering, consistent with industry best practices and international standards.",
+      "(4) Deploy uninterruptible power supply (UPS) systems or equivalent mechanisms to ensure operational continuity and resilience against power interruptions, in accordance with industry best practices and international standards.",
+      "(5) Establish documented preventive and corrective maintenance procedures for all information processing facilities, ensuring that security controls remain effective during maintenance activities, in line with industry best practices and international standards.",
+      "(6) Implement robust security controls over information processing equipment and facilities located or transported offsite, including their movement, storage, and handling, ensuring that confidentiality, integrity, and availability of information are not compromised. 3809(75)",
+      "(7) Establish and implement documented procedures for the secure disposal or reuse of devices, media, or information processing facilities. Such procedures shall include, inter alia:",
+      ">(a) Data erasure or destruction techniques consistent with industry best practices and international standards;",
+      ">(b) Verification and certification of destruction or sanitization: and",
+      ">(c) Retention of disposal/reuse records for audit and regulatory review."
+     ]
+    },
+    {
+     "no": "62",
+     "title": "Cabling Security",
+     "page": 75,
+     "text": [
+      "(1) Each Licensee shall ensure that all cables used for the transmission of power, data, or other information services are protected against interception, interference, unauthorized access, or physical damage.",
+      "(2) Power and telecommunications lines entering into or within information processing facilities shall be installed underground. In cases where underground installation is not feasible, adequate alternative protective measures shall be implemented, including but not limited to the use of floor cable protectors or elevated utility poles. Where cables are installed underground, Licensees shall ensure that they are adequately protected against accidental cuts, damage, or other risks.",
+      "(3) Ensure the segregation of power supply cables from data communication cables in order to minimize risks of electromagnetic interference, service disruption, or compromise to information integrity.",
+      "(4) All cables shall be clearly and permanently labeled at both ends with sufficient source and destination details to facilitate physical identification, routine inspection, maintenance, and verification of integrity."
+     ]
+    },
+    {
+     "no": "63",
+     "title": "Periodic Testing",
+     "page": 75,
+     "text": [
+      "(1) Each Licensee shall conduct regular and periodic testing, evaluation, and assessment of all environmental and physical protection controls implemented within its facilities. Such testing shall be designed to verify the effectiveness, reliability, and operational readiness of these controls.",
+      "(2) Maintain comprehensive records of all testing, assessment, and evaluation activities, including the methodology used, results obtained, identified deficiencies, and corrective actions taken. These records shall be retained for a period of one (01) year and made available for regulatory inspection upon request. 3809(76)"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter XI — Cloud Security",
+   "sections": [
+    {
+     "no": "64",
+     "title": "Cloud Security Policy/ Procedure",
+     "page": 76,
+     "text": [
+      "(1) Each Licensee shall develop, approve, disseminate and maintain a documented Cloud Security Policy that defines the organizational requirements for the acquisition and management of cloud services. The Policy shall include, but not be limited to, the selection. onboarding, ongoing management, and termination or exit from cloud services. and shall clearly define the roles and responsibilities of all relevant stakeholders.",
+      "(2) Develop, disseminate and maintain Cloud Security Procedures that provide detailed implementation guidelines for establishing, maintaining, and securing the cloud service environment in accordance with the Cloud Security Policy.",
+      "(3) Conduct periodic reviews of the Cloud Security Policy and Procedures to ensure their continued adequacy, suitability, and effectiveness. Reviews shall also be conducted whenever significant organizational, technological, or regulatory changes occur that may impact cloud security.",
+      "(4) Perform periodic Cloud Security Risk Assessments to address organizational requirements and risks associated with the use of cloud computing models, including but not limited to, Software-as-a-Service (SaaS), Platform-asa-Service (PaaS), and Infrastructure-as-a-Service (laaS). These assessments shall cover identity and access management, cybersecurity controls, data protection obligations, compliance with regulatory requirements, and other relevant scurity considerations."
+     ]
+    },
+    {
+     "no": "65",
+     "title": "Cloud Security Principles",
+     "page": 76,
+     "text": [
+      "(1) Data Localization.— Each Licensee shall ensure that any critical information handled or stored with a Cloud Service Provider (CSP) remains within the geographical boundaries of Pakistan. This includes data used for backups, disaster recovery, or any other purposes. It shall also ensure that the CSP does not utilize offsite or disaster recovery locations outside Pakistan for storing such data.",
+      "(2) Data Classification and Handling. — Each Licensee shall define, document, and communicate the required security controls to the CSP for handling data in compliance with these Regulations and organizational policies.",
+      "(3) Architecture and Deployment Model.- Each Licensee shall ensure that adequate cloud security controls, as approved by the organization, are implemented by the SP according to the defined cloud architecture and deployment model. PART I!] 3809(77)",
+      "(4) Service Agreements.— Each Licensee shall:",
+      ">(a) Ensure, through formal agreements, that the CSP has no ownership rights over the stored data, irrespective of format or storage medium;",
+      ">(b) Develop and maintain formal agreements with CSPs that address, at a minimum, the following information security requirements: i. Information security risks and mitigation measures: ii. Data protection and storage; ili. Incident management and response; iv. Change management, recovery, and restoration; V. Data encryption; and vi. Secure data disposal.",
+      "(5) Data Portability and Continuity.— Each Licensee shall:",
+      ">(a) Ensure that SP has adequate measures and processes to support data migration, data portability and to avoid vendor lock-in Whenever the Licensee chooses to migrate data or services to another CSP/ or back to its own premises; and",
+      ">(b) Ensure that the CSP implements proper cloud security controls for the periodic testing of continuity and disaster recovery plans, and shall communicate results to the Licensee.",
+      "(6) Compliance and Monitoring.— Each Licensee shall conduct periodic review or audit to verify SP's compliance with contractual obligations. cloud security policies, and applicable regulatory requirements.",
+      "(7) laaS and Data Center Service Requirements.— In cases where a Licensee utilizes Infrastructure-as-a-Service (laaS) or other cloud/data center services, the Licensee shall: Ensure that contractual agreements explicitly require the secure deletion, sanitization, or destruction of all Licensee data and related assets upon service termination, expiration, or at the Licensee's request; 3809(78)",
+      ">(b) Obtain verifiable evidence from the CSP of secure disposal, including certificates of destruction or sanitization reports consistent with NIST SP 800-88 or equivalent standards as prescribed by the Authority;",
+      ">(c) Ensure that backups, replicas, and cached data maintained by the CSP are securely disposed of in accordance with the Licensee's approved disposal procedures: and",
+      ">(d) Remain fully accountable to the Authority for compliance with these disposal obligations, irrespective of whether disposal activities are carried out internally or by the CSP. DEPARTMENT"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter XII — Roles And Responsibilities Of Human Resource",
+   "sections": [
+    {
+     "no": "66",
+     "title": "Prior",
+     "page": 78,
+     "text": [
+      "to-Employment Security Controls.— (1) Each Licensee shall define, document, and communicate the roles and responsibilities of all employees, external party personnel in accordance with the organization's overarching Information Security Policy.",
+      "(2) Conduct thorough screening and background verification such as police character certificates etc. of all prospective employees, external party personnel, prior to employment or engagement.",
+      "(3) Ensure that employment contracts, engagement letters, or agreements cicarly define the information security obligations and responsibilities of employees, contractors, and outsourced personnel. Furthermore, all approved candidates shall acknowledge and agree in writing to comply with these obligations prior to commencement of duties.",
+      "(4) Incorporate Intormation Security Awareness training as an integral part of the induction program for all newly hired employees, contractors, and outsourced personnel, ensuring awareness of the organization's security policies, procedures, and obligations."
+     ]
+    },
+    {
+     "no": "67",
+     "title": "Security Controls During Employment",
+     "page": 78,
+     "text": [
+      "(I) Each Licensee shall ensure that the Heads of Departments (HODs) are responsible for enforcing compliance by employees, contractors, and outsourced personnel with the organization's information security policies, standards, and procedures.",
+      ">(2) Define, implement, and maintain a documented Disciplinary Framework applicable to employees, contractors, and outsourced personnel who violate information security policies and procedures. Each Licensee shall PART I1] 3809(79) maintain detailed records of any security breaches, incidents, and corresponding corrective or disciplinary actions.",
+      ">(3) Provide periodic and role-based information security awareness and training to all employees, contractors, and outsourced personnel to ensure continuous compliance with the organization's information security requirements."
+     ]
+    },
+    {
+     "no": "68",
+     "title": "Termination or Change",
+     "page": 79,
+     "text": [
+      "of-Employment Security Controls— (I) Each Licensee shall ensure that, upon termination, resignation, or completion of the contract of employees, external party personnel, all access rights to information systems, applications, and facilities are promptly revoked.",
+      "(2) Formally notify employees, external party personnel of their continuing obligations under confidentiality agreements, employment contracts. and applicable information security policies upon termination, resignation. or any changes in the employment status.",
+      "(3) All departing employees, contractors, and outsourced personnel to return organization-owned assets, including computing devices, storage media. keys, and any confidential or sensitive information, and the Licensee shall maintain records of the return process.",
+      "(4) Maintain records of all access revocations, asset returns, and postemployment confidentiality obligations for audit and regulatory compliance purposes. CHAPTER-XI INFORMATION SECURITY ASSURANCE, COMPLIANCE AND AUDIT"
+     ]
+    },
+    {
+     "no": "69",
+     "title": "Information Security Key Performance Indicators (KPIs)",
+     "page": 79,
+     "text": [
+      "(J) Each Licensce shall develop, document, and implement a set of Information Security Key Performance Indicators (KPIs) that reflect the effectiveness and performance of the organization's implemented information security controls and measures.",
+      ">(2) Each Licensec shall obtain formal approval of the defined Information Security KPls from the Licensee's ISSC to ensure alignment with organizational objectives and regulatory requirements.",
+      ">(3) Periodically review and assess the results of the Information Security KPIs to:",
+      ">>(a) Evaluate the effectiveness of existing information security controls; 3809(80)",
+      ">>(b) Identify gaps or weaknesses; and",
+      ">>(c) Ensure continual improvement of the organization's information security management program.",
+      ">(4) Maintain records of KPI definitions, approvals, assessments, and actions taken to address identified gaps for audit, compliance, and regulatory verification purposes."
+     ]
+    },
+    {
+     "no": "70",
+     "title": "Compliance to Legal, Regulatory, and International Standards",
+     "page": 80,
+     "text": [
+      "(1) Each Licensee shall ensure strict compliance with all applicable national laws, regulations, and relevant national and international standards, including but not limited to:",
+      ">(a) The Pakistan Telecommunication (Re-Organization) Act, 1996, including all subsequent amendments;",
+      ">(b) CERT Rules, 2023;",
+      ">(c) Applicable International Standards such as ISO, NIST, ITU-R, ITU-T Recommendations, GSMA, ETSI etc.; and",
+      ">(d) Any other applicable laws, rules, regulations, directives, or governmental policies relating to information security, information services, telecommunication services, or related organizational operations.",
+      "(2) Adopt and implement information security practices in alignment with internationally recognized standards, where applicable, to ensure consistent, auditable, and secure operations.",
+      "(3) Periodically review their policies, procedures, and operations to confirm ongoing compliance with the above legal, regulatory, and standardization requirements and address any gaps or deviations promptly."
+     ]
+    },
+    {
+     "no": "71",
+     "title": "Compliance with Intellectual Property Rights (IPR)",
+     "page": 80,
+     "text": [
+      "(1) Each Licensee shall develop, disseminate, and maintain a documented Intellectual Property Rights (IPR) Policy that clearly defines the organization's legal obligations regarding the usc, handling, and management of all information assets, including hardware, software, and related digital resources.",
+      "(2) Licensees shall ensure strict compliance with all applicable IPR laws, regulations, and contractual obligations, including software license agreements, patents, copyrights, and any other proprietary rights. 3809(81)",
+      "(3) Employces, contractors, and outsourced personnel shall be prohibited from copying. distributing, or using unauthorized copies of copyrighted, licensed, or proprietary software, applications.",
+      "(4) Maintain an up-to-date list of approved/whitelisted software authorized for use within the organization. Installation or use of any software not included in the approved whitelist shall be strictly prohibited unless formally reviewed and authorized through a documented change management or exception approval process.",
+      "(5) Implement monitoring and audit mechanisms to ensure ongoing compliance with IPR obligations and take corrective action in cases of violation."
+     ]
+    },
+    {
+     "no": "72",
+     "title": "Compliance with Information Security Policies and Standards",
+     "page": 81,
+     "text": [
+      "(1) Each Licensee shall establish and maintain a process for periodic verification of adherence to the organization's documented information security policies. procedures, and standards, ensuring all controls are implemented effectively and consistently.",
+      "(2) Conduct regular security audits and technical assessments, including but not limited to Vulnerability Assessment and Penctration Testing (VAPT), on all critical information systems and applications. Such reviews shall confirm the integrity, confidentiality, and availability of information, and verify compliance with established security policies, controls, and applicable standards.",
+      "(3) Prepare and submit periodic reports to the management, detailing the organization's cybersecurity posture, results of technical reviews, identified vulncrabilities or non-compliance, and the status of corrective and preventive mcasures implemented in response to audit findings."
+     ]
+    },
+    {
+     "no": "73",
+     "title": "Internal Audit",
+     "page": 81,
+     "text": [
+      "(1) Each Licensee shall plan, schedule. and conduct periodic internal audits, with a minimum frequency of once annually, across all organizational functions. These audits shall assess compliance with applicable provisions of these Regulations and other relevant regulatory and internal requirements.",
+      "(2) Document and present the audit findings, including any noncompliance, risks, or vulnerabilities identified, along with actionable recommendations, to the Information Security Steering Committee for review and approval of corrective measures.",
+      "(3) Implement a mechanism to monitor and coordinate with relevant organizational functions to ensure timely and effective remediation of all issues identified during the internal audit, and to verify the closure of corrective actions. All findings highlighted in the audit report shall be addressed within thirty (30) [PART I! days of receipt, and documented evidence of such actions shall be maintained for regulatory review"
+     ]
+    },
+    {
+     "no": "74",
+     "title": "External Audit/Third Party Audit",
+     "page": 82,
+     "text": [
+      "(I) Each Licensee shall engage a PTA-certified independent Third-Party Audit Firm to conduct a comprehensive cyber security audit/inspection of the Licensee's cybersecurity measures and information security management practices in conformance to these Regulations and PTA's Telecom Cybersecurity Framework",
+      ">(2) Submit final Third-Party Audit Report to the Authority by 28th February each year, demonstrating compliance with these Regulations.",
+      ">(3) Implement all corrective actions identified in the audit report within thirty (30) days of receipt of the report, and maintain documented evidence of such actions for regulatory review.",
+      ">(4) In addition to annual audits, the Licensee shall engage a third-party audit under the following circumstances:",
+      ">>(a) In the event of any significant information security, incident or security breach: or",
+      ">>(b) Following any substantial architectural, operational, or technological change to critical infrastructure affecting the Licensee's information systems.",
+      ">(5) Ensure that the third-party audit and subsequent corrective measures are conducted in accordance with PTA Regulations, international standards, and industry best practices, maintaining accountability for information security resilience at all times.",
+      ">(6) Where a Licensee fails to conduct the third-party audit, submit the compliance report, or fails to demonstrate improvement or take corrective measures, within the stipulated period, as outlined in regulation 74, shall be considered as grave non-compliance of these Regulations."
+     ]
+    },
+    {
+     "no": "75",
+     "title": "Information Security Dashboard",
+     "page": 82,
+     "text": [
+      "(1) Each Licensee shall develop and maintain an integrated information security dashboard, or incorporate the functionality into an existing organizational performance measurement system, to consolidate critical cyberscurity and compliance information.",
+      "(2) The dashboard shall present the organization's current cyber resilience posture, summarize findings from audits or assessments, track corrective actions implemented, and highlight any residual risks. 3809(83)",
+      "(3) The dashboard shall aggregate all measurable information security Key Performance Indicators (KPIs) and facilitate periodic review and monitoring by the Information Security Steering Committee and other designated stakeholders. The dashboard shall support informed decision-making, strategic planning, and continuous improvement of the information security management system."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Chapter XIV — Regulatory Oversight And Enforcement",
+   "sections": [
+    {
+     "no": "76",
+     "title": "Non",
+     "page": 83,
+     "text": [
+      "Compliance of these Regulations.- (1) Any Licensee failing to comply with these Regulations, or directions issued by the Authority from time to time, the Authority shall initiate legal action against the Licensee under Section 23 of Pakistan Telecommunication (Re-Organization), Act 1996."
+     ]
+    },
+    {
+     "no": "77",
+     "title": "Directions of the Authority",
+     "page": 83,
+     "text": [
+      "(1) All directives, notifications. standard operating procedures and orders issued by the Authority from time to time, whether prior to or after the notification of these Regulations, shall be bindings upon the Licensee.",
+      "(2) Licensces shall ensure full adherence to such directives. notifications, SOPs, and orders, and shall take all necessary measures to implement the requirements in accordance with the Authority's instructions.",
+      "(3) The Authority retains the right to monitor, review, and enforce compliance with all such directives, notifications, SOPs, and orders, and may initiate appropriate regulatory action in the event of non-compliance."
+     ]
+    },
+    {
+     "no": "78",
+     "title": "Consumer Education and Awareness",
+     "page": 83,
+     "text": [
+      "(1) Each Licersee shall take all possible and necessary measures to educate and inform its customers regarding cybersecurity risks and threats, including measures to prevent unauthorized access, data breaches, and other information security incidents.",
+      "(2) Licensees shall develop, implement, and maintain customer awareness programs, campaigns, or initiatives that promote safe and secure use of telecommunication services and technologies.",
+      "(3) Licensees shall periodically monitor the effectiveness of such awareness initiatives and maintain records of actions taken to demonstrate compliance to the Authority upon request."
+     ]
+    },
+    {
+     "no": "79",
+     "title": "Third Party Audit Firm Certification",
+     "page": 83,
+     "text": [
+      "(1) Any firm intending to perform third-party cybersecurity audits of PTA's licensees shall be required [PART HI to be certified by the PTA in accordance with the applicable certification criteria. as prescribed by the Authority and which may be revised from time to time.",
+      "(2) Certification shall be based on the firm's prior experience, number of qualified or certified cybersecurity professionals, and other relevant factors as determined and prescribed by the Authority. The licensees are required to get their Third-Party Audits only from the PTA's certified cybersecurity audit firms as listed on PTA's website.",
+      "(3) Upon completion of the certification and scrutiny process, licensees shall engage only those audit firms that meet the category requirements corresponding to their license classification, or a higher category. For example, a CAT-l licensee shall only engage a CAT-1 audit firm; while a CAT-2 licensee may engage a CAT-2 or higher category (CAT-1) audit firm, and so forth.",
+      "(4) PTA reserves the right to re-categorize any certified audit firm in order to preserve the integrity, quality, and effectiveness of third-party cybersecurity audits.",
+      "(5) PTA shall issue detailed guidelines to the licensees for implantation by the licensee by means of certified audit firms, including instructions. obligations, and prohibited practices. to ensure audits are conducted in accordance with prescribed quality standards and regulatory requirements.",
+      "(6) Any third-party audit firm engaged by a licensee shall maintain strict confidentiality of all identified vulnerabilities, weaknesses, or security issues in the licensee's systems. Such information shall not be disclosed, shared, or communicated to any other licensee, entity, or third party except the Authority."
+     ]
+    },
+    {
+     "no": "80",
+     "title": "Regulatory Oversight and Compliance Audits",
+     "page": 84,
+     "text": [
+      "(1) The Authority, through its duly authorized officers), may conduct inspections, assessments, or audits of a Licensee's premises, information systems, networks, and services periodically or as deemed necessary. The Licensee shall provide full access to requested systems, information, personnel, and records, and shall extend all reasonable assistance to the authorized officers) or representatives of the Authority during such inspections or audits.",
+      "(2) Each Licensee shall submit, upon request, all relevant documentation, including but not limited to security policies and procedures, high-level and low-level system designs (HLD/LLD), asset registers, risk registers, audit reports, or any other records and materials as defined in these Regulations or any directives issued by the Authority.",
+      "(3) All documentation submitted to the Authority shall be complete, accurate, current, and maintained in accordance with these Regulations. Failure 3809(85) to provide the requested documentation within the prescribed timeframe may constitute non-compliance.",
+      "(4) Upon completion of an inspection or audit, the Authority shall provide the Licensee with a detailed audit or inspection report. The Licensee may request for reconsideration of any findings contained in the audit or inspection report within three (3) working days of receipt. Such requests must be submitted in the prescribed format via email and supported by verifiable evidences. If no such request is received within the stipulated timeframe, the findings shall be considered final.",
+      "(5) The Licensee shall implement all corrective measures or submit a remedial action plan within thirty (30) calendar days from the receipt of PTA's Audit report, along with corresponding compliance evidence to the Authority within the same period."
+     ]
+    },
+    {
+     "no": "81",
+     "title": "Reporting Requirements",
+     "page": 85,
+     "text": [
+      "(1) Licensees shall submit al. reports. including but not limited to security policies, incident reports, and security review reports, to the Authority upon completion of the relevant activity, event. or as otherwise required by the Authority from time to time.",
+      "(2) In the event of a data breach or any damage to Critical Information Infrastructure (CI), the Licensce shall notify the Authority within twenty-four",
+      "(24) hours from the detection or identification of such incident.",
+      "(3) Licensees shall provide the Authority with access to all reports. logs, and outputs generated by security monitoring systems, in accordance with guidelines issued by the Authority.",
+      "(4) Licensees shall submit a detailed report in the official format (as per Annex-A), duly signed by the Chief Executive Officer (CEO), Managing Director (MD), or an authorized C-level officer, on an annual basis, and upon the initiation or termination of any service. The report shall include, along with relevant evidence:",
+      ">(a) A comprehensive list and brief description of services provided under the license, including the legal basis for each service, with copies of relevant licenses attached;",
+      ">(b) An inventory of databases employed in support of such services; and",
+      ">(c) A description of the types of data stored, processed, or shared/ transmitted (e.g. Personally Identifiable Information), along with 3809(86) [PART lI the data retention policy for each category and the corresponding legal or regulatory justification for such retention.",
+      "(5) Licensees shall remain fully accountable for the accuracy, completeness, and timeliness of the submitted reports and related documentation, and shall maintain records to substantiate the reported information.",
+      "(6) Where non-compliance to the requirements stipulated under regulation 80 and 81, including failure to provide required documentation, submission of misleading or incomplete reports, failure to implement corrective measures within prescribed timelines, or non-cooperation during audits or inspections shall be considered as grave non-compliance of these Regulations."
+     ]
+    },
+    {
+     "no": "82",
+     "title": "Confidentiality of Information",
+     "page": 86,
+     "text": [
+      "(1) Notwithstanding any other law in force, every Licensee shall ensure strict confidentiality of all information disclosed by subscribers in connection with the provisions of these Regulations.",
+      "(2) Subscriber Information shall not be disclosed to any external party except as required under law, regulation, or with the explicit consent of the subscriber, or as directed by the Authority.",
+      "(3) Licensees shall implement appropriate administrative, technical. and physical safeguards to prevent unauthorized access, disclosure, modification. or loss of subscriber information.",
+      "(4) Licensees shall remain fully accountable for compliance with confidentiality obligations and shall maintain records demonstrating measures taken to safeguard subscriber information."
+     ]
+    },
+    {
+     "no": "83",
+     "title": "Data Localization and Sovereignty",
+     "page": 86,
+     "text": [
+      "(1) All Critical Information Infrastructure (CI) data shall be stored and processed within the territory of Pakistan, unless explicitly approved otherwise by the Authority.",
+      "(2) Where cross-border transfer of data is necessary, the Licensee shall obtain prior written approval of the Authority, and shall ensure that such transfer is subject to equivalent safeguards as mandated under these Regulations.",
+      "(3) Any arrangement involving foreign entities for hosting, storage, or processing of CIl shall be subject to security vetting and approval by the Authority and other designated agencies."
+     ]
+    },
+    {
+     "no": "84",
+     "title": "Emerging Technologies and Services",
+     "page": 86,
+     "text": [
+      "(1) Each Licensee deploying emerging technologies, including but not limited to 5G/6G networks, Internet of Things (loT), Machine-to-Machine (M2M) communications, cloud services, LM/Al applications, and satellite-based broadband, shall ensure compliance with additional security measures specified in related international 3809(87) security standards/guidelines or as may be prescribed by the Authority.",
+      "(2) Prior to deployment of such technologies, Licensees shall submit a security impact assessment to the Authority, outlining risks, mitigation measures. and safeguards to protect CII."
+     ]
+    },
+    {
+     "no": "85",
+     "title": "Accessibility and Inclusion for Persons with Disabilities",
+     "page": 87,
+     "text": [
+      "(1) Each Licensee shall ensure that all Information systems, applications, websites, platforms, and customer interfaces under its control are accessible to Persons with Disabilities, in conformity with internationally recognized accessibility standards, including but not limited to the Web Content Accessibility Guidelines (WCAG) 2.1 or any subsequent standards as may be prescribed by the Authority.",
+      "(2) No Licensee shall design, deploy, or operate any system, service, authentication mechanism. or critical telecommunications infrastructure in a manner that excludes, discriminates against, or creates barriers for any particular segment of the society, e.g. women, children, senior citizens or persons with disabilities.",
+      "(3) The Authority may, from time to time, issue directions, guidelines, or technical standards to ensure accessibility of information services, which may include alternative authentication methods, assistive technologies, accessible formats, and reasonable accommodations for persons with disabilities or other deprived segments of society."
+     ]
+    },
+    {
+     "no": "86",
+     "title": "Licensee Governance, Accountability and Compliance",
+     "page": 87,
+     "text": [
+      "Requirements.— (I) Each Licensee shall designate a Chief Information Security Officer (CISO) or equivalent officer at C-level, who shall be responsible for ensuring compliance with these Regulations and for coordinating with the Authority on information security/ cybersecurity matters.",
+      "(2) The Board of Directors or equivalent governing body (c.g. ISSC) of cach Licensee shall oversee information security/ cybersecurity risk management. and shall ensure that adequate resources, policies, and monitoring mechanisms are implemented."
+     ]
+    },
+    {
+     "no": "87",
+     "title": "Repeal and Saving",
+     "page": 87,
+     "text": [
+      "(1) The Critical Telecom Data and Infrastructure Security Regulations, 2020 shall stand repcaled:",
+      "Provided that all Cybersecurity Reviews initiated in pursuant to Regulation 13 of Critical Telecom Data and Infrastructure Security Regulations, 2020 shall be conducted and concluded in the manner provided therein. 3809(88) [PART I!",
+      "(2) All orders, directives, notifications, amendments, actions and Cybersecurity Reviews initiated or made under the repealed Regulations shall remain valid unless amended, withdrawn or annulled by the competent Authority. ERUM LATIF, Director (Regulations). 3809(89) Service and Data Management Declaration Table (To be submitted annually and upon initiation or termination of services) Service Brief Legal Basis (Attach Database Type of Data Security No. Name Description of Service License s Used Stored/Processed/ Controls Data Legal Regulato Retention Transmitted Implemented ry Basis for Period Retention Access control Exampl Voice via PAM, eVolP commanicati PTA Class License No. VoIP CD Call Detail Records, Sonice on service over IP XYZ-123 R DB PIT (Name, Phone Encryption. Regulations, Number) Network months Call Record Security Retention Law Controls ele Access control Exampl via PAM. Custoonr PTA License App_User PI, Locarion Data. Encryption, PECA 2016, Mobile self-care app No. ABC-456 DB Payment Info Network 5 years Tax Regulations App Sccurity Controls elc Access control Exampl Bulk SMS PTA Value Added Message metadata. via PAM. c: SMS SMS Log Services DB sender/roceiver Encryption. Network 5 months PTA SMS Gatewa transmission Rezulations service License numbers Security Controls cle Upto N Service We herchy acknowledge that the services listed above are the coly services currently operated and providad by /Compony Name: All information provided herein is accurate and up to date to the hest of our knowlodge. In the event of any discrepancies or mismepresentation, the Pakistan Telocommunication Authority (PTAi rescrves the right to take appropriate neulatory actiors, which may include imposition of fines and suspension of services. Te be signed and endorsed by the CEO/MD Top Management Name: Designation: Signature & Stamp: Date:"
+     ]
+    }
+   ]
+  }
+ ],
+ "editionNote": "The PTA's copy of the original instrument as listed on its page; any amendments listed beside it there are separate files and are not worked in.",
+ "jurisdiction": "Federal",
+ "parent": "pakistan-telecommunication-reorganization-act-1996",
+ "preamble": "",
+ "schedules": [],
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/CTDISR-2025.pdf"
+}

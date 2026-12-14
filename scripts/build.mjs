@@ -102,6 +102,17 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
   const byId = new Map(acts.map((a) => [a.id, a]));
   // rules and regulations made under an Act (`parent`), and those a later Act continued as its own (`alsoUnder`, e.g. rules made under the repealed Companies Ordinance 1984 continue under s.509(2)(b) of the Companies Act 2017)
   const children = (id) => acts.filter((a) => a.parent === id || (a.alsoUnder || []).includes(id));
+  // amending instruments held in the library (data/amends.json: `by` is a library id): the Act lists them as "Amended by", each of them says what it amends
+  const amendsFile = path.join(dataDir || path.join(ROOT, 'data'), 'amends.json');
+  const amendedByIds = new Map(), amendsIds = new Map();
+  if (fs.existsSync(amendsFile)) for (const x of JSON.parse(fs.readFileSync(amendsFile, 'utf8')).entries) {
+    if (!byId.has(x.by) || !byId.has(x.target)) continue;
+    if (!amendedByIds.has(x.target)) amendedByIds.set(x.target, new Set());
+    amendedByIds.get(x.target).add(x.by);
+    if (!amendsIds.has(x.by)) amendsIds.set(x.by, new Set());
+    amendsIds.get(x.by).add(x.target);
+  }
+  const sortedByDate = (ids) => [...ids].sort((p, q) => String(byId.get(p).enacted || '').localeCompare(String(byId.get(q).enacted || '')) || byId.get(p).title.localeCompare(byId.get(q).title));
   // the subject group of each instrument on the Index (our own arrangement): a law page lists its neighbours there
   const subjectGroups = JSON.parse(fs.readFileSync(path.join(dataDir || path.join(ROOT, 'data'), 'contents-groups.json'), 'utf8')).groups;
   const groupOf = new Map();
@@ -186,7 +197,9 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
 <title>${e(title)}</title>
 <meta name="description" content="${e(description || site.tagline)}">
 ${['workspace', 'compare', 'shelf'].includes(page) ? '<meta name="robots" content="noindex">' : ''}
@@ -198,7 +211,7 @@ ${['workspace', 'compare', 'shelf'].includes(page) ? '<meta name="robots" conten
 <link rel="stylesheet" href="${base}assets/fonts.css">
 <link rel="stylesheet" href="${base}assets/styles.css">
 <link rel="stylesheet" href="${base}assets/workbench.css">
-<script>try{var d=document.documentElement,t=localStorage.getItem('ldb-theme');if(t)d.dataset.theme=t;var z=JSON.parse(localStorage.getItem('ldb-size')||'""');if(z)d.dataset.size=z;if(JSON.parse(localStorage.getItem('ldb-lang')||'"en"')==='ur'){d.lang='ur';d.dir='rtl';}}catch(_){}</script>
+<script>try{var d=document.documentElement,t=localStorage.getItem('ldb-theme');if(t)d.dataset.theme=t;var k=localStorage.getItem('ldb-skin');if(k&&/^(chambers|harbour|contrast)$/.test(k))d.dataset.skin=k;var z=JSON.parse(localStorage.getItem('ldb-size')||'""');if(z)d.dataset.size=z;if(JSON.parse(localStorage.getItem('ldb-lang')||'"en"')==='ur'){d.lang='ur';d.dir='rtl';}}catch(_){}</script>
 </head>
 <body data-page="${page}" data-base="${base}">
 <a class="skip" href="#main">Skip to content</a>
@@ -210,11 +223,13 @@ ${['workspace', 'compare', 'shelf'].includes(page) ? '<meta name="robots" conten
   <nav class="nav" aria-label="Main">
     <a href="${base}index.html"${page === 'home' ? ' aria-current="page"' : ''}>Library</a>
     <a href="${base}contents.html"${page === 'contents' ? ' aria-current="page"' : ''}>Index</a>
+    <a href="${base}jurisdictions.html"${page === 'jurisdictions' ? ' aria-current="page"' : ''}>Jurisdiction</a>
     <a href="${base}workspace.html"${page === 'workspace' || page === 'shelf' || page === 'compare' ? ' aria-current="page"' : ''}>Workspace</a>
     <a href="${base}notifications.html"${page === 'notifications' || page === 'notices' ? ' aria-current="page"' : ''}>Notifications</a>
     <a href="${base}about.html"${page === 'about' ? ' aria-current="page"' : ''}>About</a>
   </nav>
   <a class="palette-btn" href="${base}search.html" id="palette-open" aria-label="Search or jump to a law (Ctrl or Command K)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg><span>Search or jump to…</span><kbd>Ctrl K</kbd></a>
+  <label class="skin-pick"><span class="visually-hidden">Design</span><select id="skin-select" aria-label="Design (colours and type)"><option value="">Classic</option><option value="chambers">Chambers</option><option value="harbour">Harbour</option><option value="contrast">High contrast</option></select></label>
   <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
     <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg>
   </button>
@@ -224,7 +239,7 @@ ${body}
 </main>
 <footer class="footer">
   <p><strong>Disclaimer.</strong> Reference text is provided for convenience. Always confirm against the official Gazette or the issuing authority before relying on it in advice, pleadings or filings. Each instrument shows its verification status.</p>
-  <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a> · <a href="${base}property-valuation.html">Property valuation</a> · <a href="${base}sources.html">Sources and checks</a></p>
+  <p>${e(site.name)} · ${e(site.jurisdiction)} · <a href="${base}search-guide.html">Search guide</a> · <a href="${base}property-valuation.html">Property valuation</a> · <a href="${base}sources.html">Sources and checks</a> · <a href="${base}legal-sources.html">Legal sources</a></p>
   <div class="read-progress" aria-hidden="true"></div>
   <a class="fab-top" href="#" aria-label="Back to top">↑</a>
 </footer>
@@ -288,6 +303,9 @@ ${body}
     steps.push(f.nAmend
       ? `<li class="ls-amend"><span class="ls-k">Amended</span><span>${f.nAmend} amending instrument${f.nAmend === 1 ? '' : 's'} found${f.last ? `, latest ${e(f.last.by)} (${e(dLong(f.last.date))})` : ''}${ex.length < f.nAmend ? ` · ${f.nAmend - ex.length} newer than the text on this site` : ''}</span></li>`
       : `<li class="ls-amend"><span class="ls-k">Amended</span><span>no amendment recorded</span></li>`);
+    if (/^stamp-act-1899-(federal|punjab|sindh|kp|balochistan)$/.test(act.id)) steps.push(`<li class="ls-amend"><span class="ls-k">Compare</span><span><a href="${base}stamp-act-compare.html">This edition against the others, section by section and article by article</a></span></li>`);
+    if (amendsIds.has(act.id)) steps.push(`<li class="ls-amend"><span class="ls-k">Amends</span><span>${sortedByDate(amendsIds.get(act.id)).map((id) => `<a href="${rel}${id}/index.html">${e(byId.get(id).title)}</a>`).join('; ')}</span></li>`);
+    if (amendedByIds.has(act.id)) steps.push(`<li class="ls-amend"><span class="ls-k">Amending instruments in this library</span><span>${amendedByIds.get(act.id).size}: ${sortedByDate(amendedByIds.get(act.id)).map((id) => `<a href="${rel}${id}/index.html">${e(byId.get(id).title.replace(/^The /, ''))}</a>`).join('; ')}</span></li>`);
     if (f.pending) steps.push(`<li class="ls-pend"><span class="ls-k">Text</span><span>${e(v.edition || 'edition not stated')}: <a href="${base}notifications.html">newer amendments are not yet worked into it</a></span></li>`);
     const part = v.repealedBy.filter((r) => r.partial);
     if (part.length) steps.push(`<li class="ls-amend"><span class="ls-k">Partly repealed</span><span>${part.map((r) => `by ${r.by && byId.get(r.by) ? `<a href="${rel}${r.by}/index.html">${e(byId.get(r.by).title)}</a>` : e(r.text || '')}`).join('; ')}</span></li>`);
@@ -416,6 +434,11 @@ ${body}
           if (rest.length) inner += `<h3 class="sub-label">Other</h3><ul class="act-list">${rest.map((a) => rowFor(a, list)).join('')}</ul>`;
         } else {
           inner = `<ul class="act-list">${principal.map((a) => rowFor(a, list)).join('')}</ul>`;
+        }
+        // A very long area (the federal and provincial codes) is fetched when its fold is first opened, so the home page stays light.
+        if (list.length > 150) {
+          write(`cat-fragments/${c.id}.json`, JSON.stringify({ html: inner }));
+          inner = `<div class="cat-lazy" data-src="${base}cat-fragments/${c.id}.json"><p class="muted">Loading the list…</p><noscript><p><a href="${base}contents.html">Open the Index</a> or <a href="${base}jurisdictions.html">the Jurisdiction page</a> for this list.</p></noscript></div>`;
         }
         return `
     <details class="category fold" id="cat-${c.id}" data-fold="closed">
@@ -1684,6 +1707,11 @@ ${body}
     );
   }
 
+  // Where a law applies, and its kind (Act first, then rules, regulations, notifications): used by the Index and the Jurisdiction page.
+  const jurKey = (a) => { const j = a.jurisdiction || ''; return /^Khyber/i.test(j) ? 'Khyber Pakhtunkhwa' : /^Punjab/i.test(j) ? 'Punjab' : /^Sind/i.test(j) ? 'Sindh' : /^Balochistan/i.test(j) ? 'Balochistan' : 'Federal'; };
+  const JURS = ['Federal', 'Punjab', 'Sindh', 'Khyber Pakhtunkhwa', 'Balochistan'];
+  const kindRank = (a) => ({ act: 0, ordinance: 0, order: 0, rules: 1, regulations: 2, notification: 3, schedule: 3 })[a.type] ?? 3;
+  const KINDS = [['Acts, ordinances and orders', 0], ['Rules', 1], ['Regulations', 2], ['Notifications and other instruments', 3]];
   // ---------- index of the whole library, by subject, with a link to each instrument ----------
   {
     const groups = JSON.parse(fs.readFileSync(path.join(dataDir || path.join(ROOT, 'data'), 'contents-groups.json'), 'utf8')).groups;
@@ -1697,14 +1725,14 @@ ${body}
     const missing = acts.filter((a) => !seen.has(a.id)).map((a) => a.id);
     if (missing.length) throw new Error(`contents-groups.json lacks: ${missing.join(', ')}`);
     const nProv = (a) => a.parts.reduce((n, p) => n + p.sections.length, 0);
-    const row = (a) => `<li class="idx-item" data-life="${lifeFacts(a.id)?.repealed ? 'repealed' : lifeFacts(a.id)?.nAmend ? 'amended' : 'current'}" data-q="${e((a.title + ' ' + (a.number || '') + ' ' + (a.aliases || []).join(' ')).toLowerCase())}">
+    const row = (a) => `<li class="idx-item" data-jur="${jurKey(a)}" data-life="${lifeFacts(a.id)?.repealed ? 'repealed' : lifeFacts(a.id)?.nAmend ? 'amended' : 'current'}" data-q="${e((a.title + ' ' + (a.number || '') + ' ' + (a.aliases || []).join(' ')).toLowerCase())}">
         <a href="acts/${a.id}/index.html"><span class="idx-title">${e(a.title)}</span></a>
         <span class="idx-meta">${a.number ? e(a.number) + ' · ' : ''}${e(typeLabel(a.type))}${a.jurisdiction ? ' · ' + e(a.jurisdiction.replace(/ \(.*$/, '')) : ''}${lifeTags(a.id)}${a.pdfOnly || !nProv(a) ? ' · text in the official PDF' : ` · ${nProv(a)} ${a.unit.toLowerCase()}${nProv(a) === 1 ? '' : 's'}`}${a.amendedUpToLabel ? ' · ' + e(a.amendedUpToLabel) : ''}${a.verification.status === 'verified' ? ' <span class="badge ok">Checked</span>' : ''}</span>
         ${lifeFacts(a.id)?.repealed ? `<span class="idx-meta idx-life">${lifeLine(a.id, 'acts/')}</span>` : ''}
         ${a.id === 'companies-act-2017' ? '<span class="idx-meta"><a href="acts/companies-act-2017/related.html">Rules, regulations and notifications by section</a></span>' : ''}
       </li>`;
     const body = groups
-      .map((g) => `<details class="idx-group fold" id="${g.id}" data-fold="closed"><summary class="cat-sum"><h2>${e(g.name)} <span class="muted small">${g.items.length}</span></h2></summary><p class="muted small">${e(g.intro)}</p><ol class="idx-list">${g.items.map((id) => row(byId.get(id))).join('')}</ol></details>`)
+      .map((g) => `<details class="idx-group fold" id="${g.id}" data-fold="closed"><summary class="cat-sum"><h2>${e(g.name)} <span class="muted small">${g.items.length}</span></h2></summary><p class="muted small">${e(g.intro)}</p><ol class="idx-list">${g.items.map((id) => byId.get(id)).sort((x, y) => kindRank(x) - kindRank(y)).map(row).join('')}</ol></details>`)
       .join('');
     write(
       'contents.html',
@@ -1716,15 +1744,54 @@ ${body}
         body: `
   <section class="prose contents-page wide">
     <h1>Index of laws, rules and regulations</h1>
-    <p>All ${acts.length} instruments in the library, by subject: the Act first, then the rules and regulations made under it. Each title opens the instrument.</p>
+    <p>All ${acts.length} instruments in the library, by subject: within each subject the Acts and ordinances come first, then the rules, then the regulations, then notifications. Each title opens the instrument. To see which laws apply in which part of the country, use the jurisdiction buttons or the <a href="jurisdictions.html">Jurisdiction</a> page.</p>
     <p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all subjects</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button></p>
     <input class="idx-filter" id="idx-filter" type="search" placeholder="Filter by title, number or short name" aria-label="Filter the index" autocomplete="off">
     <div class="ff-types idx-life" role="group" aria-label="Show by status"><button type="button" class="chip" data-life-f="" aria-pressed="true">All ${acts.length}</button><button type="button" class="chip" data-life-f="inforce" aria-pressed="false">In force ${acts.filter((a) => !lifeFacts(a.id)?.repealed).length}</button><button type="button" class="chip" data-life-f="amended" aria-pressed="false">Amended ${acts.filter((a) => !lifeFacts(a.id)?.repealed && lifeFacts(a.id)?.nAmend).length}</button><button type="button" class="chip" data-life-f="repealed" aria-pressed="false">Repealed ${acts.filter((a) => lifeFacts(a.id)?.repealed).length}</button></div>
+    <div class="ff-types idx-life" role="group" aria-label="Show by jurisdiction"><button type="button" class="chip" data-jur-f="" aria-pressed="true">Everywhere</button>${JURS.map((j) => `<button type="button" class="chip" data-jur-f="${j}" aria-pressed="false">${j} ${acts.filter((a) => jurKey(a) === j).length}</button>`).join('')}<a class="chip" href="jurisdictions.html">Jurisdiction page</a></div>
     <nav class="chips" aria-label="Subjects">${groups.map((g) => `<a class="chip" href="#${g.id}">${e(g.name)}</a>`).join('')}</nav>
     <p class="muted small" id="idx-empty" hidden>Nothing matches.</p>
     ${body}
   </section>
-  <script>(function(){var f=document.getElementById('idx-filter');if(!f)return;var mode='';function run(){var q=f.value.trim().toLowerCase(),n=0;document.querySelectorAll('.idx-item').forEach(function(li){var l=li.getAttribute('data-life');var ok=(!q||li.getAttribute('data-q').indexOf(q)>-1)&&(!mode||(mode==='inforce'?l!=='repealed':l===mode));li.hidden=!ok;if(ok)n++;});document.querySelectorAll('.idx-group').forEach(function(g){var any=g.querySelector('.idx-item:not([hidden])');g.hidden=(!!q||!!mode)&&!any;if(mode&&any)g.open=true;});document.getElementById('idx-empty').hidden=n>0;}f.addEventListener('input',run);document.querySelectorAll('[data-life-f]').forEach(function(b){b.addEventListener('click',function(){mode=b.getAttribute('data-life-f');document.querySelectorAll('[data-life-f]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});run();});});})();</script>`,
+  <script>(function(){var f=document.getElementById('idx-filter');if(!f)return;var mode='',jur='';function run(){var q=f.value.trim().toLowerCase(),n=0;document.querySelectorAll('.idx-item').forEach(function(li){var l=li.getAttribute('data-life');var ok=(!q||li.getAttribute('data-q').indexOf(q)>-1)&&(!mode||(mode==='inforce'?l!=='repealed':l===mode))&&(!jur||li.getAttribute('data-jur')===jur);li.hidden=!ok;if(ok)n++;});document.querySelectorAll('.idx-group').forEach(function(g){var any=g.querySelector('.idx-item:not([hidden])');g.hidden=(!!q||!!mode||!!jur)&&!any;if((mode||jur)&&any)g.open=true;});document.getElementById('idx-empty').hidden=n>0;}f.addEventListener('input',run);document.querySelectorAll('[data-life-f]').forEach(function(b){b.addEventListener('click',function(){mode=b.getAttribute('data-life-f');document.querySelectorAll('[data-life-f]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});run();});});document.querySelectorAll('[data-jur-f]').forEach(function(b){b.addEventListener('click',function(){jur=b.getAttribute('data-jur-f');document.querySelectorAll('[data-jur-f]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});run();});});})();</script>`,
+      })
+    );
+  }
+
+  // ---------- jurisdiction: which laws apply where, Act first, then rules, regulations and notifications ----------
+  {
+    const nProvJ = (a) => a.parts.reduce((n, p) => n + p.sections.length, 0);
+    const jrow = (a) => `<li class="idx-item" data-life="${lifeFacts(a.id)?.repealed ? 'repealed' : lifeFacts(a.id)?.nAmend ? 'amended' : 'current'}" data-q="${e((a.title + ' ' + (a.number || '') + ' ' + (a.aliases || []).join(' ')).toLowerCase())}"><a href="acts/${a.id}/index.html"><span class="idx-title">${e(a.title)}</span></a> <span class="idx-meta">${a.number ? e(a.number) + ' · ' : ''}${e(typeLabel(a.type))}${lifeTags(a.id)}${a.jurisdiction && /\(/.test(a.jurisdiction) ? ' · ' + e(a.jurisdiction) : ''}</span></li>`;
+    const aboutJ = {
+      Federal: 'Made by Parliament, the President or a federal regulator. They apply across Pakistan unless the law says it extends only to the Islamabad Capital Territory or another area. Laws that the library holds without a stated place (for example those of the SECP, the State Bank and other regulators) are shown here because their makers are federal bodies.',
+      Punjab: 'Made by the Provincial Assembly or the Governor of the Punjab (or by the Punjab Government for rules). They apply in the Punjab only. Laws made before 1970 for West Pakistan and kept in force in the province are listed under the province that holds them.',
+      Sindh: 'Made by the Provincial Assembly or the Governor of Sindh (or by the Sindh Government for rules). They apply in Sindh only.',
+      'Khyber Pakhtunkhwa': 'Made by the Provincial Assembly or the Governor of Khyber Pakhtunkhwa (or by its Government for rules). They apply in the province only.',
+      Balochistan: 'Made by the Provincial Assembly or the Governor of Balochistan (or by its Government for rules). They apply in the province only.'
+    };
+    const sections = JURS.map((j) => {
+      const list = acts.filter((a) => jurKey(a) === j);
+      const kinds = KINDS.map(([label, r]) => [label, list.filter((a) => kindRank(a) === r).sort((x, y) => x.title.localeCompare(y.title))]).filter(([, l]) => l.length);
+      return `<details class="idx-group fold" id="${j.toLowerCase().replace(/ /g, '-')}" data-fold="closed"><summary class="cat-sum"><h2>${e(j)} <span class="muted small">${list.length}</span></h2></summary><p class="muted small">${e(aboutJ[j])}</p><p class="muted small">${kinds.map(([label, l]) => `${l.length} ${label.toLowerCase()}`).join(' · ')}</p>${kinds.map(([label, l]) => `<details class="idx-group fold" data-fold="closed"><summary><h3>${e(label)} <span class="muted small">${l.length}</span></h3></summary><ol class="idx-list">${l.map(jrow).join('')}</ol></details>`).join('')}</details>`;
+    }).join('');
+    write(
+      'jurisdictions.html',
+      layout({
+        title: `Jurisdiction — ${site.name}`,
+        description: 'Which laws, rules and regulations apply in which part of Pakistan: federal, Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan.',
+        base: '',
+        page: 'jurisdictions',
+        body: `
+  <section class="prose contents-page wide">
+    <h1>Jurisdiction: which laws apply where</h1>
+    <p>All ${acts.length} instruments by the place where they apply. Inside each, the Acts and ordinances come first, then the rules, the regulations and the notifications. Where a federal law and a provincial law deal with the same subject, both are listed; the Index by subject shows them together.</p>
+    <table class="sources-table"><thead><tr><th>Jurisdiction</th>${KINDS.map(([l]) => `<th>${e(l)}</th>`).join('')}<th>Total</th></tr></thead><tbody>${JURS.map((j) => { const list = acts.filter((a) => jurKey(a) === j); return `<tr><td><a href="#${j.toLowerCase().replace(/ /g, '-')}">${e(j)}</a></td>${KINDS.map(([, r]) => `<td>${list.filter((a) => kindRank(a) === r).length}</td>`).join('')}<td>${list.length}</td></tr>`; }).join('')}</tbody></table>
+    <p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button></p>
+    <input class="idx-filter" id="idx-filter" type="search" placeholder="Filter by title, number or short name" aria-label="Filter by jurisdiction" autocomplete="off">
+    <p class="muted small" id="idx-empty" hidden>Nothing matches.</p>
+    ${sections}
+  </section>
+  <script>(function(){var f=document.getElementById('idx-filter');if(!f)return;f.addEventListener('input',function(){var q=f.value.trim().toLowerCase(),n=0;document.querySelectorAll('.idx-item').forEach(function(li){var ok=!q||li.getAttribute('data-q').indexOf(q)>-1;li.hidden=!ok;if(ok)n++;});document.querySelectorAll('details.idx-group').forEach(function(g){if(!q){g.hidden=false;return;}var any=g.querySelector('.idx-item:not([hidden])');g.hidden=!any;if(any)g.open=true;});document.getElementById('idx-empty').hidden=n>0;});})();</script>`
       })
     );
   }
@@ -2007,6 +2074,127 @@ ${body}
     );
   }
 
+  // ---------- Stamp Act 1899: the five editions side by side (generated; each edition stays its own instrument) ----------
+  {
+    const eds = [
+      ['stamp-act-1899-federal', 'Federal', 'Islamabad Capital Territory and federal matters'],
+      ['stamp-act-1899-punjab', 'Punjab', 'Punjab'],
+      ['stamp-act-1899-sindh', 'Sindh', 'Sindh'],
+      ['stamp-act-1899-kp', 'Khyber Pakhtunkhwa', 'Khyber Pakhtunkhwa'],
+      ['stamp-act-1899-balochistan', 'Balochistan', 'Balochistan (unofficial compilation)'],
+    ].filter(([id]) => byId.has(id));
+    if (eds.length >= 3) {
+      const key = (n) => String(n).toUpperCase().replace(/[^0-9A-Z]/g, '');
+      const wordsOf = (t) => String(t).replace(/\{fn:[^}]+\}/g, ' ').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
+      const secMap = new Map(); // edition id -> Map(key -> {no,title,text,words})
+      const order = []; const titleOf = new Map();
+      for (const [id] of eds) {
+        const m = new Map();
+        for (const p of byId.get(id).parts || []) for (const s of p.sections || []) {
+          const k = key(s.no); const txt = (s.text || []).map((x) => String(x).replace(/^[>|]+/, '').replace(/\{fn:[^}]+\}/g, '')).join(' ');
+          m.set(k, { no: s.no, title: s.title || '', text: txt, words: wordsOf(txt) });
+          if (!titleOf.has(k) && s.title) titleOf.set(k, s.title);
+          if (!order.includes(k)) order.push(k);
+        }
+        secMap.set(id, m);
+      }
+      const num = (k) => { const m = /^(\d+)([A-Z]*)$/.exec(k); return m ? [+m[1], m[2]] : [9999, k]; };
+      order.sort((a, b) => { const x = num(a), y = num(b); return x[0] - y[0] || x[1].localeCompare(y[1]); });
+      const sim = (a, b) => { if (!a.length && !b.length) return 1; const cb = new Map(); for (const w of b) cb.set(w, (cb.get(w) || 0) + 1); let hit = 0; for (const w of a) { const c = cb.get(w); if (c) { hit++; cb.set(w, c - 1); } } return hit / Math.max(a.length, b.length, 1); };
+      const baseId = eds[0][0];
+      const secRows = order.map((k) => {
+        const base = secMap.get(baseId).get(k);
+        const cells = eds.map(([id], i) => {
+          const s = secMap.get(id).get(k);
+          if (!s) return `<td class="cmp-none" title="Not in this edition">—</td>`;
+          const link = `<a href="acts/${id}/index.html#s-${e(String(s.no).toLowerCase())}">${e(String(s.no))}</a>`;
+          if (i === 0) return `<td class="cmp-base">${link}</td>`;
+          if (!base) return `<td class="cmp-only">${link} <span class="muted small">only here</span></td>`;
+          const r = sim(s.words, base.words);
+          if (r >= 0.995) return `<td class="cmp-same">${link} <span class="muted small">same</span></td>`;
+          const inBase = new Set(base.words);
+          const marked = s.text.split(/(\s+)/).map((w) => (/\S/.test(w) && !inBase.has(w.toLowerCase().replace(/[^a-z0-9]+/g, '')) && w.replace(/[^a-zA-Z0-9]/g, '') ? `<mark>${e(w)}</mark>` : e(w))).join('');
+          return `<td class="cmp-diff"><details><summary>${link} <span class="muted small">${Math.round(r * 100)}% as federal</span></summary><p class="small">${marked}</p></details></td>`;
+        });
+        return `<tr><th scope="row">${e(String(k.replace(/([0-9])([A-Z])/, '$1-$2')))}</th><td class="cmp-t">${e(titleOf.get(k) || '')}</td>${cells.join('')}</tr>`;
+      }).join('');
+      // Schedule I by article (editions whose Schedule is a table)
+      const artMap = new Map(); const artOrder = []; const artTitle = new Map();
+      for (const [id] of eds) {
+        const sc = (byId.get(id).schedules || []).find((x) => /schedule/i.test(x.title || '') && (x.text || []).some((l) => /^\|/.test(l)));
+        if (!sc) continue;
+        const m = new Map(); let cur = null;
+        for (const l of sc.text) {
+          if (!/^\|/.test(l) || /^\|!/.test(l)) continue;
+          const c = l.split('|').slice(1); const no = (c[0] || '').trim().replace(/[\[\]]/g, '');
+          if (no) { cur = key(no); if (!m.has(cur)) m.set(cur, []); if (!artTitle.has(cur)) artTitle.set(cur, (c[1] || '').split(/ [―—-] /)[0].slice(0, 90)); if (!artOrder.includes(cur)) artOrder.push(cur); }
+          if (cur) m.get(cur).push(c.slice(1).map((x) => String(x).replace(/\{fn:[^}]+\}/g, '').trim()).filter(Boolean).join(' — '));
+        }
+        artMap.set(id, m);
+      }
+      artOrder.sort((a, b) => { const x = num(a), y = num(b); return x[0] - y[0] || x[1].localeCompare(y[1]); });
+      const schedEds = eds.filter(([id]) => artMap.has(id));
+      const artRows = artOrder.map((k) => `<tr><th scope="row">${e(k.replace(/([0-9])([A-Z])/, '$1-$2'))}</th><td class="cmp-t">${e(artTitle.get(k) || '')}</td>${schedEds.map(([id]) => { const v = artMap.get(id).get(k); return v ? `<td class="cmp-rate"><details><summary>${e(v.join(' ').slice(0, 70))}…</summary><ul class="small">${v.map((x) => `<li>${e(x)}</li>`).join('')}</ul></details></td>` : `<td class="cmp-none">—</td>`; }).join('')}</tr>`).join('');
+      const edRows = eds.map(([id, name]) => { const a = byId.get(id); const f = lifeFacts(id); return `<tr><th scope="row"><a href="acts/${id}/index.html">${e(name)}</a></th><td>${e(a.amendedUpToLabel || '')}</td><td>${f ? f.nAmend : ''}</td><td>${e((a.verification && a.verification.status) || '')}</td></tr>`; }).join('');
+      write(
+        'stamp-act-compare.html',
+        layout({
+          title: `The Stamp Act, 1899 across Pakistan — ${site.name}`,
+          description: 'The five editions of the Stamp Act, 1899 (federal, Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan) compared section by section and article by article.',
+          base: '',
+          page: 'stamp-act-compare',
+          body: `
+  <section class="prose wide">
+    <h1>The Stamp Act, 1899 across Pakistan</h1>
+    <p>The Stamp Act, 1899 (Act II of 1899) is in force in every province and in the federal area, but each has amended it separately, so there is no single text. Each edition below is its own instrument, taken from the government's own copy (the Balochistan edition is our unofficial compilation of its amending instruments). This page lays them side by side; it is a reading aid, not a consolidated law: open the edition for the authoritative text.</p>
+    <p class="muted small">Words are compared with the federal edition; words not found in the federal section are marked. A difference can be an amendment or only a different print (spelling, a typing slip kept as printed).</p>
+    <h2>The editions</h2>
+    <div class="tbl-wrap"><table class="cmp"><thead><tr><th>Edition</th><th>Up to</th><th>Amending instruments found</th><th>Status</th></tr></thead><tbody>${edRows}</tbody></table></div>
+    <h2>Sections</h2>
+    <p class="muted small">Click a differing section to see the edition's wording.</p>
+    <div class="tbl-wrap"><table class="cmp"><thead><tr><th>Section</th><th>Heading</th>${eds.map(([, n]) => `<th>${e(n)}</th>`).join('')}</tr></thead><tbody>${secRows}</tbody></table></div>
+    <h2>Schedule I: rates by article</h2>
+    <p class="muted small">Editions whose Schedule I is set out as a table (the Punjab Schedule is text only: open its edition). Article numbers are those printed in each edition; check each rate against the edition and its amending Finance Acts.</p>
+    <div class="tbl-wrap"><table class="cmp"><thead><tr><th>Article</th><th>Instrument</th>${schedEds.map(([, n]) => `<th>${e(n)}</th>`).join('')}</tr></thead><tbody>${artRows}</tbody></table></div>
+  </section>`,
+        })
+      );
+    }
+  }
+
+  // ---------- Legal sources directory (data/sources-directory.json) ----------
+  {
+    const f = path.join(dataDir || path.join(ROOT, 'data'), 'sources-directory.json');
+    if (fs.existsSync(f)) {
+      const d = JSON.parse(fs.readFileSync(f, 'utf8'));
+      const groups = new Map();
+      for (const x of d.sources) { if (!groups.has(x.jurisdiction)) groups.set(x.jurisdiction, []); groups.get(x.jurisdiction).push(x); }
+      const kindLabel = { official: 'Official', legislature: 'Legislature', regulator: 'Regulator', court: 'Court', archive: 'Archive', aggregator: 'Not official', commentary: 'Commentary only' };
+      write(
+        'legal-sources.html',
+        layout({
+          title: `Legal sources — ${site.name}`,
+          description: 'Where the laws, rules and regulations in this library come from, and the official sites that could supply more.',
+          base: '',
+          page: 'legal-sources',
+          body: `
+  <section class="prose wide">
+    <h1>Legal sources</h1>
+    <p>The websites of Pakistan's legislatures, governments and regulators that publish law, with what each holds, whether it answers an automated request (checked ${e(dLong(d.checked))}) and how the library uses it. Law text is taken only from official sources; sites marked "Not official" or "Commentary only" are used to find the official file, never as the text.</p>
+    ${(() => {
+      const gf = path.join(dataDir || path.join(ROOT, 'data'), 'pakistan-code-gaps.json');
+      if (!fs.existsSync(gf)) return '';
+      const gd = JSON.parse(fs.readFileSync(gf, 'utf8')); const byc = new Map();
+      for (const x of gd.missing) { const c = x.category || 'Other'; if (!byc.has(c)) byc.set(c, []); byc.get(c).push(x); }
+      return `<h2>Federal laws listed by the Pakistan Code but not added</h2><p>The Pakistan Code lists ${gd.pakistan_code_total.toLocaleString('en-GB')} federal laws; the library holds the ones it lists in force (matched by title, checked ${e(dLong(gd.checked))}). These ${gd.missing.length.toLocaleString('en-GB')} were not added, for the reason given. Each links to its Pakistan Code page.</p><p class="fold-all small"><button type="button" class="linkish" data-fold-all="expand">Expand all</button> · <button type="button" class="linkish" data-fold-all="collapse">Collapse all</button></p>${[...byc.entries()].sort((a, b) => b[1].length - a[1].length).map(([c, l]) => `<details class="fold" data-fold="closed"><summary><h3 class="sched-h">${e(c)} <span class="muted small">(${l.length})</span></h3></summary><ul class="act-list">${l.sort((a, b) => a.title.localeCompare(b.title)).map((x) => `<li class="act-row"><a href="${e(x.url)}" target="_blank" rel="noopener">${e(x.title)}</a> <span class="muted small">${e(x.number)}${x.date ? ', ' + e(x.date.replace(/\.$/, '')) : ''}${x.reason ? ' — ' + e(x.reason) : ''}</span></li>`).join('')}</ul></details>`).join('')}`;
+    })()}
+    ${[...groups.entries()].map(([g, list]) => `<h2>${e(g)}</h2><div class="tbl-wrap"><table class="cmp"><thead><tr><th>Site</th><th>Kind</th><th>What it holds</th><th>Reach</th><th>In this library</th></tr></thead><tbody>${list.map((x) => `<tr><th scope="row"><a href="${e(x.url)}" target="_blank" rel="noopener">${e(x.name)}</a><br><span class="muted small">${e(x.host)}</span></th><td>${e(kindLabel[x.kind] || x.kind)}</td><td class="small">${e(x.covers)}</td><td class="small">${e(x.reach)}</td><td class="small">${e(x.use)}</td></tr>`).join('')}</tbody></table></div>`).join('')}
+  </section>`,
+        })
+      );
+    }
+  }
+
   // ---------- 404, robots.txt, sitemap.xml ----------
   write(
     '404.html',
@@ -2025,7 +2213,7 @@ ${body}
 
   // The service worker precaches the app shell and search index; instrument pages and PDFs
   // are cached as they are opened, so everything a reader has used stays available offline.
-  const precache = [...new Set(written)].filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && !f.startsWith('assets/ai/') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && (!f.startsWith('notifications/') || f === 'notifications/lifecycle.json') && f !== 'suggest-more.json' && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/'));
+  const precache = [...new Set(written)].filter((f) => f !== 'sw.js' && f !== 'search-notes.json' && !f.startsWith('ai-') && !f.startsWith('assets/ai/') && f !== 'assets/ai-worker.js' && !f.startsWith('acts/') && !f.startsWith('schedule-text/') && !f.startsWith('text/') && (!f.startsWith('notifications/') || f === 'notifications/lifecycle.json') && f !== 'suggest-more.json' && !f.startsWith('notices-text/') && !f.startsWith('sources/') && !f.startsWith('forms/') && !f.startsWith('evidence/') && !f.startsWith('cat-fragments/') && f !== 'jurisdictions.html');
   const version = crypto.createHash('sha256').update(precache.map((f) => f + fs.statSync(path.join(outDir, f)).size).join('|')).update(JSON.stringify(index)).digest('hex').slice(0, 12);
   const sw = fs.readFileSync(path.join(ROOT, 'src', 'sw.template.js'), 'utf8').replace('__VERSION__', version).replace('__PRECACHE__', JSON.stringify(precache.map((f) => `./${f}`)));
   write('sw.js', sw);

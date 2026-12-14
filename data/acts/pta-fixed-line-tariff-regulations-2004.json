@@ -1,0 +1,402 @@
+{
+ "id": "pta-fixed-line-tariff-regulations-2004",
+ "title": "Fixed Line Tariff Regulations, 2004",
+ "number": "",
+ "type": "regulations",
+ "unit": "Regulation",
+ "categories": [
+  "energy"
+ ],
+ "aliases": [],
+ "enacted": "",
+ "amendedUpToLabel": "As published by the PTA (downloaded 13 Dec 2026)",
+ "status": "in-force",
+ "source": {
+  "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
+  "url": "https://www.pta.gov.pk/assets/media/fixed-line-tariff.pdf"
+ },
+ "sourcePdf": "_remote/pta-fixed-line-tariff-regulations-2004.pdf",
+ "verification": {
+  "status": "unverified",
+  "note": "Added from the regulator's own file; not yet checked line by line."
+ },
+ "parts": [
+  {
+   "heading": "Part I — Preliminary",
+   "sections": [
+    {
+     "no": "1",
+     "title": "Short Title and Commencement",
+     "page": 1,
+     "text": [
+      "__ (1) These Regulations shall be called the “Fixed Line Tariff Regulations, 2004.",
+      "(2) These shall come into force at once."
+     ]
+    },
+    {
+     "no": "2",
+     "title": "Definitions",
+     "page": 1,
+     "text": [
+      "(1) In these Regulations, unless there is anything repugnant in the subject or context,",
+      ">(a) “Act” means the Pakistan Telecommunication (Re-organization) Act, 1996 (XVII-1996);",
+      ">(b) “Authority” means Pakistan Telecommunication Authority established under section 3 of the Act;",
+      ">(c) “Basket Service” means a telecommunication service included in the basket of telecommunication services for price control purpose;",
+      ">(d) “Consumer Price Index” means the index of consumer prices of selected commodities determined and published by the State Bank of Pakistan;",
+      ">(e) “LDI Operator” means Long Distance and International Telephony operator, licensed to establish, machine and operate telecommunication system and provide Long Distance and International telecommunication services;",
+      ">(f) “LL Operator” means Local Loop Operator licensed to establish, maintain and operate telecommunication system & provide local exchange services/limited mobility communication services;",
+      ">(g) “Mobile Communications Service” means a wireless-based telecommunication service where the terminal equipment may be connected to the telecommunications system by wireless means and used while in motion; Statutory Notifications (S. R. O.) GOVERNMENT OF PAKISTAN Islamabad, the 9th July, 2004 FIXED LINE TARIFF REGULATIONS, 2004 NOTIFICATION S. R. O. 797(I)2004--In exercise of the powers conferred under Clause(O) of Sub-section (2) of Section 5 of the Pakistan Telecommunication (Re-organization) Act, 1996 (Act XVII of 1996), the Authority is pleased to make the following Regulations:",
+      ">(j) “Price Control Period” means any consecutive twelve-month period starting from 1st of July and ending on 30th June;",
+      ">(k) “Regulations” means the regulations made by the Authority under the Act;",
+      ">(l) “Rules” means Pakistan Telecommunications Rules, 2000 and includes any subsequent amendments to these Rules made by the Federal Government;",
+      ">(m) “SMP Operator” means an operator determined by the Authority as significant market power operator in the relevant market in accordance with the provisions of notified Rules; and",
+      ">(n) “Tariff” means the rates, charges, terms and conditions for provision of telecommunication services.",
+      "(2) Words and expressions used herein but not defined shall have the same meaning assigned to them in the Act. TARIFF OF NON-SMP OPERATORS"
+     ]
+    },
+    {
+     "no": "3",
+     "title": "Tariff of Non",
+     "page": 2,
+     "text": [
+      "SMP Operators.—(1) The Non-SMP operators are free to set and revise their tariffs at any time and in any manner they like.",
+      "Provided that they shall inform the Authority about their proposed tariffs thirty (30) days before the applicability of new tariffs.",
+      "(2) The Authority may make amendments to the tariffs of Non-SMP operators where the tariffs are considered to be unfair and burdensome.",
+      "Provided that:",
+      ">(i) the Authority on its own, or at the request of the affected consumers may initiate the enquiry to judge whether the tariffs are unfair and burdensome or not;",
+      ">(ii) the burden of proof shall be on the operators and they shall satisfy the Authority that the tariffs are not unfair or burdensome;",
+      ">(iii) the Authority, while making decision, shall keep in view the cost of operators, affordability of consumers, tariff of other operators in similar circumstances etc.",
+      "(3) The decision of the Authority in this respect shall be final and binding on the operators. TARIFF OF SMP OPERATORS"
+     ]
+    },
+    {
+     "no": "4",
+     "title": "Tariff of LL Operator",
+     "page": 3,
+     "text": [
+      "(1) The LL Operator, who is determined to have SMP status in a LL fixed line telecommunication market by the Authority, shall ensure that in each consecutive twelve-months period (t), the weighted average price increase charged for the Local Loop Basket Services shall be fixed so as to satisfy the criteria in the following formula hereinafter referred to as the “LL Price Control Formula”, namely: 1 + Wi x P i t - P i t-1 CPIt-1 - XLL W P i t-1 CPIt-2",
+      "(2) The LL Operator shall also ensure that in each Price Control Period",
+      ">(t) , the price for each individual Local Loop Basket Service specified in Schedule ‘A’ shall be fixed so as to satisfy the criteria in the following formula hereinafter referred to as the “LL Individual Service Price Control Formula”, namely: - 1 + P it - P i t-1 CPIt-1 + Z P i t-1 CPIt-2",
+      "(3) For the purpose of sub-regulation (1) and (2) the expression:",
+      ">(i) “CPI” denotes the consumer price index published by the State Bank of Pakistan;",
+      ">(ii) “CPIt-1” denotes the geometric average level of the CPI for the Price Control Period (t – 1);",
+      ">(iii) “CPIt-2” denotes the geometric average level of the CPI for the Price Control Period (t – 2);",
+      ">(iv) “P i t-1” denotes the geometric average price of Local Loop Basket Service i in the Price Control Period (t – 1);",
+      ">(v) “P i t” denotes the geometric average price of Local Loop Basket Service i in the current Price Control Period (t); Σ",
+      ">(vi) “W i” denotes the revenues of Local Loop Basket Service i in the latest financial year;",
+      ">(vii) “W” denotes the total revenues of all Local Loop services in the latest financial year;",
+      ">(viii) “XLL” denotes the Productivity Factor of LL services determined by the Authority in accordance with regulation7 and mentioned in Schedule ‘C’;",
+      ">(ix) “Z” denotes the Individual Service Cap determined by the Authority in accordance with regulation 7 and mentioned in Schedule ‘C’."
+     ]
+    },
+    {
+     "no": "5",
+     "title": "Tariff of LDI Operator",
+     "page": 4,
+     "text": [
+      "(1) The LDI Operator, who is determined to have SMP status in a LL fixed line telecommunication market by the Authority, shall ensure that in each consecutive twelve-months period (t), the weighted average price increase charged for the Long Distance and International Basket Services shall be fixed so as to satisfy the criteria in the following formula hereinafter referred to as the “LDI Price Control Formula”, namely: - 1 + W i x P it - P i t-1 CPIt-1 XLDI W P i t-1 PIt-2",
+      "(2) The LDI Operator shall also ensure that in each Price Control Period",
+      ">(t) , the price for each individual Long Distance and International Basket Service specified in Schedule ‘B’ shall be fixed so as to satisfy the criteria in the following formula hereinafter referred to as the “LDI Individual Service Price Control Formula”, namely: - 1 + P it - P i t-1 CPIt-1 Z P i t-1 CPIt-2",
+      "(3) For the purpose of sub-regulation (1) and (2) the expression:",
+      ">(i) “CPI” denotes the consumer price index published by the State Bank of Pakistan;",
+      ">(ii) “CPIt-1” denotes geometric average level of the CPI for the Price Control Period (t – 1);",
+      ">(iii) “CPIt-2” denotes the geometric average level of CPI for the Price Control Period (t – 2); Σ",
+      ">(iv) “P i t-1” denotes the geometric average level of price of Long Distance and International Basket Service i in the Price Control Period (t – 1);",
+      ">(v) “P i t” denotes the geometric average level of price of Long Distance and International Basket Service i in the current Price Control Period",
+      ">>(t) ;",
+      ">(vi) “W i” denotes the revenues of Long Distance and International Basket Service i in the latest financial year;",
+      ">(vii) “W” denotes the total revenues of all Long Distance and International Basket services in the latest financial year;",
+      ">(viii) “XLDI” denotes the Productivity Factor of LDI services determined by the Authority in accordance with regulation 7 and mentioned in Schedule ‘C’;",
+      ">(ix) “Z” denotes the Individual Service Cap determined by the Authority in accordance with regulation 7 and as mentioned in Schedule ‘C’."
+     ]
+    },
+    {
+     "no": "6",
+     "title": "Price Flexibility",
+     "page": 5,
+     "text": [
+      "(1) The Operators shall be free, within the restrictions imposed under these Regulations, to change the prices of respective Basket Services at any date and any frequency.",
+      "Provided that they shall inform the Authority about their proposed tariffs thirty (30) days before the applicability of new tariffs.",
+      "(2) The Authority may decline the proposal or make amendments to the proposed tariffs if the proposed tariffs are considered to be anti-competitive.",
+      "Provided that:",
+      ">(i) the Authority on its own, or at the request of the affected parties may initiate the enquiry to judge whether the tariffs are anti-competitive or not;",
+      ">(ii) the burden of proof shall be on the operators and they shall satisfy the Authority that the tariffs are not anti-competitive;",
+      ">(iii) the Authority, while making decision, shall keep in view the cost and profit margin of operators, tariff of other operators in similar circumstances etc.",
+      "(3) The decision of the Authority in this respect shall be final and binding on the operators."
+     ]
+    },
+    {
+     "no": "7",
+     "title": "Productivity Factors (X) and Individual Service Cap (Z)",
+     "page": 6,
+     "text": [
+      "(1) The Local Loop Productivity Factor (XLL), Long Distance and International Productivity Factor (XLDI) and Individual Service Cap (Z) shall be determined by the Authority for each period of four years.",
+      "(2) The ‘XLL’, ‘XLDI’ and ‘Z’ for each Price Control Period comprised in each subsequent period of four years shall be determined by the Authority not later than three months before each subsequent period of four years commences.",
+      "(3) The Operators shall submit to the Authority, not later than six months before each subsequent period of four years, their proposal regarding the value of ‘XLL’, ‘XLDI’ and ‘Z’ for the subsequent period of four years along with supporting data.",
+      "Provided that such proposals shall be supported by relevant facts and figures.",
+      "(4) The Authority, while approving/determining the value of ‘XLL’, ‘XLDI’ and ‘Z’, shall take into account the productivity factors in telecommunication sector and international practices.",
+      "(5) The Authority may review the value of ‘X’ and ‘Z’ during the four-year period keeping in view the affordability of consumers, efficiency and profitability of operators and the state of competition in the market.",
+      "(6) The Authority may, on its own or at the request from the operators/ consumers, relax/tight the price ceilings where the values of ‘X’ or ‘Z’ prove to be too high/low.",
+      "(7) The Authority, while making decision under sub-regulation (6) above, shall consider the particular circumstances of each case, the cost and profitability of operators, the affordability of consumers, the tariff of other operators in similar circumstances etc.",
+      "(8) In order to provide predictability and flexibility to operators in setting tariffs, the Authority shall only use the powers, given in sub-regulation (6) above, in exceptional cases.",
+      "(9) As the market become more competitive, the Authority shall relax the regulatory conditions and obligations on the operators."
+     ]
+    },
+    {
+     "no": "8",
+     "title": "Initial Prices",
+     "page": 6,
+     "text": [
+      "(1) Initial tariff of the existing SMP operators for each individual service, for the purpose of these Regulations, shall be the price prevailing on the last day before the next Price Control Period.",
+      "(2) Initial price of new entrants becoming SMP operator, for each individual service, shall be the tariff allowed to existing SMP operator(s) in the respective region."
+     ]
+    },
+    {
+     "no": "9",
+     "title": "Restatement of CPI",
+     "page": 7,
+     "text": [
+      "If the CPI is restated by the State Bank of Pakistan in respect of any twelve-months period such that the difference between the factors by which price could be increased in respect of the relevant Price Control Periods before and after the restatement is, in the opinion of the Authority, material, it shall consider whether that difference shall be carried forward to subsequent Price Control Periods such that prices in all or any of those Price Control Periods, without prejudice to the application of the LL Price Control Formula or LDI Price Control Formula for those Price Control Periods can be increased or decreased to take account of that difference to the extent not taken into account in any previous Price Control Period."
+     ]
+    },
+    {
+     "no": "10",
+     "title": "Changes to the Basket Services",
+     "page": 7,
+     "text": [
+      "(1) Subject to sub-regulations",
+      "(2) and (3), the Operators shall be entitled to add or replace a telecommunication service in respect of the Basket Services only if that telecommunication service is either:",
+      ">(a) wholly or substantially in substitution of an existing telecommunication service; or",
+      ">(b) a packaged offering of existing telecommunication services or of elements of existing telecommunication services.",
+      "(2) The Operators shall notify to the Authority in writing of its intention to add or replace a telecommunication service in respect of the Basket Services pursuant to sub-regulation (1), together with the proposed basis on which the Price Control Formula shall apply to that telecommunication service not later than thirty days in advance of the Price Control Period in which it proposes to implement that change to the Basket Services.",
+      "(3) For the avoidance of doubt, it is clarified that the Operator shall be free to introduce any number of different tariff packages for provision of existing telecommunication services that it wishes, provided that all such prices comply with these Regulations.",
+      "(4) The Authority may, in its absolute discretion accept or reject the proposed basis on which the Price Control Formula shall apply to that telecommunication service.",
+      "(5) The Authority shall inform the Operator in writing of its acceptance or rejection of the changes to the Local Loop and Long Distance & International Basket Services proposed by the Operator pursuant to sub-regulation (1) within one month from being notified in accordance with sub-regulation (2)."
+     ]
+    },
+    {
+     "no": "11",
+     "title": "Leased Lines tariff",
+     "page": 8,
+     "text": [
+      "(1) The tariff for leased lines services shall be based on cost. Until the determination of cost, the Authority may take into account the international benchmarks of comparable countries while setting/approving tariff of leased lines.",
+      "(2) The Operators may set the tariff of leased lines below the approved tariff.",
+      "Provided that they shall inform the Authority about their proposed tariff thirty (30) days before the applicability of new tariff.",
+      "(3) Any increase in the tariff of leased lines shall have to be approved by the Authority.",
+      "Provided that the operators shall submit the detailed cost analysis to justify the increase in tariff of leased lines."
+     ]
+    },
+    {
+     "no": "12",
+     "title": "Internet Calls",
+     "page": 8,
+     "text": [
+      "The Operators shall provide dial-up internet calls e.g. 131 calls, without multi-metering."
+     ]
+    },
+    {
+     "no": "13",
+     "title": "Sales or Value",
+     "page": 8,
+     "text": [
+      "Added Taxes.—Prices set pursuant to these Regulations are exclusive of any sales or value-added, which may be levied under the relevant law."
+     ]
+    },
+    {
+     "no": "14",
+     "title": "Publication of Prices",
+     "page": 8,
+     "text": [
+      "(1) The Operators shall publish their tariffs in their tariff manual, tariff broachers as well as on their web sites.",
+      "(2) There shall be no hidden charges and the information should explicitly show the tariffs of each individual service, along with peak and off-peak timings. SUBMISSION OF INFORMATION TO THE AUTHORITY"
+     ]
+    },
+    {
+     "no": "15",
+     "title": "Financial Statements",
+     "page": 8,
+     "text": [
+      "Each operator shall submit its annual audited financial statements comprising balance sheet, income statement, cash flow statement, statement of changes in capital together with the notes forming part thereof, to the Authority within four months of the closing date of its financial year."
+     ]
+    },
+    {
+     "no": "16",
+     "title": "Other Information",
+     "page": 9,
+     "text": [
+      "The operators shall provide any other information, which is required by the Authority from time to time, for the purpose of determining tariffs."
+     ]
+    }
+   ]
+  }
+ ],
+ "editionNote": "The PTA's copy of the original instrument as listed on its page; any amendments listed beside it there are separate files and are not worked in.",
+ "jurisdiction": "Federal",
+ "parent": "pakistan-telecommunication-reorganization-act-1996",
+ "preamble": "",
+ "schedules": [
+  {
+   "title": "SCHEDULE ‘A’",
+   "text": [
+    "LOCAL LOOP BASKET SERVICES",
+    "The following components of service shall be comprised in the Local Loop",
+    "Basket Services, namely:—",
+    "1.",
+    "Installation Services",
+    "The installation and bringing into service of connections to the public",
+    "fixed switched network.",
+    "2.",
+    "Line Rental Services",
+    "The provision and maintenance of connections to the public fixed",
+    "switched network.",
+    "3.",
+    "Local Call Services",
+    "(1) Calls made over the public fixed switched network from Customer",
+    "Premises Equipment or Public Payphones to Customer Premises",
+    "Equipment, or to equipment connected to a public mobile switched",
+    "network within the same local call area defined by the Authority from",
+    "time to time.",
+    "(2) Calls made over the public fixed switched network from Customer",
+    "Premises Equipment or Public Payphones to Customer Premises",
+    "Equipment, Public Payphones or to equipment connected to a public",
+    "mobile switched network between municipalities within the same region.",
+    "(3) Directory information services.",
+    "4.",
+    "Other Mandatory Services",
+    "Any other service that the Operator requires its customers to acquire",
+    "from it in order to receive or continue to receive any of the services",
+    "described in clause 1,2, and 3 of this Schedule.",
+    "5.",
+    "Excluded Services",
+    "The following services are not included in the Basket Services, namely:—",
+    "(a) interconnection services;",
+    "(b) the supply of Customer Premises Equipment;",
+    "(c) services that are eliminated from the Basket Services from time",
+    "to time in accordance with the provisions of regulation 10."
+   ],
+   "page": 9
+  },
+  {
+   "title": "SCHEDULE ‘B’",
+   "text": [
+    "LONG DISTANCE AND INTERNATIONAL BASKET SERVICES",
+    "The following components of service shall be comprised in the Long Distance",
+    "and International Basket Services, namely: -",
+    "1.",
+    "NWD Call Services",
+    "(1) Calls made over the public fixed switched network from Customer",
+    "Premises Equipment or Public Payphones to Customer Premises",
+    "Equipment, Public Payphones or to equipment connected to a public",
+    "mobile switched network within regions in Pakistan.",
+    "2.",
+    "International Call Services",
+    "(1) Outgoing international calls, being calls made over the public fixed",
+    "switched network from Customer Premises Equipment or Public",
+    "Payphones to the public switched network of an operator in another",
+    "country.",
+    "3.",
+    "Other Mandatory Services",
+    "(1) Any other service that the Operator requires its customers to acquire",
+    "from it in order to receive or continue to receive any of the services",
+    "described in clause 1,2, and 3 of this Schedule.",
+    "4.",
+    "Excluded Services",
+    "(1) The following services are not included in the Basket Services, namely:—",
+    "(d) interconnection services;",
+    "(e) the supply of Customer Premises Equipment;",
+    "(f) services that are eliminated from the Basket Services from time to",
+    "time in accordance with the provisions of regulation 10."
+   ],
+   "page": 10
+  },
+  {
+   "title": "SCHEDULE ‘C’",
+   "text": [
+    "LOCAL LOOP PRODUCTIVITY FACTOR (XLL), LONG DISTANCE &",
+    "INTERNATIONAL PRODUCTIVITY FACTOR (XLDI) AND",
+    "INDIVIDUAL SERVICE CAP (Z)",
+    "1.",
+    "Local Loop Productivity Factor (XLL)",
+    "Year:",
+    "Period I",
+    "Period II",
+    "Period III",
+    "Period IV",
+    "5.0",
+    "5.0",
+    "5.0",
+    "5.0",
+    "2.",
+    "Long Distance and International Productivity Factor (XLDI)",
+    "Year:",
+    "Period I",
+    "Period II",
+    "Period III",
+    "Period IV",
+    "5.0",
+    "5.0",
+    "5.0",
+    "5.0",
+    "3.",
+    "Individual Service Cap (Z)",
+    "(i) Installation Charges:",
+    "Year:",
+    "Period I",
+    "Period II",
+    "Period III",
+    "Period IV",
+    "10.0",
+    "10.0",
+    "10.0",
+    "10.0",
+    "(ii) Line Rental Charges:",
+    "Year:",
+    "Period I",
+    "Period II",
+    "Period III",
+    "Period IV",
+    "0.0",
+    "0.0",
+    "0.0",
+    "0.0",
+    "(iii) Local Call Charges:",
+    "Year:",
+    "Period I",
+    "Period II",
+    "Period III",
+    "Period IV",
+    "5.0",
+    "5.0",
+    "5.0",
+    "5.0",
+    "(iv) NWD Call Charges:",
+    "Year:",
+    "Period I",
+    "Period II",
+    "Period III",
+    "Period IV",
+    "0.0",
+    "0.0",
+    "0.0",
+    "0.0",
+    "(v) International Outgoing Call Charges:",
+    "Year:",
+    "Period I",
+    "Period II",
+    "Period III",
+    "Period IV",
+    "0.0",
+    "0.0",
+    "0.0",
+    "0.0",
+    "———————————————————————————————————————————–",
+    "Sd/-",
+    "NIAZ H. BROHI,",
+    "Director Regulations."
+   ],
+   "page": 11
+  }
+ ],
+ "caution": "Text taken from the official PDF's own text layer: check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/fixed-line-tariff.pdf"
+}

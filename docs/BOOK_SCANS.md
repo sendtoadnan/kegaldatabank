@@ -41,3 +41,5 @@ Balochistan and Khyber Pakhtunkhwa schedules, with commentary). The all-province
 through a publisher's commentary and case digests, so it needs a layout-aware pass, and the commentary needs the editor's confirmation of rights
 (see TODO 155). When it is added, it will be its own instrument (federal text, with a separate title and `jurisdiction`), never merged with the Sindh one.
 Not added: the property valuation tables (not law text) and the Urdu Sindh Trusts Rules (Qawaeed) scans (need Urdu-capable recognition).
+
+- **Law & Procedures Volume [2] Part [2]** (5 PDFs, 1,022 pp; Parts V-VII: NBFCs, NBFC and Notified Entities Regulations 2008, Modaraba, Competition): received 13 Dec 2026 in Downloads, filed in the Salam folder `Law & Procedures   Volume [2] Part [2]`, OCR text in `_ocr text/` (Apple Vision, image-only). Word check against the library: 93-98% of our words found; nothing converted yet; `page-map.json` not yet rebuilt for it.

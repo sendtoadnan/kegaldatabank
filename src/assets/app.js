@@ -146,6 +146,47 @@
     return re.test(text);
   }
 
+  // ---------- long home-page lists are fetched when their fold is first opened ----------
+  function loadLazy(box) {
+    if (!box || box.dataset.state) return;
+    box.dataset.state = 'loading';
+    fetch(box.dataset.src)
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { box.innerHTML = j.html; box.dataset.state = 'done'; })
+      .catch(function () { box.dataset.state = ''; box.innerHTML = '<p class="muted">The list could not be loaded. Try again, or use the <a href="contents.html">Index</a>.</p>'; });
+  }
+  document.querySelectorAll('details.category').forEach(function (d) {
+    var box = d.querySelector('.cat-lazy');
+    if (!box) return;
+    d.addEventListener('toggle', function () { if (d.open) loadLazy(box); });
+    if (d.open) loadLazy(box);
+  });
+  if (location.hash && /^#cat-/.test(location.hash)) { var tgt = document.getElementById(location.hash.slice(1)); if (tgt && tgt.tagName === 'DETAILS') { tgt.open = true; } }
+
+  // ---------- design (skin) and browser colour ----------
+  function syncBrowserColour() {
+    try {
+      var m = document.querySelector('meta[name="theme-color"]');
+      var c = getComputedStyle(document.documentElement).getPropertyValue('--surface').trim();
+      if (m && c) m.setAttribute('content', c);
+    } catch (_) {}
+  }
+  var skinSel = document.getElementById('skin-select');
+  if (skinSel) {
+    skinSel.value = document.documentElement.dataset.skin || '';
+    skinSel.addEventListener('change', function () {
+      var v = skinSel.value;
+      if (v) document.documentElement.dataset.skin = v;
+      else delete document.documentElement.dataset.skin;
+      try {
+        if (v) localStorage.setItem('ldb-skin', v);
+        else localStorage.removeItem('ldb-skin');
+      } catch (_) {}
+      syncBrowserColour();
+    });
+  }
+  syncBrowserColour();
+
   // ---------- theme ----------
   var themeBtn = document.getElementById('theme-toggle');
   if (themeBtn) {
@@ -157,6 +198,7 @@
       try {
         localStorage.setItem('ldb-theme', next);
       } catch (_) {}
+      syncBrowserColour();
     });
   }
 

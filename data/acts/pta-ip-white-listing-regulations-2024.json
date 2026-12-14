@@ -1,0 +1,193 @@
+{
+ "id": "pta-ip-white-listing-regulations-2024",
+ "title": "IP White Listing Regulations, 2024",
+ "number": "",
+ "type": "regulations",
+ "unit": "Regulation",
+ "categories": [
+  "energy"
+ ],
+ "aliases": [],
+ "enacted": "",
+ "amendedUpToLabel": "As published by the PTA (downloaded 13 Dec 2026)",
+ "status": "in-force",
+ "source": {
+  "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
+  "url": "https://www.pta.gov.pk/assets/media/2025-01-31-Gazzette-Notitfication---IP-Whitelisting-Regulations-2024.pdf"
+ },
+ "sourcePdf": "_remote/pta-ip-white-listing-regulations-2024.pdf",
+ "verification": {
+  "status": "unverified",
+  "note": "Added from the regulator's own file; not yet checked line by line."
+ },
+ "parts": [
+  {
+   "heading": "Part I — Preliminary",
+   "sections": [
+    {
+     "no": "1",
+     "title": "Short title and commencement",
+     "page": 1,
+     "text": [
+      "(1) These regulations shall be called \"IP Whitelisting Regulations, 2024\".",
+      "(2) They shall come into force from the date of gazette notification.",
+      "(3467) [7482(2024)/Ex. Gaz.]"
+     ]
+    },
+    {
+     "no": "2",
+     "title": "Definitions",
+     "page": 2,
+     "text": [
+      "(1) In these Regulations, unless there is anything repugnant in the subject or context:",
+      ">(a) \"Act\" means the Pakistan Telecommunication (Re-organization) Act, 1996 (XVII of 1996):",
+      ">(b) \"Authority\" means the Pakistan Telecommunication Authority established under section 3 of the Act;",
+      ">(c) \"Authorized officer\" means an officer to whom the Authority has authorized to process cases under these regulations;",
+      ">(d) \"IP\" means a unique address that identifies a device on the Internet either Internet Protocol Address version 4 (IPv4) or Internet Protocol Address version 6 (IPv6):",
+      ">(e) \"Voice over Internet Protocol (VolP)\" means a category of hardware and software that enables the usage of the Internet as transmission medium for voice calls by sending voice data in IP packets rather than by traditional circuit transmission over PSTN;",
+      ">(f) \"Whitelist\" means a list of IP addresses maintained by PTA for the purpose of allowing VolP;",
+      ">(g) \"Whitelisting\" means the process carried out for registration of IP addresses in the Whitelist; and",
+      ">(h) \"PSEB\" means the Pakistan Software Export Board;",
+      "(2) The words and expression used but not defined in these Regulations shall have same meaning as assigned to them in the Act, Rules and Regulations."
+     ]
+    },
+    {
+     "no": "3",
+     "title": "Scope and Applicability",
+     "page": 2,
+     "text": [
+      "These Regulations shall apply to all licensees and their subscribers for the registration of their relevant IP addresses (either IPv4 or IPv6), for the purpose of allowing VolP, through complete documentation and verification in accordance with the procedure specified in these Regulations."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Part II — Eligibility",
+   "sections": [
+    {
+     "no": "4",
+     "title": "Eligibility for IP whitelisting",
+     "page": 2,
+     "text": [
+      "(I) Licensees and organizations authorized by the PTA or the Federal Government, as the case may be, shall apply online at the prescribed portal to PTA for the inclusion of relevant IP address(es) in the Whitelist.",
+      ">(2) Long Distance and International (LDI)/ Local Loop (LL), Cellular Mobile Licensee (CMO), PSEB's registered Call Centers and other organizations can request for whitelisting their IP address(s), subject to meeting the eligibility criteria as mentioned in Annexures-A, B, C & D. PART-II PROCEDURE FOR WHITELISTING OF IP ADDRESSES"
+     ]
+    },
+    {
+     "no": "5",
+     "title": "Procedure for Whitelisting",
+     "page": 3,
+     "text": [
+      "(1) The IP addresses shall be Whitelisted as per the following procedure: a. The requests for Whitelisting of IP's shall be made through PTA's online portal https:mpregistration.pta.gov.pk only. In case of Call Centers, requests shall be initiated by PSEB through its online portal, linked with. PTA's portal, as PSEB shall manage one window operations for Call Centers only. b. All applications received through the online portal shall be processed only after the receipt of confirmation from the relevant licensee to PTA. c. Applicants need to provide all relevant documents mentioned at Annex-B of these regulations in the relevant category of IP whitelisting of desired IP Addresses, whereas PTA may change document requirements from time to time. d. No fee shall be charged for a total of four (04) IP addresses. However, one-time Fee amounting to Rs.500/- Per IP address shall be charged for all IP addresses (including IPv4 and IPvб), exceeding (04) IP addresses per organization. Applicants need to provide proof of payment for all applications exceeding (04) IP addresses, at the time of application. c. PTA may modify fees from time to time. f. Payments can be made only through pay order, bank draft or online transfer through PTA's designated online bank account, as per detail in Annex-C to these regulations.",
+      "(2) Whitelisted IP addresses that are directly in use of PTA licensees themselves for their licensed services, shall only be whitelisted for the period until the license is valid.",
+      "(3) Call Center Whitelisted IP addresses will have the validity till the period of Call Center PSEB registration. However, maximum number of permissible IP address to call centers is provided at Annex-D.",
+      "(4) Validity period of all other whitelisted IP Address shall be two years.",
+      "(5) Upon receipt of the application and verification from the operator/licensee, PTA will complete the aforementioned activity within 2-3 working days, subject to fulfilling the requirements provided in these Regulations.",
+      "(6) After necessary scrutiny of the applications through the IP Whitelisting portal, Provisional whitelisting of IPs will be done on the provisional approval of the Authorized officer to facilitate the applicants having cases fulfilling the criteria for whitelisting.",
+      "(7) Applications not meeting the criteria or not verified by the operator/licensee shall be rejected. In the case of minor deficiencies, the applications shall be returned by mentioning the reason. The applicant can reapply by providing relevant document/information.",
+      "(8) Approval from the authorized officers) shall be sought on a monthly basis for provisionally approved whitelisted cases. IP addresses for cases that do not receive approval shall be promptly removed from the whitelist."
+     ]
+    },
+    {
+     "no": "6",
+     "title": "Renewal of Whitelisting of Call Center IP addresses) during the renewal time period",
+     "page": 4,
+     "text": [
+      "(1) The renewal process for whitelisted IP addresses, excluding those of Call Centers, shall be processed through PTA's online portal at https://Ipregistration.pta.gov.pk. Organizations must initiate the renewal process at least 15 days prior to the expiration date of the current registration. Call Centers, however, must approach the Pakistan Software Export Board (PSEB) for renewals, also at least 15 days before the expiration of their call center registration.",
+      "(2) PSEB is required to process renewal applications for Call Center IP addresses at least 5 working days prior to the expiration of the IP whitelisting period.",
+      "(3) Automatic reminder email will be initiated through PTA's online portal one month before the expiry date and in case of non-submission of application for renewal of IP address(es), it will automatically be de-listed after 15 days of the expiry of IP Whitelisting period."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Part IV — Procedure For Delisting Of Ip Addresses",
+   "sections": [
+    {
+     "no": "7",
+     "title": "Delisting of IP Addresses",
+     "page": 5,
+     "text": [
+      "(1) Relevant organizations may submit applications for the delisting of whitelisted IP addresses directly through the online portal at www.ipregistration.gov.pk. Call centers, however, must apply through the Pakistan Software Export Board (PSEB).",
+      "(2) Upon any alteration in the assignment of whitelisted IP addresses or any change rendering the purpose of a whitelisted IP address obsolete, the service provider must promptly ensure its delisting to prevent misuse.",
+      "(3) IP addresses assigned to call centers shall be delisted upon the expiration of their PSEB registration, unless specifically renewed as outlined in Part II.",
+      "(4) In the event of non-compliance with the procedures outlined in these Regulations or directives issued by the Authority, or upon receiving reports of non-compliance form any source, PTA shall delist the said IP addresses.",
+      "(5) In the event of any anomaly PTA shall delist such IP addresses) immediately:",
+      "Provided that if any illegal service is detected on whitelisted IP(s), legal action will be initiated against the service provider."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Part VI — Miscellaneous",
+   "sections": [
+    {
+     "no": "8",
+     "title": "Directions of the Authority",
+     "page": 5,
+     "text": [
+      "All directives notifications. standard operating procedures and orders issued by the Authority from time to time on or before notification of these Regulations shall be binding and applicable to the Licensees."
+     ]
+    },
+    {
+     "no": "9",
+     "title": "Public Education & Awareness",
+     "page": 5,
+     "text": [
+      "All licensees shall take necessary steps for the awareness of consumers of all the requirements and processes to be followed by persons who wish to apply for whitelisting of IP addresses."
+     ]
+    },
+    {
+     "no": "10",
+     "title": "Inspection",
+     "page": 5,
+     "text": [
+      "(1) In order to ensure compliance with these Regulations, the Authority through its authorized officers) may inspect the premises and records maintained by the Licensee(s) at any time.",
+      "(2) The concerned Licensee(s) shall provide all the information and shall extend all possible assistance to the authorized officers) or representative of the Authority to inspect the records.",
+      "(3) The concerned licensee(s) shall also facilitate PTA for carrying out a physical inspection of its whitelisted customer premises."
+     ]
+    },
+    {
+     "no": "11",
+     "title": "Reporting Requirements",
+     "page": 6,
+     "text": [
+      "All Licensees shall submit reports about the list of IP Addresses that have been whitelisted by PTA along with names, dates or any information for the purpose of these Regulations as and when required by the Authority."
+     ]
+    },
+    {
+     "no": "12",
+     "title": "Confidentiality of Information",
+     "page": 6,
+     "text": [
+      "Without prejudice to the provisions of any law for the time being in force, every licensee shall ensure the confidentiality of all information disclosed by the Subscribers under the provisions of these Regulations."
+     ]
+    },
+    {
+     "no": "13",
+     "title": "Repeal and Savings",
+     "page": 6,
+     "text": [
+      "(1) The IP Whitelisting Regulations 2019, hercinafter called the repealed regulations, are hereby repealed.",
+      "(2) Any action done, powers exercised and functions performed under the repealed regulations, shall if not inconsistent with the provisions of these regulations, be deemed to have been taken, exercised and performed under these regulations. ERUM LATIF, Director General (Law & Regulations)."
+     ]
+    },
+    {
+     "no": "14",
+     "title": "Annex",
+     "page": 7,
+     "text": [
+      "A Whitelisting S. No. Purpose of Whitelisting Eligibility criteria category PTA valid License for LDI and Routing and termination of LL or any relevant license 1. L.DE/ LL/CMO international calls as per the introduced by PTA for VolP, provisions of their license. from time to time. Receive/generate International/domestic Calls PSEB's valid license for Call 2. Call Center through PTA Licensed Center. LDI/LL Operator. Public or private organizations, foreign missions, Embassies Video Route international video 3. maintaining their businesses in Conferencing calls and video conferencing. different cities in Pakistan or abroad. In such cases, the operator will provide details like usage threshold values based on hours for which the IP will be active HEC's daily and thie maximum number of VolP sessions that it will make recognized in an hour along with any predefined Cellular / Local Loop 4. institutions for numbers involved in the VolP sessions. The maximum usage their academic threshold will be limited to 8 hours per day with a maximum of 10 activities sessions, per hour. Maximum monthly hours should not exceed 90 hours. 5. Any other As per decision of Authority on case to case basis. Annex-B Documents Required for IP Whitelisting. S. No. L.DI / LL operator. Call Center. Video Conference. i. Valid Licenses from PTA like LDI / LL/ CMOs to operate Letter from public / private sector Voll. Valid PSEB's Call Organization mentioning 1. ii. Letter from applicant, on Center Registration. requirement, on organization's Letterhead mentioning the letterhead, requirement. Updated certificate of company Incorporation/ NTN Registration Certificate. Both sides of CNIC of the User's Designated Representative. Online Undertaking by the user signed to ensure that whitelisted IPs will only be used for legitimate. purposes. Payment amounting to Rs.500/- per IP address, if Call Center has whitelisting 4 or more IP. addresses. In case of any other category, applicant needs to provide additional details for processing on case. to case basis. Annex-C 1. PTA's designated online bank account for online payments @ Rs. 500/- per IP address, exceeding 4 IP addresses per organization. Name Pakistan Telecommunication Authority, PTA HQs, F-5/1, Islamabad. Account No. 3000942222. Bank Name. National Bank of Pakistan. IBAN. PK48NBPA1628003000942222. Branch Code. 1628. Branch NBP, Jinnah Avenue Branch, D Chowk, Jinnah Avenue Blue Area, Address. Islamabad, Pakistan. 2. In case of payments through Pay order or Bank draft, all pay orders/bank drafts must be addressed to \"Pakistan Telecom Authority\" Annes-D Maximum number of allowed IP address to Call Centers No. of Call No of Max S. No. Center Classification Allowed Remarks Professionals & Category IP Addresses Agents A number of additional IP'S for Whitelisting beyond A+ 20 per Service provider is to be decided based on the requirements and justification provided by the call center and recommendations of the PSEB Technical Four IP'S for the primary services provider and Two 100-200 A 4+2+2 for the backup services provider. Two IP'S for backup IPBAX/ SIP/Asterisk. Two IP'S for the primary services provider and Two 51-100 B 2+2+2 for the backup services provider Two IPs for backup IPBAX/SIP/Asterisk TWO IP'S for the primary services provider and ONE 31-50 C 2+1+1 for the backup services provider. One IP for backup IPBAX /SIP/Asterisk. TWO IP'S for the primary service provider and Onc 30 or Less D 2+L for the backup services provider."
+     ]
+    }
+   ]
+  }
+ ],
+ "editionNote": "The PTA's copy of the original instrument as listed on its page; any amendments listed beside it there are separate files and are not worked in.",
+ "jurisdiction": "Federal",
+ "parent": "pakistan-telecommunication-reorganization-act-1996",
+ "preamble": "M - 302 L.-7646 The Gazette of Pakistan ISLAMABAD, SATURDAY, DECEMBER 7, 2024 PART HI Statutory Notifications (S.R.O.) GOVERNMENT OF PAKISTAN PAKISTAN TELECOMMUNICATION AUTHORITY NOTIFICATION Islamabad, the 25th January, 2024 S. R. O. 2027(1)/2024.— In exercise of the powers conferred by clause (o) of sub-section (2) of Section 5 of the Pakistan Telecommunication (Re-organization) Act, 1996 (XVII of 1996), the Pakistan Telecommunication Authority is pleased to make the following regulations namely:",
+ "schedules": [],
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 1 (number not in the scan), 14 (number not in the scan).",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/2025-01-31-Gazzette-Notitfication---IP-Whitelisting-Regulations-2024.pdf"
+}

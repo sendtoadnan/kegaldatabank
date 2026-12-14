@@ -1,0 +1,566 @@
+{
+ "_about": "Directory of Pakistani legal-text sources and what each gives the library. `reach` is from a script check on 13 Dec 2026 (tools/source_sweep.py re-checks). Kinds: official (government), legislature, regulator, court, archive, aggregator (not official: use only to find the official file), commentary (pointer only, never law text).",
+ "checked": "2026-12-13",
+ "sources": [
+  {
+   "host": "pakistancode.gov.pk",
+   "name": "Pakistan Code",
+   "jurisdiction": "Federal",
+   "kind": "official",
+   "covers": "Every federal Act, ordinance, rules and regulation, with PDFs (was returning HTTP 500 on 12 Dec; reachable 13 Dec)",
+   "use": "In library: the federal Acts, ordinances, orders and rules it lists in force (about 880 added on 13 Dec 2026, Unverified; PDFs from its own pdffiles; 25 listed ones not added, with reasons below). Still to do: amending Acts and the rules and regulations made under each Act.",
+   "reach": "reachable",
+   "url": "https://pakistancode.gov.pk/"
+  },
+  {
+   "host": "na.gov.pk",
+   "name": "National Assembly of Pakistan",
+   "jurisdiction": "Federal",
+   "kind": "legislature",
+   "covers": "Acts passed by the Assembly, bills, Gazette copies",
+   "use": "In library: amending Finance Acts. Candidate: Acts as passed for every amending Act.",
+   "reach": "reachable",
+   "url": "https://na.gov.pk/"
+  },
+  {
+   "host": "senate.gov.pk",
+   "name": "Senate of Pakistan",
+   "jurisdiction": "Federal",
+   "kind": "legislature",
+   "covers": "Acts and bills",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://senate.gov.pk/"
+  },
+  {
+   "host": "molaw.gov.pk",
+   "name": "Ministry of Law and Justice",
+   "jurisdiction": "Federal",
+   "kind": "official",
+   "covers": "Gazette notifications, law reform, treaties",
+   "use": "Candidate: federal rules and notifications.",
+   "reach": "reachable",
+   "url": "https://molaw.gov.pk/"
+  },
+  {
+   "host": "ljcp.gov.pk",
+   "name": "Law and Justice Commission of Pakistan",
+   "jurisdiction": "Federal",
+   "kind": "official",
+   "covers": "Reports and some compiled laws",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://ljcp.gov.pk/"
+  },
+  {
+   "host": "pakistan.gov.pk",
+   "name": "Government of Pakistan portal",
+   "jurisdiction": "Federal",
+   "kind": "official",
+   "covers": "Links to ministries and regulators",
+   "use": "Index only.",
+   "reach": "reachable",
+   "url": "https://pakistan.gov.pk/"
+  },
+  {
+   "host": "fbr.gov.pk",
+   "name": "Federal Board of Revenue",
+   "jurisdiction": "Federal",
+   "kind": "regulator",
+   "covers": "Income Tax, Sales Tax, Customs, Federal Excise laws, S.R.O.s (SRO search works only inside its own page)",
+   "use": "In library: Notifications (FBR). FBR PDFs link to download1.fbr.gov.pk.",
+   "reach": "reachable",
+   "url": "https://fbr.gov.pk/"
+  },
+  {
+   "host": "download1.fbr.gov.pk",
+   "name": "FBR downloads",
+   "jurisdiction": "Federal",
+   "kind": "regulator",
+   "covers": "The FBR's PDF files",
+   "use": "In library (links).",
+   "reach": "reachable",
+   "url": "https://download1.fbr.gov.pk/"
+  },
+  {
+   "host": "secp.gov.pk",
+   "name": "Securities and Exchange Commission of Pakistan",
+   "jurisdiction": "Federal",
+   "kind": "regulator",
+   "covers": "Companies, securities, NBFC, insurance, modaraba, takaful laws and notices; blocks automated access",
+   "use": "In library via the editor's own downloads; never scripted.",
+   "reach": "blocked to scripts (403)",
+   "url": "https://secp.gov.pk/"
+  },
+  {
+   "host": "sbp.org.pk",
+   "name": "State Bank of Pakistan",
+   "jurisdiction": "Federal",
+   "kind": "regulator",
+   "covers": "Banking laws, prudential regulations, FE Manual",
+   "use": "In library from the editor's downloads.",
+   "reach": "refuses connection",
+   "url": "https://sbp.org.pk/"
+  },
+  {
+   "host": "cc.gov.pk",
+   "name": "Competition Commission of Pakistan",
+   "jurisdiction": "Federal",
+   "kind": "regulator",
+   "covers": "Competition Act, regulations, orders",
+   "use": "In library (Competition instruments).",
+   "reach": "blocked to scripts (406)",
+   "url": "https://cc.gov.pk/"
+  },
+  {
+   "host": "nepra.org.pk",
+   "name": "NEPRA",
+   "jurisdiction": "Federal",
+   "kind": "regulator",
+   "covers": "Electric power laws, rules, regulations",
+   "use": "In library: the NEPRA Act (updated to Dec 2021), 19 rules, about 30 regulations, 9 guidelines, 8 codes and 2 manuals, the main file of each folder on its Legal page (Unverified). Not worked in: the amending notifications listed beside them.",
+   "reach": "reachable",
+   "url": "https://nepra.org.pk/"
+  },
+  {
+   "host": "ogra.org.pk",
+   "name": "OGRA",
+   "jurisdiction": "Federal",
+   "kind": "regulator",
+   "covers": "Oil and gas laws, rules",
+   "use": "In library: OGRA Ordinance 2002 (amended to March 2022), 3 regulations, the LPG Rules 2001, 4 technical and service standards and the Pakistan Gas Network Code. Not found as files on OGRA's site: its other rules (the Rules page is script-driven).",
+   "reach": "reachable",
+   "url": "https://ogra.org.pk/"
+  },
+  {
+   "host": "pta.gov.pk",
+   "name": "Pakistan Telecommunication Authority",
+   "jurisdiction": "Federal",
+   "kind": "regulator",
+   "covers": "Telecom laws, rules, regulations",
+   "use": "In library: the PTA Act 1996 (to 2024), Appellate Tribunal Act 2024, PECA 2016 with its 2023 and 2025 amendments, 5 rules and 28 regulations (PTA's compiled copy where it publishes one).",
+   "reach": "reachable",
+   "url": "https://pta.gov.pk/"
+  },
+  {
+   "host": "ipo.gov.pk",
+   "name": "Intellectual Property Organization",
+   "jurisdiction": "Federal",
+   "kind": "regulator",
+   "covers": "Trade Marks, Patents, Copyright laws and rules",
+   "use": "In library (IPO instruments).",
+   "reach": "reachable",
+   "url": "https://ipo.gov.pk/"
+  },
+  {
+   "host": "psx.com.pk",
+   "name": "Pakistan Stock Exchange",
+   "jurisdiction": "Federal",
+   "kind": "regulator",
+   "covers": "Rule Book and notices",
+   "use": "In library (PSX Rule Book).",
+   "reach": "reachable",
+   "url": "https://psx.com.pk/"
+  },
+  {
+   "host": "cdcpakistan.com",
+   "name": "Central Depository Company",
+   "jurisdiction": "Federal",
+   "kind": "regulator",
+   "covers": "CDC regulations",
+   "use": "In library (CDC Regulations).",
+   "reach": "blocked to scripts (403)",
+   "url": "https://cdcpakistan.com/"
+  },
+  {
+   "host": "nab.gov.pk",
+   "name": "National Accountability Bureau",
+   "jurisdiction": "Federal",
+   "kind": "regulator",
+   "covers": "NAB Ordinance and rules",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://nab.gov.pk/"
+  },
+  {
+   "host": "ictadministration.gov.pk",
+   "name": "Islamabad Capital Territory Administration",
+   "jurisdiction": "Federal / ICT",
+   "kind": "official",
+   "covers": "ICT rules and notifications (Stamp Rules, valuation)",
+   "use": "Candidate: ICT stamp rules and valuation notifications.",
+   "reach": "reachable",
+   "url": "https://ictadministration.gov.pk/"
+  },
+  {
+   "host": "cda.gov.pk",
+   "name": "Capital Development Authority",
+   "jurisdiction": "Federal / ICT",
+   "kind": "official",
+   "covers": "CDA Ordinance, regulations",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://cda.gov.pk/"
+  },
+  {
+   "host": "punjablaws.gov.pk",
+   "name": "Punjab Laws Online",
+   "jurisdiction": "Punjab",
+   "kind": "official",
+   "covers": "Consolidated Punjab Acts with amendment footnotes (lawspdf/N.pdf)",
+   "use": "In library: about 650 Punjab Acts, ordinances and rules from its alphabetical list (added 14 Dec 2026, Unverified, linked not hosted), and the Punjab Stamp Act edition.",
+   "reach": "reachable",
+   "url": "https://punjablaws.gov.pk/"
+  },
+  {
+   "host": "pap.gov.pk",
+   "name": "Provincial Assembly of the Punjab",
+   "jurisdiction": "Punjab",
+   "kind": "legislature",
+   "covers": "Acts as passed (Finance Acts, Stamp amendments)",
+   "use": "In library: Punjab Finance Acts (via Punjab Laws).",
+   "reach": "reachable",
+   "url": "https://pap.gov.pk/"
+  },
+  {
+   "host": "digitallibrary.punjab.gov.pk",
+   "name": "Punjab Digital Library (Board of Revenue)",
+   "jurisdiction": "Punjab",
+   "kind": "official",
+   "covers": "Rules, manuals, notifications of the Board of Revenue Punjab (Stamp Rules 1934)",
+   "use": "In library: Punjab Stamp Rules 1934. Candidate: other Board of Revenue rules and manuals.",
+   "reach": "reachable",
+   "url": "https://digitallibrary.punjab.gov.pk/"
+  },
+  {
+   "host": "bor.punjab.gov.pk",
+   "name": "Board of Revenue Punjab",
+   "jurisdiction": "Punjab",
+   "kind": "official",
+   "covers": "Revenue laws, notifications",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://bor.punjab.gov.pk/"
+  },
+  {
+   "host": "finance.punjab.gov.pk",
+   "name": "Finance Department Punjab",
+   "jurisdiction": "Punjab",
+   "kind": "official",
+   "covers": "Budget, Finance Acts",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://finance.punjab.gov.pk/"
+  },
+  {
+   "host": "pra.punjab.gov.pk",
+   "name": "Punjab Revenue Authority",
+   "jurisdiction": "Punjab",
+   "kind": "regulator",
+   "covers": "Sales tax on services laws and rules",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://pra.punjab.gov.pk/"
+  },
+  {
+   "host": "punjab-zameen.gov.pk",
+   "name": "Punjab land records",
+   "jurisdiction": "Punjab",
+   "kind": "official",
+   "covers": "Land records laws, manuals (was unreachable on 12 Dec; reachable 13 Dec)",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://punjab-zameen.gov.pk/"
+  },
+  {
+   "host": "sindhlaws.gov.pk",
+   "name": "Sindh Code (Law Department)",
+   "jurisdiction": "Sindh",
+   "kind": "official",
+   "covers": "Every Sindh Act and rule as PDFs (PUB-NEW-NN-NNNNNN.pdf); refuses connections from this Mac and the fetch service",
+   "use": "In library: older Sindh Acts and ordinances from the Internet Archive copy (web.archive.org), about 500 added 13-14 Dec 2026, Unverified; some of its files were not downloadable (rate limit, 404) and are listed in docs/TODO.md row 177. See docs/SOURCES_STRATEGY.md.",
+   "reach": "refuses connection",
+   "url": "https://sindhlaws.gov.pk/"
+  },
+  {
+   "host": "pas.gov.pk",
+   "name": "Provincial Assembly of Sindh",
+   "jurisdiction": "Sindh",
+   "kind": "legislature",
+   "covers": "Acts by assembly tenure (/acts/<tenure>; /acts/details/<tenure>/<id> links the PDF)",
+   "use": "In library: Sindh Finance Acts, Stamp amendments, Trusts Acts and the Acts of 2018 onward from its list (added 14 Dec 2026, Unverified, linked not hosted).",
+   "reach": "reachable",
+   "url": "https://pas.gov.pk/"
+  },
+  {
+   "host": "sja.gos.pk",
+   "name": "Sindh Judicial Academy",
+   "jurisdiction": "Sindh",
+   "kind": "official",
+   "covers": "Updated compilations (Stamp Act to Sindh Act XXVI of 2023) and rules",
+   "use": "Used to check the Sindh edition.",
+   "reach": "reachable",
+   "url": "https://sja.gos.pk/"
+  },
+  {
+   "host": "bor.sindh.gov.pk",
+   "name": "Board of Revenue Sindh",
+   "jurisdiction": "Sindh",
+   "kind": "official",
+   "covers": "Revenue notifications, e-stamping",
+   "use": "Candidate: Sindh Stamp Rules, e-Stamp Rules.",
+   "reach": "reachable",
+   "url": "https://bor.sindh.gov.pk/"
+  },
+  {
+   "host": "sindhzameen.gos.pk",
+   "name": "Sindh land records",
+   "jurisdiction": "Sindh",
+   "kind": "official",
+   "covers": "Stamps and registration laws, rules, valuation notifications (eval/sro)",
+   "use": "Candidate: valuation SROs, stamp rules.",
+   "reach": "reachable",
+   "url": "https://sindhzameen.gos.pk/"
+  },
+  {
+   "host": "srb.gos.pk",
+   "name": "Sindh Revenue Board",
+   "jurisdiction": "Sindh",
+   "kind": "regulator",
+   "covers": "Sindh Sales Tax laws, Finance Bills",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://srb.gos.pk/"
+  },
+  {
+   "host": "finance.gos.pk",
+   "name": "Finance Department Sindh",
+   "jurisdiction": "Sindh",
+   "kind": "official",
+   "covers": "Budget documents",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://finance.gos.pk/"
+  },
+  {
+   "host": "excise.gos.pk",
+   "name": "Sindh Excise",
+   "jurisdiction": "Sindh",
+   "kind": "official",
+   "covers": "Excise and property tax laws",
+   "use": "Candidate (HTTP 403 to scripts).",
+   "reach": "blocked to scripts (403)",
+   "url": "https://excise.gos.pk/"
+  },
+  {
+   "host": "kpcode.kp.gov.pk",
+   "name": "Khyber Pakhtunkhwa Code",
+   "jurisdiction": "Khyber Pakhtunkhwa",
+   "kind": "official",
+   "covers": "Every KP Act, rule, notification (search URL /homepage/list_all_law_and_rule/<base64>/15/<offset>)",
+   "use": "In library: about 550 KP Acts, ordinances and rules from its list (added 14 Dec 2026, Unverified, linked not hosted), the KP Stamp Act, Stamp Rules and 16 Finance Acts.",
+   "reach": "reachable",
+   "url": "https://kpcode.kp.gov.pk/"
+  },
+  {
+   "host": "pakp.gov.pk",
+   "name": "Provincial Assembly of Khyber Pakhtunkhwa",
+   "jurisdiction": "Khyber Pakhtunkhwa",
+   "kind": "legislature",
+   "covers": "Acts as passed",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://pakp.gov.pk/"
+  },
+  {
+   "host": "kp.gov.pk",
+   "name": "Government of Khyber Pakhtunkhwa",
+   "jurisdiction": "Khyber Pakhtunkhwa",
+   "kind": "official",
+   "covers": "Departments' pages",
+   "use": "Index only.",
+   "reach": "reachable",
+   "url": "https://kp.gov.pk/"
+  },
+  {
+   "host": "finance.kp.gov.pk",
+   "name": "Finance Department KP",
+   "jurisdiction": "Khyber Pakhtunkhwa",
+   "kind": "official",
+   "covers": "Budget and Finance Acts",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://finance.kp.gov.pk/"
+  },
+  {
+   "host": "kpra.kp.gov.pk",
+   "name": "KP Revenue Authority",
+   "jurisdiction": "Khyber Pakhtunkhwa",
+   "kind": "regulator",
+   "covers": "KP Finance (Sales Tax on Services) laws",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://kpra.kp.gov.pk/"
+  },
+  {
+   "host": "balochistancode.gob.pk",
+   "name": "Balochistan Code",
+   "jurisdiction": "Balochistan",
+   "kind": "official",
+   "covers": "Balochistan Acts, ordinances, rules (Document.aspx?wise=opendoc&docid=N&docc=M; PDFs under /lawdir/); the list loads by script",
+   "use": "In library: Balochistan Stamp ordinances, e-Stamp Rules.",
+   "reach": "reachable",
+   "url": "https://balochistancode.gob.pk/"
+  },
+  {
+   "host": "pabalochistan.gov.pk",
+   "name": "Provincial Assembly of Balochistan",
+   "jurisdiction": "Balochistan",
+   "kind": "legislature",
+   "covers": "Acts as passed, with PDF links (/acts lists every Finance Act from 1972)",
+   "use": "In library: Balochistan Finance Acts 1994-2026 and about 410 Acts as passed (added 14 Dec 2026, Unverified, linked not hosted).",
+   "reach": "reachable",
+   "url": "https://pabalochistan.gov.pk/"
+  },
+  {
+   "host": "balochistan.gov.pk",
+   "name": "Government of Balochistan",
+   "jurisdiction": "Balochistan",
+   "kind": "official",
+   "covers": "Acts, ordinances, rules (wp-content/uploads)",
+   "use": "In library.",
+   "reach": "reachable",
+   "url": "https://balochistan.gov.pk/"
+  },
+  {
+   "host": "excise.balochistan.gov.pk",
+   "name": "Balochistan Excise and Taxation",
+   "jurisdiction": "Balochistan",
+   "kind": "official",
+   "covers": "Finance Acts, property tax",
+   "use": "In library: Finance Act 2026.",
+   "reach": "reachable",
+   "url": "https://excise.balochistan.gov.pk/"
+  },
+  {
+   "host": "bra.gob.pk",
+   "name": "Balochistan Revenue Authority",
+   "jurisdiction": "Balochistan",
+   "kind": "regulator",
+   "covers": "Sales tax on services laws",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://bra.gob.pk/"
+  },
+  {
+   "host": "ajk.gov.pk",
+   "name": "Government of Azad Jammu and Kashmir",
+   "jurisdiction": "AJK",
+   "kind": "official",
+   "covers": "AJK laws",
+   "use": "Candidate: AJK stamp law (not a province; ask the editor).",
+   "reach": "reachable",
+   "url": "https://ajk.gov.pk/"
+  },
+  {
+   "host": "gilgitbaltistan.gov.pk",
+   "name": "Government of Gilgit-Baltistan",
+   "jurisdiction": "Gilgit-Baltistan",
+   "kind": "official",
+   "covers": "GB laws",
+   "use": "Candidate.",
+   "reach": "reachable",
+   "url": "https://gilgitbaltistan.gov.pk/"
+  },
+  {
+   "host": "shc.gov.pk",
+   "name": "Sindh High Court",
+   "jurisdiction": "Courts",
+   "kind": "court",
+   "covers": "Judgments (not law text)",
+   "use": "Reference only.",
+   "reach": "reachable",
+   "url": "https://shc.gov.pk/"
+  },
+  {
+   "host": "federalshariatcourt.gov.pk",
+   "name": "Federal Shariat Court",
+   "jurisdiction": "Courts",
+   "kind": "court",
+   "covers": "Judgments",
+   "use": "Reference only.",
+   "reach": "reachable",
+   "url": "https://federalshariatcourt.gov.pk/"
+  },
+  {
+   "host": "web.archive.org",
+   "name": "Internet Archive (Wayback Machine)",
+   "jurisdiction": "Any",
+   "kind": "archive",
+   "covers": "Copies of official sites that refuse connections (sindhlaws.gov.pk PDFs, Act listings by year)",
+   "use": "Fallback for blocked official sites; record that the copy is the Archive's copy of the official file.",
+   "reach": "reachable",
+   "url": "https://web.archive.org/"
+  },
+  {
+   "host": "sldsystempk.com",
+   "name": "SLD System (finance Act archive)",
+   "jurisdiction": "Federal and provinces",
+   "kind": "aggregator",
+   "covers": "About 240 Finance Acts, Bills and commentaries as PDFs (finance_act.php) and notifications",
+   "use": "Not official: use only to find the official file.",
+   "reach": "reachable",
+   "url": "https://sldsystempk.com/"
+  },
+  {
+   "host": "pakistanlaw.com",
+   "name": "Pakistan Law",
+   "jurisdiction": "Any",
+   "kind": "aggregator",
+   "covers": "Commercial law site",
+   "use": "Not official.",
+   "reach": "reachable",
+   "url": "https://pakistanlaw.com/"
+  },
+  {
+   "host": "pakistanlawsite.com",
+   "name": "Pakistan Law Site",
+   "jurisdiction": "Any",
+   "kind": "aggregator",
+   "covers": "Commercial law site (subscription)",
+   "use": "Not official.",
+   "reach": "reachable",
+   "url": "https://pakistanlawsite.com/"
+  },
+  {
+   "host": "nasirlawsite.com",
+   "name": "Nasir Law Site",
+   "jurisdiction": "Any",
+   "kind": "aggregator",
+   "covers": "Free legal texts (used for Companies Act 1913)",
+   "use": "Editor-declared reliable for that one text only.",
+   "reach": "reachable",
+   "url": "https://nasirlawsite.com/"
+  },
+  {
+   "host": "assets.kpmg.com",
+   "name": "KPMG Taseer Hadi — provincial tax amendment summaries",
+   "jurisdiction": "Provinces",
+   "kind": "commentary",
+   "covers": "Yearly summaries of provincial Finance Acts (to learn which Act changed what)",
+   "use": "Pointer only: never a source of law text.",
+   "reach": "not checked",
+   "url": "https://assets.kpmg.com/"
+  },
+  {
+   "host": "pwc.com.pk",
+   "name": "PwC / AFF tax memoranda",
+   "jurisdiction": "Federal and provinces",
+   "kind": "commentary",
+   "covers": "Yearly memoranda on Finance Acts",
+   "use": "Pointer only.",
+   "reach": "not checked",
+   "url": "https://pwc.com.pk/"
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "id": "pta-telecommunication-equipments-standards-regulations-2024",
+ "title": "Telecommunication Equipments Standards Regulations,2024",
+ "number": "",
+ "type": "regulations",
+ "unit": "Regulation",
+ "categories": [
+  "energy"
+ ],
+ "aliases": [],
+ "enacted": "",
+ "amendedUpToLabel": "As published by the PTA (downloaded 13 Dec 2026)",
+ "status": "in-force",
+ "source": {
+  "name": "Pakistan Telecommunication Authority (pta.gov.pk)",
+  "url": "https://www.pta.gov.pk/assets/media/Telecommunication%20Equipments%20Standards%20Regulations-2024.pdf"
+ },
+ "sourcePdf": "_remote/pta-telecommunication-equipments-standards-regulations-2024.pdf",
+ "verification": {
+  "status": "unverified",
+  "note": "Added from the regulator's own file; not yet checked line by line."
+ },
+ "parts": [
+  {
+   "heading": "Part I — Preliminary",
+   "sections": [
+    {
+     "no": "1",
+     "title": "Short Title and Commencement",
+     "page": 1,
+     "text": [
+      "(I) These Regulations shall be called \"Telecommunication Equipment Standards Regulations, 2024\".",
+      ">(2) These regulations shall come into force at once.",
+      ">(1551) [11119(2026)/Ex.Gaz.] [PART I|"
+     ]
+    },
+    {
+     "no": "2",
+     "title": "",
+     "page": 2,
+     "text": [
+      "Scope and applicability: These regulations shall apply to licensees, manufacturers and importers of telecommunication equipment with the objective of providing different standards for different classes of telecommunication equipment prescribing therein procedure for testing of telecommunication equipment."
+     ]
+    },
+    {
+     "no": "3",
+     "title": "Definitions",
+     "page": 2,
+     "text": [
+      "In these regulations, unless there is anything repugnant in the subject or context:",
+      "(a) \"Act means the Pakistan Telecommunication (Re-organization) Act, 1996; (XVII of 1996);",
+      "(b) \"Authorized officer\" means an officer authorized by the Authority to do such actions as provided in these regulations;",
+      "(c) \"Electromagnetic compatibility (EMC)\" means that a device is compatible with (i.e., no interference is caused by) its electromagnetic (EM) environment and it does not emit levels of EM energy that cause electromagnetic interference (EMI) in other devices in the vicinity;",
+      "(d) \"Fixed wireless access\" is a variant of wireless broadband, where a radio link is used instead of cable or fiber for the transmission of voice and data;",
+      "(e) \"Person\" means and shall include a natural person, class of persons, company or cooperation, legal entity etc. that intends to sale or use PTA approved telecommunication equipment, which is either imported or locally manufactured/ assembled; \"Radie frequency (RF)\" means a cate of oscillation in the range of and regio sy around 3Hz to 300 GHz, which corresponds to the frequency of radio waves and the alternating currents which carry radio signals;",
+      "(g) \"Satellite commi nication devices\" me ns any radio communication used in space radio communication or radio astronomy;",
+      "(h) \"Telecommunication equipment standards\" means the specifications of telecommunication equipment prescribed or adopted by the Authority under these regulations; and",
+      "(i) \"Terrestrial equipment\" means any radio communication other than space radio communication or radio astronomy. Standards of Telecommunication Equipment"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Part II",
+   "sections": [
+    {
+     "no": "4",
+     "title": "Telecommunication Equipment Standard(s)",
+     "page": 2,
+     "text": [
+      "(1) Standards for telecommunication equipment issued by following bodies shall be applicable and adopted by the Authority to be used for establishment, maintenance and operation of telecommunication system or provision of telecommunication services in Pakistan:",
+      ">(a) The ITU Telecommunication Standardization Sector (ITU-T)",
+      ">(b) Directive 2014/53/EU for Radio Equipment Directive (RED)",
+      ">(c) European Standards (EN)",
+      ">(d) Federal Communications Commission (FCC)",
+      ">(e) International Organization for Standardization (ISO)",
+      ">(f) Occupational Health and Safety Assessment Specification (OHSAS)",
+      ">(g) The European Committee for Electro Technical Standardization (CENELEC)",
+      ">(h) The European Telecommunications Standards Institute (ETSI)",
+      ">(i) The International Electre-Technical Commission (IEC) and its International Scial Committee on Radio Interference (CISPR) The Authority may, as and when deemed appropriate, undertake such measures as necessary to review these regulations either through consultations with the relevant stakeholders or otherwise, wherever required.",
+      "(2) The minimum technical standards for telecommunication equipment, inter alia, are categorized as under:",
+      ">(a) Electromagnetic compatibility standards (EMC) - applicable for all satellite, terrestrial, telecommunication and wireless equipment.",
+      ">(b) Health and safty standards - applicabie for all satellite, terrestrial, telecommunication and wireless equipment",
+      ">(c) Optical and laser safety standards - applicable for all devices offering laser and optical functionality.",
+      ">(d) Radio frequency (RF) communication standards - applicable to all telecommunication equipment using the required radio Frequency.",
+      ">(e) Mobile devices and communication standards - applicable to all telecommunication equipment which requires radio Frequency. (f Satellite communication devices standards - applicable to all telecommunication equipment using satellite communication.",
+      ">(g) Terrestrial telecommunication equipment standards - applicable to all terrestrial equipment which requires radio frequency to operate.",
+      "(3) Technical specifications for each telecommunication equipment standard(s) are tabulated below:",
+      ">(a) Electromagnetic compatibility standards (EMC) Applicable Standards Standards for EMC Description EN/ETST CISPR IEC",
+      "(1) (2)",
+      "(3) (4) Radio disturbance characteristics • Limits and mcthods of 55022 measurement 55032 50561-1 Information 50561-1 EN 55032 applies to multimedia equipment (MME) having a rated R.M.S. AC or DC supply voltage not exceeding 600 V Techoology Equipment 55024 Immunity characteristics • Limits and methods of 55035 measurement Limits for harmonic current emissions (equipment input 61000-3-2 61000-3-2 current up to and inclading 16 A per phase) Limitation of voltage changes, voltage fluctuations and flicker 61000-3-3 61000-3-3 in public low-voltage supply systems • Equipment with rated Voltage Acceptable Limits/Threshold current c* 16A and subject lo conditional connection Limitation of voltage changes, voltage fluctuations and flicker 61000-3-11 61000-3-11 in public low-voltage supply systems • Equipment with rated current = 75 A and subject to conditional connection 301 489-1 301 489-3 Electromagnetic compatibility and Radio-spectrum Matters 301 489-17 (ERM) - Electro Magnetic Compatibility (EMC) standard for 301 489-19 301 489-1 radio equipenent and services • Various parts as applicable to 301 489-33 telecommunication type 301489-51 Electro Magnetic Compatibility (EMC) standard for radio equipment and services: Specific conditions for Cellular 301 489-52 301489-52 Communication User Equipment (UE) radio and ancillary Equipment Electro Magnetic Compatibility (EMC) standard for radio 301 489-54 301 489-54 equipment and services; Part 54: Specific conditions for fixed ground based acronautical and meteorological radars; Harmonized Standard for electromagnetic compatibility Other Standards EMC conditions for mobile and portable radio and ancillary 301 489-7 cotipment for digital cellular radio telcommunication sysiems(GSM and DCS) 900/1800 Bands Electromagnetic compatibility and Radio spectrun Matters 301 489-8 (ERM); Electro Magnetic Compatibility (EMC) standard for radio equipment and services; Specific conditions for base Stations 61000-6-1 61000-6-1 Immunity for residential, commercial and light-industrial environments 61000-6-2 61000-6-2 Immunity for industrial environmats Emission standard for residential, commercial and light- 61000-6-3 61000-6-3 industrial cavironments 61000-64 61000-6-4 Emission standard for industrial environments Table.I. EMC Standards",
+      ">(b) Health and safety standards Note: Health and safety standards are common to all the devices and equipment listed in the document. Health and Applicable Standards Safety Description standard EN/ETSI TEC OHSAS ISO",
+      "(2) (3)",
+      "(4) (5)",
+      "(6) 60950 60950-1 60950 Safety of information technology equipment 60950-22 62368-1 609 50- TEC 62368-1 is applicable to the safety of diectrical and 60215 Electrical electronic equipment within the field of audio, video, information 41003 and communication, technology & business, and office 62368-1 machines with a rated voltage not exoeeding 600V 50332-1 50332-2 60950-22 50360 18000 45001 Occupational health and safety quality management 50566 62209-1 18001 Health 62479 62209-2 50663 62209-1 62209-2 Table 2. Health & Safety Standards",
+      ">(c) Optical and laser safety standards Note: Health and safety standards are common to all the devices and equipment parsesses laser & optical properties Health and Applicable Standards Safety Description standard EN/ETSE IEC OHSAS ISO",
+      "(1) (2)",
+      "(3) (4)",
+      "(5) 6) 60825-1 60825-1 Safety of laser products - Part 4: Laser guards 60825-4 Optical and laser 60825-2 60825-2 Safety of laser products - Part 12: Safety of free space 60825-12 optical Communicatica systems used for transarissics of informatien. Table.3. Optical and Laser Safety Standards",
+      ">(d) Radio frequency (RF) communication standards This category is divided into two Sub Classes which are as follows for, wireless and general equipment standards wireless connectivity equipment standards; and i. miscellaneous equipment standards i Wireless Connectivity Equipment Standards Applicable Ap-Mirable Standards Wireless Frequency Band Sub-section of Description Connectivity Framework EN/ETSI",
+      ">>(L) (2)",
+      "(3) (4)",
+      "(5) Indastrial, scientific 301 893 The assessment of the 24 GHz and medical 2.4 - 25 GHz 300-440 wideband transmission systems"
+     ]
+    },
+    {
+     "no": "5",
+     "title": "150",
+     "page": 6,
+     "text": [
+      "5.725 GHZ (ISM Band) 300328 and 5 GHz high performance 5.725 - 5.875 GHz RLAN (including HIPERLAN 1 and 2 and other) including Broadband Data Transmitting System equipment. Worldwide Interoperability for WIMAX 3.40 - 3.60 GHz 301 753 Microwave Access equipment (WIMAX) Fixed Wireless 1900-3500Mhz Fixed Wireless Fixed Radio Systems; Access Wireless 450-495Minz Access and Characteristics and requirements Local Loop 2.3-2.4 GHz. ancillary 301 489-4 for point-to-point equipment and (FWA WLL) 4.8-5.0 Gliz equipment 302 217-2-2 antennas; Part 3: Equipment 36. 217-3 operating in frequency bunds 301 489-1 where both frequency coordinated Point-to-point 302 326-2 or uncoordinated deployment Digital Microwave 3GHz- 30GHz radio fixed link 302 326-3 might be applied; Harmonized EN Radio equipment and 302217-42 covering the essential Latenna reG aments of article 3.2 of the i RaTTE Directive Short-range Strategic/technical approach on loT wireless how to achieve devices mostly 300 328 interoperability interworking Long Range use Bluctooth 301 893 V2.1.1 of existing standardized loT Internet of things 300440 V22.1 Platforms. Technical 433.05-434.79 MHz, and ZigBee. (IOT) 103 526 characteristics for Low Power 920-925 MHZ. Applications. 103 582 Wide Area Networks operating in 103 536 the UHF spectrum below 1 Gilz LPWAN 300 220 Table.4. Wireless Connectivity Equipment Standards Note: - WIMAX must meet the WIMAX forum certification Standards under the following labs for the connectivity SIRIM QAS International's WIMAX Testing Laboratory. Wi-GRID Certification. MAXWELL Lab, Silicon Laboratories ii.. Miscellaneous Equipment Standards Miscellaneous Applicable Standards Equipment Standards Description IEC EN/ETS!",
+      "(1) (2)",
+      "(3) (4) Spooch Processing Transmission and Quality Aspects (STQ) Transmission characteristics of 201168 digital Private Branch exchanges (PBXs) for PBX and Key Systems and 301 437 interconnection to private networks, to the public Analogue Telecommunications Line 55022 switched network or to IP gateways Equipment and Ultra wide band 60950 55032 Short Range Devices (SRD) asing (UWB) 62368 302 065- Ultra Wide Band technology (UWB): Harmonized Standard covering the essential 302 065requirements of article 3.2 of the Directive 2014/53/EU; Part I: Requirements for Generic UNB applications The VoIP telecommunication equipment shall have an audio codec capable of encoding and decoding speech according to ITU-T Rec. G.711 and capable of transmitting and receiving A-law ITU-T Rec. G.711 and p-law. It may support other codecs (ITU-T Roc. G.726 ADPCM, G.728 LD-CELP, G729 CS- ACELP G.729a CS-ACELP. and G.723.1 MPMLO G.723 ACELP) Voice over IP 60950 62389 IETF Session Initiation If Voll Equipment uses SIP Protocol (RFC3261. RFC3262, RFC3263. RFC3264, and REC3265) For VelP Equipment with IPs6 sumort the equipment shall implement the mechanisms IETF RFC1933 specified in RFC1933 (Transition Mechanisms for IPx6 Hosts and Rooters) in order to Maintain compatibility with IPv4 Speach Processing, Transmission and Quality Aspects (STQ); Transmission charscteristics of ETSI ES 201 digital Private Branch exchanges (PBXs) for 168/TU-T Rec. interconnection to private networks, to the HL323 public switched network or to IP gateways If the video codee is provided, it shall comply with requirements given in ITU-T Rec. H.323 BETF MEGACO IP Phone If the VolP equipment is an MEGACO/H.248 Media Gateway Standard hased telecommunication it shall also support IETF MEGACO IP Phone Media Gateway standard i Miscellaneous EN/ETSI Description Equipment Standards",
+      "(1) (2)",
+      "(3) Standard for operating Wideband transmission Bluctooth 300 328 systems, Data transmission equipment operating in the 24 GHz 303 413 Standard for opctating Positioning system; Data Global Positioning Sysiem (GPS) transmission cquipment reception 103.246 identificationof position 302291-2 Electromagnetic compatibility and Radio Near Field Communication (NFC) 300 330 spectrum Matters (ERM): Short Range Devices (SRD) Close Range Inductive Data Communication equipment operating at 13.56 MHz 300 328 301 893 V2.1.1 Standard for operating Wideband transmission Wi-Fi (IEEE802.11a hig/n/ac/ax) 300 440 V2.2.1 systems: Data tran-mission aquipment operating 303687 in the 2.4 GHz 5GHZ and 6GHZ band Electromagnetic compatibility and Radio spectrum Matters (ERM); Technical 102 649-2 charactensties of Short Range Devices (SKD) and Radio Frequency Identification (RFID) RFID in the UHF Band; System Reference 302 208 Document for Radio Frequency Identification (RFID) and SRD equipment; Part 2: Additional spectram requirements for UHF RFID, noni spacific SRDs and specific SRIN 300 220-1 300 220-2 Short Range Devices (SRD) opcrating in the NON Specific SRD (Short Range Device) 300 330-1 froquency range 25 Mllz to 1000 Miz. Technical characteristics and methods of measurement 300 330-2 Standard for operating Wideband transmission systems; Data transmission equipment operating Wide Band & Broadband Data Transmission 300328 in te System 2.4 GHz (2400-2483.5 MHz) 301 893 2.4 GHz and 5GHZ band 5 GHz(5150-5350 MHz) (5470-5725 MHz) 302502 (5725-5850 MHz) 300440 Short Range Devices: Transport and Traffic 301 091 Telematics (TTT): Radar equipment operating in the 76 GHz to 17 GHz range; Harmonized Standard covering the essential requirements Ground based vehicular Radio detection and ranging (RADAR) Short Range Devices: Transport and Traftic Telematics (TTT);Radar equipment operating in 302 858 the 24.05 Gitz to 24.25 Gliz or 24.05 GHz to 24.50 GHzrange Short Range Devices: Tratsport and Tratic 302 264 Telematics/TTT). Short Range Radar equipment operating in the 77 Gllz to S1 Gitz band: Miscellaneous EN/ETSI Description Equipment Standards",
+      "(1) (2)",
+      "(3) 300 440-3 Delection of Movement Equipment Tanks Short Range Devices (SRD): Radio equipment to 302 372-3 be used in the I GHiz to 40 GHz frequency range Level Probing Roar 302 065-2 Harmonized Standard for access to radio spectrum 300422-2 301 357-2 Wireless Microphones: Audio PMSE up to 3 GHtz; Wireless Audio Applications 301 540-2 Part 2: Class B Receivers; Harmonized Standard 300 328 covering theessential requirements 303 345-1 303 345-3 Ground and Airbome Model Control Short Range Devices (SRD) operating in the 300 220-3(1) 25 MHz to Equipment Harmonized Standard the essential requirements of Directive Electromagnetic compatibility and Radio spectrum Matters (ERM); Short Range Devices Indactive Applications and Ancillary 300 330-2 (SRD); Radio equipment in the frequency range 9 Equipment 302 291-2 kliz to 25 MElz and inductive loop systeins in the frequency range 9 kHz to 30 MHz: Part 2: Harmonized EN covering the essential requirements 302 195 302536 Short Range Devices (SRD); Ultra Law Power Active Medical Implants and their associated 300 330 Active Medical Implants (ULP-AMI) and accessories (ULP- AMI-P) opcrating in the peripherals 302,510 frequency range 9 kilz to 315 kliz Harmonized 301 839 Standard covering the essential requirements 302,537 300 718 303 345-1 Avalanche Beacons operating at 457 kliz; Tracking, tracing and data acquisition 303 345-3 Transmitter-receiver systems 302 065-2 Broadband Radio 301 893 5 GHIz RLAN: Harmonized Standard onering 302567 Access Networks (eg. RLAN) theessential requirements Table.5. Miscellaneous Equipment Standards [PART Il",
+      ">(e) Mobile Devices and Communication Standards Following standards shall be followed for radio communication and telecommunication equipment: Radio and Applicable Standards Communication Description Standards EN/ETSI IEC",
+      ">>(U) (2)",
+      "(3) (4) Digital cellular telecommunication system (Phase 2+) Mobile Station TS 51.010-1 conformance specification; conformance spocification (3GPP TS 51.010- TS 51.010-4 l). 2G 301 511 Conformance test specification for testing GSM RF & Protocol Stack of 301 489-7 MS and Subscriber Identity Module (SIM) application toolkit. 301 489-52 Global System for Mobile communications (GSM); Mobile Stations",
+      ">(MS) equipment 301908-1 Specification for RF compliance in UMTS (3G), Protocol Stack, 301 908-2 Universal Subscriber Ideatity Module (*TEM) application test and for 301908-6 Subscriber Identity Module Application Toolkit (USAT). 301 908-13 301 908-18 Smart Cards; UCC-interface; physical, electrical and logical test 301 489-24 specification 3G TS 34.121-1 i TS 34.123-1 TS 31.121 TS 31.124 102230 134926 301489-52 36.521-1 36.521-3 134 926 Test specification for RF compliance in LTE (4G), RF Radio Resource TS 31.121 Maagement (RRM) complisnce in LTE (4G), Protocol Stack TS 31.124 compliance in LTE (4G) TS 136 124 4G 301 908-1 IMT cellular networks; Harmonized Standard for access to radio 301908-6 spactrum; Part 13: Evolved Universal Terrestrial Radio Access (E- 301908-13 UTRA) User Equipment (UE) 301908-18 301 489-24 301 489-52 TS 138101 TS 138 521 TS 138 521-1 TS 138 521-3 NR User Equipment (UE) conformance specification; Radio SG 301-908-1 transmission and reception; Protocol Stack compliance in NR. (5G) 301-908-13 301 908-25 301 489-52 138521-1 138-521-3 301502 GSM/GPRS 301489-1 301489-8 Digital cellular telecommunication system (Phase 2+) Mobile Station Base Stations 301489-, TS 51.010-21 conformance specification; Part 1: conformance specification (3GPP TS TS 51.010-26 51.010-1). Global System for Mobile commurications (GSM) 301 489-52 301908-1 301 908-2 301908-3 Digital cellular telecommunication system (Phase 2+) Mobile Station UMTS Mobile 301908-7 conformance specification; Part I: conformance specification (3GPP TS Stations 301 908-11 51.010-1) TS 25.141 134 121-1 Covers the U/TRA Base Station Radio Conformance Testing 901489-52 301508-1 301 908-3 301 908-7 301 908-11 LTE Base Stations 301 908-14 301 908-15 Covers the EUTRA Base Station Radio Conformance Testing 301 908-18 TS 36.141 TS 136 124 136 521-1 301-489-52 TIA/EIA 97C IMT cellular networks; Harmonized EN covering the essential CDMA 2000 hase 301908-1 requirements of article 3.2 of the RATTE Directive, Part 5: CDMA Station 301 908-5 Multi-Carrier (cdma2000) Base Stations (BS) TS 38.101-3 NR Base Stations TS 38.521-3 Covers the NR/5G base station radio oonformance testing 301 908-25 301 489-52 302 217-1 Microwave Fixed Radio Systems, Characteristics and requirements for point-to- 302217-4 Communication 301 126-1 point equipment and antennas; Part 1: Overview, common characteristics Devices 302 217-2 and system-independent requirements 302 217-3 302 217-1 Fixed Radio Systems, Characteristics and requirements for point-to- Antenna 302 217-2 point equipment and antennas, Part I: Overview, common characteristics 302 217-3 and system-independent requirements 302 217-4 Access, Transmission and Mulliplexing (ATTM); Single mode Optical 103 247 fiber system specifications for home cabling 105 175-1-1 Electromagnetic compatibility and Radio spectrum Matters (ERM); 110 174-2-1 Telecommunication network equipment; Electromagnetic Compatibility 300.386 (EMC) requirements Optical Fiber 0794-1-1 Optical fiber cables - Generic specification Table. 6. Standards for radio and communication telecommunication equipment",
+      ">>(f) Satellite Communication Devices Standards Appicabie Standards Satellite Applicable communication Sub-section of Description Devices Standards Framework IEC EN/ETSI",
+      "(1) (2)",
+      "(3) (4)",
+      "(5) 300086-1, 300373-3 The assessment of Earth Stations on board HF Marine 60950 300296-1,301843-2 Vessels (ESVs) transmitting above 3 GHz in Transceiver 1097-7 301843-6,301843-5 the Fixed Satel wa Service (FSS) 300373-1,301178 300698,301025 Marine Time Radio 301025-1,301025-2 VHF Marine 301025-3,301178-1 The assessment of Earth Stations on board Transceiver VHF 60940 301178-2,300698-1 Vessels (ESVs) transmitting above 3 GHz in Marine Mobile 300698-2,300698-3 the Fixed Satellite Service (FSS) Band 300162-1,300162-2 300162-3 30. % Characteristics of Mobile Earth Stations 301427 (MESs) radio equipment including Land Mobile Satellite Service Mobile Earth 301 441 Mobile Earth Stations (LMESs) radio Stations 301442 equipment, Maritime Mobile Earth Stations 301444 MMESs) radio equipment 301681 Satellite Earth Stations and Systems (SES): Harmonized Standard for Very Small Aperture Terminal (VSAT); Transmit-only, transmitand-receive, receive-only satellite carth 301 443 stations operating in the 4 GHz and 6 GHz 61108-1 frequency bands covering the essential 301428 requirements of article 3.2 of the Directive 301426 2014/53/EU 301459 Satellite Earth Stations and Systems (SES); VSAT (4 GHiz and 6 301360 Harmonized Standard for Very Small Aperture GHzy VSAT (11/ 12/ Terminal (VSAT); Transmit-only, 14 GHz)) transmit/receive or reccive-only satellite carth stations operating in the 11/12/14 GHz frequency bands covering the essential requirements Satellite Earth Stations and Systems (SES): Radio Frequency and Modulation Standard for 301926 Telemetry, Comunand and Ranging (TCR) of 301721 Geostationary Communications Satellites. 302248 Satellite Earth Stations and Systems (SES); 302 194 Global Navigation Satellite System (GNSS) Radar for Radio Radar for radio- 303413 receivers; Racie equipment operating in the navigation navigation 302 964 1164 MEz to 1300 MHz, 1559 MEz to 1610 302264 MEz freguency bands and 77 to 81 MHZ Table. 7. Satellite Communication Devices Standards",
+      ">(g) Terrestrial Telecommunication Equipment Standards Applicable Standards Terrestrial Equipment Applicable Sub- Standards section of Description Framework IEC EN/ETSI",
+      "(1) (2)",
+      "(3) (4)",
+      "(5) 301 489-18 Radio equipment intended for the 303 035-1 transmission of data (andior speech) 303 035-2 using constant or non-constant Very High Frequency Amateur radio and 301 489-15 envelope modulation and having an Radio(VHF) ancillary equipment 301 783-2 antenna 300 086-1 Connector 300 086-2 300113-1 Citizen band 300433-1 Angle-modulated Citizens Band Amateur radio and 300 135-1 racio equipment (CEPTPR 27 Radio Citizen band ancillary equipment 300 135-2 Equipment): Part 1: Technical of both 301 489-13 characteristics and methods of Radio (CB) Double side band 300 680-1 measurement. Ultra High (DSB/SSB) 300 680-2 Land Mobile Service; Radio Frequency equipment using integral (UHF) antennas intended primerily for Radio analogue speech 300 296-1 Transmitter and associated encoder Family Radio 300 296-2 and modulator andfor a receiver and Service (FRS) 300113-1 associated demodulator and decoder. 300 113-2 Base Stations antennas Satellite Earth Station and System (SES); 301 489-1 Harmonized EN for Mobile Earth GMPCS 301 489-20 Station 301 441 (MESs); including handheld earth stations for Satellite Personal Access. Transmission and 103 247 Multiplexing (ATTM); GPON 102973 Single mode Optical Fiber System Specifications for Home Cabling Table.8. Terrestrial Telecommunication Equipment Standards",
+      "(4) All technical standards for telecommunication equipment as provided herein above or as specified by the Authority from time to time, where applicable, may be considered for telecommunication equipment as defined in these regulations. Provided that where the Authority has not prescribed any technical standards for a type of telecommunication equipment, the technical standards laid down by standardization bodies mentioned in clause 4 of these regulations may be adopted. Procedure for Testing of Telecommunication Equipment 5. Testing of Telecommunication Equipment.— (1) For the purpose of testing of telecommunication equipment, all person(s) will adhere and comply with standards as specified in regulation 4 of these regulations.",
+      "(2) Applicant shall submit its application for issuance of certificate of compliance (CoC) to technical standards along with all appli. able standards test reports issued by accredited labs around the world or/if required accredited labs as specified by the Authority from time to time in Pakistan that conform to standards published by any of standardization bodies mentioned in clause 4 of these regulations.",
+      "(3) CoC shall be applied by submitting following documents at commercialcoc@pta.gov.pk or any other mechanism defined by authority from time to time along with following documents namely:-",
+      ">(a) declaration of conformity showing all standards conformed by device;",
+      ">(b) test reports for all standards reflected in declaration of conformity;",
+      ">(c) bill of lading (BL)/airway bill (AWB) copy;",
+      ">(d) details for concerned custom port where consignment is detained;",
+      ">(e) technical literature for the telecommunication equipment;",
+      ">(t) end to end network connectivity diagram; and",
+      ">(g) any other documents that may be required by the authority from time to time."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Part IV — Miscellaneous",
+   "sections": [
+    {
+     "no": "6",
+     "title": "Inspection",
+     "page": 14,
+     "text": [
+      "(1) An authorized officer of the Authority may carry out inspection of any premises to verify or confirm the standards of telecommunication equipment prescribed under these regulations.",
+      "(2) The inspection or survey may be carried with or without prior notice by the Authority or an authorized officer of the Authority."
+     ]
+    },
+    {
+     "no": "7",
+     "title": "Provision of Information to the Authority",
+     "page": 14,
+     "text": [
+      "The Authority may seek or obtain any document or record pertaining to telecommunication equipment as and when required for the purpose of any inspection."
+     ]
+    },
+    {
+     "no": "8",
+     "title": "Directions of the Authority",
+     "page": 15,
+     "text": [
+      "All directives, notifications, standard operating procedures and orders issued by the Authority from time to time shall be binding and applicable."
+     ]
+    },
+    {
+     "no": "9",
+     "title": "Publication Education and Awareness",
+     "page": 15,
+     "text": [
+      "The Authority may carry out periodic campaign through print, electronic media and social media for the education to public at large (in Urdu and English.)"
+     ]
+    },
+    {
+     "no": "10",
+     "title": "Maintenance of Record",
+     "page": 15,
+     "text": [
+      "All licensees, importers and manufactures shall maintain updated record of all telecommunication equipment for the period of last 3 years and share with the Authority as and when required ERUM LATIF, Director (Regulations)."
+     ]
+    }
+   ]
+  }
+ ],
+ "editionNote": "The PTA's copy of the original instrument as listed on its page; any amendments listed beside it there are separate files and are not worked in.",
+ "jurisdiction": "Federal",
+ "parent": "pakistan-telecommunication-reorganization-act-1996",
+ "preamble": "",
+ "schedules": [],
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated. Not found in the scan, check the PDF: 7 (number not in the scan), 8 (number not in the scan), 9 (number not in the scan).",
+ "sourcePdfUrl": "https://www.pta.gov.pk/assets/media/Telecommunication%20Equipments%20Standards%20Regulations-2024.pdf"
+}

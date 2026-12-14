@@ -17,10 +17,10 @@
   "name": "Unofficial compilation prepared from the Pakistan Code text of the Act and the Government of Balochistan's own amending instruments (Balochistan Code)",
   "url": "http://balochistancode.gob.pk/laws_rules.aspx?wise=alphabetical&opento=1"
  },
- "amendedUpToLabel": "Unofficial compilation up to the Balochistan Finance Act 2019 (the amending instruments in this library; prepared 13 Dec 2026)",
+ "amendedUpToLabel": "Unofficial compilation up to the Balochistan Finance Act 2026 (XVI of 2026), with the amending instruments in this library (prepared 13 Dec 2026)",
  "enacted": "1899-01-27",
  "jurisdiction": "Balochistan",
- "editionNote": "No official consolidated text exists for Balochistan. This compilation applies the Balochistan amending instruments in this library to the federal edition's text; each change has a footnote naming its source. It is not an official text.",
+ "editionNote": "No official consolidated text exists for Balochistan. This compilation applies the Balochistan amending instruments in this library to the federal edition's text; each change has a footnote naming its source. It is not an official text. Article 23(b) of Schedule I (urban conveyance) is shown as amended by section 14 of the Balochistan Finance Act 2026: the rate \"Two\" is replaced by \"one point five\" percent, shown in square brackets as the Act prints it, in force from 1 July 2026. Articles 33 and 40(d) of Schedule I are shown as substituted by section 4 of the Balochistan Finance Act 2023 (in square brackets, as the Act prints them); section 27-A as substituted by section 2 of the Balochistan Finance Act 2013.",
  "status": "in-force",
  "verification": {
   "status": "unverified",
@@ -424,18 +424,18 @@
     },
     {
      "no": "27A",
-     "title": "Valuation of Urban land",
+     "title": "Value of immovable property",
      "page": 16,
      "text": [
-      "(1) Where any instrument chargeable with advalorem duty under sub-Article (b) of Article 23 and sub-Article (b) of Article 31 of Schedule I, relates to land only or land with any building or structure thereon, the value of the land shall be calculated according to the valuation table notified by the Collector in respect of land situated in the area of locality concerned.{fn:b22}",
-      "(2) Where an instrument, mentioned in sub section (I), relates to land with building or structure thereon it shall state the value of the land and the building or structure separately and the value of the building or structure so stated shall be subject to the provisions contained in this Act, be accepted.",
-      "(3) Where the value of land stated in an instrument to which sub section (1) applied is more than the value fixed according to the valuation table, the value declared in the Instrument shall be accepted as value for the purposes of duty.",
-      "(4) Where the value given in the valuation table notified under sub section (I), when applied to any land appears to be excessive, the Commissioner may, on application made to him by the aggrieved person, determine its correct value and for that purpose the provisions of section 3I and section 32, shall apply mutatis mutandis"
+      "(1) Where any instrument chargeable with ad valorem duty under Articles 23, 31 or 33 of Schedule I, relates to an immovable property i.e. the land only or land with any building or structure thereon, the value of the immovable property shall be calculated according to the valuation table notified by the District Collector in respect of immovable property situated in the locality.{fn:b22}",
+      "(2) Where an instrument, mentioned in sub-section (1), relates to an immovable property consisting of land and structure, it shall state the value of the land or structure separately and the value of the structure stated in the instrument shall, subject to the provision of this Act, be accepted.",
+      "(3) Where the value of immovable property stated in an instrument to which sub-section (1) applies is more than the value fixed according to the valuation table, the value declared in the instrument shall be accepted as value of the purpose of stamp duty.",
+      "(4) Where the value given in the valuation table notified under sub-section (1), when applied to any immovable property, appears to be excessive, the Commissioner or any other officer specially empowered in this respect by the Government may, on application made to him by the aggrieved person, determine its correct value and for that purpose the provisions of sections 31 and 32 shall apply as nearly as possible."
      ],
      "fn": [
       {
        "n": "b22",
-       "text": "Inserted by the Stamps (Balochistan Amendment) Ordinance, 2001 (Balochistan Ordinance IV of 2001), s.2, after section 27, as printed there (including its typing: \"sub section (I)\", \"section 3I\"). The federal edition's section 27A, a different provision made for the Islamabad Capital Territory, is not used here."
+       "text": "Section 27-A was inserted by the Stamps (Balochistan Amendment) Ordinance, 2001 (Balochistan Ordinance IV of 2001), s.2, and substituted as printed here by section 2 of the Balochistan Finance Act, 2013 (Balochistan Act I of 2013; in force from 1 July 2013), a scan of the official PDF read from its image (the Act's own wording: \"the value of the land or structure\"). The federal edition's section 27A, a different provision made for the Islamabad Capital Territory, is not used here."
       }
      ]
     },
@@ -1178,7 +1178,7 @@
     "||(v) Where it exceeds one crore and fifty lac rupees.|(v) Five thousand rupees.",
     "|23|CONVEYANCE (1) as defined by section 2(10) not being a transfer charged or exempted under article 62 ―|",
     "||(a) In case of agriculture|(a) One percent of value",
-    "||(b) In case of an immovable property in urban area.|(b) Two percent of value",
+    "||(b) In case of an immovable property in urban area.|(b) [One point five] percent of value",
     "||(c) In any other case Explanation ― I: For the purposes of sub- article (b) ― “urban area” shall mean ―|(c) Two percent of value",
     "||(i) An area specified by Government Under section 3 of the Balochistan Urban Immovable Property Tax Act, 1958; and|",
     "||(ii) Any built up area including land situated within or adjoining such area, specified by notification by the Government to be an urban area for the purpose of this clause. Explanation ― II: For the purposes of sub- clause (ii), “built up area” shall mean land which is occupied as site of a building or enclosure and is not used for agricultural purpose or a purpose sub servient to agriculture.|",
@@ -1214,8 +1214,8 @@
     "||(i) if at the time of execution of the instrument of further charge possession of the property is given or agreed to be given under such instrument; and|",
     "||(ii) if possession is not so given.|Two percent of the amount of the further charge secured by such instrument",
     "|33|GIFT ― instrument of, including a memorandum of oral gift of an immovable property, not being a settlement (No. 58) or will or transfer (No. 62). Hiring agreement or agreement for service, See agreement (No. 15).|",
-    "||(a) In case of immovable property in urban area.|(a) 2% of the value of the property provided that if the gift deed is executed between spouses, father, mother, son, daughter, grandson, sibling or from one wife or widow to another wife or widow of the same husband, the rate of stamp duty shall be 1.5% percent of the value of the property.",
-    "||(b) In any other area.|(b) 2% of the value of the property.",
+    "||(a) In case of immovable property in urban area.|(a) [0.5% (of every one hundred rupees) of the value of the property provided that if that gift deed is executed between spouses, father, mother, son, daughter, grandson, sibling or from one wife or widow of the same husband.]",
+    "||(b) In any other area.|(b) [2% in other case.]",
     "|34|INDEMNITY BOND|The same duty as on a Security Bond (NO. 57) for the same amount.",
     "|35|LEASE, including an under lease or sub- lease and any agreement to let or sub-let ―|",
     "||(i) Where the lease purports to be for a term of less than one year.|(ii) The same duty as on bond (No. 15) for the whole amount payable or deliverable under such lease.",
@@ -1237,7 +1237,7 @@
     "||(a) When possession of the property or any part of the property comprised in such deed is given by the mortgagor or agreed to be given.|(a) Two percent of the consideration equal to the amount secured by such deed.",
     "||(b) When the possession is not given or agreed to be given as aforesaid. Explanation ― A mortgagor who gives to the mortgagee a power of attorney to collect rents or a lease of the property mortgaged or part thereof, is deemed to give possession within the meaning of this Article.|(b) Same duty as on Board (No.15) for the amount secured by such deed.",
     "||(c) when a collateral or auxiliary or additional or substituted security, or by way of further assurance for the above-mentioned purposes where the principal or primary security is duly stamped ― for every sum secured not exceeding Rs. 1,000; and for every Rs. 1,000 or part thereof secured in excess of Rs. 1,000.|(c) Two hundred",
-    "||(d) mortgage with banking companies, that is to say, simple or legal mortgage for banking companies or other financial institutions, when the entire finance is not based on interest; and Exemptions|(d) One fifth of 1 percent that is to day 0.2% of the loan amount. Subject to a maximum of two hundred thousand rupees.",
+    "||[(d) mortgage with banking companies, that is to say, simple or legal mortgage for banking companies or other financial institutions, when the entire finance is not based on interest; and Exemptions]|[(i) Stamp duty on token mortgage deed should be 8% of loan amount mentioned in Bank's letter. (ii) Stamp duty on actual amount should be 0.5%.]",
     "||(a) Instruments, executed by persons taking advances under the Land Improvement Loans Act, 1883, or the Agriculturists Loans Act, 1958 or by their sureties as security for the repayment of such advances.|",
     "||(b) Letter of hypothecation accompanying a Bill of Exchange.|",
     "|41|MORTGAGE OF CROP including any instrument evidencing an agreement to secure the repayment of a loan made upon any mortgage or a crop, whether the crop is or is not in existence at the time of mortgage ―|",
@@ -1327,7 +1327,7 @@
    "page": null
   }
  ],
- "caution": "UNOFFICIAL COMPILATION, prepared by Claude at the editor's instruction (13 Dec 2026); not an official text and not checked by a person. Method: the federal edition (Pakistan Code text) is the base; the Balochistan Ordinances of 1959, 1985, 2001 and 2002 and the 1964 Act are applied using the words of their official PDFs, each with a footnote; Schedule I is the First Schedule substituted by the Balochistan Finance Act 2019. Known limits: (1) the base is the federal text, which carries changes made for the Islamabad Capital Territory (Finance Act 2021 e-stamp provisions and some entries of the Federal Laws (Revision and Declaration) Ordinance 1981); the e-stamp ones are footnoted, the others are not identified; (2) Balochistan Finance Acts other than 2018 and 2019 are not in this library, so later changes may be missing; (3) the Schedule is read by position from a PDF. Read the amending instruments (linked in the library) for the authority.",
+ "caution": "UNOFFICIAL COMPILATION, prepared by Claude at the editor's instruction (13 Dec 2026); not an official text and not checked by a person. Method: the federal edition (Pakistan Code text) is the base; the Balochistan Ordinances of 1959, 1985, 2001 and 2002 and the 1964 Act are applied using the words of their official PDFs, each with a footnote; Schedule I is the First Schedule substituted by the Balochistan Finance Act 2019, with Article 23(b) changed as the Balochistan Finance Act 2026 (section 14) directs and Articles 33 and 40(d) as the Balochistan Finance Act 2023 (section 4) directs; section 27-A is as substituted by the Balochistan Finance Act 2013 (section 2). Known limits: (1) the base is the federal text, which carries changes made for the Islamabad Capital Territory (Finance Act 2021 e-stamp provisions and some entries of the Federal Laws (Revision and Declaration) Ordinance 1981); the e-stamp ones are footnoted, the others are not identified; (2) the Balochistan Finance Act 2021 amends sections of the Act (definition of e-stamp and others) from dates to be notified by the Board of Revenue; no notification has been found, so those amendments are not applied here; the Finance Acts of 2020, 2024 and 2025 were read for stamp changes and none was found in 2020 and 2024 (the 2025 Act mentions the Stamp Act only in a definition of \"valuation table\"); no Finance Act for 2022 appears on the Provincial Assembly's list; (3) the Schedule is read by position from a PDF. Read the amending instruments (linked in the library) for the authority.",
  "amendsRecorded": true,
- "lastAmended": "2019-07-25"
+ "lastAmended": "2026-07-01"
 }
