@@ -385,3 +385,23 @@ test('Jurisdiction page lists every instrument once, Acts before rules; design d
   assert.ok(idx.includes('class="cat-lazy"') && fs.existsSync(path.join(outDir, 'cat-fragments/federal-laws.json')), 'long home lists are fetched on opening');
   assert.ok(idx.length < 600000, 'the home page stays light');
 });
+
+test('daily notification feeds are well formed and every notification regulator is named', () => {
+  const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+  const cfg = JSON.parse(fs.readFileSync(path.join(root, 'data/notifications-feeds.json'), 'utf8'));
+  const ids = new Set();
+  for (const f of cfg.feeds) {
+    assert.ok(!ids.has(f.id), `feed ${f.id} twice`); ids.add(f.id);
+    assert.match(f.url, /^https:\/\//, `${f.id}: https only`);
+    assert.ok(f.reg && f.kind && f.name, `${f.id}: reg, kind and name are required`);
+    if (f.include) new RegExp(f.include); if (f.exclude) new RegExp(f.exclude);
+  }
+  const { outDir } = sharedBuild();
+  const idx = JSON.parse(fs.readFileSync(path.join(outDir, 'notifications/index.json'), 'utf8'));
+  for (const f of fs.readdirSync(path.join(root, 'data/notifications')).filter((x) => x.endsWith('.json'))) {
+    const reg = f.replace(/\.json$/, '');
+    assert.ok(idx.regs[reg] && idx.regsFull[reg], `regulator ${reg} has no name in the Notifications hub`);
+    for (const r of JSON.parse(fs.readFileSync(path.join(root, 'data/notifications', f), 'utf8'))) assert.equal(r.reg, reg, `${r.id} is in the wrong file`);
+  }
+});
+

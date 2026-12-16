@@ -4,6 +4,12 @@
   {
    "date": "2026-12-14",
    "kind": "New",
+   "text": "Notifications are now read from regulator websites every day (FMU, EPZA, PSX, NEPRA, OGRA); NEPRA and OGRA added as regulators.",
+   "act": "police-order-2002"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "New",
    "text": "Jurisdiction tab (which laws apply in the federation and each province), Index ordered Act first then rules, regulations and notifications, and a design dropdown with three new designs (Chambers, Harbour, High contrast) besides Classic.",
    "act": "police-order-2002"
   },

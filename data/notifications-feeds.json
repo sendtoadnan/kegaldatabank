@@ -1,0 +1,276 @@
+{
+ "_about": "Regulator pages read every day by scripts/update_notifications.mjs. A link to a document that is new on one of these pages is added to data/notifications/<reg>.json as a notification (title, date and S.R.O. number as printed; linked to the regulator's own file, never hosted, text not read). The first run of a feed only records what the page already lists (and adds items dated in the last 120 days). FBR is read from the two lists its own pages use (SROs by department, orders and circulars by category). PTA's server leaves out an intermediate certificate: certs/extra-ca.pem supplies it and certificate checking stays on. Feeds marked cloud:false (OGRA answers 403 to GitHub's servers and PTA does not answer them at all) run only on the editor's Mac. Feeds marked manual (SECP, CDC: they refuse scripts) are read from pages the editor saves from their own browser (--saved <folder>). The State Bank refuses connections from scripts and is not listed.",
+ "regs": {
+  "nepra": {
+   "short": "NEPRA",
+   "full": "National Electric Power Regulatory Authority",
+   "site": "https://nepra.org.pk"
+  },
+  "ogra": {
+   "short": "OGRA",
+   "full": "Oil and Gas Regulatory Authority",
+   "site": "https://www.ogra.org.pk"
+  },
+  "pta": {
+   "short": "PTA",
+   "full": "Pakistan Telecommunication Authority",
+   "site": "https://www.pta.gov.pk"
+  }
+ },
+ "feeds": [
+  {
+   "id": "fmu-circulars",
+   "reg": "fmu",
+   "name": "FMU circulars",
+   "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-circulars/",
+   "kind": "circular"
+  },
+  {
+   "id": "fmu-notifications",
+   "reg": "fmu",
+   "name": "FMU gazette notifications",
+   "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-notifications/",
+   "kind": "notification"
+  },
+  {
+   "id": "fmu-guidelines",
+   "reg": "fmu",
+   "name": "FMU regulations and guidelines",
+   "url": "https://www.fmu.gov.pk/fmu-regulations-guidelines/",
+   "kind": "guideline"
+  },
+  {
+   "id": "fmu-other-guidelines",
+   "reg": "fmu",
+   "name": "FMU other regulations and guidelines",
+   "url": "https://www.fmu.gov.pk/circulars-notifications/other-guidelines-regulations/",
+   "kind": "guideline"
+  },
+  {
+   "id": "fmu-other-circulars",
+   "reg": "fmu",
+   "name": "FMU other agencies' circulars and notifications",
+   "url": "https://www.fmu.gov.pk/other-circulars-notifications/",
+   "kind": "circular"
+  },
+  {
+   "id": "epza-sros",
+   "reg": "epza",
+   "name": "EPZA SROs",
+   "url": "https://epza.gov.pk/sros/",
+   "kind": "notification"
+  },
+  {
+   "id": "psx-legal",
+   "reg": "psx",
+   "name": "PSX legal framework",
+   "url": "https://www.psx.com.pk/psx/regulations/legal-framework",
+   "kind": "notice",
+   "exclude": "Disclosure Under Clause|EXCHANGE \\d"
+  },
+  {
+   "id": "nepra-legal",
+   "reg": "nepra",
+   "name": "NEPRA legislation page (S.R.O.s and notifications under each rule and regulation)",
+   "url": "https://nepra.org.pk/Legal.php",
+   "kind": "notification",
+   "include": "SRO|S\\.R\\.O|notification",
+   "titleFromPath": true
+  },
+  {
+   "id": "ogra-rules",
+   "reg": "ogra",
+   "name": "OGRA rules",
+   "url": "https://www.ogra.org.pk/oil-9",
+   "kind": "rules",
+   "cloud": false
+  },
+  {
+   "id": "ogra-regulations",
+   "reg": "ogra",
+   "name": "OGRA regulations",
+   "url": "https://www.ogra.org.pk/regulations-2",
+   "kind": "regulations",
+   "cloud": false
+  },
+  {
+   "id": "ogra-fee-charges",
+   "reg": "ogra",
+   "name": "OGRA fee and charges rules",
+   "url": "https://ogra.org.pk/fee-and-charges",
+   "kind": "rules",
+   "cloud": false
+  },
+  {
+   "id": "pta-regulations",
+   "reg": "pta",
+   "name": "PTA regulations",
+   "url": "https://www.pta.gov.pk/category/regulations-1674158059-2023-05-30",
+   "kind": "regulations",
+   "cloud": false
+  },
+  {
+   "id": "pta-acts",
+   "reg": "pta",
+   "name": "PTA Acts and rules",
+   "url": "https://www.pta.gov.pk/category/act-1397047816-2023-05-30",
+   "kind": "rules",
+   "cloud": false
+  },
+  {
+   "id": "pta-notifications",
+   "reg": "pta",
+   "name": "PTA notifications and regulations",
+   "url": "https://pta.gov.pk/category/notifications-and-regulations-1",
+   "kind": "notification",
+   "cloud": false
+  },
+  {
+   "id": "fbr-sros",
+   "reg": "fbr",
+   "type": "fbr-sro",
+   "name": "FBR SROs (Customs, Sales Tax, Income Tax, Federal Excise, UNSC)",
+   "url": "https://www.fbr.gov.pk/sros",
+   "departments": [
+    "Customs",
+    "Sales Tax",
+    "Income Tax",
+    "Federal Excise",
+    "UNSC Resolution"
+   ],
+   "kind": "sro"
+  },
+  {
+   "id": "fbr-orders",
+   "reg": "fbr",
+   "type": "fbr-orders",
+   "name": "FBR circulars, general orders and jurisdiction orders",
+   "url": "https://www.fbr.gov.pk/orders",
+   "kind": "circular",
+   "categories": {
+    "623": [
+     "Customs circulars",
+     "circular",
+     "Customs"
+    ],
+    "131": [
+     "Customs general orders",
+     "general order",
+     "Customs"
+    ],
+    "345": [
+     "Federal Excise circulars",
+     "circular",
+     "Federal Excise"
+    ],
+    "179": [
+     "Federal Excise general orders",
+     "general order",
+     "Federal Excise"
+    ],
+    "231": [
+     "Income Tax circulars",
+     "circular",
+     "Income Tax"
+    ],
+    "81064": [
+     "Income Tax general orders",
+     "general order",
+     "Income Tax"
+    ],
+    "180": [
+     "Sales Tax circulars",
+     "circular",
+     "Sales Tax"
+    ],
+    "151": [
+     "Sales Tax general orders",
+     "general order",
+     "Sales Tax"
+    ],
+    "339": [
+     "Jurisdiction orders, Income Tax",
+     "jurisdiction order",
+     "Income Tax"
+    ],
+    "341": [
+     "Jurisdiction orders, Capital Value Tax",
+     "jurisdiction order",
+     "Wealth Tax / CVT"
+    ],
+    "340": [
+     "Jurisdiction orders, Wealth Tax",
+     "jurisdiction order",
+     "Wealth Tax / CVT"
+    ]
+   }
+  },
+  {
+   "id": "ipo-notifications",
+   "reg": "ipo",
+   "name": "IPO Pakistan notifications",
+   "url": "https://ipo.gov.pk/notifications",
+   "kind": "notification"
+  },
+  {
+   "id": "ipo-copyright-notifications",
+   "reg": "ipo",
+   "name": "IPO Pakistan copyright notifications",
+   "url": "https://ipo.gov.pk/copyright_notifications",
+   "kind": "notification"
+  },
+  {
+   "id": "ccp-notifications",
+   "reg": "ccp",
+   "name": "Competition Commission notifications",
+   "url": "https://cc.gov.pk/home/notifications",
+   "kind": "notification"
+  },
+  {
+   "id": "ccp-regulations",
+   "reg": "ccp",
+   "name": "Competition Commission regulations",
+   "url": "https://cc.gov.pk/home/regulations",
+   "kind": "regulations"
+  },
+  {
+   "id": "ccp-rules",
+   "reg": "ccp",
+   "name": "Competition Commission rules",
+   "url": "https://cc.gov.pk/home/rules_new",
+   "kind": "rules"
+  },
+  {
+   "id": "secp-notifications",
+   "reg": "secp",
+   "name": "SECP notifications (saved from the editor's browser)",
+   "url": "https://www.secp.gov.pk/laws/notifications/",
+   "kind": "notification",
+   "manual": true
+  },
+  {
+   "id": "secp-circulars",
+   "reg": "secp",
+   "name": "SECP circulars (saved from the editor's browser)",
+   "url": "https://www.secp.gov.pk/laws/circulars/",
+   "kind": "circular",
+   "manual": true
+  },
+  {
+   "id": "secp-directives",
+   "reg": "secp",
+   "name": "SECP directives (saved from the editor's browser)",
+   "url": "https://www.secp.gov.pk/laws/directives/",
+   "kind": "directive",
+   "manual": true
+  },
+  {
+   "id": "cdc-notices",
+   "reg": "cdc",
+   "name": "CDC notices (saved from the editor's browser)",
+   "url": "https://www.cdcpakistan.com/",
+   "kind": "notice",
+   "manual": true
+  }
+ ]
+}

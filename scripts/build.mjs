@@ -173,8 +173,10 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
   }
   // state of a notification from the later ones held that withdraw or amend it (Inspector, Notifications tab)
   const notifState = (r) => { const rels = new Set((r.by || []).map((b) => b[2])); return rels.has('withdraws') ? 'withdrawn' : rels.has('amends') ? 'amended' : /\bdraft\b/i.test(r.title) ? 'draft' : 'none'; };
-  const notifRegs = { fbr: 'FBR', secp: 'SECP', psx: 'PSX', cdc: 'CDC', fmu: 'FMU', ccp: 'Competition Commission', ipo: 'IPO Pakistan', epza: 'EPZA' };
-  const notifRegFull = { fbr: 'Federal Board of Revenue', secp: 'Securities and Exchange Commission of Pakistan', psx: 'Pakistan Stock Exchange', cdc: 'Central Depository Company', fmu: 'Financial Monitoring Unit', ccp: 'Competition Commission of Pakistan', ipo: 'IPO Pakistan', epza: 'Export Processing Zones Authority' };
+  const notifRegs = { fbr: 'FBR', secp: 'SECP', psx: 'PSX', cdc: 'CDC', fmu: 'FMU', ccp: 'Competition Commission', ipo: 'IPO Pakistan', epza: 'EPZA' , nepra: 'NEPRA', ogra: 'OGRA', pta: 'PTA' };
+  const notifRegFull = { fbr: 'Federal Board of Revenue', secp: 'Securities and Exchange Commission of Pakistan', psx: 'Pakistan Stock Exchange', cdc: 'Central Depository Company', fmu: 'Financial Monitoring Unit', ccp: 'Competition Commission of Pakistan', ipo: 'IPO Pakistan', epza: 'Export Processing Zones Authority' , nepra: 'National Electric Power Regulatory Authority', ogra: 'Oil and Gas Regulatory Authority', pta: 'Pakistan Telecommunication Authority'};
+  // a regulator whose feed has found nothing yet is not listed as an empty chip
+  for (const k of ['nepra', 'ogra', 'pta']) if (!notifRows.some((r) => r.reg === k)) { delete notifRegs[k]; delete notifRegFull[k]; }
   const byLaw = new Map();
   const lawsUsed = {};
   const hostedNotif = new Set();
@@ -2181,6 +2183,12 @@ ${body}
   <section class="prose wide">
     <h1>Legal sources</h1>
     <p>The websites of Pakistan's legislatures, governments and regulators that publish law, with what each holds, whether it answers an automated request (checked ${e(dLong(d.checked))}) and how the library uses it. Law text is taken only from official sources; sites marked "Not official" or "Commentary only" are used to find the official file, never as the text.</p>
+    ${(() => {
+      const sf = path.join(dataDir || path.join(ROOT, 'data'), 'notification-feed-status.json');
+      if (!fs.existsSync(sf)) return '';
+      const sd = JSON.parse(fs.readFileSync(sf, 'utf8'));
+      return `<h2>Notification feeds read every day</h2><p>A scheduled job reads these regulator pages once a day and adds any new document to <a href="notifications.html">Notifications</a>, linked to the regulator's own file (last run ${e(dLong(sd.checked))}). Pages that refuse scripts (SECP, CDC) are added from pages the editor saves in their own browser; the State Bank refuses scripts altogether. OGRA answers only the editor's Mac, so its pages are read there.</p><div class="tbl-wrap"><table class="cmp"><thead><tr><th>Page</th><th>Regulator</th><th>Documents listed</th><th>New at last run</th><th>Last run</th></tr></thead><tbody>${sd.feeds.map((f) => `<tr><td><a href="${e(f.url)}" target="_blank" rel="noopener">${e(f.name)}</a></td><td>${e(notifRegs[f.reg] || f.reg)}</td><td>${f.listed}</td><td>${f.added}</td><td>${f.skipped ? e(f.note || 'not run') : f.ok ? 'read' : 'failed: ' + e(f.error || '')}</td></tr>`).join('')}</tbody></table></div>`;
+    })()}
     ${(() => {
       const gf = path.join(dataDir || path.join(ROOT, 'data'), 'pakistan-code-gaps.json');
       if (!fs.existsSync(gf)) return '';
