@@ -11,7 +11,7 @@ cd "$CLONE"
 git fetch -q origin main && git reset -q --hard origin/main
 saved_flag=""; [ -d "$SAVED" ] && saved_flag="--saved $SAVED"
 node scripts/update_notifications.mjs --local $saved_flag | tee /tmp/notifications-local.log
-if [ -z "$(git status --porcelain data/notifications data/notifications-feed-state.json)" ]; then echo "Nothing new."; exit 0; fi
+if [ -z "$(git status --porcelain data/notifications)" ]; then echo "Nothing new."; exit 0; fi
 python3 tools/later_amendments.py --apply
 python3 tools/lifecycle.py --write
 git add data/notifications data/notifications-feed-state.json data/notification-feed-status.json data/acts data/lifecycle.json docs/LIFECYCLE_REPORT.md
