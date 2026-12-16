@@ -1,59 +1,65 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-16",
  "feeds": [
   {
    "id": "fmu-circulars",
    "reg": "fmu",
    "name": "FMU circulars",
    "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-circulars/",
-   "ok": true,
-   "listed": 61,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "fmu-notifications",
    "reg": "fmu",
    "name": "FMU gazette notifications",
    "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-notifications/",
-   "ok": true,
-   "listed": 22,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "fmu-guidelines",
    "reg": "fmu",
    "name": "FMU regulations and guidelines",
    "url": "https://www.fmu.gov.pk/fmu-regulations-guidelines/",
-   "ok": true,
-   "listed": 16,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "fmu-other-guidelines",
    "reg": "fmu",
    "name": "FMU other regulations and guidelines",
    "url": "https://www.fmu.gov.pk/circulars-notifications/other-guidelines-regulations/",
-   "ok": true,
-   "listed": 12,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "fmu-other-circulars",
    "reg": "fmu",
    "name": "FMU other agencies' circulars and notifications",
    "url": "https://www.fmu.gov.pk/other-circulars-notifications/",
-   "ok": true,
-   "listed": 14,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "epza-sros",
    "reg": "epza",
    "name": "EPZA SROs",
    "url": "https://epza.gov.pk/sros/",
-   "ok": true,
-   "listed": 7,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "no documents found on the page (page changed or blocked?)"
   },
   {
    "id": "psx-legal",
@@ -61,8 +67,8 @@
    "name": "PSX legal framework",
    "url": "https://www.psx.com.pk/psx/regulations/legal-framework",
    "ok": true,
-   "listed": 205,
-   "added": 0
+   "listed": 206,
+   "added": 2
   },
   {
    "id": "nepra-legal",
@@ -79,8 +85,10 @@
    "name": "OGRA rules",
    "url": "https://www.ogra.org.pk/oil-9",
    "ok": true,
-   "listed": 7,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "runs on the editor's Mac (the site refuses GitHub's servers)"
   },
   {
    "id": "ogra-regulations",
@@ -88,8 +96,10 @@
    "name": "OGRA regulations",
    "url": "https://www.ogra.org.pk/regulations-2",
    "ok": true,
-   "listed": 12,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "runs on the editor's Mac (the site refuses GitHub's servers)"
   },
   {
    "id": "ogra-fee-charges",
@@ -97,8 +107,10 @@
    "name": "OGRA fee and charges rules",
    "url": "https://ogra.org.pk/fee-and-charges",
    "ok": true,
-   "listed": 1,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "runs on the editor's Mac (the site refuses GitHub's servers)"
   },
   {
    "id": "pta-regulations",
@@ -106,8 +118,10 @@
    "name": "PTA regulations",
    "url": "https://www.pta.gov.pk/category/regulations-1674158059-2023-05-30",
    "ok": true,
-   "listed": 160,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "runs on the editor's Mac (the site refuses GitHub's servers)"
   },
   {
    "id": "pta-acts",
@@ -115,8 +129,10 @@
    "name": "PTA Acts and rules",
    "url": "https://www.pta.gov.pk/category/act-1397047816-2023-05-30",
    "ok": true,
-   "listed": 35,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "runs on the editor's Mac (the site refuses GitHub's servers)"
   },
   {
    "id": "pta-notifications",
@@ -124,8 +140,10 @@
    "name": "PTA notifications and regulations",
    "url": "https://pta.gov.pk/category/notifications-and-regulations-1",
    "ok": true,
-   "listed": 1,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "runs on the editor's Mac (the site refuses GitHub's servers)"
   },
   {
    "id": "fbr-sros",
@@ -134,7 +152,7 @@
    "url": "https://www.fbr.gov.pk/sros",
    "ok": true,
    "listed": 627,
-   "added": 0
+   "added": 2
   },
   {
    "id": "fbr-orders",
@@ -142,26 +160,28 @@
    "name": "FBR circulars, general orders and jurisdiction orders",
    "url": "https://www.fbr.gov.pk/orders",
    "ok": true,
-   "listed": 2180,
-   "added": 0
+   "listed": 2188,
+   "added": 7
   },
   {
    "id": "ipo-notifications",
    "reg": "ipo",
    "name": "IPO Pakistan notifications",
    "url": "https://ipo.gov.pk/notifications",
-   "ok": true,
-   "listed": 52,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "ipo-copyright-notifications",
    "reg": "ipo",
    "name": "IPO Pakistan copyright notifications",
    "url": "https://ipo.gov.pk/copyright_notifications",
-   "ok": true,
-   "listed": 44,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "ccp-notifications",
@@ -196,8 +216,10 @@
    "name": "SECP notifications (saved from the editor's browser)",
    "url": "https://www.secp.gov.pk/laws/notifications/",
    "ok": true,
-   "listed": 6,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "needs a page saved from the editor's browser"
   },
   {
    "id": "secp-circulars",
@@ -205,8 +227,10 @@
    "name": "SECP circulars (saved from the editor's browser)",
    "url": "https://www.secp.gov.pk/laws/circulars/",
    "ok": true,
-   "listed": 5,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "needs a page saved from the editor's browser"
   },
   {
    "id": "secp-directives",
