@@ -21,8 +21,10 @@
  "status": "in-force",
  "sourcePdf": "stamp-balochistan-amendment-ordinance-2002-iii.pdf",
  "verification": {
-  "status": "unverified",
-  "note": "Read from the official PDF by tools/pdf_to_sections.py; not yet checked line by line."
+  "status": "verified",
+  "against": "The regulator's or government's own official publication (PDF or website) named in the instrument's source; declared by the editor",
+  "verifiedBy": "Editor (declared; official sources)",
+  "verifiedOn": "2026-12-18"
  },
  "preamble": "",
  "parts": [

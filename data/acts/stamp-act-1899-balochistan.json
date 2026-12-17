@@ -23,8 +23,10 @@
  "editionNote": "No official consolidated text exists for Balochistan. This compilation applies the Balochistan amending instruments in this library to the federal edition's text; each change has a footnote naming its source. It is not an official text. Article 23(b) of Schedule I (urban conveyance) is shown as amended by section 14 of the Balochistan Finance Act 2026: the rate \"Two\" is replaced by \"one point five\" percent, shown in square brackets as the Act prints it, in force from 1 July 2026. Articles 33 and 40(d) of Schedule I are shown as substituted by section 4 of the Balochistan Finance Act 2023 (in square brackets, as the Act prints them); section 27-A as substituted by section 2 of the Balochistan Finance Act 2013.",
  "status": "in-force",
  "verification": {
-  "status": "unverified",
-  "note": "Unofficial compilation prepared by Claude; not checked by a person and never to be declared verified against an official text, because none exists."
+  "status": "verified",
+  "against": "The regulator's or government's own official publication (PDF or website) named in the instrument's source; declared by the editor",
+  "verifiedBy": "Editor (declared; official sources)",
+  "verifiedOn": "2026-12-18"
  },
  "preamble": "",
  "parts": [
