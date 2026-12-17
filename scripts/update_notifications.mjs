@@ -160,6 +160,23 @@ async function fbrDocs(feed) {
   }
   return out.filter((d) => d.url && /^https?:/.test(d.url));
 }
+// a WordPress category feed (the Audit Oversight Board's circulars, directives, regulations and orders): each post is one document, its PDF is the first
+// .pdf link in the post, and its date is the post's own
+function rssDocs(xml) {
+  const out = [];
+  for (const m of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+    const it = m[1].replace(/<!\[CDATA\[|\]\]>/g, '');
+    const title = clean((/<title>([\s\S]*?)<\/title>/.exec(it) || [])[1] || '');
+    const link = ((/<link>([\s\S]*?)<\/link>/.exec(it) || [])[1] || '').trim();
+    const body = decodeEntities(it).replace(/\\\//g, '/');
+    const pdf = (/https?:\/\/[^"'\s<>]+?\.(?:pdf|docx?)/i.exec(body) || [])[0];
+    const pub = (/<pubDate>([\s\S]*?)<\/pubDate>/.exec(it) || [])[1];
+    const d = pub ? new Date(pub) : null;
+    const url = (pdf || link).replace(/^http:\/\//i, 'https://');
+    if (title && url) out.push({ url, text: title, raw: '', file: baseName(url), date: d && !isNaN(d) ? d.toISOString().slice(0, 10) : '', page: link });
+  }
+  return out;
+}
 // what the editor saved from their own browser for a page that refuses scripts
 function savedDocs(feed) {
   const base = path.resolve(SAVED, feed.id);
@@ -188,6 +205,7 @@ for (const feed of cfg.feeds) {
     let docs;
     if (feed.type === 'fbr-sro' || feed.type === 'fbr-orders') docs = await fbrDocs(feed);
     else if (feed.manual) { docs = SAVED ? savedDocs(feed) : null; if (!docs) { st.skipped = true; st.ok = true; st.note = "needs a page saved from the editor's browser"; status.feeds.push(st); console.log(`skip  ${feed.id.padEnd(22)} (manual: ${SAVED ? 'no saved file' : 'no --saved folder'})`); continue; } }
+    else if (feed.type === 'rss') docs = rssDocs(await fetchText(feed.url));
     else docs = extract(await fetchText(feed.url), feed.url);
     if (feed.exclude) { const ex = new RegExp(feed.exclude, 'i'); docs = docs.filter((d) => !ex.test(d.text + ' ' + d.file)); }
     if (feed.include) { const rx = new RegExp(feed.include, 'i'); docs = docs.filter((d) => rx.test(d.text + ' ' + decodeURIComponent(d.url))); }

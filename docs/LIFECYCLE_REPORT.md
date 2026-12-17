@@ -1,19 +1,19 @@
 # Lifecycle of the laws, rules and regulations
 
-Made by `tools/lifecycle.py` on 2026-12-17 (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.
+Made by `tools/lifecycle.py` on 2026-12-18 (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.
 
 ## Summary
 
 | State | Instruments |
 |---|---|
-| no amendment recorded | 3485 |
+| no amendment recorded | 3490 |
 | amended | 204 |
 | repealed | 42 |
 
 | Issue | Instruments |
 |---|---|
-| edition-date-unknown | 3465 |
-| unverified | 3449 |
+| edition-date-unknown | 3470 |
+| unverified | 3454 |
 | amendments-pending | 9 |
 
 ## Instruments needing action
@@ -81,6 +81,8 @@ Made by `tools/lifecycle.py` on 2026-12-17 (shown on the site as the Inspector, 
 | Anti-Money Laundering Act, 2010 | Act No. VII of 2010 2010-03-26 | September 2020 | amended | Anti-Money Laundering Act 2010-As amended upto May 2016 | — | — |
 | Anti-Money Laundering Regulations, 2015 (Financial Monitoring Unit) | Securities and Exchange Commission of Pakistan 2015 | As published on the FMU's website (23 No | no amendment recorded | — | — | — |
 | Anti-Money Laundering Rules, 2008 | Securities and Exchange Commission of Pakistan 2008 | As published on SECP's website | no amendment recorded | — | — | — |
+| Anti-Money Laundering and Combating Financing of Terrorism Regulations for Chartered Accountants Reporting Firms | ICAP, under s.6A(2) AML Act 2010  | As amended up to December 2020, as publi | no amendment recorded | — | — | — |
+| Anti-Money Laundering and Combating Financing of Terrorism Regulations for Cost and Management Accountants Reporting Firms | ICMAP, 30 September 2020, under s.6A(2) AML Act 2010 2020-09-30 | September 2020, as published by ICMAP (d | no amendment recorded | — | — | — |
 | Anti-Money Laundering, Combating the Financing of Terrorism & Countering Proliferation Financing (AML/CFT/CPF) Regulations for State Bank of Pakistan's Regulated Entities | State Bank of Pakistan (listed 28 Nov 2022) 2022-11-28 | As listed by the State Bank (28 Nov 2022 | no amendment recorded | — | — | — |
 | Anti-Terrorism Act, 1997 | Financial Monitoring Unit, Government of Pakistan 1997 | As published on the FMU's website (23 No | no amendment recorded | — | — | — |
 | Antiquities Act, 1975 (Punjab) | Punjab Act VII of 1976 1976 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
@@ -94,6 +96,9 @@ Made by `tools/lifecycle.py` on 2026-12-17 (shown on the site as the Inspector, 
 | Asset Backed Securitization Regulations, 2022 | S.R.O. 2135(I)/2022 2022 | As published on SECP's website | no amendment recorded | — | — | — |
 | Asset Management Authority of Punjab Act 2026 | Punjab Act LX of 2026 2026 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
 | Associations with Charitable and Not-for-Profit Objects Regulations, 2018 | Securities and Exchange Commission of Pakistan 2018 | As published on SECP's website | repealed | S.R.O. 145(I)/2020 (2020-02-28), S.R.O. 131(I)/2021 (2021-02-01), S.R.O. 1416(I)/2021 (2021-11-02), S.R.O. 1574(I)/2021 (2021-11-29) | Companies Regulations, 2024 148 | — |
+| Audit Oversight Board (Conduct of Business) Regulations, 2017 | S.R.O. 706(I)/2017 2017-05-11 | As published by the Audit Oversight Boar | no amendment recorded | — | — | — |
+| Audit Oversight Board (Financial and Investment) Regulations, 2017 |  2017 | As published by the Audit Oversight Boar | no amendment recorded | — | — | — |
+| Audit Oversight Board (Operations) Regulations, 2018 | S.R.O. 62(I)/2018 2018-01-25 | The Board's consolidated text, amended u | no amendment recorded | — | — | — |
 | Auditors (Reporting Obligations) Regulations, 2018 | S.R.O. 558(I)/2018 2018-04-26 | 4 December 2025 (SECP consolidated PDF a | amended | S.R.O. 269(I)/2020 (2020-03-30), S.R.O. 9(I)/2024 (2024-01-02), S.R.O. 505(I)/2024 (2024-04-01), S.R.O. 2393(I)/2025 (2025-12-04) | — | — |
 | Autism School and Resource Centre Act 2025 (Punjab) | Punjab Act LXV of 2025 2025 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
 | Autonomous Bodies Immovable Property (Ejectment of Unauthorised Occupants) Ordinance, 1965 (Punjab) | Punjab Ordinance XXXVII of 1965 1965 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |

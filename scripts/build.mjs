@@ -173,10 +173,10 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
   }
   // state of a notification from the later ones held that withdraw or amend it (Inspector, Notifications tab)
   const notifState = (r) => { const rels = new Set((r.by || []).map((b) => b[2])); return rels.has('withdraws') ? 'withdrawn' : rels.has('amends') ? 'amended' : /\bdraft\b/i.test(r.title) ? 'draft' : 'none'; };
-  const notifRegs = { fbr: 'FBR', secp: 'SECP', psx: 'PSX', cdc: 'CDC', fmu: 'FMU', ccp: 'Competition Commission', ipo: 'IPO Pakistan', epza: 'EPZA' , nepra: 'NEPRA', ogra: 'OGRA', pta: 'PTA' };
-  const notifRegFull = { fbr: 'Federal Board of Revenue', secp: 'Securities and Exchange Commission of Pakistan', psx: 'Pakistan Stock Exchange', cdc: 'Central Depository Company', fmu: 'Financial Monitoring Unit', ccp: 'Competition Commission of Pakistan', ipo: 'IPO Pakistan', epza: 'Export Processing Zones Authority' , nepra: 'National Electric Power Regulatory Authority', ogra: 'Oil and Gas Regulatory Authority', pta: 'Pakistan Telecommunication Authority'};
+  const notifRegs = { fbr: 'FBR', secp: 'SECP', psx: 'PSX', cdc: 'CDC', fmu: 'FMU', ccp: 'Competition Commission', ipo: 'IPO Pakistan', epza: 'EPZA' , nepra: 'NEPRA', ogra: 'OGRA', pta: 'PTA', aob: 'AOB', icap: 'ICAP', icmap: 'ICMAP' };
+  const notifRegFull = { fbr: 'Federal Board of Revenue', secp: 'Securities and Exchange Commission of Pakistan', psx: 'Pakistan Stock Exchange', cdc: 'Central Depository Company', fmu: 'Financial Monitoring Unit', ccp: 'Competition Commission of Pakistan', ipo: 'IPO Pakistan', epza: 'Export Processing Zones Authority' , nepra: 'National Electric Power Regulatory Authority', ogra: 'Oil and Gas Regulatory Authority', pta: 'Pakistan Telecommunication Authority', aob: 'Audit Oversight Board', icap: 'Institute of Chartered Accountants of Pakistan', icmap: 'Institute of Cost and Management Accountants of Pakistan' };
   // a regulator whose feed has found nothing yet is not listed as an empty chip
-  for (const k of ['nepra', 'ogra', 'pta']) if (!notifRows.some((r) => r.reg === k)) { delete notifRegs[k]; delete notifRegFull[k]; }
+  for (const k of ['nepra', 'ogra', 'pta', 'aob', 'icap', 'icmap']) if (!notifRows.some((r) => r.reg === k)) { delete notifRegs[k]; delete notifRegFull[k]; }
   const byLaw = new Map();
   const lawsUsed = {};
   const hostedNotif = new Set();
@@ -423,17 +423,42 @@ ${body}
         if (list.length > 25) {
           // A large area is split by our own subject groups (contents-groups.json) so it reads as short lists.
           const used = new Set();
-          inner = groupsAll
+          const subs = [];
+          groupsAll.forEach((g) => {
+            const items = g.items.map((id) => byId.get(id)).filter((a) => a && principal.includes(a) && !used.has(a.id));
+            items.forEach((a) => used.add(a.id));
+            if (items.length) subs.push({ name: g.name, items });
+          });
+          const rest = principal.filter((a) => !used.has(a.id));
+          if (rest.length) subs.push({ name: 'Other', items: rest });
+          const countOf = (items) => items.reduce((t, a) => t + 1 + children(a.id).filter((k) => list.includes(k)).length, 0);
+          // sorted by the subject, not by the province's name that most titles begin with
+          const sortKey = (a) => a.title.replace(/^the\s+/i, '').replace(/^(khyber\s+pakhtunkhwa|punjab|sindh|balochistan|north[- ]west frontier province|nwfp|west pakistan|pakistan)\s+/i, '').replace(/^[^a-z0-9]+/i, '').toLowerCase();
+          const letter = (a) => { const m = sortKey(a).match(/[a-z]+/); const w = m ? m[0] : '#'; return w.slice(0, 2).charAt(0).toUpperCase() + w.slice(1, 2); };
+          // each subject group is its own fold; a long one (the federal "general laws", each province's Acts) is cut into alphabetical folds of about 40
+          const fold = (name, items, open) =>
+            `<details class="sub-fold"${open ? ' open' : ''}><summary class="sub-sum"><h3 class="sub-label">${e(name)} <span class="count">${countOf(items)}</span></h3></summary><ul class="act-list">${items.map((a) => rowFor(a, list)).join('')}</ul></details>`;
+          inner = subs
             .map((g) => {
-              const items = g.items.map((id) => byId.get(id)).filter((a) => a && principal.includes(a) && !used.has(a.id));
-              items.forEach((a) => used.add(a.id));
-              if (!items.length) return '';
-              const n = items.reduce((t, a) => t + 1 + children(a.id).filter((k) => list.includes(k)).length, 0);
-              return `<h3 class="sub-label">${e(g.name)} <span class="count">${n}</span></h3><ul class="act-list">${items.map((a) => rowFor(a, list)).join('')}</ul>`;
+              if (g.items.length <= 60) return fold(g.name, g.items, subs.length <= 3);
+              const sorted = g.items.slice().sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
+              const chunks = [];
+              let cur = [];
+              sorted.forEach((a) => {
+                // start a new fold at a change of the first two letters once the current one holds 40
+                if (cur.length >= 40 && letter(a) !== letter(cur[cur.length - 1])) { chunks.push(cur); cur = []; }
+                cur.push(a);
+              });
+              if (cur.length) chunks.push(cur);
+              const parts = chunks
+                .map((ch) => {
+                  const a0 = letter(ch[0]), a1 = letter(ch[ch.length - 1]);
+                  return fold(a0 === a1 ? a0 : `${a0}–${a1}`, ch, false);
+                })
+                .join('');
+              return `<details class="sub-fold sub-group"><summary class="sub-sum"><h3 class="sub-label">${e(g.name)} <span class="count">${countOf(g.items)}</span></h3></summary>${parts}</details>`;
             })
             .join('');
-          const rest = principal.filter((a) => !used.has(a.id));
-          if (rest.length) inner += `<h3 class="sub-label">Other</h3><ul class="act-list">${rest.map((a) => rowFor(a, list)).join('')}</ul>`;
         } else {
           inner = `<ul class="act-list">${principal.map((a) => rowFor(a, list)).join('')}</ul>`;
         }

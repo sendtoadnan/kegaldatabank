@@ -68,6 +68,22 @@
       ]
     },
     {
+      "id": "audit-accounting",
+      "name": "Audit and accounting profession",
+      "intro": "Who may audit and how auditors are overseen: the Audit Oversight Board (set up under Part IXC of the SECP Act 1997), the Institute of Chartered Accountants of Pakistan, the Institute of Cost and Management Accountants of Pakistan, and the audit laws that bind public bodies. Rules for auditors made under the Companies Act 2017 stay under Companies law.",
+      "items": [
+        "chartered-accountant-ordinance-1961",
+        "cost-and-management-accountants-act-1966",
+        "public-accountants-default-act-1850",
+        "auditor-general-s-functions-powers-terms-and-conditions-of-service-ordinance-200",
+        "aob-conduct-of-business-regulations-2017",
+        "aob-operations-regulations-2018",
+        "aob-financial-and-investment-regulations-2017",
+        "icap-aml-cft-regulations-chartered-accountants-reporting-firms",
+        "icmap-aml-cft-regulations-cost-and-management-accountants-reporting-firms"
+      ]
+    },
+    {
       "id": "rehabilitation",
       "name": "Rehabilitation, restructuring and partnerships",
       "intro": "Corporate rehabilitation, restructuring companies and limited liability partnerships.",
@@ -741,7 +757,6 @@
         "marriages-validation-act-1892",
         "mesne-profits-and-improvements-act-1855",
         "pakistan-currency-act-1950",
-        "public-accountants-default-act-1850",
         "railway-stores-unlawful-possession-ordinance-1944",
         "revocation-of-privileges-act-1992",
         "settlement-commissioners-validation-of-orders-act-1972"
@@ -1334,7 +1349,6 @@
         "capital-development-authority-abatement-of-arbitration-proceedings-act-1975",
         "capital-development-authority-ordinance-cda-1960",
         "centres-of-excellence-act-1974",
-        "chartered-accountant-ordinance-1961",
         "comsats-institute-of-information-technology-ordinance-2000",
         "corporate-industrial-restructuring-corporation-ordinance-2000",
         "dar-ul-madina-international-university-islamabad-act-2013",
@@ -1442,7 +1456,6 @@
         "bonded-labour-system-abolition-act-1992",
         "coal-mines-fixation-of-rates-of-wages-ordinance-1960",
         "control-of-employment-ordinance-1965",
-        "cost-and-management-accountants-act-1966",
         "cotton-act-1957",
         "cotton-cess-act-1923",
         "cotton-cloth-act-1918",
@@ -1499,7 +1512,6 @@
       "name": "Federal laws: Service Laws",
       "intro": "Federal laws classed as Service Laws on the Pakistan Code, taken from its PDFs.",
       "items": [
-        "auditor-general-s-functions-powers-terms-and-conditions-of-service-ordinance-200",
         "controller-general-of-accounts-appointment-functions-and-powers-ordinance-2001",
         "disabled-persons-employment-and-rehabilitation-ordinance-1981",
         "discontinuance-of-medical-reimbursement-act-1972",

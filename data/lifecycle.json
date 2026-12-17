@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "instruments": [
   {
    "id": "abandoned-properties-management-act-1975",
@@ -995,6 +995,107 @@
    "aliases": []
   },
   {
+   "id": "aob-conduct-of-business-regulations-2017",
+   "title": "Audit Oversight Board (Conduct of Business) Regulations, 2017",
+   "type": "regulations",
+   "number": "S.R.O. 706(I)/2017",
+   "made": "2017-05-11",
+   "madeHow": "",
+   "edition": "As published by the Audit Oversight Board (downloaded 17 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "audit"
+   ],
+   "parent": "secp-act-1997",
+   "aliases": [
+    "AOB Conduct of Business Regulations",
+    "AOB CoB Regulations 2017"
+   ]
+  },
+  {
+   "id": "aob-financial-and-investment-regulations-2017",
+   "title": "Audit Oversight Board (Financial and Investment) Regulations, 2017",
+   "type": "regulations",
+   "number": "",
+   "made": "2017",
+   "madeHow": "year in its title",
+   "edition": "As published by the Audit Oversight Board (downloaded 17 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "audit"
+   ],
+   "parent": "secp-act-1997",
+   "aliases": [
+    "AOB Financial and Investment Regulations"
+   ]
+  },
+  {
+   "id": "aob-operations-regulations-2018",
+   "title": "Audit Oversight Board (Operations) Regulations, 2018",
+   "type": "regulations",
+   "number": "S.R.O. 62(I)/2018",
+   "made": "2018-01-25",
+   "madeHow": "",
+   "edition": "The Board's consolidated text, amended up to S.R.O. 1417(I)/2026 of 7 August 2026 (downloaded 17 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "audit"
+   ],
+   "parent": "secp-act-1997",
+   "aliases": [
+    "AOB Operations Regulations",
+    "AOB Operations Regulations 2018"
+   ]
+  },
+  {
    "id": "apostille-act-2024",
    "title": "The Apostille Act, 2024",
    "type": "act",
@@ -1560,7 +1661,7 @@
     }
    ],
    "categories": [
-    "federal-laws"
+    "audit"
    ],
    "parent": "",
    "aliases": []
@@ -1636,7 +1737,8 @@
    ],
    "issues": [],
    "categories": [
-    "corporate"
+    "corporate",
+    "audit"
    ],
    "parent": "companies-act-2017",
    "aliases": [
@@ -17112,7 +17214,7 @@
     }
    ],
    "categories": [
-    "federal-laws"
+    "audit"
    ],
    "parent": "",
    "aliases": []
@@ -18624,7 +18726,8 @@
     }
    ],
    "categories": [
-    "corporate"
+    "corporate",
+    "audit"
    ],
    "parent": "companies-ordinance-1984",
    "aliases": []
@@ -18672,7 +18775,8 @@
    "amendments": [],
    "issues": [],
    "categories": [
-    "corporate"
+    "corporate",
+    "audit"
    ],
    "parent": "companies-act-2017",
    "aliases": [
@@ -21802,7 +21906,7 @@
     }
    ],
    "categories": [
-    "federal-laws"
+    "audit"
    ],
    "parent": "",
    "aliases": []
@@ -32761,6 +32865,76 @@
    ],
    "parent": "",
    "aliases": []
+  },
+  {
+   "id": "icap-aml-cft-regulations-chartered-accountants-reporting-firms",
+   "title": "Anti-Money Laundering and Combating Financing of Terrorism Regulations for Chartered Accountants Reporting Firms",
+   "type": "regulations",
+   "number": "ICAP, under s.6A(2) AML Act 2010",
+   "made": "",
+   "madeHow": "",
+   "edition": "As amended up to December 2020, as published by ICAP (downloaded 17 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "audit",
+    "aml"
+   ],
+   "parent": "aml-act-2010",
+   "aliases": [
+    "ICAP AML/CFT Regulations",
+    "ICAP AML Regulations"
+   ]
+  },
+  {
+   "id": "icmap-aml-cft-regulations-cost-and-management-accountants-reporting-firms",
+   "title": "Anti-Money Laundering and Combating Financing of Terrorism Regulations for Cost and Management Accountants Reporting Firms",
+   "type": "regulations",
+   "number": "ICMAP, 30 September 2020, under s.6A(2) AML Act 2010",
+   "made": "2020-09-30",
+   "madeHow": "",
+   "edition": "September 2020, as published by ICMAP (downloaded 17 Dec 2026)",
+   "editionDate": "",
+   "status": "in-force",
+   "state": "no amendment recorded",
+   "replacedBy": "",
+   "repealedBy": [],
+   "replaces": [],
+   "amendments": [],
+   "issues": [
+    {
+     "code": "edition-date-unknown",
+     "text": "The date this text is up to is not recorded"
+    },
+    {
+     "code": "unverified",
+     "text": "Text not verified against an official copy"
+    }
+   ],
+   "categories": [
+    "audit",
+    "aml"
+   ],
+   "parent": "aml-act-2010",
+   "aliases": [
+    "ICMAP AML/CFT Regulations",
+    "ICMA Pakistan AML Regulations"
+   ]
   },
   {
    "id": "ict-rights-of-persons-with-disability-act-2020",
@@ -66781,7 +66955,8 @@
    "amendments": [],
    "issues": [],
    "categories": [
-    "corporate"
+    "corporate",
+    "audit"
    ],
    "parent": "aml-act-2010",
    "aliases": [
@@ -73805,7 +73980,7 @@
     }
    ],
    "categories": [
-    "federal-laws"
+    "audit"
    ],
    "parent": "",
    "aliases": []
