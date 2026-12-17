@@ -17,5 +17,9 @@ python3 tools/lifecycle.py --write
 git add data/notifications data/notifications-feed-state.json data/notification-feed-status.json data/acts data/lifecycle.json docs/LIFECYCLE_REPORT.md
 git commit -q -m "Notifications: new documents read on the editor's Mac ($(date -u +%F))"
 npm test
-git push origin HEAD:main
+# main may have moved while the tests ran (the cloud job also publishes): rebase onto it, then push; retry once
+for try in 1 2; do
+  git pull -q --rebase origin main && git push origin HEAD:main && break
+  [ "$try" = 2 ] && { echo "Could not publish to main."; exit 1; }
+done
 echo "Published to main."
