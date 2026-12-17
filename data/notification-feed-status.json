@@ -1,65 +1,59 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-17",
  "feeds": [
   {
    "id": "fmu-circulars",
    "reg": "fmu",
    "name": "FMU circulars",
    "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-circulars/",
-   "ok": false,
-   "listed": 0,
-   "added": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "listed": 61,
+   "added": 0
   },
   {
    "id": "fmu-notifications",
    "reg": "fmu",
    "name": "FMU gazette notifications",
    "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-notifications/",
-   "ok": false,
-   "listed": 0,
-   "added": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "listed": 22,
+   "added": 0
   },
   {
    "id": "fmu-guidelines",
    "reg": "fmu",
    "name": "FMU regulations and guidelines",
    "url": "https://www.fmu.gov.pk/fmu-regulations-guidelines/",
-   "ok": false,
-   "listed": 0,
-   "added": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "listed": 16,
+   "added": 0
   },
   {
    "id": "fmu-other-guidelines",
    "reg": "fmu",
    "name": "FMU other regulations and guidelines",
    "url": "https://www.fmu.gov.pk/circulars-notifications/other-guidelines-regulations/",
-   "ok": false,
-   "listed": 0,
-   "added": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "listed": 12,
+   "added": 0
   },
   {
    "id": "fmu-other-circulars",
    "reg": "fmu",
    "name": "FMU other agencies' circulars and notifications",
    "url": "https://www.fmu.gov.pk/other-circulars-notifications/",
-   "ok": false,
-   "listed": 0,
-   "added": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "listed": 14,
+   "added": 0
   },
   {
    "id": "epza-sros",
    "reg": "epza",
    "name": "EPZA SROs",
    "url": "https://epza.gov.pk/sros/",
-   "ok": false,
-   "listed": 0,
-   "added": 0,
-   "error": "no documents found on the page (page changed or blocked?)"
+   "ok": true,
+   "listed": 7,
+   "added": 0
   },
   {
    "id": "psx-legal",
@@ -67,8 +61,8 @@
    "name": "PSX legal framework",
    "url": "https://www.psx.com.pk/psx/regulations/legal-framework",
    "ok": true,
-   "listed": 206,
-   "added": 2
+   "listed": 205,
+   "added": 1
   },
   {
    "id": "nepra-legal",
@@ -152,7 +146,7 @@
    "url": "https://www.fbr.gov.pk/sros",
    "ok": true,
    "listed": 627,
-   "added": 2
+   "added": 0
   },
   {
    "id": "fbr-orders",
@@ -161,27 +155,25 @@
    "url": "https://www.fbr.gov.pk/orders",
    "ok": true,
    "listed": 2188,
-   "added": 7
+   "added": 0
   },
   {
    "id": "ipo-notifications",
    "reg": "ipo",
    "name": "IPO Pakistan notifications",
    "url": "https://ipo.gov.pk/notifications",
-   "ok": false,
-   "listed": 0,
-   "added": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "listed": 52,
+   "added": 0
   },
   {
    "id": "ipo-copyright-notifications",
    "reg": "ipo",
    "name": "IPO Pakistan copyright notifications",
    "url": "https://ipo.gov.pk/copyright_notifications",
-   "ok": false,
-   "listed": 0,
-   "added": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "listed": 44,
+   "added": 0
   },
   {
    "id": "ccp-notifications",
