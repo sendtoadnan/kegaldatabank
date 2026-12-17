@@ -47,8 +47,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
-          # only a new document or a changed feed state counts as a change (the status file changes every day)
-          if [ -z "$(git status --porcelain data/notifications data/notifications-feed-state.json)" ]; then
+          # only a new document counts as a change: the feed state and status files change without anything new, and a commit to main deploys the site
+          if [ -z "$(git status --porcelain data/notifications)" ]; then
             echo "Nothing new."; exit 0
           fi
           git config user.name "github-actions[bot]"
