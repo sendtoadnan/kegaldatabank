@@ -2,6 +2,18 @@
  "_about": "What changed in the library, newest first. Shown on the Workspace page and the home page. Each entry: date (YYYY-MM-DD), kind (New | Updated | Checked | Forms), text, optional act (instrument id) to link to.",
  "entries": [
   {
+   "date": "2026-12-17",
+   "kind": "New",
+   "text": "New card Audit & Accounting Profession: the Audit Oversight Board's three regulations, the ICAP and ICMAP anti-money-laundering regulations, the Chartered Accountant Ordinance 1961, the Cost and Management Accountants Act 1966 and the audit laws, with AOB circulars, directives and orders read every day into Notifications.",
+   "act": "aob-operations-regulations-2018"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "Changed",
+   "text": "The federal and provincial laws on the home page are folded by subject and then by letters, so each list is short.",
+   "act": "aob-operations-regulations-2018"
+  },
+  {
    "date": "2026-12-14",
    "kind": "New",
    "text": "Notifications are now read from regulator websites every day (FMU, EPZA, PSX, NEPRA, OGRA); NEPRA and OGRA added as regulators.",

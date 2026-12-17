@@ -561,6 +561,36 @@
    "use": "Pointer only.",
    "reach": "not checked",
    "url": "https://pwc.com.pk/"
+  },
+  {
+   "host": "aob.gov.pk",
+   "name": "Audit Oversight Board",
+   "jurisdiction": "Federal",
+   "kind": "official",
+   "covers": "The regulator of auditors of public interest companies: its regulations, directives, circulars and orders, the register of audit firms and the Part IXC provisions of the SECP Act",
+   "use": "In library: its Conduct of Business, Operations (as consolidated to S.R.O. 1417(I)/2026) and Financial and Investment Regulations. Its circulars, directives, orders and notifications are read every day from the site's own category feeds into Notifications (linked to its files).",
+   "reach": "reachable",
+   "url": "https://aob.gov.pk/"
+  },
+  {
+   "host": "icap.org.pk",
+   "name": "Institute of Chartered Accountants of Pakistan",
+   "jurisdiction": "Federal",
+   "kind": "official",
+   "covers": "The chartered accountants' body: regulations (AML supervision, quality assurance, investigation process), the Code of Ethics, the Quality Control Review framework and Directive 4.27",
+   "use": "In library: its AML/CFT Regulations for reporting firms (as amended to December 2020). The Chartered Accountant Ordinance 1961 is in the library from the Pakistan Code. Its regulations pages are read every day for new documents.",
+   "reach": "reachable",
+   "url": "https://icap.org.pk/"
+  },
+  {
+   "host": "icmainternational.com",
+   "name": "Institute of Cost and Management Accountants of Pakistan (ICMA Pakistan)",
+   "jurisdiction": "Federal",
+   "kind": "official",
+   "covers": "The cost and management accountants' body: laws, regulations and statutes page, AML/CFT regulations, notifications. Its old address icmap.com.pk now forwards here.",
+   "use": "In library: its AML/CFT Regulations for reporting firms (September 2020). The Cost and Management Accountants Act 1966 is in the library from the Pakistan Code. Its laws page is read every day for new documents.",
+   "reach": "reachable",
+   "url": "https://www.icmainternational.com/law_r_st.aspx"
   }
  ]
 }

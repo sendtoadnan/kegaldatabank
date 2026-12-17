@@ -619,3 +619,17 @@ img, svg, video, canvas, iframe { max-width: 100%; }
 @media (prefers-contrast: more) { :root { --border: currentColor; --muted: var(--text); } a { text-decoration: underline; } }
 @media (forced-colors: active) { .skin-pick select, .chip, .icon-btn { border: 1px solid ButtonText; } :focus-visible { outline: 2px solid Highlight; } }
 @media print { .skin-pick, .idx-item { content-visibility: visible; } .skin-pick { display: none !important; } }
+
+/* groups inside a long practice area (federal and provincial laws): each subject, and each run of letters inside a long one, folds on its own */
+details.sub-fold { border-top: 1px solid var(--border); }
+details.sub-fold > summary.sub-sum { display: flex; align-items: center; gap: 10px; cursor: pointer; list-style: none; min-height: 44px; padding: 4px 0; }
+details.sub-fold > summary.sub-sum::-webkit-details-marker { display: none; }
+details.sub-fold > summary.sub-sum::before { content: ''; flex: none; width: 0.5em; height: 0.5em; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform 0.15s; }
+details.sub-fold[open] > summary.sub-sum::before { transform: rotate(45deg); }
+details.sub-fold > summary.sub-sum:focus-visible { outline: 2px solid var(--accent, #1a56db); outline-offset: 2px; border-radius: 4px; }
+details.sub-fold .sub-label { margin: 0; padding: 0; border: 0; flex: 1; }
+details.sub-fold details.sub-fold { margin-inline-start: 14px; }
+details.sub-fold > .act-list { margin-bottom: 10px; }
+html[dir='rtl'] details.sub-fold > summary.sub-sum::before { transform: rotate(135deg); }
+html[dir='rtl'] details.sub-fold[open] > summary.sub-sum::before { transform: rotate(45deg); }
+@media (prefers-reduced-motion: reduce) { details.sub-fold > summary.sub-sum::before { transition: none; } }

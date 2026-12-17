@@ -15,6 +15,21 @@
    "short": "PTA",
    "full": "Pakistan Telecommunication Authority",
    "site": "https://www.pta.gov.pk"
+  },
+  "aob": {
+   "short": "AOB",
+   "full": "Audit Oversight Board",
+   "site": "https://aob.gov.pk"
+  },
+  "icap": {
+   "short": "ICAP",
+   "full": "Institute of Chartered Accountants of Pakistan",
+   "site": "https://icap.org.pk"
+  },
+  "icmap": {
+   "short": "ICMAP",
+   "full": "Institute of Cost and Management Accountants of Pakistan",
+   "site": "https://www.icmainternational.com"
   }
  },
  "feeds": [
@@ -271,6 +286,61 @@
    "url": "https://www.cdcpakistan.com/",
    "kind": "notice",
    "manual": true
+  },
+  {
+   "id": "aob-circulars",
+   "reg": "aob",
+   "name": "Audit Oversight Board circulars",
+   "url": "https://aob.gov.pk/category/circulars-and-notifications/feed/",
+   "type": "rss",
+   "kind": "circular"
+  },
+  {
+   "id": "aob-directives",
+   "reg": "aob",
+   "name": "Audit Oversight Board directives",
+   "url": "https://aob.gov.pk/category/directives/feed/",
+   "type": "rss",
+   "kind": "directive"
+  },
+  {
+   "id": "aob-regulations",
+   "reg": "aob",
+   "name": "Audit Oversight Board regulations and S.R.O.s",
+   "url": "https://aob.gov.pk/category/regulations/feed/",
+   "type": "rss",
+   "kind": "regulations"
+  },
+  {
+   "id": "aob-orders",
+   "reg": "aob",
+   "name": "Audit Oversight Board orders",
+   "url": "https://aob.gov.pk/category/orders/orders-by-aob/feed/",
+   "type": "rss",
+   "kind": "order"
+  },
+  {
+   "id": "aob-pic",
+   "reg": "aob",
+   "name": "Public interest company notifications",
+   "url": "https://aob.gov.pk/category/public-interest-companies/feed/",
+   "type": "rss",
+   "kind": "notification"
+  },
+  {
+   "id": "icap-regulations",
+   "reg": "icap",
+   "name": "ICAP regulations and directives (AML supervision, quality assurance)",
+   "url": "https://icap.org.pk/regulations/aml-supervision/",
+   "kind": "regulations"
+  },
+  {
+   "id": "icmap-laws",
+   "reg": "icmap",
+   "name": "ICMAP laws, regulations and notifications",
+   "url": "https://www.icmainternational.com/law_r_st.aspx",
+   "kind": "regulations",
+   "include": "regulation|rules|act|notification|aml"
   }
  ]
 }

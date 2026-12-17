@@ -469,7 +469,7 @@
   },
   "ogra-rules": {
    "first": "2026-12-14",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "seen": [
     "ogra.org.pk/download/18789",
     "ogra.org.pk/download/3385",
@@ -482,7 +482,7 @@
   },
   "ogra-regulations": {
    "first": "2026-12-14",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "seen": [
     "ogra.org.pk/download/10257",
     "ogra.org.pk/download/10277",
@@ -500,14 +500,14 @@
   },
   "ogra-fee-charges": {
    "first": "2026-12-14",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "seen": [
     "ogra.org.pk/download/18460"
    ]
   },
   "pta-regulations": {
    "first": "2026-12-14",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "seen": [
     "pta.gov.pk/assets/media/06-01-26 - gazette notification of class licensing registration (amendment) regulations, 2025.pdf",
     "pta.gov.pk/assets/media/06-01-26 - gazette notification of class licensing registration (amendment) regulations, 2025.zip",
@@ -673,7 +673,7 @@
   },
   "pta-acts": {
    "first": "2026-12-14",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "seen": [
     "pta.gov.pk/assets/media/ajk-adaption-act-121015-2.zip",
     "pta.gov.pk/assets/media/ajk-adaption-act-121015.pdf",
@@ -714,7 +714,7 @@
   },
   "pta-notifications": {
    "first": "2026-12-14",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "seen": [
     "pta.gov.pk/assets/media/parental_control_software_20-06-2023.pdf"
    ]
@@ -1158,6 +1158,7 @@
     "download1.fbr.gov.pk/sros/2026121151477991sro892026.pdf",
     "download1.fbr.gov.pk/sros/2026121516122426605sro2375.pdf",
     "download1.fbr.gov.pk/sros/202612161712249402sro2388.pdf",
+    "download1.fbr.gov.pk/sros/2026121713124523992sro2394.pdf",
     "download1.fbr.gov.pk/sros/202612314122951902sro2341of2026.pdf",
     "download1.fbr.gov.pk/sros/202612314125415401sro2340(i)2026incometaxreturn2027.pdf",
     "download1.fbr.gov.pk/sros/2026181115543198sro14(i)2026condonation.pdf",
@@ -3357,6 +3358,8 @@
     "download1.fbr.gov.pk/docs/202612159123532762jurisdictionorderdt08-12-2026.pdf",
     "download1.fbr.gov.pk/docs/2026121591244307jurisdictionordersalestax-fed.pdf",
     "download1.fbr.gov.pk/docs/20261215912812872jurisdictionorderincometax.pdf",
+    "download1.fbr.gov.pk/docs/2026121714124048458notification14008315.12.2026.pdf",
+    "download1.fbr.gov.pk/docs/2026121714124253898notification13812109.12.2026.pdf",
     "download1.fbr.gov.pk/docs/202612213124214408ltolahore.pdf",
     "download1.fbr.gov.pk/docs/20261228124455799notifcation12654005.11.2026.pdf",
     "download1.fbr.gov.pk/docs/20261228124649427notification12044623.10.2026.pdf",
@@ -3735,7 +3738,7 @@
   },
   "secp-notifications": {
    "first": "2026-12-14",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "seen": [
     "secp.gov.pk/document/s-r-o-1637i-2026-extension-in-sponsor-shares-blockage-removal-of-pledge",
     "secp.gov.pk/document/s-r-o-1687i-2026-dated-2nd-october-2026-amendment-in-regulation-106-of-companies-regulations-2024",
@@ -3747,13 +3750,103 @@
   },
   "secp-circulars": {
    "first": "2026-12-14",
-   "last": "2026-12-14",
+   "last": "2026-12-17",
    "seen": [
     "secp.gov.pk/document/circular-25-of-2026",
     "secp.gov.pk/document/circular-26-of-2026-amendments-to-circular-no-12-of-2024-requirements-for-the-nbfc-engaged-in-digital-lending-nov-17-2026",
     "secp.gov.pk/document/circular-27-of-2026-growth-rate-scanrior-for-life-insurance-and-family-takaful-illustration-2027",
     "secp.gov.pk/document/circular-28-of-2026-declaration-under-section-321d-of-insurance-ordinance-2000",
     "secp.gov.pk/document/circular-no-24-of-2026-appointment-of-auditors-for-secp-regulated-entities"
+   ]
+  },
+  "secp-directives": {
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "seen": [
+    "secp.gov.pk/document/direction-no-15-of-2025-fixed-periodic-payments",
+    "secp.gov.pk/document/direction-no-22-of-2024-categorization-of-open-ended-collective-investment-scheme",
+    "secp.gov.pk/document/direction-no-25-of-2025-psx-cdc",
+    "secp.gov.pk/document/direction-no-26-of-2025-shariah-compliant-institutional-investors"
+   ]
+  },
+  "aob-circulars": {
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "seen": [
+    "aob.gov.pk/wp-content/uploads/2025/12/circular-21-of-2025.pdf",
+    "aob.gov.pk/wp-content/uploads/2025/12/circular-22-of-2025-addition-of-muhammad-abbas-co-to-register-of-audit-firms.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/01/circular-01-of-2026-submission-of-form-a-along-with-annual-fee.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/02/circular-no.-02-of-2026-addition-of-dawood-saif-co.-to-register-of-audit-firms.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/05/circular-04-of-2026-deregistration-of-abdan-co.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/05/circular-05-of-2026.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/05/circular-no.-03-of-2026-deregistration-of-waqas-co.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/06/circular-06-of-2026-deregistration-of-moore-shekha.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/06/circular-07-of-2026-addition-of-audit-firms-to-register-of-audit-firms.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/07/circular-08-of-2026-deregistration-of-masoom-akhtar-co.pdf"
+   ]
+  },
+  "aob-directives": {
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "seen": [
+    "aob.gov.pk/wp-content/uploads/2021/06/dir-01.pdf",
+    "aob.gov.pk/wp-content/uploads/2021/06/directive-no-01-of-2021.pdf",
+    "aob.gov.pk/wp-content/uploads/2023/09/registration-of-audit-firms-with-the-registrar-of-firms-under-the-partnership-act-1932.pdf",
+    "aob.gov.pk/wp-content/uploads/2024/02/directive-no-1-of-2024.pdf",
+    "aob.gov.pk/wp-content/uploads/2025/02/directive-no.1-of-2025.pdf"
+   ]
+  },
+  "aob-regulations": {
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "seen": [
+    "aob.gov.pk/wp-content/uploads/2020/08/financial-investment-regulation.pdf",
+    "aob.gov.pk/wp-content/uploads/2025/01/aob-conduct-of-business-regulations-2017.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/08/s.r.o.-no.-1417i-of-2026.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/11/aob-operations-regulations-1.pdf"
+   ]
+  },
+  "aob-orders": {
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "seen": [
+    "aob.gov.pk/wp-content/uploads/2025/05/order-/u2013-ibrar-ali-co-05.05.2024.pdf",
+    "aob.gov.pk/wp-content/uploads/2025/07/order-aslam-malik-1.pdf",
+    "aob.gov.pk/wp-content/uploads/2025/07/order-kreston-hyder.pdf",
+    "aob.gov.pk/wp-content/uploads/2025/07/order-nasir-javed-maqsood-imran.pdf",
+    "aob.gov.pk/wp-content/uploads/2025/07/order-rahman-sarfaraz-rahim-iqbal-rafiq.pdf",
+    "aob.gov.pk/wp-content/uploads/2025/07/order-tahir-siddiqi.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/07/order-azhar-zafar-co.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/07/order-baker-tilly-mehmood-idrees-qamar.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/07/order-clarkson-hyde-saud-ansari.pdf",
+    "aob.gov.pk/wp-content/uploads/2026/07/order-hlb-ijaz-tabussum-co.pdf"
+   ]
+  },
+  "aob-pic": {
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "seen": [
+    "aob.gov.pk/wp-content/uploads/2020/07/notify-definition-of-pic-under-secp-act-2018.pdf"
+   ]
+  },
+  "icap-regulations": {
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "seen": [
+    "icap.org.pk/files/per/aml/icapamlcftregulations.pdf",
+    "icap.org.pk/view"
+   ]
+  },
+  "icmap-laws": {
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "seen": [
+    "icmainternational.com/downloads/aml/aml-cft-sanction-rules-2020-sro-no-950i-2020.pdf",
+    "icmainternational.com/downloads/aml/antimoneylaundering_act2010_amended-uptosep2020.pdf",
+    "icmainternational.com/downloads/aml/counter-measures-for-high-risk-jurisdictions-rules-2020.pdf",
+    "icmainternational.com/news_pdf/aml_cft_regulations_icmapakistan.pdf",
+    "icmainternational.com/news_pdf/newsletter_regulations.pdf",
+    "icmainternational.com/studentnotices_pdf/academic_calender.pdf"
    ]
   }
  }

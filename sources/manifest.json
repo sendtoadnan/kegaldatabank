@@ -993,7 +993,8 @@
     "unit": "Regulation",
     "parent": "companies-act-2017",
     "categories": [
-      "corporate"
+      "corporate",
+      "audit"
     ],
     "aliases": [
       "Cost Accounts Regulations",
@@ -2219,7 +2220,8 @@
     "unit": "Regulation",
     "parent": "companies-act-2017",
     "categories": [
-      "corporate"
+      "corporate",
+      "audit"
     ],
     "aliases": [
       "Auditors Reporting Obligations Regulations"
@@ -2699,7 +2701,8 @@
     "type": "regulations",
     "unit": "Regulation",
     "categories": [
-      "corporate"
+      "corporate",
+      "audit"
     ],
     "aliases": [
       "Oversight Regulations 2020"
@@ -5029,7 +5032,8 @@
     "type": "rules",
     "unit": "Rule",
     "categories": [
-      "corporate"
+      "corporate",
+      "audit"
     ],
     "aliases": [],
     "amendedUpToLabel": "As published on SECP's website",
@@ -22016,7 +22020,7 @@
     "type": "act",
     "unit": "Section",
     "categories": [
-      "federal-laws"
+      "audit"
     ],
     "aliases": [],
     "enacted": "1850-03-22",
@@ -28604,7 +28608,7 @@
     "type": "ordinance",
     "unit": "Section",
     "categories": [
-      "federal-laws"
+      "audit"
     ],
     "aliases": [],
     "enacted": "1961-03-10",
@@ -32627,7 +32631,7 @@
     "type": "act",
     "unit": "Section",
     "categories": [
-      "federal-laws"
+      "audit"
     ],
     "aliases": [],
     "enacted": "1966-07-19",
@@ -33221,7 +33225,7 @@
     "type": "ordinance",
     "unit": "Section",
     "categories": [
-      "federal-laws"
+      "audit"
     ],
     "aliases": [],
     "enacted": "2001-05-17",
@@ -101279,5 +101283,164 @@
     "pdfOnly": true,
     "pdfUrl": "https://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000627.pdf",
     "remotePdf": true
+  },
+  {
+    "id": "aob-conduct-of-business-regulations-2017",
+    "file": "_remote/aob-conduct-of-business-regulations-2017.pdf",
+    "title": "Audit Oversight Board (Conduct of Business) Regulations, 2017",
+    "number": "S.R.O. 706(I)/2017",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "audit"
+    ],
+    "aliases": [
+      "AOB Conduct of Business Regulations",
+      "AOB CoB Regulations 2017"
+    ],
+    "enacted": "2017-05-11",
+    "source": {
+      "name": "Audit Oversight Board",
+      "url": "https://aob.gov.pk/wp-content/uploads/2025/01/AOB-Conduct-of-Business-Regulations-2017.pdf"
+    },
+    "amendedUpToLabel": "As published by the Audit Oversight Board (downloaded 17 Dec 2026)",
+    "watch": {
+      "page": "https://aob.gov.pk/regulations/",
+      "manual": true
+    },
+    "editionNote": "Made by the Audit Oversight Board under sections 36Z and 36Q of the SECP Act 1997 (Part IXC).",
+    "jurisdiction": "Federal",
+    "parent": "secp-act-1997",
+    "pdfOnly": true,
+    "pdfUrl": "https://aob.gov.pk/wp-content/uploads/2025/01/AOB-Conduct-of-Business-Regulations-2017.pdf",
+    "remotePdf": true
+  },
+  {
+    "id": "aob-operations-regulations-2018",
+    "file": "_remote/aob-operations-regulations-2018.pdf",
+    "title": "Audit Oversight Board (Operations) Regulations, 2018",
+    "number": "S.R.O. 62(I)/2018",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "audit"
+    ],
+    "aliases": [
+      "AOB Operations Regulations",
+      "AOB Operations Regulations 2018"
+    ],
+    "enacted": "2018-01-25",
+    "source": {
+      "name": "Audit Oversight Board",
+      "url": "https://aob.gov.pk/wp-content/uploads/2026/11/AOB-Operations-Regulations-1.pdf"
+    },
+    "amendedUpToLabel": "The Board's consolidated text, amended up to S.R.O. 1417(I)/2026 of 7 August 2026 (downloaded 17 Dec 2026)",
+    "watch": {
+      "page": "https://aob.gov.pk/regulations/",
+      "manual": true
+    },
+    "editionNote": "Consolidated by the Audit Oversight Board with all amendments to S.R.O. 1417(I)/2026.",
+    "jurisdiction": "Federal",
+    "parent": "secp-act-1997",
+    "pdfOnly": true,
+    "pdfUrl": "https://aob.gov.pk/wp-content/uploads/2026/11/AOB-Operations-Regulations-1.pdf",
+    "remotePdf": true,
+    "amendedUpTo": "2026-08-07"
+  },
+  {
+    "id": "aob-financial-and-investment-regulations-2017",
+    "file": "_remote/aob-financial-and-investment-regulations-2017.pdf",
+    "title": "Audit Oversight Board (Financial and Investment) Regulations, 2017",
+    "number": "",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "audit"
+    ],
+    "aliases": [
+      "AOB Financial and Investment Regulations"
+    ],
+    "enacted": "",
+    "source": {
+      "name": "Audit Oversight Board",
+      "url": "https://aob.gov.pk/wp-content/uploads/2020/08/Financial-Investment-Regulation.pdf"
+    },
+    "amendedUpToLabel": "As published by the Audit Oversight Board (downloaded 17 Dec 2026)",
+    "watch": {
+      "page": "https://aob.gov.pk/regulations/",
+      "manual": true
+    },
+    "editionNote": "Made by the Audit Oversight Board under the SECP Act 1997 (Part IXC). The file is a scan.",
+    "jurisdiction": "Federal",
+    "parent": "secp-act-1997",
+    "pdfOnly": true,
+    "pdfUrl": "https://aob.gov.pk/wp-content/uploads/2020/08/Financial-Investment-Regulation.pdf",
+    "remotePdf": true
+  },
+  {
+    "id": "icap-aml-cft-regulations-chartered-accountants-reporting-firms",
+    "file": "_remote/icap-aml-cft-regulations-chartered-accountants-reporting-firms.pdf",
+    "title": "Anti-Money Laundering and Combating Financing of Terrorism Regulations for Chartered Accountants Reporting Firms",
+    "number": "ICAP, under s.6A(2) AML Act 2010",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "audit",
+      "aml"
+    ],
+    "aliases": [
+      "ICAP AML/CFT Regulations",
+      "ICAP AML Regulations"
+    ],
+    "enacted": "",
+    "source": {
+      "name": "Institute of Chartered Accountants of Pakistan",
+      "url": "https://icap.org.pk/files/per/aml/ICAPAMLCFTRegulations.pdf"
+    },
+    "amendedUpToLabel": "As amended up to December 2020, as published by ICAP (downloaded 17 Dec 2026)",
+    "watch": {
+      "page": "https://aob.gov.pk/regulations/",
+      "manual": true
+    },
+    "editionNote": "Issued by the Institute of Chartered Accountants of Pakistan under section 6A(2) of the Anti-Money Laundering Act 2010.",
+    "jurisdiction": "Federal",
+    "parent": "aml-act-2010",
+    "pdfOnly": true,
+    "pdfUrl": "https://icap.org.pk/files/per/aml/ICAPAMLCFTRegulations.pdf",
+    "remotePdf": true,
+    "amendedUpTo": "2020-12-31"
+  },
+  {
+    "id": "icmap-aml-cft-regulations-cost-and-management-accountants-reporting-firms",
+    "file": "_remote/icmap-aml-cft-regulations-cost-and-management-accountants-reporting-firms.pdf",
+    "title": "Anti-Money Laundering and Combating Financing of Terrorism Regulations for Cost and Management Accountants Reporting Firms",
+    "number": "ICMAP, 30 September 2020, under s.6A(2) AML Act 2010",
+    "type": "regulations",
+    "unit": "Regulation",
+    "categories": [
+      "audit",
+      "aml"
+    ],
+    "aliases": [
+      "ICMAP AML/CFT Regulations",
+      "ICMA Pakistan AML Regulations"
+    ],
+    "enacted": "2020-09-30",
+    "source": {
+      "name": "Institute of Cost and Management Accountants of Pakistan",
+      "url": "https://www.icmainternational.com/News_Pdf/AML_CFT_Regulations_ICMAPakistan.pdf"
+    },
+    "amendedUpToLabel": "September 2020, as published by ICMAP (downloaded 17 Dec 2026)",
+    "watch": {
+      "page": "https://aob.gov.pk/regulations/",
+      "manual": true
+    },
+    "editionNote": "Issued by the Institute of Cost and Management Accountants of Pakistan under section 6A(2) of the Anti-Money Laundering Act 2010.",
+    "jurisdiction": "Federal",
+    "parent": "aml-act-2010",
+    "pdfOnly": true,
+    "pdfUrl": "https://www.icmainternational.com/News_Pdf/AML_CFT_Regulations_ICMAPakistan.pdf",
+    "remotePdf": true,
+    "amendedUpTo": "2020-09-30"
   }
 ]
