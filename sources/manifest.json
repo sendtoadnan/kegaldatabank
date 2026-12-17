@@ -101442,5 +101442,101 @@
     "pdfUrl": "https://www.icmainternational.com/News_Pdf/AML_CFT_Regulations_ICMAPakistan.pdf",
     "remotePdf": true,
     "amendedUpTo": "2020-09-30"
+  },
+  {
+    "id": "icap-directive-4-27-udin-2024",
+    "file": "_remote/icap-directive-4-27-udin-2024.pdf",
+    "title": "ICAP Directive 4.27 (Revised 2024): Unique Document Identification Number (UDIN)",
+    "number": "Directive 4.27",
+    "type": "notification",
+    "unit": "Paragraph",
+    "categories": [
+      "audit"
+    ],
+    "aliases": [
+      "UDIN directive",
+      "Directive 4.27"
+    ],
+    "enacted": "2024",
+    "source": {
+      "name": "Institute of Chartered Accountants of Pakistan",
+      "url": "https://icap.org.pk/files/per/members/guidebook/Directive_4_27_Revised_2024.pdf"
+    },
+    "amendedUpToLabel": "As published by ICAP (Revised 2024, downloaded 18 Dec 2026)",
+    "watch": {
+      "page": "https://icap.org.pk/regulations/quality-assurance/qcr-framework/",
+      "manual": true
+    },
+    "editionNote": "Issued by the Council of the Institute of Chartered Accountants of Pakistan under section 27(2)(kk) of the Chartered Accountants Ordinance, 1961.",
+    "jurisdiction": "Federal",
+    "pdfUrl": "https://icap.org.pk/files/per/members/guidebook/Directive_4_27_Revised_2024.pdf",
+    "remotePdf": true,
+    "amendedUpTo": "2020-12-31",
+    "parent": "chartered-accountant-ordinance-1961",
+    "pdfOnly": true
+  },
+  {
+    "id": "icap-qcr-framework-2024",
+    "file": "_remote/icap-qcr-framework-2024.pdf",
+    "title": "Quality Control Review (QCR) Framework 2024",
+    "number": "",
+    "type": "regulations",
+    "unit": "Paragraph",
+    "categories": [
+      "audit"
+    ],
+    "aliases": [
+      "QCR Framework",
+      "Quality Control Review Framework"
+    ],
+    "enacted": "2024",
+    "source": {
+      "name": "Institute of Chartered Accountants of Pakistan",
+      "url": "https://icap.org.pk/files/per/quality-assurance/framework/QCRFramework2024.pdf"
+    },
+    "amendedUpToLabel": "As published by ICAP (2024, downloaded 18 Dec 2026)",
+    "watch": {
+      "page": "https://icap.org.pk/regulations/quality-assurance/qcr-framework/",
+      "manual": true
+    },
+    "editionNote": "The framework of the Quality Control Review programme of the Institute of Chartered Accountants of Pakistan (Quality Assurance Board), as published on the Institute's QCR Framework page.",
+    "jurisdiction": "Federal",
+    "pdfUrl": "https://icap.org.pk/files/per/quality-assurance/framework/QCRFramework2024.pdf",
+    "remotePdf": true,
+    "amendedUpTo": "2020-12-31",
+    "parent": "chartered-accountant-ordinance-1961",
+    "pdfOnly": true
+  },
+  {
+    "id": "icap-code-of-ethics-2019",
+    "file": "_remote/icap-code-of-ethics-2019.pdf",
+    "title": "Code of Ethics for Chartered Accountants (Revised 2019)",
+    "number": "",
+    "type": "regulations",
+    "unit": "Paragraph",
+    "categories": [
+      "audit"
+    ],
+    "aliases": [
+      "ICAP Code of Ethics",
+      "Code of Ethics for Chartered Accountants"
+    ],
+    "enacted": "2019",
+    "source": {
+      "name": "Institute of Chartered Accountants of Pakistan",
+      "url": "https://icap.org.pk/files/per/members/ICAP-Code-of-Ethic.pdf"
+    },
+    "amendedUpToLabel": "As published by ICAP (Revised 2019, downloaded 18 Dec 2026)",
+    "watch": {
+      "page": "https://icap.org.pk/regulations/quality-assurance/qcr-framework/",
+      "manual": true
+    },
+    "editionNote": "The edition ICAP's Code of Ethics page links to as a file. ICAP's page also names a Revised 2024 code, but that link returned 'not found' on 18 Dec 2026, so this 2019 edition is what is held; check ICAP for a later one.",
+    "jurisdiction": "Federal",
+    "pdfUrl": "https://icap.org.pk/files/per/members/ICAP-Code-of-Ethic.pdf",
+    "remotePdf": true,
+    "amendedUpTo": "2020-12-31",
+    "parent": "chartered-accountant-ordinance-1961",
+    "pdfOnly": true
   }
 ]

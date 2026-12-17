@@ -6,14 +6,13 @@ Made by `tools/lifecycle.py` on 2026-12-18 (shown on the site as the Inspector, 
 
 | State | Instruments |
 |---|---|
-| no amendment recorded | 3490 |
+| no amendment recorded | 3493 |
 | amended | 204 |
 | repealed | 42 |
 
 | Issue | Instruments |
 |---|---|
-| edition-date-unknown | 3470 |
-| unverified | 3454 |
+| edition-date-unknown | 3473 |
 | amendments-pending | 9 |
 
 ## Instruments needing action
@@ -97,7 +96,7 @@ Made by `tools/lifecycle.py` on 2026-12-18 (shown on the site as the Inspector, 
 | Asset Management Authority of Punjab Act 2026 | Punjab Act LX of 2026 2026 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
 | Associations with Charitable and Not-for-Profit Objects Regulations, 2018 | Securities and Exchange Commission of Pakistan 2018 | As published on SECP's website | repealed | S.R.O. 145(I)/2020 (2020-02-28), S.R.O. 131(I)/2021 (2021-02-01), S.R.O. 1416(I)/2021 (2021-11-02), S.R.O. 1574(I)/2021 (2021-11-29) | Companies Regulations, 2024 148 | — |
 | Audit Oversight Board (Conduct of Business) Regulations, 2017 | S.R.O. 706(I)/2017 2017-05-11 | As published by the Audit Oversight Boar | no amendment recorded | — | — | — |
-| Audit Oversight Board (Financial and Investment) Regulations, 2017 |  2017 | As published by the Audit Oversight Boar | no amendment recorded | — | — | — |
+| Audit Oversight Board (Financial and Investment) Regulations, 2017 | S.R.O. 707(I)/2017 2017-07-27 | As published by the Audit Oversight Boar | no amendment recorded | — | — | — |
 | Audit Oversight Board (Operations) Regulations, 2018 | S.R.O. 62(I)/2018 2018-01-25 | The Board's consolidated text, amended u | no amendment recorded | — | — | — |
 | Auditors (Reporting Obligations) Regulations, 2018 | S.R.O. 558(I)/2018 2018-04-26 | 4 December 2025 (SECP consolidated PDF a | amended | S.R.O. 269(I)/2020 (2020-03-30), S.R.O. 9(I)/2024 (2024-01-02), S.R.O. 505(I)/2024 (2024-04-01), S.R.O. 2393(I)/2025 (2025-12-04) | — | — |
 | Autism School and Resource Centre Act 2025 (Punjab) | Punjab Act LXV of 2025 2025 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
@@ -188,6 +187,7 @@ Made by `tools/lifecycle.py` on 2026-12-18 (shown on the site as the Inspector, 
 | Clearing Houses (Registration and Regulation) Rules, 2005 | S.R.O. 504(I)/2005 2005-06-01 | As made (1 June 2005) | no amendment recorded | — | — | — |
 | Co-operative Societies (Reforms) Ordinance, 1982. (Khyber Pakhtunkhwa) |  1982-01-20 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
 | Code of Criminal Procedure 1998 (Amendment) Act XV 2010 (Balochistan) |  1998 | As published by Provincial Assembly of B | no amendment recorded | — | — | — |
+| Code of Ethics for Chartered Accountants (Revised 2019) |  2019 | As published by ICAP (Revised 2019, down | no amendment recorded | — | — | — |
 | Collateral Management Companies (Establishment & Operations) Regulations, 2017 | S.R.O. 302(I)/2017 2017-05-02 | 20 June 2026 | no amendment recorded | — | — | — |
 | Collateral Management Companies Regulations, 2019 | S.R.O. 890(I)/2019 2019-07-31 | SECP consolidated PDF, updated till 30 N | amended | S.R.O. 915(I)/2020 (2020-09-25), S.R.O. 2108(I)/2022 (2022-11-30) | — | — |
 | Colonization of Government Lands (Punjab) Act, 1912 | Punjab Act V of 1912 1912 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
@@ -534,6 +534,7 @@ Made by `tools/lifecycle.py` on 2026-12-18 (shown on the site as the Inspector, 
 | Housing Facilities for Non-proprietors in Rural Areas Act, 1987 (Khyber Pakhtunkhwa) |  1987-10-28 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
 | Housing Finance Prudential Regulations | State Bank of Pakistan, Infrastructure, Housing & SME Finance Department  | 18 April 2017 | no amendment recorded | — | — | — |
 | Housing and Town Planning Agency Ordinance, 2002 (Punjab) | Punjab Ordinance LXXVIII of 2002 2002 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
+| ICAP Directive 4.27 (Revised 2024): Unique Document Identification Number (UDIN) | Directive 4.27 2024 | As published by ICAP (Revised 2024, down | no amendment recorded | — | — | — |
 | IP White Listing Regulations, 2024 |  2024 | As published by the PTA (downloaded 13 D | no amendment recorded | — | — | — |
 | IPO-Pakistan (Financial) Rules, 2022 | Intellectual Property Organization of Pakistan 2022 | As published on IPO Pakistan's website ( | no amendment recorded | — | — | — |
 | IPO-Pakistan (Service) Rules, 2022 | Intellectual Property Organization of Pakistan 2022 | As published on IPO Pakistan's website ( | no amendment recorded | — | — | — |
@@ -907,6 +908,7 @@ Made by `tools/lifecycle.py` on 2026-12-18 (shown on the site as the Inspector, 
 | Qarshi University, Act 2011 (Punjab) | Punjab Act XIV of 2011 2011 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
 | Qaumi Razakars Ordinance, 1965 (Punjab) | Punjab Ordinance XXVIII of 1965 1965 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
 | Quaid-e-Azam Institute of Management Sciences, Sargodha Act 2026 (Punjab) | Punjab Act XLIX of 2026 2026 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
+| Quality Control Review (QCR) Framework 2024 |  2024 | As published by ICAP (2024, downloaded 1 | no amendment recorded | — | — | — |
 | Race Courses Licensing (Repeal) Ordinance, 1985 (Punjab) | Punjab Ordinance XXIII of 1985 1985 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
 | Race-Courses Licensing Act, 1912 (Khyber Pakhtunkhwa) |  1912-06-06 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
 | Rashid Latif Khan University Act, 2021 (Punjab) | Punjab Act XXXVII of 2021 2021 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
