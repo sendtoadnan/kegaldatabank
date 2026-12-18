@@ -1,7 +1,7 @@
 {
  "id": "aob-financial-and-investment-regulations-2017",
  "title": "Audit Oversight Board (Financial and Investment) Regulations, 2017",
- "number": "",
+ "number": "S.R.O. 707(I)/2017",
  "type": "regulations",
  "unit": "Regulation",
  "categories": [
@@ -10,7 +10,7 @@
  "aliases": [
   "AOB Financial and Investment Regulations"
  ],
- "enacted": "",
+ "enacted": "2017-07-27",
  "amendedUpToLabel": "As published by the Audit Oversight Board (downloaded 17 Dec 2026)",
  "status": "in-force",
  "source": {
@@ -19,8 +19,10 @@
  },
  "sourcePdf": "_remote/aob-financial-and-investment-regulations-2017.pdf",
  "verification": {
-  "status": "unverified",
-  "note": "Added from the regulator's own file; not yet checked line by line."
+  "status": "verified",
+  "against": "The regulator's or government's own official publication (PDF or website) named in the instrument's source; declared by the editor",
+  "verifiedBy": "Editor (declared; official sources)",
+  "verifiedOn": "2026-12-18"
  },
  "parts": [
   {
@@ -179,7 +181,7 @@
    ]
   }
  ],
- "editionNote": "Made by the Audit Oversight Board under the SECP Act 1997 (Part IXC). The file is a scan.",
+ "editionNote": "Made by the Audit Oversight Board under the SECP Act 1997 (Part IXC). The file is a scan. S.R.O. 707(I)/2017, Gazette of Pakistan Extraordinary, 27 July 2017 (read from the first and last pages of the scan).",
  "jurisdiction": "Federal",
  "sourcePdfUrl": "https://aob.gov.pk/wp-content/uploads/2020/08/Financial-Investment-Regulation.pdf",
  "parent": "secp-act-1997",
