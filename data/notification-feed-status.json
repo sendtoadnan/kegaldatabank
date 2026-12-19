@@ -1,6 +1,78 @@
 {
- "checked": "2026-12-18",
+ "checked": "2026-12-19",
  "feeds": [
+  {
+   "id": "fmu-circulars",
+   "reg": "fmu",
+   "name": "FMU circulars",
+   "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-circulars/",
+   "ok": true,
+   "listed": 61,
+   "added": 0
+  },
+  {
+   "id": "fmu-notifications",
+   "reg": "fmu",
+   "name": "FMU gazette notifications",
+   "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-notifications/",
+   "ok": true,
+   "listed": 22,
+   "added": 0
+  },
+  {
+   "id": "fmu-guidelines",
+   "reg": "fmu",
+   "name": "FMU regulations and guidelines",
+   "url": "https://www.fmu.gov.pk/fmu-regulations-guidelines/",
+   "ok": true,
+   "listed": 16,
+   "added": 0
+  },
+  {
+   "id": "fmu-other-guidelines",
+   "reg": "fmu",
+   "name": "FMU other regulations and guidelines",
+   "url": "https://www.fmu.gov.pk/circulars-notifications/other-guidelines-regulations/",
+   "ok": true,
+   "listed": 12,
+   "added": 0
+  },
+  {
+   "id": "fmu-other-circulars",
+   "reg": "fmu",
+   "name": "FMU other agencies' circulars and notifications",
+   "url": "https://www.fmu.gov.pk/other-circulars-notifications/",
+   "ok": true,
+   "listed": 14,
+   "added": 0
+  },
+  {
+   "id": "epza-sros",
+   "reg": "epza",
+   "name": "EPZA SROs",
+   "url": "https://epza.gov.pk/sros/",
+   "ok": true,
+   "listed": 7,
+   "added": 0
+  },
+  {
+   "id": "psx-legal",
+   "reg": "psx",
+   "name": "PSX legal framework",
+   "url": "https://www.psx.com.pk/psx/regulations/legal-framework",
+   "ok": true,
+   "listed": 206,
+   "added": 0
+  },
+  {
+   "id": "nepra-legal",
+   "reg": "nepra",
+   "name": "NEPRA legislation page (S.R.O.s and notifications under each rule and regulation)",
+   "url": "https://nepra.org.pk/Legal.php",
+   "ok": true,
+   "listed": 79,
+   "added": 0
+  },
   {
    "id": "ogra-rules",
    "reg": "ogra",
@@ -56,6 +128,69 @@
    "added": 0
   },
   {
+   "id": "fbr-sros",
+   "reg": "fbr",
+   "name": "FBR SROs (Customs, Sales Tax, Income Tax, Federal Excise, UNSC)",
+   "url": "https://www.fbr.gov.pk/sros",
+   "ok": true,
+   "listed": 627,
+   "added": 0
+  },
+  {
+   "id": "fbr-orders",
+   "reg": "fbr",
+   "name": "FBR circulars, general orders and jurisdiction orders",
+   "url": "https://www.fbr.gov.pk/orders",
+   "ok": true,
+   "listed": 2190,
+   "added": 0
+  },
+  {
+   "id": "ipo-notifications",
+   "reg": "ipo",
+   "name": "IPO Pakistan notifications",
+   "url": "https://ipo.gov.pk/notifications",
+   "ok": true,
+   "listed": 52,
+   "added": 0
+  },
+  {
+   "id": "ipo-copyright-notifications",
+   "reg": "ipo",
+   "name": "IPO Pakistan copyright notifications",
+   "url": "https://ipo.gov.pk/copyright_notifications",
+   "ok": true,
+   "listed": 44,
+   "added": 0
+  },
+  {
+   "id": "ccp-notifications",
+   "reg": "ccp",
+   "name": "Competition Commission notifications",
+   "url": "https://cc.gov.pk/home/notifications",
+   "ok": true,
+   "listed": 46,
+   "added": 0
+  },
+  {
+   "id": "ccp-regulations",
+   "reg": "ccp",
+   "name": "Competition Commission regulations",
+   "url": "https://cc.gov.pk/home/regulations",
+   "ok": true,
+   "listed": 16,
+   "added": 0
+  },
+  {
+   "id": "ccp-rules",
+   "reg": "ccp",
+   "name": "Competition Commission rules",
+   "url": "https://cc.gov.pk/home/rules_new",
+   "ok": true,
+   "listed": 6,
+   "added": 0
+  },
+  {
    "id": "secp-notifications",
    "reg": "secp",
    "name": "SECP notifications (saved from the editor's browser)",
@@ -70,8 +205,8 @@
    "name": "SECP circulars (saved from the editor's browser)",
    "url": "https://www.secp.gov.pk/laws/circulars/",
    "ok": true,
-   "listed": 5,
-   "added": 0
+   "listed": 6,
+   "added": 1
   },
   {
    "id": "secp-directives",
@@ -88,10 +223,71 @@
    "name": "CDC notices (saved from the editor's browser)",
    "url": "https://www.cdcpakistan.com/",
    "ok": true,
-   "listed": 0,
-   "added": 0,
-   "skipped": true,
-   "note": "needs a page saved from the editor's browser"
+   "listed": 40,
+   "added": 0
+  },
+  {
+   "id": "aob-circulars",
+   "reg": "aob",
+   "name": "Audit Oversight Board circulars",
+   "url": "https://aob.gov.pk/category/circulars-and-notifications/feed/",
+   "ok": true,
+   "listed": 10,
+   "added": 0
+  },
+  {
+   "id": "aob-directives",
+   "reg": "aob",
+   "name": "Audit Oversight Board directives",
+   "url": "https://aob.gov.pk/category/directives/feed/",
+   "ok": true,
+   "listed": 5,
+   "added": 0
+  },
+  {
+   "id": "aob-regulations",
+   "reg": "aob",
+   "name": "Audit Oversight Board regulations and S.R.O.s",
+   "url": "https://aob.gov.pk/category/regulations/feed/",
+   "ok": true,
+   "listed": 4,
+   "added": 0
+  },
+  {
+   "id": "aob-orders",
+   "reg": "aob",
+   "name": "Audit Oversight Board orders",
+   "url": "https://aob.gov.pk/category/orders/orders-by-aob/feed/",
+   "ok": true,
+   "listed": 10,
+   "added": 0
+  },
+  {
+   "id": "aob-pic",
+   "reg": "aob",
+   "name": "Public interest company notifications",
+   "url": "https://aob.gov.pk/category/public-interest-companies/feed/",
+   "ok": true,
+   "listed": 1,
+   "added": 0
+  },
+  {
+   "id": "icap-regulations",
+   "reg": "icap",
+   "name": "ICAP regulations and directives (AML supervision, quality assurance)",
+   "url": "https://icap.org.pk/regulations/aml-supervision/",
+   "ok": true,
+   "listed": 2,
+   "added": 0
+  },
+  {
+   "id": "icmap-laws",
+   "reg": "icmap",
+   "name": "ICMAP laws, regulations and notifications",
+   "url": "https://www.icmainternational.com/law_r_st.aspx",
+   "ok": true,
+   "listed": 6,
+   "added": 0
   }
  ]
 }

@@ -60,3 +60,15 @@
   var mo = new MutationObserver(function () { if (mo.t) return; mo.t = setTimeout(function () { mo.t = 0; run(document); }, 120); });
   mo.observe(document.body, { childList: true, subtree: true });
 })();
+
+/* "See it as printed": the frame is made only when the block is opened, so a page with many forms stays light */
+document.addEventListener('toggle', function (ev) {
+  var d = ev.target;
+  if (!d || !d.classList || !d.classList.contains('printed') || !d.open) return;
+  var h = d.querySelector('.printed-frame');
+  if (!h || h.firstChild) return;
+  var f = document.createElement('iframe');
+  f.src = h.dataset.src + (h.dataset.src.indexOf('#') < 0 ? '#' : '&') + 'toolbar=1&navpanes=0&view=FitH';
+  f.title = 'As printed: ' + (h.dataset.title || 'form'); f.loading = 'lazy';
+  h.appendChild(f);
+}, true);
