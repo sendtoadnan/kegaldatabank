@@ -173,10 +173,10 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
   }
   // state of a notification from the later ones held that withdraw or amend it (Inspector, Notifications tab)
   const notifState = (r) => { const rels = new Set((r.by || []).map((b) => b[2])); return rels.has('withdraws') ? 'withdrawn' : rels.has('amends') ? 'amended' : /\bdraft\b/i.test(r.title) ? 'draft' : 'none'; };
-  const notifRegs = { fbr: 'FBR', secp: 'SECP', psx: 'PSX', cdc: 'CDC', fmu: 'FMU', ccp: 'Competition Commission', ipo: 'IPO Pakistan', epza: 'EPZA' , nepra: 'NEPRA', ogra: 'OGRA', pta: 'PTA', aob: 'AOB', icap: 'ICAP', icmap: 'ICMAP' };
-  const notifRegFull = { fbr: 'Federal Board of Revenue', secp: 'Securities and Exchange Commission of Pakistan', psx: 'Pakistan Stock Exchange', cdc: 'Central Depository Company', fmu: 'Financial Monitoring Unit', ccp: 'Competition Commission of Pakistan', ipo: 'IPO Pakistan', epza: 'Export Processing Zones Authority' , nepra: 'National Electric Power Regulatory Authority', ogra: 'Oil and Gas Regulatory Authority', pta: 'Pakistan Telecommunication Authority', aob: 'Audit Oversight Board', icap: 'Institute of Chartered Accountants of Pakistan', icmap: 'Institute of Cost and Management Accountants of Pakistan' };
+  const notifRegs = { fbr: 'FBR', secp: 'SECP', psx: 'PSX', cdc: 'CDC', fmu: 'FMU', ccp: 'Competition Commission', ipo: 'IPO Pakistan', epza: 'EPZA' , nepra: 'NEPRA', ogra: 'OGRA', pta: 'PTA', aob: 'AOB', sbp: 'SBP', icap: 'ICAP', icmap: 'ICMAP' };
+  const notifRegFull = { fbr: 'Federal Board of Revenue', secp: 'Securities and Exchange Commission of Pakistan', psx: 'Pakistan Stock Exchange', cdc: 'Central Depository Company', fmu: 'Financial Monitoring Unit', ccp: 'Competition Commission of Pakistan', ipo: 'IPO Pakistan', epza: 'Export Processing Zones Authority' , nepra: 'National Electric Power Regulatory Authority', ogra: 'Oil and Gas Regulatory Authority', pta: 'Pakistan Telecommunication Authority', aob: 'Audit Oversight Board', sbp: 'State Bank of Pakistan', icap: 'Institute of Chartered Accountants of Pakistan', icmap: 'Institute of Cost and Management Accountants of Pakistan' };
   // a regulator whose feed has found nothing yet is not listed as an empty chip
-  for (const k of ['nepra', 'ogra', 'pta', 'aob', 'icap', 'icmap']) if (!notifRows.some((r) => r.reg === k)) { delete notifRegs[k]; delete notifRegFull[k]; }
+  for (const k of ['nepra', 'ogra', 'pta', 'aob', 'icap', 'icmap', 'sbp']) if (!notifRows.some((r) => r.reg === k)) { delete notifRegs[k]; delete notifRegFull[k]; }
   const byLaw = new Map();
   const lawsUsed = {};
   const hostedNotif = new Set();
@@ -392,6 +392,22 @@ ${body}
   {
     const base = '';
     const verifiedCount = acts.filter((a) => a.verification.status === 'verified').length;
+
+    const CAT_ICON = {
+      corporate: '<path d="M4 21V7l8-4 8 4v14M9 21v-6h6v6M8 10h2M14 10h2M8 13h2M14 13h2"/>',
+      audit: '<path d="M9 11l2 2 4-4M5 4h14v16H5z"/>',
+      tax: '<path d="M6 18L18 6M8 8h.01M16 16h.01"/><circle cx="12" cy="12" r="9"/>',
+      insurance: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
+      aml: '<circle cx="11" cy="11" r="6"/><path d="M16 16l5 5M9 11h4"/>',
+      banking: '<path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/>',
+      ip: '<path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 00-4-10z"/>',
+      trade: '<path d="M3 17h13l-3-3M21 7H8l3 3M3 17l3 3M21 7l-3-3"/>',
+      property: '<path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/>',
+      energy: '<path d="M13 2L5 14h6l-1 8 8-12h-6z"/>',
+      'federal-laws': '<path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/>',
+      'provincial-laws': '<path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+    };
+    const catIcon = (id) => `<svg class="cat-ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${CAT_ICON[id] || CAT_ICON['federal-laws']}</svg>`;
     const catData = catalog.categories.map((c) => {
       const list = acts.filter((a) => a.categories.includes(c.id));
       const principal = list.filter((a) => !a.parent || !list.includes(byId.get(a.parent)));
@@ -471,7 +487,7 @@ ${body}
         }
         return `
     <details class="category fold" id="cat-${c.id}" data-fold="closed">
-      <summary class="cat-sum"><h2>${e(c.name)} <span class="count">${list.length}</span></h2></summary>
+      <summary class="cat-sum">${catIcon(c.id)}<h2>${e(c.name)} <span class="count">${list.length}</span></h2></summary>
       <p class="muted">${e(c.description)}</p>
       ${inner}
       <p class="top-row"><a class="to-top" href="#top">Top ↑</a></p>
@@ -479,6 +495,33 @@ ${body}
       })
       .join('');
 
+
+    // Home "pulse": three small charts drawn at build time (inline SVG, with the numbers in text beside each)
+    const wkKey = (iso) => { const d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return d.toISOString().slice(0, 10); };
+    const todayIso = new Date().toISOString().slice(0, 10);
+    const weekCounts = new Map();
+    for (let i = 15; i >= 0; i--) { const d = new Date(todayIso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() - 7 * i); weekCounts.set(wkKey(d.toISOString().slice(0, 10)), 0); }
+    for (const r of notifRows) if (/^\d{4}-\d\d-\d\d$/.test(r.date || '') && r.date <= todayIso) { const k = wkKey(r.date); if (weekCounts.has(k)) weekCounts.set(k, weekCounts.get(k) + 1); }
+    const wk = [...weekCounts.values()]; const wkMax = Math.max(1, ...wk);
+    const bars = wk.map((v, i) => { const h = Math.max(2, Math.round((v / wkMax) * 64)); return `<rect x="${i * 18 + 2}" y="${70 - h}" width="13" height="${h}" rx="3"><title>${[...weekCounts.keys()][i]}: ${v} notifications</title></rect>`; }).join('');
+    const juris = {}; for (const a of acts) { const j = /^Punjab|^Sindh|^Balochistan|^Khyber/.test(a.jurisdiction || '') ? (a.jurisdiction || '').replace(/ \(.*/, '') : 'Federal'; juris[j] = (juris[j] || 0) + 1; }
+    const jOrder = ['Federal', 'Punjab', 'Sindh', 'Khyber Pakhtunkhwa', 'Balochistan'].filter((k) => juris[k]);
+    const jTotal = jOrder.reduce((n, k) => n + juris[k], 0);
+    let jx = 0; const jBar = jOrder.map((k, i) => { const w = (juris[k] / jTotal) * 300; const r = `<rect x="${jx.toFixed(1)}" y="0" width="${Math.max(1, w - 2).toFixed(1)}" height="26" rx="5" class="jc jc${i}"><title>${k}: ${juris[k]}</title></rect>`; jx += w; return r; }).join('');
+    const inForce = acts.filter((a) => a.status === 'in-force').length, repealedN = acts.length - inForce;
+    const circ = 2 * Math.PI * 34, dash = (inForce / acts.length) * circ;
+    const pulse = `
+  <section class="pulse" aria-label="The library at a glance">
+    <figure class="pulse-card"><figcaption><strong>What regulators notified</strong><span class="muted small">per week, last 16 weeks · <a href="digest.html">weekly digest</a></span></figcaption>
+      <svg viewBox="0 0 290 76" class="pulse-bars" role="img" aria-label="Notifications per week for the last 16 weeks: ${wk.join(', ')}">${bars}</svg>
+      <p class="small muted">${wk.slice(-1)[0]} this week · ${Math.max(...wk)} in the busiest week</p></figure>
+    <figure class="pulse-card"><figcaption><strong>Where the laws apply</strong><span class="muted small">${jTotal.toLocaleString('en')} instruments · <a href="jurisdictions.html">by jurisdiction</a></span></figcaption>
+      <svg viewBox="0 0 300 26" class="pulse-stack" role="img" aria-label="Instruments by jurisdiction: ${jOrder.map((k) => `${k} ${juris[k]}`).join(', ')}">${jBar}</svg>
+      <ul class="pulse-legend">${jOrder.map((k, i) => `<li><i class="jc jc${i}"></i>${e(k)} <b>${juris[k].toLocaleString('en')}</b></li>`).join('')}</ul></figure>
+    <figure class="pulse-card"><figcaption><strong>In force today</strong><span class="muted small">of all ${acts.length.toLocaleString('en')} · <a href="inspector.html">Inspector</a></span></figcaption>
+      <div class="pulse-donut-row"><svg viewBox="0 0 84 84" class="pulse-donut" role="img" aria-label="${inForce} instruments in force, ${repealedN} repealed"><circle cx="42" cy="42" r="34" class="d-bg"/><circle cx="42" cy="42" r="34" class="d-fg" stroke-dasharray="${dash.toFixed(1)} ${circ.toFixed(1)}" transform="rotate(-90 42 42)"/><text x="42" y="47" text-anchor="middle">${Math.round((inForce / acts.length) * 100)}%</text></svg>
+      <ul class="pulse-legend"><li><i class="jc jc0"></i>In force <b>${inForce.toLocaleString('en')}</b></li><li><i class="jc jc4"></i>Repealed <b>${repealedN}</b></li></ul></div></figure>
+  </section>`;
     const total = acts.reduce((n, a) => n + provisionCount(a), 0);
     const body = `
   <section class="hero hero-wide" id="top">
@@ -505,6 +548,7 @@ ${body}
       <li><a href="about.html#verification"><strong>${verifiedCount}</strong><span>converted from the regulator's own PDF (editor-declared)</span></a></li>
     </ul>
   </section>
+  ${pulse}
   <div id="continue-reading" class="continue" hidden></div>
   <section class="home-cols">
     <div>
@@ -1385,6 +1429,7 @@ ${body}
     const secChips = (r) => [...(r.origin || []).slice(0, 4).map((x) => ['Made under', x]), ...(r.affects || []).slice(0, 6).map((x) => ['Changes', x])].filter(([, x]) => byId.has(x.law)).map(([k, x]) => `<a class="nf-chip ${k === 'Changes' ? 'nf-a' : 'nf-o'}" href="acts/${x.law}/index.html#${x.a}" title="${k} ${e(x.l)} of ${e(byId.get(x.law).title)}">${k === 'Changes' ? 'Changes' : 'Made under'} ${e(x.l)}</a>`).join(' ');
     const item = (r) => `<li><span class="dg-reg">${e(regName(r))}</span> <a href="${e(r.url || '#')}" rel="noopener" target="_blank">${e(r.title)}</a> <span class="muted small">${e(r.no || '')} · ${fmt(r.date)}</span>${(r.laws || []).length ? `<div class="small">${(r.laws || []).slice(0, 3).map(lawLink).filter(Boolean).join(' · ')}</div>` : ''}${secChips(r) ? `<div class="dg-chips">${secChips(r)}</div>` : ''}</li>`;
     const group = (title, list, open) => (list.length ? `<details class="dg-group"${open ? ' open' : ''}><summary><h3>${title} <span class="count">${list.length}</span></h3></summary><ul class="dg-list">${list.slice(0, 40).map(item).join('')}</ul>${list.length > 40 ? `<p class="small muted">${list.length - 40} more: <a href="notifications.html">see Notifications</a></p>` : ''}</details>` : '');
+    const spark = (() => { const ks = [...weeks.keys()].sort(); const vs = ks.map((k) => weeks.get(k).notes.length); const m = Math.max(1, ...vs); return `<figure class="pulse-card dg-spark"><figcaption><strong>Notifications per week</strong> <span class="muted small">last 16 weeks</span></figcaption><svg viewBox="0 0 ${ks.length * 18 + 4} 76" class="pulse-bars" role="img" aria-label="Notifications per week: ${vs.join(', ')}">${vs.map((v, i) => { const h = Math.max(2, Math.round((v / m) * 64)); return `<rect x="${i * 18 + 2}" y="${70 - h}" width="13" height="${h}" rx="3"><title>Week of ${ks[i]}: ${v}</title></rect>`; }).join('')}</svg></figure>`; })();
     const body = [...weeks.entries()].sort((a, b) => b[0].localeCompare(a[0])).map(([wk, w]) => {
       const isWd = (r) => (r.tags || []).includes('Withdrawal');
       const isAm = (r) => (r.tags || []).includes('Amendment') && !isWd(r);
@@ -1405,7 +1450,7 @@ ${body}
       page: 'digest',
       body: `
   <div class="ws-shell" id="ws"><nav class="ws-side" aria-label="Workspace"><a href="workspace.html">Dashboard</a><a href="contents.html">All laws</a><a href="notifications.html">Notifications</a><a href="digest.html" aria-current="page">Weekly digest</a><a href="fbr-jurisdiction.html">FBR jurisdiction</a><a href="inspector.html">Inspector</a></nav>
-  <section class="ws ws-main digest-page" aria-label="Weekly digest"><header class="ws-head"><div><h1>Weekly digest</h1><p class="muted">The last 16 weeks, newest first. Each week lists what regulators notified (from their own websites, read daily), what was amended or withdrawn, and what was added to this library. Laws, rules and regulations are checked against regulators’ websites weekly. Titles and numbers are as the regulator prints them; the section links are leads read from the notification’s wording.</p></div></header>${body || '<p>Nothing in this period.</p>'}</section></div>`,
+  <section class="ws ws-main digest-page" aria-label="Weekly digest"><header class="ws-head"><div><h1>Weekly digest</h1><p class="muted">The last 16 weeks, newest first. Each week lists what regulators notified (from their own websites, read daily), what was amended or withdrawn, and what was added to this library. Laws, rules and regulations are checked against regulators’ websites weekly. Titles and numbers are as the regulator prints them; the section links are leads read from the notification’s wording.</p></div></header>${spark}${body || '<p>Nothing in this period.</p>'}</section></div>`,
     }));
   }
 

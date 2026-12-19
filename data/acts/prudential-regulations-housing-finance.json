@@ -51,7 +51,13 @@
      "title": "THE TEAM",
      "page": 3,
      "text": [
-      "THE TEAM NAME DESIGNATION Contact Details (+92-21) 99221606 Syed Samar Hasnain Executive Director-DFG samar.husnain@sbp.org.pk (+92-21) 99221749 Syed Basit Aly Director-IH&SMEFD basit.aly@sbp.org.pk (+92-21) 99221358 Dr. Muhammad Saleem Additional Director-IH&SMEFD saleem.zia@sbp.org.pk (+92-21) 32453595 Wasif Hussain Deputy Director-IH&SMEFD wasif.hussain@sbp.org.pk Website Address: www.sbp.org.pk"
+      "THE TEAM",
+      "|!NAME|DESIGNATION|Contact Details",
+      "|Syed Samar Hasnain|Executive Director-DFG|(+92-21) 99221606 samar.husnain@sbp.org.pk",
+      "|Syed Basit Aly|Director-IH&SMEFD|(+92-21) 99221749 basit.aly@sbp.org.pk",
+      "|Dr. Muhammad Saleem|Additional Director-IH&SMEFD|(+92-21) 99221358 saleem.zia@sbp.org.pk",
+      "|Wasif Hussain|Deputy Director-IH&SMEFD|(+92-21) 32453595 wasif.hussain@sbp.org.pk",
+      "Website Address: www.sbp.org.pk"
      ]
     },
     {
@@ -171,7 +177,18 @@
      "title": "\"HOUSING FINANCE PRUDENTIAL REGULATIONS\"",
      "page": 13,
      "text": [
-      "\"HOUSING FINANCE PRUDENTIAL REGULATIONS\" Regulation HF 9: General Reserve against Housing Finance Banks/DFls shall maintain a general reserve in the following manner: Percentage of Classified Housing Finance General Reserve (percent of Active/ to Total Housing Finance Performing Housing Finance Portfolio) Below 5% 0.5 Below 10% 1.0 Upto and above 10% 1.5 Regulation HF 10: Classification and Provisioning The housing finance shall be classified and provided for in the following manner: Classification Determinant Treatment of Income Provisioning to be made OAEM Where mark-up or No provisioning Required. principal is overdue by 90 Default notices to be issued to borrower. days or more from the due date. Substandard Where mark-up or Unrealized mark-up to be Provision of 25% of the difference resulting principal is kept in Memorandum from the outstanding balance of principal overdue by 180 Account and not to be less the amount of liquid assets realizable days or more from credited to Income Account without recourse to a Court of Law and the due date. except when realized in cash. Forced Sale Value (FSV) of mortgaged Unrealized mark-up already properties to the extent of 75% of such taken to income account to FSV. be reversed and kept in Memorandum Account. Doubtful Where mark-up or As above Provision of 50% of the difference resulting principal is from the outstanding balance of principal overdue by one less the amount of liquid assets realizable year or more from without recourse to a Court of Law and the due date. Forced Sale Value (FSV) of mortgaged properties to the extent of 75% of such FSV. Loss Where mark-up or As above Provision of 100% of the difference principal is resulting from the outstanding balance of overdue by two principal less the amount of liquid assets years or more realizable without recourse to a Court of from the due date Law and Forced Sale Value (FSV) of mortgaged properties to the extent of 75% of such FSV for first and second year, 50% for third and fourth year and 30% of FSV for fifth year from the date of Classification. Benefit of FSV against NPLs shall not be available after 05 years from the date of classification of financing."
+      "\"HOUSING FINANCE PRUDENTIAL REGULATIONS\" Regulation HF 9: General Reserve against Housing Finance Banks/DFls shall maintain a general reserve in the following manner:",
+      "|!Percentage of Classified Housing Finance to Total Housing Finance|General Reserve (percent of Active/ Performing Housing Finance Portfolio)",
+      "|Below 5%|0.5",
+      "|Below 10%|1.0",
+      "|Upto and above 10%|1.5",
+      "Regulation HF 10: Classification and Provisioning The housing finance shall be classified and provided for in the following manner:",
+      "|!Classification|Determinant|Treatment of Income|Provisioning to be made",
+      "|OAEM|Where mark-up or principal is overdue by 90 days or more from the due date.||No provisioning Required. Default notices to be issued to borrower.",
+      "|Substandard|Where mark-up or principal is overdue by 180 days or more from the due date.|Unrealized mark-up to be kept in Memorandum Account and not to be credited to Income Account except when realized in cash. Unrealized mark-up already taken to income account to be reversed and kept in Memorandum Account.|Provision of 25% of the difference resulting from the outstanding balance of principal less the amount of liquid assets realizable without recourse to a Court of Law and Forced Sale Value (FSV) of mortgaged properties to the extent of 75% of such FSV.",
+      "|Doubtful|Where mark-up or principal is overdue by one year or more from the due date.|As above|Provision of 50% of the difference resulting from the outstanding balance of principal less the amount of liquid assets realizable without recourse to a Court of Law and Forced Sale Value (FSV) of mortgaged properties to the extent of 75% of such FSV.",
+      "|Loss|Where mark-up or principal is overdue by two years or more from the due date|As above|Provision of 100% of the difference resulting from the outstanding balance of principal less the amount of liquid assets realizable without recourse to a Court of Law and Forced Sale Value (FSV) of mortgaged properties to the extent of 75% of such FSV for first and second year, 50% for third and fourth year and 30% of FSV for fifth year from the date of Classification. Benefit of FSV against NPLs shall not be available after 05 years from the date of classification of financing.",
+      "."
      ]
     },
     {

@@ -72,3 +72,15 @@ document.addEventListener('toggle', function (ev) {
   f.title = 'As printed: ' + (h.dataset.title || 'form'); f.loading = 'lazy';
   h.appendChild(f);
 }, true);
+
+/* the four numbers at the top of the home page count up once (skipped for people who prefer less motion) */
+(function () {
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  Array.prototype.forEach.call(document.querySelectorAll('.stat-tiles strong'), function (el) {
+    var txt = el.textContent, n = parseInt(txt.replace(/[^0-9]/g, ''), 10);
+    if (!n || n < 20) return;
+    var t0 = null, dur = 900;
+    function step(t) { if (t0 === null) t0 = t; var p = Math.min(1, (t - t0) / dur), v = Math.round(n * (1 - Math.pow(1 - p, 3))); el.textContent = v.toLocaleString('en'); if (p < 1) requestAnimationFrame(step); else el.textContent = txt; }
+    requestAnimationFrame(step);
+  });
+})();

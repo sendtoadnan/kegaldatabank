@@ -206,7 +206,7 @@
    "url": "https://www.secp.gov.pk/laws/circulars/",
    "ok": true,
    "listed": 6,
-   "added": 1
+   "added": 0
   },
   {
    "id": "secp-directives",
@@ -288,6 +288,15 @@
    "ok": true,
    "listed": 6,
    "added": 0
+  },
+  {
+   "id": "sbp-circulars",
+   "reg": "sbp",
+   "name": "State Bank circulars (read through the editor's Chrome)",
+   "url": "https://www.sbp.org.pk/circulars",
+   "ok": true,
+   "listed": 30,
+   "added": 30
   }
  ]
 }

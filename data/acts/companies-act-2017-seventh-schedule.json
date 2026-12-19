@@ -141,12 +141,13 @@
       ">(iii) more than Rs. 10.0 million, a fee of .... 5,000 10,000 IX. 36/..] X. For seeking approval, sanction, permission, exemption, direction or confirmation of the Commission or the registrar in the following matters, as the case may be, a non-refundable application processing fee in respect of application for-",
       "(1) Reservation of any proposed name for registration of a 3811,000 2,000] company from the registrar under section 10, a fee of....: 37/...]",
       "(2) approval for change of name of a company under section 11 2,500 5,000 and 12, a fee of ....",
-      "(3) alteration in memorandum of association under section 32, 5,000 10,000 a fee of ....",
-      "(4) conversion of status of company from a public company to 2,500 5,000 a private company under section 46, a fee of ....",
-      "(5) conversion of status of a company from a private company 2,500 5,000 to a single member company under section 47, a fee of ....",
-      "(6) conversion of status from an unlimited company to a 2,500 5,000 limited company under section 48, a fee of ....",
-      "(7) conversion of status of a company limited by guarantee to 2,500 5,000 a company limited by shares under section 49, a fee of ....",
-      "(8) issuance of shares at discount under section 82, a fee of .... 5,000 10,000 36 Omitted item IX vide SRO No. 812(I)/2019 dated 11th July, 2019. 37 Omitted proviso vide SRO No. 794(I)/2017 dated 10th August, 2017. 38 Substituted sub-item (1) for increase of online fee from Rs. 200 to Rs.1,000 and offline fee from Rs. 500 to Rs, 2,000 vide SRO 1806(I)/2024 dated 8th November, 2024."
+      "(3) alteration in memorandum of association under section 32,",
+      "|(4) conversion of status of company from a public company to a private company under section 46, a fee of ….|2,500|5,000",
+      "|(5) conversion of status of a company from a private company to a single member company under section 47, a fee of ….|2,500|5,000",
+      "|(6) conversion of status from an unlimited company to a limited company under section 48, a fee of ….|2,500|5,000",
+      "|(7) conversion of status of a company limited by guarantee to a company limited by shares under section 49, a fee of ….|2,500|5,000",
+      "|(8) issuance of shares at discount under section 82, a fee of ….|5,000|10,000",
+      ", a fee of .... 5,000 10,000 36 Omitted item IX vide SRO No. 812(I)/2019 dated 11th July, 2019. 37 Omitted proviso vide SRO No. 794(I)/2017 dated 10th August, 2017. 38 Substituted sub-item (1) for increase of online fee from Rs. 200 to Rs.1,000 and offline fee from Rs. 500 to Rs, 2,000 vide SRO 1806(I)/2024 dated 8th November, 2024."
      ]
     },
     {
@@ -181,17 +182,24 @@
      "title": "",
      "page": 11,
      "text": [
-      "(17) exemption under section 225 from the applicability of 2,500 5,000 fourth schedule or fifth schedule, a fee of ....",
-      "(18) exemption from the applicability of section 228, a fee of.... 2,500 5,000 [(18A) approval for extension of financial year under 229, a fee 2,500 5,000 of....",
-      "(18B) approval to withhold or defer payment under section 243, a 5,000 10,000] fee of",
-      "(19) appointment of auditor under section 246, a fee of.... 2,500 5,000",
-      "(20) investigation into the affairs of a company under section 10,000 20,000 256, a fee of ....",
-      "(21) approval of the Commission to refer the matter to the 5,000 10,000 Mediation and Conciliation Panel under section 276, a fee of .... 45|(21A) Approval for empanelment on Mediation and 50,000 50,000] Conciliation Panel, a fee of .... 46|(22) sanctioning compromise or arrangement including reconstruction, amalgamation or division under section 279 to 282, the following fee to be determined according to the classification of the transferee company, given in the Third Schedule, namely:- Small Sized Company 250,000 500,000 Public Sector Company, as defined in the Act, directly or indirectly 200,000 400,000] wholly owned by Federal Government",
-      "(23) appointment of Administrator under section 291, a fee of 10,000 20,000",
-      "(24) obtaining the status of an inactive company under section 5,000 10,000 424, a fee of ....",
-      "(25) for an application by an inactive company for obtaining the 5,000 10,000 status of an active company under section 424, a fee of ....",
-      "(26) restoration of name of a company, struck off by the 5,000 10,000 registrar under section 425 ....",
-      "(27) easy exit of a company by striking its name off the register 5,000 10,000 under section 426, a fee of .... 44 Inserted sub-item (18A) & (18B) vide SRO No. 794(I)/2017 dated 10th August, 2017 45 Inserted sub-item (21A) vide SRO No. 228(I)/2018 dated 8th February, 2018 46 Substituted sub-item (22) vide SRO No. 980(I)/2022 dated 4th July, 2022."
+      "(",
+      "|(17) exemption under section 225 from the applicability of fourth schedule or fifth schedule, a fee of ….|2,500|5,000",
+      "|(18) exemption from the applicability of section 228, a fee of....|2,500|5,000",
+      "|44[ (18A) approval for extension of financial year under 229, a fee of ….|2,500|5,000",
+      "|(18B) approval to withhold or defer payment under section 243, a fee of ….|5,000|] 10,000",
+      "|(19) appointment of auditor under section 246, a fee of….|2,500|5,000",
+      "|(20) investigation into the affairs of a company under section 256, a fee of ….|10,000|20,000",
+      "|(21) approval of the Commission to refer the matter to the Mediation and Conciliation Panel under section 276, a fee of ….|5,000|10,000",
+      "|45[ (21A) Approval for empanelment on Mediation and Conciliation Panel, a fee of ….|50,000|] 50,000",
+      "|46[ (22) sanctioning compromise or arrangement including reconstruction, amalgamation or division under section 279 to 282, the following fee to be determined according to the classification of the transferee company, given in the Third Schedule, namely:-",
+      "|Small Sized Company|250,000|500,000",
+      "|Public Sector Company, as defined in the Act, directly or indirectly wholly owned by Federal Government|200,000|] 400,000",
+      "|(23) appointment of Administrator under section 291, a fee of ….|10,000|20,000",
+      "|(24) obtaining the status of an inactive company under section 424, a fee of ….|5,000|10,000",
+      "|(25) for an application by an inactive company for obtaining the status of an active company under section 424, a fee of ….|5,000|10,000",
+      "|(26) restoration of name of a company, struck off by the registrar under section 425 ….|5,000|10,000",
+      "|(27) easy exit of a company by striking its name off the register under section 426, a fee of ....|5,000|10,000",
+      "Inserted sub-item (18A) & (18B) vide SRO No. 794(I)/2017 dated 10th August, 2017 45 Inserted sub-item (21A) vide SRO No. 228(I)/2018 dated 8th February, 2018 46 Substituted sub-item (22) vide SRO No. 980(I)/2022 dated 4th July, 2022."
      ]
     },
     {

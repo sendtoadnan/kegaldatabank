@@ -128,3 +128,37 @@ h2 { font-weight: 700; }
 .dg-list { margin: 0; padding: 4px 16px 12px 32px; display: grid; gap: 8px; }
 .dg-reg { font: 700 0.68rem/1 var(--sans); text-transform: uppercase; letter-spacing: 0.06em; background: var(--surface-2); padding: 3px 7px; border-radius: 6px; margin-right: 4px; }
 .dg-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+
+/* home "pulse": small charts at a glance (inline SVG, numbers in text beside each) */
+.pulse { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 14px; margin: 18px 0 8px; }
+.pulse-card { margin: 0; padding: 14px 16px 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; display: grid; gap: 8px; align-content: start; }
+.pulse-card figcaption { display: grid; gap: 2px; }
+.pulse-card figcaption strong { font-size: 0.98rem; }
+.pulse-bars { width: 100%; height: auto; max-height: 90px; }
+.pulse-bars rect { fill: color-mix(in srgb, var(--accent) 70%, var(--surface)); transition: fill 0.15s; }
+.pulse-bars rect:hover, .pulse-bars rect:last-child { fill: var(--accent); }
+.pulse-stack { width: 100%; height: auto; }
+.jc { fill: var(--k-schedule); background: var(--k-schedule); }
+.jc0 { fill: var(--k-schedule); background: var(--k-schedule); } .jc1 { fill: var(--k-form); background: var(--k-form); } .jc2 { fill: var(--k-annexure); background: var(--k-annexure); } .jc3 { fill: var(--k-appendix); background: var(--k-appendix); } .jc4 { fill: var(--k-table); background: var(--k-table); }
+i.jc { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; }
+.pulse-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.85rem; color: var(--muted); }
+.pulse-legend b { color: var(--text); font-variant-numeric: tabular-nums; }
+.pulse-donut-row { display: flex; align-items: center; gap: 16px; }
+.pulse-donut { width: 84px; height: 84px; flex: none; }
+.pulse-donut circle { fill: none; stroke-width: 9; }
+.pulse-donut .d-bg { stroke: color-mix(in srgb, var(--k-table) 30%, var(--surface-2)); }
+.pulse-donut .d-fg { stroke: var(--k-schedule); stroke-linecap: round; }
+.pulse-donut text { font: 700 15px var(--sans); fill: var(--text); }
+.pulse-donut-row .pulse-legend { flex-direction: column; }
+.dg-spark { max-width: 420px; margin: 10px 0 4px; }
+.cat-ico { flex: none; color: var(--accent); margin-right: 10px; vertical-align: -4px; }
+.cat-sum { display: flex; align-items: center; }
+.cat-sum h2 { margin: 0; }
+/* gentle entrance, once, and not at all for people who ask for less motion */
+@media (prefers-reduced-motion: no-preference) {
+  .pulse-card, .stat-tiles li { animation: rise 0.5s ease both; }
+  .pulse-card:nth-child(2), .stat-tiles li:nth-child(2) { animation-delay: 0.06s; } .pulse-card:nth-child(3), .stat-tiles li:nth-child(3) { animation-delay: 0.12s; } .stat-tiles li:nth-child(4) { animation-delay: 0.18s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .pulse-bars rect { animation: grow 0.6s ease both; transform-origin: bottom; transform-box: fill-box; }
+  @keyframes grow { from { transform: scaleY(0.1); } to { transform: scaleY(1); } }
+}
