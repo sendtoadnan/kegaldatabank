@@ -213,6 +213,7 @@ ${['workspace', 'compare', 'shelf'].includes(page) ? '<meta name="robots" conten
 <link rel="stylesheet" href="${base}assets/fonts.css">
 <link rel="stylesheet" href="${base}assets/styles.css">
 <link rel="stylesheet" href="${base}assets/workbench.css">
+<link rel="stylesheet" href="${base}assets/reading.css">
 <script>try{var d=document.documentElement,t=localStorage.getItem('ldb-theme');if(t)d.dataset.theme=t;var k=localStorage.getItem('ldb-skin');if(k&&/^(chambers|harbour|contrast)$/.test(k))d.dataset.skin=k;var z=JSON.parse(localStorage.getItem('ldb-size')||'""');if(z)d.dataset.size=z;if(JSON.parse(localStorage.getItem('ldb-lang')||'"en"')==='ur'){d.lang='ur';d.dir='rtl';}}catch(_){}</script>
 </head>
 <body data-page="${page}" data-base="${base}">
@@ -248,6 +249,7 @@ ${body}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="${base}assets/app.js" defer></script>
 <script src="${base}assets/workbench.js" defer></script>
+<script src="${base}assets/reading.js" defer></script>
 <script src="${base}assets/suggest.js" defer></script>
 <script src="${base}assets/notifications.js" defer></script>
 </body>
@@ -631,6 +633,9 @@ ${body}
     const schedAnchor = (k) => `sched-${k + 1}`;
     // a schedule's label with its printed name when the label alone says nothing ("FORM TM-10 — Notice of attendance at hearing")
     const schedLabel = (x) => (x.name && !String(x.title || '').toLowerCase().includes(String(x.name).toLowerCase().slice(0, 24)) ? `${x.title} — ${x.name}` : x.title);
+    const schedKind = (x) => { const s = `${x.title || ''} ${x.name || ''}`.trim().toLowerCase(); return /^(form|forms|proforma|return|application|declaration|certificate|notice|statement|affidavit|undertaking)\b|\bform\b/.test(s) && !/^schedule/.test(s) ? 'form' : /^annex/.test(s) ? 'annexure' : /^appendi/.test(s) ? 'appendix' : /^table|^list\b|^rates?\b|^fee/.test(s) ? 'table' : /^schedule|^first|^second|^third|^fourth|^fifth|^sixth|^seventh|^eighth|^ninth|^tenth/.test(s) ? 'schedule' : /form/.test(s) ? 'form' : 'schedule'; };
+    const kindLabel = { schedule: 'Schedule', form: 'Form', annexure: 'Annexure', appendix: 'Appendix', table: 'Table' };
+    const blanks = (h) => h.replace(/(?:_{3,}|\.{6,}|…{2,})/g, '<span class="blank" aria-label="blank"></span>');
     const inlineScheds = (act.schedules || []).map((x, k) => [x, k]).filter(([x]) => x.text);
     const pdfScheds = (act.schedules || []).filter((x) => !x.text);
     // Large laws: only the first Part is in the page; the others are loaded when opened (and are pages of their own: part-N.html)
@@ -728,10 +733,10 @@ ${body}
           .map((x, k) => (x.text ? '' : `<li class="act-row" data-sched="${k}"><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${x.page}" target="_blank" rel="noopener"><span class="act-title">${e(x.title)}</span><span class="act-meta">Official PDF, page ${x.page}</span></a>${(() => { const f = formFile(act.id, x, k); return f ? `<span class="form-dl" role="group" aria-label="Download ${e(x.title)}"><a class="dl" href="${base}forms/${f.pdf}" download title="This form only, cut from the official PDF (${f.pages} page${f.pages === 1 ? '' : 's'})">PDF</a>${f.docx ? `<a class="dl" href="${base}forms/${f.docx}" download title="${f.docxNote === 'ocr' ? 'Word copy: text read by OCR from a scanned page, check it against the PDF' : 'Word copy made from the PDF; layout may differ slightly'}">Word${f.docxNote === 'ocr' ? ' (OCR)' : ''}</a>` : ''}</span>` : ''; })()}${Array.isArray(x.pageLinks) && x.pageLinks.length ? `<details class="page-links"><summary>${x.pageLinks.length} forms and parts, each opened at its page of the official PDF</summary><ul>${x.pageLinks.map((l) => `<li><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${l.page}" target="_blank" rel="noopener">${e(l.title)}</a> <span class="muted small">PDF p.${l.page}${l.to ? `–${l.to}` : ''}</span></li>`).join('')}</ul></details>` : ''}</li>`))
           .join('')}</ul>` : ''}${inlineScheds.length && act.schedulesNote ? `<p class="muted small">${e(act.schedulesNote)}</p>` : ''}${inlineScheds
           .map(([x, k]) => {
-            const paras = renderParas(x.text, (t) => e(t));
+            const paras = renderParas(x.text, (t) => blanks(e(t)));
             // each schedule folds on its own: open where there are few, closed where there are many (the list stays scannable);
             // a link to it (#sched-N) opens it and the group
-            return `<details class="fold sched-fold" data-fold="${inlineScheds.length > 5 ? 'closed' : 'open'}"><summary class="sched-sum"><h3 class="sched-h">${e(schedLabel(x))}</h3></summary><article class="provision schedule" id="${schedAnchor(k)}" data-no="" data-title="${e(x.title)}" data-cite="${e(x.title)}, ${e(act.title)}"><header class="prov-head"><div class="prov-tools" role="group" aria-label="Tools for ${e(x.title)}"><button type="button" data-action="link" title="Copy link to this schedule">Link</button>${pdf && x.page && !x.pdf ? `<a class="tool-link" href="${pdf}#page=${x.page}" target="_blank" rel="noopener" title="Open the official PDF at this page">PDF p.${e(x.page)}</a>` : ''}</div></header><div class="prov-body" lang="en" dir="ltr">${paras}</div></article></details>`;
+            return `<details class="fold sched-fold" data-kind="${schedKind(x)}" data-fold="${inlineScheds.length > 5 ? 'closed' : 'open'}"><summary class="sched-sum"><span class="sched-kind">${kindLabel[schedKind(x)]}</span><h3 class="sched-h">${e(schedLabel(x))}</h3></summary><article class="provision schedule" id="${schedAnchor(k)}" data-no="" data-title="${e(x.title)}" data-cite="${e(x.title)}, ${e(act.title)}"><header class="prov-head"><div class="prov-tools" role="group" aria-label="Tools for ${e(x.title)}"><button type="button" data-action="link" title="Copy link to this schedule">Link</button>${pdf && x.page && !x.pdf ? `<a class="tool-link" href="${pdf}#page=${x.page}" target="_blank" rel="noopener" title="Open the official PDF at this page">PDF p.${e(x.page)}</a>` : ''}</div></header><div class="prov-body" lang="en" dir="ltr">${paras}</div></article></details>`;
           })
           .join('')}</details></section>`
       : '';
