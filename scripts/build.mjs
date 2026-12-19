@@ -679,7 +679,7 @@ ${body}
     const schedLabel = (x) => (x.name && !String(x.title || '').toLowerCase().includes(String(x.name).toLowerCase().slice(0, 24)) ? `${x.title} — ${x.name}` : x.title);
     const schedKind = (x) => { const s = `${x.title || ''} ${x.name || ''}`.trim().toLowerCase(); return /^(form|forms|proforma|return|application|declaration|certificate|notice|statement|affidavit|undertaking)\b|\bform\b/.test(s) && !/^schedule/.test(s) ? 'form' : /^annex/.test(s) ? 'annexure' : /^appendi/.test(s) ? 'appendix' : /^table|^list\b|^rates?\b|^fee/.test(s) ? 'table' : /^schedule|^first|^second|^third|^fourth|^fifth|^sixth|^seventh|^eighth|^ninth|^tenth/.test(s) ? 'schedule' : /form/.test(s) ? 'form' : 'schedule'; };
     const kindLabel = { schedule: 'Schedule', form: 'Form', annexure: 'Annexure', appendix: 'Appendix', table: 'Table' };
-    const blanks = (h) => h.replace(/(?:_{3,}|\.{6,}|…{2,})/g, '<span class="blank" aria-label="blank"></span>');
+    const blanks = (h) => h.replace(/(?:_{3,}|\.{6,}|…{2,})/g, '<span class="blank"><span class="sr-only">blank</span></span>');
     const printedBlock = (x, k) => {
       const ff = formFile(act.id, x, k);
       const hosted = pdf && !/^https?:/.test(pdf) && x.page && !x.pdf ? `${pdf}#page=${x.page}` : '';
@@ -1405,6 +1405,7 @@ ${body}
       </div>
       <section id="fj-basis" class="fj-basis" aria-live="polite" hidden></section>
       <p class="muted small" id="fj-count" aria-live="polite">Loading…</p>
+      <h2 class="fj-list-h">Offices</h2>
       <ol id="fj-list" class="fj-list"></ol>
       <p class="small muted">Which office a taxpayer is assigned to is fixed by the Board’s jurisdiction orders (by turnover, sector, area and kind of taxpayer): the list of orders under each office is a lead taken from the order’s own reference, so read the order itself. Offices are recorded as FBR prints them, including its spellings.</p>
     </section>

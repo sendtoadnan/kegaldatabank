@@ -16,12 +16,6 @@ h1 { font-weight: 700; }
 h2 { font-weight: 700; }
 .sched-h { font-weight: 700; }
 
-/* tools stay out of the way until needed */
-@media (hover: hover) and (pointer: fine) {
-  .provision:not(:hover):not(:focus-within):not(:target) .prov-tools { opacity: 0.35; }
-  .prov-tools { transition: opacity 0.15s; }
-}
-
 /* the text itself: a readable measure, left aligned, labels hang */
 .prov-body { font-size: 1.1rem; line-height: 1.78; max-width: var(--reading-measure); }
 .prov-body p { text-align: left; hyphens: manual; margin: 0.55em 0; }
@@ -162,3 +156,6 @@ i.jc { display: inline-block; width: 10px; height: 10px; border-radius: 3px; mar
   .pulse-bars rect { animation: grow 0.6s ease both; transform-origin: bottom; transform-box: fill-box; }
   @keyframes grow { from { transform: scaleY(0.1); } to { transform: scaleY(1); } }
 }
+
+.fj-list { min-height: 60vh; }
+.fj-list-h { margin: 18px 0 6px; font-size: 1.05rem; }
