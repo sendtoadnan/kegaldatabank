@@ -36,7 +36,7 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') $$('.tbl-wrap.tbl-expanded').forEach(function (w) { var b = w.previousElementSibling; if (b) { var btn = b.querySelectorAll('button')[1]; if (btn) btn.click(); } }); });
   }
 
-  var FIELD = /^([A-Za-z][^:_\n]{1,48}?)\s*:\s*(?:<span class="blank"><\/span>)?\s*$/;
+  var FIELD = /^([A-Za-z][^:_\n]{1,48}?)\s*:\s*(?:<span class="blank">.*?<\/span><\/span>)?\s*$/;
   function enhanceSheets(root) {
     $$('.sched-fold .prov-body:not([data-rd])', root).forEach(function (b) {
       b.dataset.rd = '1';
@@ -48,7 +48,7 @@
         if (t.length < 70 && t === t.toUpperCase() && /[A-Z]{4}/.test(t) && !p.classList.contains('l1')) { p.classList.add('sch-sub'); return; }
         if (p.querySelector('.blank') && FIELD.test(p.innerHTML.trim())) {
           var m = FIELD.exec(p.innerHTML.trim());
-          p.classList.add('sch-field'); p.innerHTML = '<span>' + m[1] + ':</span><span class="blank"></span>';
+          p.classList.add('sch-field'); p.innerHTML = '<span>' + m[1] + ':</span><span class="blank"><span class="sr-only">blank</span></span>';
         }
       });
     });
