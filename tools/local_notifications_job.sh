@@ -16,7 +16,7 @@ if [ -z "$(git status --porcelain data/notifications)" ]; then echo "Nothing new
 python3 tools/later_amendments.py --apply
 python3 tools/lifecycle.py --write
 git add data/notifications data/notifications-feed-state.json data/notification-feed-status.json data/acts data/lifecycle.json docs/LIFECYCLE_REPORT.md
-git commit -q -m "Notifications: new documents read on the editor's Mac ($(date -u +%F))"
+git commit -q -m "Notifications: new documents read on the editor's Mac ($(date -u +%F)) [skip netlify]"
 npm test
 # main may have moved while the tests ran (the cloud job also publishes): rebase onto it, then push; retry once
 for try in 1 2; do

@@ -5,7 +5,8 @@ name: Update notifications from regulator websites
 # the full test suite runs on the result and, if it passes, the update is committed straight to main (the editor's
 # instruction of 14 Dec 2026: merge the daily updates automatically). If the tests fail, nothing is published: the
 # update goes to a pull request (branch auto/notifications-update) and the run is marked failed.
-# A day with nothing new changes nothing and costs no deploy.
+# A day with nothing new changes nothing and costs no deploy. The commit carries [skip netlify]: each production deploy costs 15 of the plan's
+# 1,000 monthly credits (19 Dec 2026), so the updates are published together by the weekly workflow (weekly-update.yml) or by the next merge.
 on:
   schedule:
     - cron: '23 2 * * *' # 02:23 UTC = 07:23 in Pakistan
@@ -62,7 +63,7 @@ jobs:
           python3 tools/later_amendments.py --apply
           python3 tools/lifecycle.py --write
           git add data/notifications data/notifications-feed-state.json data/notification-feed-status.json data/acts data/lifecycle.json docs/LIFECYCLE_REPORT.md
-          git commit -m "Notifications: new documents found on regulator websites ($(date -u +%F))"
+          git commit -m "Notifications: new documents found on regulator websites ($(date -u +%F)) [skip netlify]"
           if npm test; then
             git pull --rebase origin "${{ github.event.repository.default_branch }}" || true
             if git push origin "HEAD:${{ github.event.repository.default_branch }}"; then

@@ -42,15 +42,21 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
-          if [ -z "$(git status --porcelain data)" ]; then echo "Nothing new."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --quiet origin main --shallow-since='9 days ago' || true
+          unpublished=$(git log origin/main --since='9 days ago' --grep='skip netlify' --oneline | wc -l)
+          if [ -z "$(git status --porcelain data)" ]; then
+            if [ "$unpublished" -gt 0 ]; then git commit --allow-empty -m "Weekly publish of the daily updates ($(date -u +%F))" && git push origin HEAD:main; else echo "Nothing new."; fi
+            exit 0
+          fi
           python3 tools/later_amendments.py --apply
           python3 tools/lifecycle.py --write
           git add data docs/LIFECYCLE_REPORT.md
-          git commit -m "Weekly update: notifications, offices and edition checks ($(date -u +%F))"
+          git commit -m "Weekly update: notifications, offices and edition checks ($(date -u +%F)) [skip netlify]"
           if npm test; then
             git pull --rebase origin main || true
+            git commit --amend -q -m "Weekly update: notifications, offices and edition checks ($(date -u +%F))"
             if git push origin HEAD:main; then echo "Published to main."; exit 0; fi
           fi
           git push --force origin HEAD:refs/heads/auto/weekly-update
