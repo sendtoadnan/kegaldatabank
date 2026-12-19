@@ -173,10 +173,10 @@ export function build({ outDir = process.env.LDB_DIST || path.join(ROOT, 'dist')
   }
   // state of a notification from the later ones held that withdraw or amend it (Inspector, Notifications tab)
   const notifState = (r) => { const rels = new Set((r.by || []).map((b) => b[2])); return rels.has('withdraws') ? 'withdrawn' : rels.has('amends') ? 'amended' : /\bdraft\b/i.test(r.title) ? 'draft' : 'none'; };
-  const notifRegs = { fbr: 'FBR', secp: 'SECP', psx: 'PSX', cdc: 'CDC', fmu: 'FMU', ccp: 'Competition Commission', ipo: 'IPO Pakistan', epza: 'EPZA' , nepra: 'NEPRA', ogra: 'OGRA', pta: 'PTA', aob: 'AOB', icap: 'ICAP', icmap: 'ICMAP' };
-  const notifRegFull = { fbr: 'Federal Board of Revenue', secp: 'Securities and Exchange Commission of Pakistan', psx: 'Pakistan Stock Exchange', cdc: 'Central Depository Company', fmu: 'Financial Monitoring Unit', ccp: 'Competition Commission of Pakistan', ipo: 'IPO Pakistan', epza: 'Export Processing Zones Authority' , nepra: 'National Electric Power Regulatory Authority', ogra: 'Oil and Gas Regulatory Authority', pta: 'Pakistan Telecommunication Authority', aob: 'Audit Oversight Board', icap: 'Institute of Chartered Accountants of Pakistan', icmap: 'Institute of Cost and Management Accountants of Pakistan' };
+  const notifRegs = { fbr: 'FBR', secp: 'SECP', psx: 'PSX', cdc: 'CDC', fmu: 'FMU', ccp: 'Competition Commission', ipo: 'IPO Pakistan', epza: 'EPZA' , nepra: 'NEPRA', ogra: 'OGRA', pta: 'PTA', aob: 'AOB', sbp: 'SBP', icap: 'ICAP', icmap: 'ICMAP' };
+  const notifRegFull = { fbr: 'Federal Board of Revenue', secp: 'Securities and Exchange Commission of Pakistan', psx: 'Pakistan Stock Exchange', cdc: 'Central Depository Company', fmu: 'Financial Monitoring Unit', ccp: 'Competition Commission of Pakistan', ipo: 'IPO Pakistan', epza: 'Export Processing Zones Authority' , nepra: 'National Electric Power Regulatory Authority', ogra: 'Oil and Gas Regulatory Authority', pta: 'Pakistan Telecommunication Authority', aob: 'Audit Oversight Board', sbp: 'State Bank of Pakistan', icap: 'Institute of Chartered Accountants of Pakistan', icmap: 'Institute of Cost and Management Accountants of Pakistan' };
   // a regulator whose feed has found nothing yet is not listed as an empty chip
-  for (const k of ['nepra', 'ogra', 'pta', 'aob', 'icap', 'icmap']) if (!notifRows.some((r) => r.reg === k)) { delete notifRegs[k]; delete notifRegFull[k]; }
+  for (const k of ['nepra', 'ogra', 'pta', 'aob', 'icap', 'icmap', 'sbp']) if (!notifRows.some((r) => r.reg === k)) { delete notifRegs[k]; delete notifRegFull[k]; }
   const byLaw = new Map();
   const lawsUsed = {};
   const hostedNotif = new Set();
@@ -213,6 +213,7 @@ ${['workspace', 'compare', 'shelf'].includes(page) ? '<meta name="robots" conten
 <link rel="stylesheet" href="${base}assets/fonts.css">
 <link rel="stylesheet" href="${base}assets/styles.css">
 <link rel="stylesheet" href="${base}assets/workbench.css">
+<link rel="stylesheet" href="${base}assets/reading.css">
 <script>try{var d=document.documentElement,t=localStorage.getItem('ldb-theme');if(t)d.dataset.theme=t;var k=localStorage.getItem('ldb-skin');if(k&&/^(chambers|harbour|contrast)$/.test(k))d.dataset.skin=k;var z=JSON.parse(localStorage.getItem('ldb-size')||'""');if(z)d.dataset.size=z;if(JSON.parse(localStorage.getItem('ldb-lang')||'"en"')==='ur'){d.lang='ur';d.dir='rtl';}}catch(_){}</script>
 </head>
 <body data-page="${page}" data-base="${base}">
@@ -248,6 +249,7 @@ ${body}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="${base}assets/app.js" defer></script>
 <script src="${base}assets/workbench.js" defer></script>
+<script src="${base}assets/reading.js" defer></script>
 <script src="${base}assets/suggest.js" defer></script>
 <script src="${base}assets/notifications.js" defer></script>
 </body>
@@ -390,6 +392,22 @@ ${body}
   {
     const base = '';
     const verifiedCount = acts.filter((a) => a.verification.status === 'verified').length;
+
+    const CAT_ICON = {
+      corporate: '<path d="M4 21V7l8-4 8 4v14M9 21v-6h6v6M8 10h2M14 10h2M8 13h2M14 13h2"/>',
+      audit: '<path d="M9 11l2 2 4-4M5 4h14v16H5z"/>',
+      tax: '<path d="M6 18L18 6M8 8h.01M16 16h.01"/><circle cx="12" cy="12" r="9"/>',
+      insurance: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
+      aml: '<circle cx="11" cy="11" r="6"/><path d="M16 16l5 5M9 11h4"/>',
+      banking: '<path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/>',
+      ip: '<path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 00-4-10z"/>',
+      trade: '<path d="M3 17h13l-3-3M21 7H8l3 3M3 17l3 3M21 7l-3-3"/>',
+      property: '<path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/>',
+      energy: '<path d="M13 2L5 14h6l-1 8 8-12h-6z"/>',
+      'federal-laws': '<path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/>',
+      'provincial-laws': '<path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+    };
+    const catIcon = (id) => `<svg class="cat-ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${CAT_ICON[id] || CAT_ICON['federal-laws']}</svg>`;
     const catData = catalog.categories.map((c) => {
       const list = acts.filter((a) => a.categories.includes(c.id));
       const principal = list.filter((a) => !a.parent || !list.includes(byId.get(a.parent)));
@@ -469,7 +487,7 @@ ${body}
         }
         return `
     <details class="category fold" id="cat-${c.id}" data-fold="closed">
-      <summary class="cat-sum"><h2>${e(c.name)} <span class="count">${list.length}</span></h2></summary>
+      <summary class="cat-sum">${catIcon(c.id)}<h2>${e(c.name)} <span class="count">${list.length}</span></h2></summary>
       <p class="muted">${e(c.description)}</p>
       ${inner}
       <p class="top-row"><a class="to-top" href="#top">Top ↑</a></p>
@@ -477,6 +495,33 @@ ${body}
       })
       .join('');
 
+
+    // Home "pulse": three small charts drawn at build time (inline SVG, with the numbers in text beside each)
+    const wkKey = (iso) => { const d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return d.toISOString().slice(0, 10); };
+    const todayIso = new Date().toISOString().slice(0, 10);
+    const weekCounts = new Map();
+    for (let i = 15; i >= 0; i--) { const d = new Date(todayIso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() - 7 * i); weekCounts.set(wkKey(d.toISOString().slice(0, 10)), 0); }
+    for (const r of notifRows) if (/^\d{4}-\d\d-\d\d$/.test(r.date || '') && r.date <= todayIso) { const k = wkKey(r.date); if (weekCounts.has(k)) weekCounts.set(k, weekCounts.get(k) + 1); }
+    const wk = [...weekCounts.values()]; const wkMax = Math.max(1, ...wk);
+    const bars = wk.map((v, i) => { const h = Math.max(2, Math.round((v / wkMax) * 64)); return `<rect x="${i * 18 + 2}" y="${70 - h}" width="13" height="${h}" rx="3"><title>${[...weekCounts.keys()][i]}: ${v} notifications</title></rect>`; }).join('');
+    const juris = {}; for (const a of acts) { const j = /^Punjab|^Sindh|^Balochistan|^Khyber/.test(a.jurisdiction || '') ? (a.jurisdiction || '').replace(/ \(.*/, '') : 'Federal'; juris[j] = (juris[j] || 0) + 1; }
+    const jOrder = ['Federal', 'Punjab', 'Sindh', 'Khyber Pakhtunkhwa', 'Balochistan'].filter((k) => juris[k]);
+    const jTotal = jOrder.reduce((n, k) => n + juris[k], 0);
+    let jx = 0; const jBar = jOrder.map((k, i) => { const w = (juris[k] / jTotal) * 300; const r = `<rect x="${jx.toFixed(1)}" y="0" width="${Math.max(1, w - 2).toFixed(1)}" height="26" rx="5" class="jc jc${i}"><title>${k}: ${juris[k]}</title></rect>`; jx += w; return r; }).join('');
+    const inForce = acts.filter((a) => a.status === 'in-force').length, repealedN = acts.length - inForce;
+    const circ = 2 * Math.PI * 34, dash = (inForce / acts.length) * circ;
+    const pulse = `
+  <section class="pulse" aria-label="The library at a glance">
+    <figure class="pulse-card"><figcaption><strong>What regulators notified</strong><span class="muted small">per week, last 16 weeks · <a href="digest.html">weekly digest</a></span></figcaption>
+      <svg viewBox="0 0 290 76" class="pulse-bars" role="img" aria-label="Notifications per week for the last 16 weeks: ${wk.join(', ')}">${bars}</svg>
+      <p class="small muted">${wk.slice(-1)[0]} this week · ${Math.max(...wk)} in the busiest week</p></figure>
+    <figure class="pulse-card"><figcaption><strong>Where the laws apply</strong><span class="muted small">${jTotal.toLocaleString('en')} instruments · <a href="jurisdictions.html">by jurisdiction</a></span></figcaption>
+      <svg viewBox="0 0 300 26" class="pulse-stack" role="img" aria-label="Instruments by jurisdiction: ${jOrder.map((k) => `${k} ${juris[k]}`).join(', ')}">${jBar}</svg>
+      <ul class="pulse-legend">${jOrder.map((k, i) => `<li><i class="jc jc${i}"></i>${e(k)} <b>${juris[k].toLocaleString('en')}</b></li>`).join('')}</ul></figure>
+    <figure class="pulse-card"><figcaption><strong>In force today</strong><span class="muted small">of all ${acts.length.toLocaleString('en')} · <a href="inspector.html">Inspector</a></span></figcaption>
+      <div class="pulse-donut-row"><svg viewBox="0 0 84 84" class="pulse-donut" role="img" aria-label="${inForce} instruments in force, ${repealedN} repealed"><circle cx="42" cy="42" r="34" class="d-bg"/><circle cx="42" cy="42" r="34" class="d-fg" stroke-dasharray="${dash.toFixed(1)} ${circ.toFixed(1)}" transform="rotate(-90 42 42)"/><text x="42" y="47" text-anchor="middle">${Math.round((inForce / acts.length) * 100)}%</text></svg>
+      <ul class="pulse-legend"><li><i class="jc jc0"></i>In force <b>${inForce.toLocaleString('en')}</b></li><li><i class="jc jc4"></i>Repealed <b>${repealedN}</b></li></ul></div></figure>
+  </section>`;
     const total = acts.reduce((n, a) => n + provisionCount(a), 0);
     const body = `
   <section class="hero hero-wide" id="top">
@@ -503,6 +548,7 @@ ${body}
       <li><a href="about.html#verification"><strong>${verifiedCount}</strong><span>converted from the regulator's own PDF (editor-declared)</span></a></li>
     </ul>
   </section>
+  ${pulse}
   <div id="continue-reading" class="continue" hidden></div>
   <section class="home-cols">
     <div>
@@ -631,6 +677,16 @@ ${body}
     const schedAnchor = (k) => `sched-${k + 1}`;
     // a schedule's label with its printed name when the label alone says nothing ("FORM TM-10 — Notice of attendance at hearing")
     const schedLabel = (x) => (x.name && !String(x.title || '').toLowerCase().includes(String(x.name).toLowerCase().slice(0, 24)) ? `${x.title} — ${x.name}` : x.title);
+    const schedKind = (x) => { const s = `${x.title || ''} ${x.name || ''}`.trim().toLowerCase(); return /^(form|forms|proforma|return|application|declaration|certificate|notice|statement|affidavit|undertaking)\b|\bform\b/.test(s) && !/^schedule/.test(s) ? 'form' : /^annex/.test(s) ? 'annexure' : /^appendi/.test(s) ? 'appendix' : /^table|^list\b|^rates?\b|^fee/.test(s) ? 'table' : /^schedule|^first|^second|^third|^fourth|^fifth|^sixth|^seventh|^eighth|^ninth|^tenth/.test(s) ? 'schedule' : /form/.test(s) ? 'form' : 'schedule'; };
+    const kindLabel = { schedule: 'Schedule', form: 'Form', annexure: 'Annexure', appendix: 'Appendix', table: 'Table' };
+    const blanks = (h) => h.replace(/(?:_{3,}|\.{6,}|…{2,})/g, '<span class="blank" aria-label="blank"></span>');
+    const printedBlock = (x, k) => {
+      const ff = formFile(act.id, x, k);
+      const hosted = pdf && !/^https?:/.test(pdf) && x.page && !x.pdf ? `${pdf}#page=${x.page}` : '';
+      const src = ff ? `${base}forms/${ff.pdf}` : hosted;
+      if (!src) return '';
+      return `<details class="printed"><summary><span class="printed-ico" aria-hidden="true">▣</span> See it as printed<span class="printed-sub">${ff ? `the official form, ${ff.pages} page${ff.pages === 1 ? '' : 's'}` : 'the official PDF page'}</span></summary><div class="printed-frame" data-src="${e(src)}" data-title="${e(x.title)}"></div><p class="printed-links small"><a href="${e(src)}" target="_blank" rel="noopener">Open in a new tab</a>${ff?.docx ? ` · <a href="${base}forms/${ff.docx}" download>Word copy</a>` : ''}</p></details>`;
+    };
     const inlineScheds = (act.schedules || []).map((x, k) => [x, k]).filter(([x]) => x.text);
     const pdfScheds = (act.schedules || []).filter((x) => !x.text);
     // Large laws: only the first Part is in the page; the others are loaded when opened (and are pages of their own: part-N.html)
@@ -728,10 +784,10 @@ ${body}
           .map((x, k) => (x.text ? '' : `<li class="act-row" data-sched="${k}"><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${x.page}" target="_blank" rel="noopener"><span class="act-title">${e(x.title)}</span><span class="act-meta">Official PDF, page ${x.page}</span></a>${(() => { const f = formFile(act.id, x, k); return f ? `<span class="form-dl" role="group" aria-label="Download ${e(x.title)}"><a class="dl" href="${base}forms/${f.pdf}" download title="This form only, cut from the official PDF (${f.pages} page${f.pages === 1 ? '' : 's'})">PDF</a>${f.docx ? `<a class="dl" href="${base}forms/${f.docx}" download title="${f.docxNote === 'ocr' ? 'Word copy: text read by OCR from a scanned page, check it against the PDF' : 'Word copy made from the PDF; layout may differ slightly'}">Word${f.docxNote === 'ocr' ? ' (OCR)' : ''}</a>` : ''}</span>` : ''; })()}${Array.isArray(x.pageLinks) && x.pageLinks.length ? `<details class="page-links"><summary>${x.pageLinks.length} forms and parts, each opened at its page of the official PDF</summary><ul>${x.pageLinks.map((l) => `<li><a href="${x.pdf ? `${base}sources/${x.pdf}` : pdf}#page=${l.page}" target="_blank" rel="noopener">${e(l.title)}</a> <span class="muted small">PDF p.${l.page}${l.to ? `–${l.to}` : ''}</span></li>`).join('')}</ul></details>` : ''}</li>`))
           .join('')}</ul>` : ''}${inlineScheds.length && act.schedulesNote ? `<p class="muted small">${e(act.schedulesNote)}</p>` : ''}${inlineScheds
           .map(([x, k]) => {
-            const paras = renderParas(x.text, (t) => e(t));
+            const paras = renderParas(x.text, (t) => blanks(e(t)));
             // each schedule folds on its own: open where there are few, closed where there are many (the list stays scannable);
             // a link to it (#sched-N) opens it and the group
-            return `<details class="fold sched-fold" data-fold="${inlineScheds.length > 5 ? 'closed' : 'open'}"><summary class="sched-sum"><h3 class="sched-h">${e(schedLabel(x))}</h3></summary><article class="provision schedule" id="${schedAnchor(k)}" data-no="" data-title="${e(x.title)}" data-cite="${e(x.title)}, ${e(act.title)}"><header class="prov-head"><div class="prov-tools" role="group" aria-label="Tools for ${e(x.title)}"><button type="button" data-action="link" title="Copy link to this schedule">Link</button>${pdf && x.page && !x.pdf ? `<a class="tool-link" href="${pdf}#page=${x.page}" target="_blank" rel="noopener" title="Open the official PDF at this page">PDF p.${e(x.page)}</a>` : ''}</div></header><div class="prov-body" lang="en" dir="ltr">${paras}</div></article></details>`;
+            return `<details class="fold sched-fold" data-kind="${schedKind(x)}" data-fold="${inlineScheds.length > 5 ? 'closed' : 'open'}"><summary class="sched-sum"><span class="sched-kind">${kindLabel[schedKind(x)]}</span><h3 class="sched-h">${e(schedLabel(x))}</h3></summary><article class="provision schedule" id="${schedAnchor(k)}" data-no="" data-title="${e(x.title)}" data-cite="${e(x.title)}, ${e(act.title)}"><header class="prov-head"><div class="prov-tools" role="group" aria-label="Tools for ${e(x.title)}"><button type="button" data-action="link" title="Copy link to this schedule">Link</button>${pdf && x.page && !x.pdf ? `<a class="tool-link" href="${pdf}#page=${x.page}" target="_blank" rel="noopener" title="Open the official PDF at this page">PDF p.${e(x.page)}</a>` : ''}</div></header><div class="prov-body" lang="en" dir="ltr">${paras}</div>${printedBlock(x, k)}</article></details>`;
           })
           .join('')}</details></section>`
       : '';
@@ -1088,6 +1144,8 @@ ${body}
       <a href="contents.html">All laws</a>
       <a href="notices.html">Notices</a>
       <a href="forms.html">Find a form</a>
+      <a href="digest.html">Weekly digest</a>
+      <a href="fbr-jurisdiction.html">FBR jurisdiction</a>
       <a href="inspector.html">Inspector</a>
       <a href="#changes">What changed</a>
       <h2 class="ws-side-h">My collections</h2>
@@ -1107,6 +1165,8 @@ ${body}
         <li><a href="compare.html"><strong>Split reader and compare</strong><span>Two laws side by side, synchronised scrolling, inspector and highlighted differences</span></a></li>
         <li><a href="compare.html?a=companies-act-2017&amp;b=companies-ordinance-1984"><strong>Act 2017 against Ordinance 1984</strong><span>Each section beside the section it replaced</span></a></li>
         <li><a href="inspector.html"><strong>Inspector</strong><span>The life of every law, rule and regulation: made, each amendment, repeal, and what needs action</span></a></li>
+        <li><a href="digest.html"><strong>Weekly digest</strong><span>What was notified, amended, withdrawn or added, week by week</span></a></li>
+        <li><a href="fbr-jurisdiction.html"><strong>FBR jurisdiction finder</strong><span>Which FBR office a client falls under, with contacts, orders and the sections on registration, refunds and appeals</span></a></li>
         <li><a href="forms.html"><strong>Find a form</strong><span>Every form, annexure, schedule and appendix of every law: type "Form 9" and choose</span></a></li>
         <li><a href="search.html"><strong>Search by meaning</strong><span>Describe it in your own words; runs on your device</span></a></li>
         <li><a href="notifications.html"><strong>Notifications</strong><span>${(notifRows.length || nNotices).toLocaleString('en')} S.R.O.s, circulars and notices, linked to the sections they act under</span></a></li>
@@ -1275,6 +1335,8 @@ ${body}
       <a href="contents.html">All laws</a>
       <a href="notices.html">Notices</a>
       <a href="forms.html" aria-current="page">Find a form</a>
+      <a href="digest.html">Weekly digest</a>
+      <a href="fbr-jurisdiction.html">FBR jurisdiction</a>
       <a href="inspector.html">Inspector</a>
       <a href="workspace.html#changes">What changed</a>
     </nav>
@@ -1300,6 +1362,96 @@ ${body}
   <script src="assets/forms.js" defer></script>`,
       })
     );
+  }
+
+  // FBR jurisdiction finder (19 Dec 2026): FBR's own office directory (tools/fbr_offices.py), jurisdiction orders from Notifications, and the
+  // sections of the library's own laws for registration, refunds and appeals (read from the library, not typed from memory)
+  {
+    const fo = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'fbr-offices.json'), 'utf8'));
+    const sec = (id, no) => {
+      const a = byId.get(id); if (!a) return null;
+      const lazy = !a.pdfOnly && a.parts.length >= 3 && provisionCount(a) >= 120;
+      for (let pi = 0; pi < a.parts.length; pi++) { const s = a.parts[pi].sections.find((x) => String(x.no) === String(no)); if (s) return { law: a.title, id, no, title: s.title, href: `acts/${id}/${lazy && pi > 0 ? `part-${pi + 1}.html` : 'index.html'}#${provisionAnchor(no)}` }; }
+      return null;
+    };
+    const TOPICS = [
+      { id: 'income', label: 'Income tax', office: 'inland', sections: [['income-tax-ordinance-2001', '181', 'Registration (NTN)'], ['income-tax-ordinance-2001', '114', 'Return'], ['income-tax-ordinance-2001', '170', 'Refund'], ['income-tax-ordinance-2001', '127', 'First appeal'], ['income-tax-ordinance-2001', '131', 'Tribunal']] },
+      { id: 'sales', label: 'Sales tax', office: 'inland', sections: [['sales-tax-act-1990', '14', 'Registration'], ['sales-tax-act-1990', '10', 'Refund of input tax'], ['sales-tax-act-1990', '45B', 'First appeal'], ['sales-tax-act-1990', '46', 'Tribunal']] },
+      { id: 'excise', label: 'Federal excise', office: 'inland', sections: [['federal-excise-act-2005', '13', 'Registration'], ['federal-excise-act-2005', '44', 'Refund'], ['federal-excise-act-2005', '33', 'First appeal'], ['federal-excise-act-2005', '34', 'Tribunal']] },
+      { id: 'customs', label: 'Customs', office: 'customs', sections: [['customs-act-1969', '33', 'Refund'], ['customs-act-1969', '193', 'Appeal to Collector (Appeals)'], ['customs-act-1969', '194A', 'Tribunal']] },
+    ].map((x) => ({ ...x, sections: x.sections.map(([i, n, role]) => { const s = sec(i, n); return s ? { ...s, role } : null; }).filter(Boolean) }));
+    write('fbr-jurisdiction.json', JSON.stringify({ source: fo.source, read: fo.read, note: fo.note, offices: fo.offices, orderIds: fo.orderIds, topics: TOPICS }));
+    write(
+      'fbr-jurisdiction.html',
+      layout({
+        title: `FBR jurisdiction finder — ${site.name}`,
+        description: 'Which FBR office a client falls under: income tax, sales tax, federal excise and customs offices by city, with their contacts, the Board’s jurisdiction orders and the sections on registration, refunds and appeals.',
+        base: '',
+        page: 'fbr-jurisdiction',
+        body: `
+  <div class="ws-shell" id="ws">
+    <nav class="ws-side" aria-label="Workspace">
+      <a href="workspace.html">Dashboard</a><a href="contents.html">All laws</a><a href="notifications.html?reg=fbr">FBR notifications</a><a href="forms.html">Find a form</a><a href="digest.html">Weekly digest</a><a href="fbr-jurisdiction.html" aria-current="page">FBR jurisdiction</a>
+    </nav>
+    <section class="ws ws-main fbr-page" aria-label="FBR jurisdiction finder">
+      <header class="ws-head"><div><h1>FBR jurisdiction finder</h1><p class="muted">Find the office a client belongs to and where its work goes: registration, returns, refunds, appeals, customs. Offices are as printed on <a href="${e(fo.source)}" rel="noopener" target="_blank">FBR’s own contact page</a> (read ${e(fo.read)}); the orders that fix who belongs where are in <a href="notifications.html?reg=fbr&amp;q=jurisdiction">FBR notifications</a>.</p></div></header>
+      <div class="fj-ctl" role="group" aria-label="Choose">
+        <div><span class="ff-label">What do you need</span><div class="ff-types" id="fj-topic" role="group" aria-label="Subject"></div></div>
+        <div class="fj-row">
+          <label>City <select id="fj-city"><option value="">Any city</option></select></label>
+          <label>Kind of office <select id="fj-type"><option value="">All</option></select></label>
+          <label class="fj-q">Search <input id="fj-q" type="search" placeholder="office, city, email, e.g. LTO Karachi" autocomplete="off"></label>
+        </div>
+      </div>
+      <section id="fj-basis" class="fj-basis" aria-live="polite" hidden></section>
+      <p class="muted small" id="fj-count" aria-live="polite">Loading…</p>
+      <ol id="fj-list" class="fj-list"></ol>
+      <p class="small muted">Which office a taxpayer is assigned to is fixed by the Board’s jurisdiction orders (by turnover, sector, area and kind of taxpayer): the list of orders under each office is a lead taken from the order’s own reference, so read the order itself. Offices are recorded as FBR prints them, including its spellings.</p>
+    </section>
+  </div>
+  <script src="assets/fbr-jurisdiction.js" defer></script>`,
+      })
+    );
+  }
+
+  // Weekly digest (19 Dec 2026): what was notified, amended, withdrawn and added, by week (Monday to Sunday), from Notifications and the change log
+  {
+    const isoWeek = (iso) => { const d = new Date(iso + 'T00:00:00Z'); const dow = (d.getUTCDay() + 6) % 7; d.setUTCDate(d.getUTCDate() - dow); return d.toISOString().slice(0, 10); };
+    const addDays = (iso, n) => { const d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+    const fmt = (iso) => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+    const weeks = new Map();
+    const W = (iso) => { const k = isoWeek(iso); if (!weeks.has(k)) weeks.set(k, { notes: [], log: [] }); return weeks.get(k); };
+    const today = new Date().toISOString().slice(0, 10);
+    for (const r of notifRows) if (/^\d{4}-\d\d-\d\d$/.test(r.date || '') && r.date <= today && r.date >= addDays(today, -7 * 16)) W(r.date).notes.push(r);
+    for (const c of changelog) if (/^\d{4}-\d\d-\d\d$/.test(c.date || '') && c.date >= addDays(today, -7 * 16)) W(c.date).log.push(c);
+    const regName = (r) => (notifRegFull[r.reg] || notifRegs[r.reg] || r.reg || '').toString();
+    const lawLink = (id) => (byId.get(id) ? `<a href="acts/${id}/index.html">${e(byId.get(id).title)}</a>` : '');
+    const secChips = (r) => [...(r.origin || []).slice(0, 4).map((x) => ['Made under', x]), ...(r.affects || []).slice(0, 6).map((x) => ['Changes', x])].filter(([, x]) => byId.has(x.law)).map(([k, x]) => `<a class="nf-chip ${k === 'Changes' ? 'nf-a' : 'nf-o'}" href="acts/${x.law}/index.html#${x.a}" title="${k} ${e(x.l)} of ${e(byId.get(x.law).title)}">${k === 'Changes' ? 'Changes' : 'Made under'} ${e(x.l)}</a>`).join(' ');
+    const item = (r) => `<li><span class="dg-reg">${e(regName(r))}</span> <a href="${e(r.url || '#')}" rel="noopener" target="_blank">${e(r.title)}</a> <span class="muted small">${e(r.no || '')} · ${fmt(r.date)}</span>${(r.laws || []).length ? `<div class="small">${(r.laws || []).slice(0, 3).map(lawLink).filter(Boolean).join(' · ')}</div>` : ''}${secChips(r) ? `<div class="dg-chips">${secChips(r)}</div>` : ''}</li>`;
+    const group = (title, list, open) => (list.length ? `<details class="dg-group"${open ? ' open' : ''}><summary><h3>${title} <span class="count">${list.length}</span></h3></summary><ul class="dg-list">${list.slice(0, 40).map(item).join('')}</ul>${list.length > 40 ? `<p class="small muted">${list.length - 40} more: <a href="notifications.html">see Notifications</a></p>` : ''}</details>` : '');
+    const spark = (() => { const ks = [...weeks.keys()].sort(); const vs = ks.map((k) => weeks.get(k).notes.length); const m = Math.max(1, ...vs); return `<figure class="pulse-card dg-spark"><figcaption><strong>Notifications per week</strong> <span class="muted small">last 16 weeks</span></figcaption><svg viewBox="0 0 ${ks.length * 18 + 4} 76" class="pulse-bars" role="img" aria-label="Notifications per week: ${vs.join(', ')}">${vs.map((v, i) => { const h = Math.max(2, Math.round((v / m) * 64)); return `<rect x="${i * 18 + 2}" y="${70 - h}" width="13" height="${h}" rx="3"><title>Week of ${ks[i]}: ${v}</title></rect>`; }).join('')}</svg></figure>`; })();
+    const body = [...weeks.entries()].sort((a, b) => b[0].localeCompare(a[0])).map(([wk, w]) => {
+      const isWd = (r) => (r.tags || []).includes('Withdrawal');
+      const isAm = (r) => (r.tags || []).includes('Amendment') && !isWd(r);
+      const isLaw = (r) => /\b(rules?|regulations?|act|ordinance|code|order|policy|framework)\b/i.test(r.title) && !isAm(r) && !isWd(r) && !(r.tags || []).includes('Jurisdiction');
+      const wd = w.notes.filter(isWd), am = w.notes.filter(isAm), nw = w.notes.filter(isLaw);
+      const rest = w.notes.filter((r) => !isWd(r) && !isAm(r) && !isLaw(r));
+      const by = {}; for (const r of w.notes) by[regName(r)] = (by[regName(r)] || 0) + 1;
+      const lib = w.log.map((c) => `<li><span class="badge">${e(c.kind)}</span> ${c.act ? `<a href="acts/${e(c.act)}/index.html">${e(c.text)}</a>` : e(c.text)}</li>`).join('');
+      return `<section class="dg-week" id="w-${wk}"><h2>Week of ${fmt(wk)} to ${fmt(addDays(wk, 6))}</h2>
+        <p class="dg-sum"><strong>${w.notes.length}</strong> notifications${w.log.length ? `, <strong>${w.log.length}</strong> library updates` : ''}${wd.length ? `, <strong>${wd.length}</strong> withdrawn or repealed` : ''}${am.length ? `, <strong>${am.length}</strong> amending` : ''}. ${Object.entries(by).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k, v]) => `${e(k)} ${v}`).join(' · ')}</p>
+        ${lib ? `<details class="dg-group" open><summary><h3>Added or updated in the library <span class="count">${w.log.length}</span></h3></summary><ul class="dg-list">${lib}</ul></details>` : ''}
+        ${group('Withdrawn, rescinded or repealed', wd, true)}${group('Amended', am, true)}${group('New rules, regulations, orders and codes', nw, false)}${group('Other notifications', rest, false)}</section>`;
+    }).join('');
+    write('digest.html', layout({
+      title: `Weekly digest — ${site.name}`,
+      description: 'A bird’s-eye view of the week: what was notified, amended, withdrawn or repealed, and what was added to the library.',
+      base: '',
+      page: 'digest',
+      body: `
+  <div class="ws-shell" id="ws"><nav class="ws-side" aria-label="Workspace"><a href="workspace.html">Dashboard</a><a href="contents.html">All laws</a><a href="notifications.html">Notifications</a><a href="digest.html" aria-current="page">Weekly digest</a><a href="fbr-jurisdiction.html">FBR jurisdiction</a><a href="inspector.html">Inspector</a></nav>
+  <section class="ws ws-main digest-page" aria-label="Weekly digest"><header class="ws-head"><div><h1>Weekly digest</h1><p class="muted">The last 16 weeks, newest first. Each week lists what regulators notified (from their own websites, read daily), what was amended or withdrawn, and what was added to this library. Laws, rules and regulations are checked against regulators’ websites weekly. Titles and numbers are as the regulator prints them; the section links are leads read from the notification’s wording.</p></div></header>${spark}${body || '<p>Nothing in this period.</p>'}</section></div>`,
+    }));
   }
 
   // ---------- Inspector: the life of every instrument (made → amended → repealed), from data/lifecycle.json ----------
@@ -1353,6 +1505,8 @@ ${body}
       <a href="contents.html">All laws</a>
       <a href="notices.html">Notices</a>
       <a href="forms.html">Find a form</a>
+      <a href="digest.html">Weekly digest</a>
+      <a href="fbr-jurisdiction.html">FBR jurisdiction</a>
       <a href="inspector.html" aria-current="page">Inspector</a>
       <a href="workspace.html#changes">What changed</a>
     </nav>

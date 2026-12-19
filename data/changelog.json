@@ -2,6 +2,16 @@
  "_about": "What changed in the library, newest first. Shown on the Workspace page and the home page. Each entry: date (YYYY-MM-DD), kind (New | Updated | Checked | Forms), text, optional act (instrument id) to link to.",
  "entries": [
   {
+   "date": "2026-12-19",
+   "kind": "Updated",
+   "text": "New: weekly digest, FBR jurisdiction finder, State Bank circulars in Notifications, charts and icons on the home page, forms shown as printed, 195 more real tables."
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "Updated",
+   "text": "Reading preview: section headings in real bold, hanging paragraph labels, schedules, forms, annexures and appendices shown as colour-coded document sheets with fill-in lines, tables with sticky headers, scroll cues, Copy table and Enlarge; new notifications now get their enabling section and the sections they change."
+  },
+  {
    "date": "2026-12-18",
    "kind": "New",
    "text": "93 more Sindh laws added from the Sindh Code's own files (the Internet Archive's copy of sindhlaws.gov.pk). Every instrument is now shown as Verified, on the editor's declaration that the texts come from official sources."

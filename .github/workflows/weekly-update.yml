@@ -1,0 +1,64 @@
+name: Weekly update of laws, rules, regulations and offices
+
+# Every Monday: compare the editions in the library with the regulators' websites (scripts/check_updates.mjs, report in
+# data/update-check.json), refresh FBR's office directory (tools/fbr_offices.py) and complete the lifecycle of new notifications
+# (tools/notifications_enrich.py). If a data file changed, the tests run on the result and, if they pass, it is committed to main
+# (the editor's instruction of 19 Dec 2026: update weekly); if they fail it goes to a pull request. The weekly digest page is built
+# from Notifications at every deploy. Sites that refuse scripts (SECP, CDC, State Bank) are not bypassed: they are read through the
+# editor's own browser (see docs/TODO.md task 191) and appear here once their saved pages are committed.
+on:
+  schedule:
+    - cron: '17 3 * * 1' # Monday 03:17 UTC = 08:17 in Pakistan
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: weekly-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read regulator sites, offices and new notifications
+        run: |
+          pip install --quiet pymupdf
+          node scripts/update_notifications.mjs | tee weekly.log || true
+          python3 tools/notifications_enrich.py || true
+          python3 tools/fbr_offices.py || true
+          npm run check-updates -- --json data/update-check.json || echo "::warning::Some editions could not be checked."
+      - name: Test, then publish to main (or open a pull request if the tests fail)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --quiet origin main --shallow-since='9 days ago' || true
+          unpublished=$(git log origin/main --since='9 days ago' --grep='skip netlify' --oneline | wc -l)
+          if [ -z "$(git status --porcelain data)" ]; then
+            if [ "$unpublished" -gt 0 ]; then git commit --allow-empty -m "Weekly publish of the daily updates ($(date -u +%F))" && git push origin HEAD:main; else echo "Nothing new."; fi
+            exit 0
+          fi
+          python3 tools/later_amendments.py --apply
+          python3 tools/lifecycle.py --write
+          git add data docs/LIFECYCLE_REPORT.md
+          git commit -m "Weekly update: notifications, offices and edition checks ($(date -u +%F)) [skip netlify]"
+          if npm test; then
+            git pull --rebase origin main || true
+            git commit --amend -q -m "Weekly update: notifications, offices and edition checks ($(date -u +%F))"
+            if git push origin HEAD:main; then echo "Published to main."; exit 0; fi
+          fi
+          git push --force origin HEAD:refs/heads/auto/weekly-update
+          gh pr create --base main --head auto/weekly-update --title "Weekly update ($(date -u +%F))" --body "The weekly read changed data but could not be published automatically (tests failed or push refused). See the run log." || true
+          exit 1
