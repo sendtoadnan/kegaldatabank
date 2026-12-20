@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-20",
  "feeds": [
   {
    "id": "fmu-circulars",
@@ -51,9 +51,10 @@
    "reg": "epza",
    "name": "EPZA SROs",
    "url": "https://epza.gov.pk/sros/",
-   "ok": true,
-   "listed": 7,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "no documents found on the page (page changed or blocked?)"
   },
   {
    "id": "psx-legal",
@@ -61,7 +62,7 @@
    "name": "PSX legal framework",
    "url": "https://www.psx.com.pk/psx/regulations/legal-framework",
    "ok": true,
-   "listed": 206,
+   "listed": 205,
    "added": 0
   },
   {
@@ -79,8 +80,10 @@
    "name": "OGRA rules",
    "url": "https://www.ogra.org.pk/oil-9",
    "ok": true,
-   "listed": 7,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "runs on the editor's Mac (the site refuses GitHub's servers)"
   },
   {
    "id": "ogra-regulations",
@@ -88,8 +91,10 @@
    "name": "OGRA regulations",
    "url": "https://www.ogra.org.pk/regulations-2",
    "ok": true,
-   "listed": 12,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "runs on the editor's Mac (the site refuses GitHub's servers)"
   },
   {
    "id": "ogra-fee-charges",
@@ -97,8 +102,10 @@
    "name": "OGRA fee and charges rules",
    "url": "https://ogra.org.pk/fee-and-charges",
    "ok": true,
-   "listed": 1,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "runs on the editor's Mac (the site refuses GitHub's servers)"
   },
   {
    "id": "pta-regulations",
@@ -106,8 +113,10 @@
    "name": "PTA regulations",
    "url": "https://www.pta.gov.pk/category/regulations-1674158059-2023-05-30",
    "ok": true,
-   "listed": 160,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "runs on the editor's Mac (the site refuses GitHub's servers)"
   },
   {
    "id": "pta-acts",
@@ -115,8 +124,10 @@
    "name": "PTA Acts and rules",
    "url": "https://www.pta.gov.pk/category/act-1397047816-2023-05-30",
    "ok": true,
-   "listed": 35,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "runs on the editor's Mac (the site refuses GitHub's servers)"
   },
   {
    "id": "pta-notifications",
@@ -124,8 +135,10 @@
    "name": "PTA notifications and regulations",
    "url": "https://pta.gov.pk/category/notifications-and-regulations-1",
    "ok": true,
-   "listed": 1,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "runs on the editor's Mac (the site refuses GitHub's servers)"
   },
   {
    "id": "fbr-sros",
@@ -196,8 +209,10 @@
    "name": "SECP notifications (saved from the editor's browser)",
    "url": "https://www.secp.gov.pk/laws/notifications/",
    "ok": true,
-   "listed": 6,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "needs a page saved from the editor's browser"
   },
   {
    "id": "secp-circulars",
@@ -205,8 +220,10 @@
    "name": "SECP circulars (saved from the editor's browser)",
    "url": "https://www.secp.gov.pk/laws/circulars/",
    "ok": true,
-   "listed": 6,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "needs a page saved from the editor's browser"
   },
   {
    "id": "secp-directives",
@@ -214,8 +231,10 @@
    "name": "SECP directives (saved from the editor's browser)",
    "url": "https://www.secp.gov.pk/laws/directives/",
    "ok": true,
-   "listed": 4,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "needs a page saved from the editor's browser"
   },
   {
    "id": "cdc-notices",
@@ -223,62 +242,70 @@
    "name": "CDC notices (saved from the editor's browser)",
    "url": "https://www.cdcpakistan.com/",
    "ok": true,
-   "listed": 40,
-   "added": 0
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "needs a page saved from the editor's browser"
   },
   {
    "id": "aob-circulars",
    "reg": "aob",
    "name": "Audit Oversight Board circulars",
    "url": "https://aob.gov.pk/category/circulars-and-notifications/feed/",
-   "ok": true,
-   "listed": 10,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "aob-directives",
    "reg": "aob",
    "name": "Audit Oversight Board directives",
    "url": "https://aob.gov.pk/category/directives/feed/",
-   "ok": true,
-   "listed": 5,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "aob-regulations",
    "reg": "aob",
    "name": "Audit Oversight Board regulations and S.R.O.s",
    "url": "https://aob.gov.pk/category/regulations/feed/",
-   "ok": true,
-   "listed": 4,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "aob-orders",
    "reg": "aob",
    "name": "Audit Oversight Board orders",
    "url": "https://aob.gov.pk/category/orders/orders-by-aob/feed/",
-   "ok": true,
-   "listed": 10,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "aob-pic",
    "reg": "aob",
    "name": "Public interest company notifications",
    "url": "https://aob.gov.pk/category/public-interest-companies/feed/",
-   "ok": true,
-   "listed": 1,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "icap-regulations",
    "reg": "icap",
    "name": "ICAP regulations and directives (AML supervision, quality assurance)",
    "url": "https://icap.org.pk/regulations/aml-supervision/",
-   "ok": true,
-   "listed": 2,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "no documents found on the page (page changed or blocked?)"
   },
   {
    "id": "icmap-laws",
@@ -295,8 +322,10 @@
    "name": "State Bank circulars (read through the editor's Chrome)",
    "url": "https://www.sbp.org.pk/circulars",
    "ok": true,
-   "listed": 30,
-   "added": 30
+   "listed": 0,
+   "added": 0,
+   "skipped": true,
+   "note": "needs a page saved from the editor's browser"
   }
  ]
 }
