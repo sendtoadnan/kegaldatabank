@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-14",
+ "checkedAt": "2026-12-21",
  "results": [
   {
    "id": "income-tax-ordinance-2001",
@@ -896,7 +896,7 @@
    "page": "https://www.cc.gov.pk/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -908,7 +908,7 @@
    "page": "https://cc.gov.pk/home/regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -920,7 +920,7 @@
    "page": "https://www.cc.gov.pk/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -932,7 +932,7 @@
    "page": "https://cc.gov.pk/home/regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -944,7 +944,7 @@
    "page": "https://www.cc.gov.pk/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -956,7 +956,7 @@
    "page": "https://www.cc.gov.pk/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -968,7 +968,7 @@
    "page": "https://www.cc.gov.pk/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -980,7 +980,7 @@
    "page": "https://cc.gov.pk/home/regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -992,7 +992,7 @@
    "page": "https://www.cc.gov.pk/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1130,7 +1130,7 @@
    "page": "https://www.sbp.org.pk/about/act.asp",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1140,13 +1140,8 @@
    "edition": null,
    "editionLabel": "Edition date not stated on the State Bank's copy",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "newer",
-   "note": "No dated editions to compare: check the page by hand.",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file has changed since we saved it",
-    "url": "https://www.sbp.org.pk/assets/document/BankingCompaniesOrdinance-1962.pdf"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "sbp-banking-services-corporation-ordinance-2001",
@@ -1156,7 +1151,7 @@
    "page": "https://www.sbp.org.pk/about/act.asp",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1175,11 +1170,8 @@
    "edition": "2016-07-29",
    "editionLabel": "As amended up to 29 July 2016",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "current",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file is identical to ours"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "payment-systems-and-electronic-fund-transfers-act-2007",
@@ -1187,11 +1179,8 @@
    "edition": "2007-01-01",
    "editionLabel": "Edition date not stated on the State Bank's copy",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "current",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file is identical to ours"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "microfinance-institutions-ordinance-2001",
@@ -1199,11 +1188,8 @@
    "edition": "2007-07-01",
    "editionLabel": "As amended up to 1 July 2007",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "current",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file is identical to ours"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "electronic-transactions-ordinance-2002",
@@ -1211,11 +1197,8 @@
    "edition": "2002-01-01",
    "editionLabel": "Edition date not stated on the State Bank's copy",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "current",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file is identical to ours"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "negotiable-instruments-act-1881",
@@ -1223,11 +1206,8 @@
    "edition": "1881-12-09",
    "editionLabel": "Edition date not stated on the State Bank's copy",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "current",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file is identical to ours"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "pakistan-coinage-act-1906",
@@ -1235,11 +1215,8 @@
    "edition": "1906-03-02",
    "editionLabel": "Edition date not stated on the State Bank's copy",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "current",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file is identical to ours"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "banks-nationalization-act-1974",
@@ -1247,11 +1224,8 @@
    "edition": "1974-03-07",
    "editionLabel": "Edition date not stated on the State Bank's copy",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "current",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file is identical to ours"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "protection-of-economic-reforms-act-1992",
@@ -1261,7 +1235,7 @@
    "page": "https://www.sbp.org.pk/about/act.asp",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1271,11 +1245,8 @@
    "edition": "2010-03-26",
    "editionLabel": "As modified on 26 March 2010",
    "page": "https://www.sbp.org.pk/about/act.asp",
-   "status": "current",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file is identical to ours"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "clearing-houses-licensing-operations-regulations-2016",
@@ -1330,7 +1301,7 @@
    "page": "https://www.sbp.org.pk/laws-regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1342,7 +1313,7 @@
    "page": "https://www.sbp.org.pk/laws-regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1354,7 +1325,7 @@
    "page": "https://www.sbp.org.pk/laws-regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1366,7 +1337,7 @@
    "page": "https://www.sbp.org.pk/laws-regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1378,7 +1349,7 @@
    "page": "https://www.sbp.org.pk/laws-regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1390,7 +1361,7 @@
    "page": "https://www.sbp.org.pk/laws-regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1409,11 +1380,8 @@
    "edition": null,
    "editionLabel": "Edition date not stated (listed by the State Bank under 2016)",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "current",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file is identical to ours"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "credit-bureau-regulations-2016",
@@ -1430,11 +1398,8 @@
    "edition": "2016-04-08",
    "editionLabel": "As listed by the State Bank (8 Apr 2016)",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "current",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file is identical to ours"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "regulatory-framework-exchange-companies",
@@ -1444,7 +1409,7 @@
    "page": "https://www.sbp.org.pk/laws-regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1454,11 +1419,8 @@
    "edition": null,
    "editionLabel": "As on the State Bank's page",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "current",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file is identical to ours"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "lender-of-last-resort-regulations",
@@ -1466,11 +1428,8 @@
    "edition": null,
    "editionLabel": "As on the State Bank's page",
    "page": "https://www.sbp.org.pk/laws-regulations",
-   "status": "current",
-   "latest": {
-    "date": "2026-12-14",
-    "title": "The regulator's file is identical to ours"
-   }
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
   },
   {
    "id": "sbp-aml-cft-cpf-regulations-2022",
@@ -1975,7 +1934,7 @@
    "page": "https://www.fmu.gov.pk/laws/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1987,7 +1946,7 @@
    "page": "https://www.fmu.gov.pk/laws/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -1999,7 +1958,7 @@
    "page": "https://www.fmu.gov.pk/laws/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2011,7 +1970,7 @@
    "page": "https://www.fmu.gov.pk/laws/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2023,7 +1982,7 @@
    "page": "https://www.fmu.gov.pk/laws/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2035,7 +1994,7 @@
    "page": "https://cc.gov.pk/home/regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2047,7 +2006,7 @@
    "page": "https://cc.gov.pk/home/regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2059,7 +2018,7 @@
    "page": "https://cc.gov.pk/home/regulations",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2071,7 +2030,7 @@
    "page": "https://www.psx.com.pk/psx/regulations/legal-framework",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2092,7 +2051,7 @@
    "page": "https://epza.gov.pk/epza-ordinance/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2104,7 +2063,7 @@
    "page": "https://epza.gov.pk/epza-rules/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2116,7 +2075,7 @@
    "page": "https://epza.gov.pk/custom-epz-rules/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2128,7 +2087,7 @@
    "page": "https://epza.gov.pk/private-and-public-participated-epzs/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2140,7 +2099,7 @@
    "page": "https://epza.gov.pk/sros/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2152,7 +2111,7 @@
    "page": "https://epza.gov.pk/building-by-laws/",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2164,7 +2123,7 @@
    "page": "https://www.fbr.gov.pk/act-rules-ordinances/131226",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2176,7 +2135,7 @@
    "page": "https://www.fbr.gov.pk/act-rules-ordinances/131226",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2188,7 +2147,7 @@
    "page": "https://www.fbr.gov.pk/act-rules-ordinances/131226",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2200,7 +2159,7 @@
    "page": "https://www.fbr.gov.pk/act-rules-ordinances/131226",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2212,7 +2171,7 @@
    "page": "https://www.fbr.gov.pk/act-rules-ordinances/131226",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2278,7 +2237,7 @@
    "page": "https://www.fbr.gov.pk/act-rules-ordinances/131226",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2290,7 +2249,7 @@
    "page": "https://www.fbr.gov.pk/act-rules-ordinances/131226",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2311,7 +2270,7 @@
    "page": "https://www.fbr.gov.pk/act-rules-ordinances/131226",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -2341,7 +2300,7 @@
    "page": "https://www.fbr.gov.pk",
    "status": "current",
    "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "title": "The regulator's file is identical to ours"
    }
   },
@@ -33774,6 +33733,915 @@
    "edition": "1972-12-08",
    "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 13 Dec 2026)",
    "page": "https://www.pas.gov.pk/acts",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "aob-conduct-of-business-regulations-2017",
+   "title": "Audit Oversight Board (Conduct of Business) Regulations, 2017",
+   "edition": "2017-05-11",
+   "editionLabel": "As published by the Audit Oversight Board (downloaded 17 Dec 2026)",
+   "page": "https://aob.gov.pk/regulations/",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "aob-operations-regulations-2018",
+   "title": "Audit Oversight Board (Operations) Regulations, 2018",
+   "edition": "2026-08-07",
+   "editionLabel": "The Board's consolidated text, amended up to S.R.O. 1417(I)/2026 of 7 August 2026 (downloaded 17 Dec 2026)",
+   "page": "https://aob.gov.pk/regulations/",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "aob-financial-and-investment-regulations-2017",
+   "title": "Audit Oversight Board (Financial and Investment) Regulations, 2017",
+   "edition": null,
+   "editionLabel": "As published by the Audit Oversight Board (downloaded 17 Dec 2026)",
+   "page": "https://aob.gov.pk/regulations/",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "icap-aml-cft-regulations-chartered-accountants-reporting-firms",
+   "title": "Anti-Money Laundering and Combating Financing of Terrorism Regulations for Chartered Accountants Reporting Firms",
+   "edition": "2020-12-31",
+   "editionLabel": "As amended up to December 2020, as published by ICAP (downloaded 17 Dec 2026)",
+   "page": "https://aob.gov.pk/regulations/",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "icmap-aml-cft-regulations-cost-and-management-accountants-reporting-firms",
+   "title": "Anti-Money Laundering and Combating Financing of Terrorism Regulations for Cost and Management Accountants Reporting Firms",
+   "edition": "2020-09-30",
+   "editionLabel": "September 2020, as published by ICMAP (downloaded 17 Dec 2026)",
+   "page": "https://aob.gov.pk/regulations/",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "icap-directive-4-27-udin-2024",
+   "title": "ICAP Directive 4.27 (Revised 2024): Unique Document Identification Number (UDIN)",
+   "edition": "2020-12-31",
+   "editionLabel": "As published by ICAP (Revised 2024, downloaded 18 Dec 2026)",
+   "page": "https://icap.org.pk/regulations/quality-assurance/qcr-framework/",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "icap-qcr-framework-2024",
+   "title": "Quality Control Review (QCR) Framework 2024",
+   "edition": "2020-12-31",
+   "editionLabel": "As published by ICAP (2024, downloaded 18 Dec 2026)",
+   "page": "https://icap.org.pk/regulations/quality-assurance/qcr-framework/",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "icap-code-of-ethics-2019",
+   "title": "Code of Ethics for Chartered Accountants (Revised 2019)",
+   "edition": "2020-12-31",
+   "editionLabel": "As published by ICAP (Revised 2019, downloaded 18 Dec 2026)",
+   "page": "https://icap.org.pk/regulations/quality-assurance/qcr-framework/",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-wild-life-protection-second-amendment-act-1972-000779",
+   "title": "The Sindh Wild Life Protection (Second Amendment) Act,1972",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000779.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-west-pakistan-goats-restriction-sind-repeal-act-1972-000642",
+   "title": "The West Pakistan Goats (Restriction)(Sind Repeal) Act, 1972",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000642.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sind-small-industries-and-handicrafts-development-corporation-act-1972-000650",
+   "title": "The Sind Small Industries And Handicrafts Development Corporation Act, 1972",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000650.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sind-board-of-intermediate-and-secondary-education-amendment-act-1972-000651",
+   "title": "The Sind Board Of Intermediate And Secondary Education (Amendment) Act, 1972",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000651.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sind-urban-immovable-property-tax-amendment-act-1976-000542",
+   "title": "The Sind Urban Immovable Property Tax (Amendment) Act, 1976",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000542.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sind-regional-plan-organization-amendment-act-1986-000414",
+   "title": "The Sind Regional Plan Organization (Amendment) Act, 1986",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000414.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-parliamentary-secretaries-salaries-allowances-and-privileges-amendment-act-1996-000125",
+   "title": "The Sindh Parliamentary Secretaries (Salaries, Allowances And Privileges) (Amendment) Act, 1996",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000125.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-nazeer-hussain-university-act-2003-000101",
+   "title": "The Nazeer Hussain University Act, 2003",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000101.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-prohibition-of-taking-minerals-including-reti-sand-bajri-from-any-land-act-2003-000103",
+   "title": "The Sindh (Prohibition Of Taking Minerals Including Reti (Sand) Bajri From Any Land) Act, 2003",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000103.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-boards-of-intermediate-and-secondary-education-act-2005-000051",
+   "title": "The Sindh Boards Of Intermediate And Secondary Education Act,2005",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000051.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-finance-act-2005-000048",
+   "title": "The Sindh Finance Act, 2005",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000048.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-civil-servants-act-2004-000054",
+   "title": "The Sindh Civil Servants Act,2004",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000054.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-national-university-of-management-computer-science-and-technology-act-2005-000784",
+   "title": "The National University Of Management Computer Science And Technology Act, 2005",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000784.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-finance-act-2008-000025",
+   "title": "The Sindh Finance Act, 2008",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000025.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-land-revenue-amendment-act-2008-000026",
+   "title": "The Sindh Land Revenue (Amendment) Act, 2008",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000026.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-gorakh-hills-development-authority-act-2008-000028",
+   "title": "The Gorakh Hills Development Authority Act, 2008",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000028.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-shaheed-mohtarma-benazir-bhutto-medical-university-larkana-act-2008-000029",
+   "title": "The Shaheed Mohtarma Benazir Bhutto Medical University Larkana Act, 2008",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000029.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-goth-abad-amendment-act-2008-000030",
+   "title": "The Sindh Goth-Abad (Amendment) Act, 2008",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000030.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-wildlife-protection-amendment-act-2008-000032",
+   "title": "The Sindh Wildlife Protection (Amendment) Act, 2008",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000032.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-finance-amendment-act-2009-000033",
+   "title": "The Sindh Finance (Amendment) Act, 2009",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000033.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-finance-act-2009-000036",
+   "title": "The Sindh Finance Act, 2009",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000036.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-larkana-development-authority-revival-and-amending-act-2009-000770",
+   "title": "The Larkana Development Authority(Revival And Amending) Act, 2009",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000770.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-cancellation-of-bogus-entries-in-the-record-of-rights-of-government-land-act-2009-000769",
+   "title": "The Cancellation Of Bogus Entries(In The Record Of Rights)Of Government Land Act, 2009",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000769.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-agricultural-produce-markets-amendment-act-2010-000042",
+   "title": "The Agricultural Produce Markets (Amendment) Act, 2010",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000042.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-fisheries-amendment-act-2011-000772",
+   "title": "The Sindh Fisheries(Amendment) Act,2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000772.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-public-property-removal-of-encrochment-amendment-act-2011-000776",
+   "title": "The Sindh Public Property(Removal Of Encrochment) (Amendment) Act,2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000776.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-public-private-partnership-act-2011-000057",
+   "title": "The Sindh Public Private Partnership Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000057.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-child-protection-authority-act-2011-000062",
+   "title": "The Sindh Child Protection Authority Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000062.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-civil-servants-act-2011-000065",
+   "title": "The Sindh Civil Servants Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000065.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-financial-management-and-accountability-act-2011-000066",
+   "title": "The Sindh Financial Management And Accountability Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000066.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-thar-coal-and-energy-board-act-2011-000068",
+   "title": "The Thar Coal And Energy Board Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000068.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-zulfikarabad-development-authority-amendment-act-2011-000069",
+   "title": "The Zulfikarabad Development Authority (Amendment) Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000069.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-repeal-of-the-police-order-2002-and-revival-of-the-police-act-1861-act-2011-000070",
+   "title": "The Sindh (Repeal Of The Police Order, 2002 And Revival Of The Police Act, 1861) Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000070.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-land-revenue-amendment-act-2011-000071",
+   "title": "The Sindh Land Revenue (Amendment) Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000071.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-repeal-of-the-sindh-local-government-ordinance-2001-act-2011-000072",
+   "title": "The Sindh (Repeal Of The Sindh Local Government Ordinance, 2001) Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000072.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-boards-of-intermediate-and-secondary-education-amendment-act-2011-000073",
+   "title": "The Sindh Boards Of Intermediate And Secondary Education (Amendment) Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000073.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-government-servants-benevolent-fund-amendment-act-2011-000074",
+   "title": "The Sindh Government Servants Benevolent Fund (Amendment) Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000074.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-seed-corporation-amendment-act-2011-000075",
+   "title": "The Sindh Seed Corporation (Amendment) Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000075.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-repeal-of-the-sindh-peoples-local-governement-act-2012-and-revival-of-the-sindh-000207",
+   "title": "The Sindh(Repeal Of The Sindh Peoples Local Governement Act,2012 And Revival Of The Sindh Local Government Ordinance,1979)Act,2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000207.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-public-procurement-amendment-act-2013-000707",
+   "title": "The Sindh Public Procurement(Amendment) Act,2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000707.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-hyderabad-institute-of-arts-science-and-technology-act-2013-000737",
+   "title": "The Hyderabad Institute Of Arts, Science And Technology Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000737.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-revenue-board-amendment-act-2013-000210",
+   "title": "The Sindh Revenue Board(Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000210.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-shaheed-zulfiqar-ali-bhutto-university-of-law-karachi-act-2012-000662",
+   "title": "The Shaheed Zulfiqar Ali Bhutto University Of Law, Karachi Act,2012",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000662.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-right-of-children-to-free-and-compulsory-education-act-2013-000213",
+   "title": "The Sindh Right Of Children To Free And Compulsory Education Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000213.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-education-city-act-2013-000663",
+   "title": "The Education City Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000663.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-protection-and-promotion-of-breast-feeding-and-child-natrition-act-2013-000751",
+   "title": "The Sindh Protection And Promotion Of Breast-Feeding And Child Natrition Act,2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000751.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-shaheed-benazir-bhutto-city-university-act-2013-000664",
+   "title": "The Shaheed Benazir Bhutto City University Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000664.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-laws-second-amendment-act-2013-000708",
+   "title": "The Sindh Laws(Second Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000708.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-jinnah-sindh-medical-university-act-2013-000665",
+   "title": "The Jinnah Sindh Medical University Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000665.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-institute-of-ophthalmology-and-visual-sciences-act-2013-000724",
+   "title": "The Sindh Institute Of Ophthalmology And Visual Sciences Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000724.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-industrial-relations-act-2013-000723",
+   "title": "The Sindh Industrial Relations Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000723.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-ministers-salary-allowances-and-privileges-amendment-act-2013-000711",
+   "title": "The Ministers (Salary Allowances And Privileges (Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000711.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-special-assistants-appointment-powers-functions-salaries-allowances-and-privileges-ame-000716",
+   "title": "The Special Assistants Appointment Powers, Functions, Salaries, Allowances And Privileges (Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000716.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-provincial-assembly-members-privileges-amendment-act-2013-000216",
+   "title": "The Sindh Provincial Assembly (Members) Privileges (Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000216.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-assembly-members-salaries-and-allowances-amendment-act-2013-000720",
+   "title": "The Sindh Assembly Members (Salaries And Allowances (Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000720.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-compulsory-iodization-of-salt-act-2013-000712",
+   "title": "The Sindh Compulsory Iodization Of Salt Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000712.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-ministers-salaries-allownces-and-privileges-amendment-act-2013-000217",
+   "title": "The Sindh Ministers (Salaries, Allownces And Privileges) (Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000217.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-speaker-s-and-deputy-speaker-s-salaries-allownces-and-privileges-amendment-act-2-000671",
+   "title": "The Sindh Speaker's And Deputy Speaker's (Salaries, Allownces And Privileges) (Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000671.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-protection-of-communal-properties-of-minorities-act-2013-000714",
+   "title": "The Sindh Protection Of Communal Properties Of Minorities Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000714.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-local-government-act-2013-000741",
+   "title": "The Sindh Local Government Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000741.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-universities-laws-amendment-act-2013-000740",
+   "title": "The Sindh Universities Laws (Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000740.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-high-density-development-board-amendment-act-2013-000713",
+   "title": "The Sindh High Density Development Board ( Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000713.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-local-govt-amendment-act-2013-000739",
+   "title": "The Sindh Local Govt ( Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000739.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-martial-law-regulation-no-118-sind-amendment-act-1972-000644",
+   "title": "Martial Law Regulation No.118 (Sind Amendment) Act, 1972",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000644.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-finance-act-2003-000102",
+   "title": "The Sindh Finance Act, 2003",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000102.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-regularization-of-doctors-appointed-on-contract-basis-act-2003-000104",
+   "title": "The Sindh Regularization Of Doctors Appointed On Contract Basis Act, 2003",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000104.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-private-universities-and-educational-institute-act-2004-000052",
+   "title": "The Private Universities And Educational Institute Act,2004",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000052.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-essential-commodities-price-control-act-2008-000027",
+   "title": "The Sindh Essential Commodities Price Control Act,2008",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000027.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-public-procurement-act-2009-000034",
+   "title": "The Sindh Public Procurement Act, 2009",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000034.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-institute-of-medical-sciences-karachi-act-2009-000043",
+   "title": "The Sindh Institute Of Medical Sciences, Karachi Act, 2009",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000043.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sugar-factories-control-sindh-amendment-act-2009-000038",
+   "title": "The Sugar Factories Control (Sindh Amendment) Act, 2009",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000038.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-colonization-of-government-lands-amendment-act-2011-000783",
+   "title": "The Colonization Of Government Lands (Amendment) Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000783.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-regulation-and-control-of-disposable-syringes-act-2011-000778",
+   "title": "The Sindh Regulation And Control Of Disposable Syringes Act,2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000778.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-benazir-bhutto-shaheed-university-at-lyari-karachi-amendment-act-2011-000768",
+   "title": "The Benazir Bhutto Shaheed University At Lyari Karachi(Amendment) Act,2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000768.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-zakat-and-ushr-act-2011-000058",
+   "title": "The Sindh Zakat And Ushr Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000058.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-shahdadpur-institute-of-medical-sciences-act-2011-000059",
+   "title": "The Shahdadpur Institute Of Medical Sciences Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000059.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-protection-of-human-rights-act-2011-000775",
+   "title": "The Sindh Protection Of Human Rights Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000775.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-travel-agencies-act-2011-000063",
+   "title": "The Sindh Travel Agencies Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000063.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-tourist-guides-act-2011-000067",
+   "title": "The Sindh Tourist Guides Act, 2011",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000067.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-arms-act-2013-000208",
+   "title": "The Sindh Arms Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000208.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-qalandar-shahbaz-university-of-modern-science-act-2013-000211",
+   "title": "The Qalandar Shahbaz University Of Modern Science Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000211.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-shaheed-benazir-bhutto-dewan-university-act-2013-000219",
+   "title": "The Shaheed Benazir Bhutto Dewan University Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000219.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-transplantation-of-human-organs-and-tissues-act-2013-000726",
+   "title": "The Sindh Transplantation Of Human Organs And Tissues Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000726.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-higher-education-commission-act-2013-000721",
+   "title": "The Sindh Higher Education Commission Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000721.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-dawood-university-of-engineering-and-technology-act-2013-000212",
+   "title": "The Dawood University Of Engineering And Technology Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000212.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-laws-amendment-act-2013-000760",
+   "title": "The Sindh Laws (Amendment) Act,2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000760.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-jacobabad-institute-of-medical-sciences-act-2013-000719",
+   "title": "The Jacobabad Institute Of Medical Sciences Act 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000719.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-civil-servants-second-amendment-act-2013-000214",
+   "title": "The Sindh Civil Servants(Second Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000214.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-regularization-of-adhoc-and-contract-employees-act-2013-000215",
+   "title": "The Sindh (Regularization Of Adhoc And Contract Employees) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000215.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-coal-act-2013-000667",
+   "title": "The Sindh Coal Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000667.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-speakers-and-deputy-speakers-and-salary-allowance-and-privileges-amendment-act-2-000715",
+   "title": "The Sindh Speakers And Deputy Speakers And Salary Allowance And Privileges (Amendment) Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000715.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-benazir-bhutto-shaheed-human-resource-research-and-development-board-act-2013-000669",
+   "title": "The Benazir Bhutto Shaheed Human Resource Research And Development Board Act, 2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000669.pdf",
+   "status": "manual",
+   "note": "No dated editions to compare: check the page by hand."
+  },
+  {
+   "id": "sindh-the-sindh-finance-act-2013-000761",
+   "title": "The Sindh Finance Act,2013",
+   "edition": null,
+   "editionLabel": "As published by Sindh Code (sindhlaws.gov.pk), copy held by the Internet Archive (downloaded 18 Dec 2026)",
+   "page": "http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/PUB-13-000761.pdf",
    "status": "manual",
    "note": "No dated editions to compare: check the page by hand."
   }
