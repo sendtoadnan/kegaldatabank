@@ -1,50 +1,55 @@
 {
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "feeds": [
   {
    "id": "fmu-circulars",
    "reg": "fmu",
    "name": "FMU circulars",
    "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-circulars/",
-   "ok": true,
-   "listed": 61,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "fmu-notifications",
    "reg": "fmu",
    "name": "FMU gazette notifications",
    "url": "https://www.fmu.gov.pk/circulars-notifications/fmu-notifications/",
-   "ok": true,
-   "listed": 22,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "fmu-guidelines",
    "reg": "fmu",
    "name": "FMU regulations and guidelines",
    "url": "https://www.fmu.gov.pk/fmu-regulations-guidelines/",
-   "ok": true,
-   "listed": 16,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "fmu-other-guidelines",
    "reg": "fmu",
    "name": "FMU other regulations and guidelines",
    "url": "https://www.fmu.gov.pk/circulars-notifications/other-guidelines-regulations/",
-   "ok": true,
-   "listed": 12,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "fmu-other-circulars",
    "reg": "fmu",
    "name": "FMU other agencies' circulars and notifications",
    "url": "https://www.fmu.gov.pk/other-circulars-notifications/",
-   "ok": true,
-   "listed": 14,
-   "added": 0
+   "ok": false,
+   "listed": 0,
+   "added": 0,
+   "error": "fetch failed"
   },
   {
    "id": "epza-sros",
@@ -62,7 +67,7 @@
    "name": "PSX legal framework",
    "url": "https://www.psx.com.pk/psx/regulations/legal-framework",
    "ok": true,
-   "listed": 205,
+   "listed": 206,
    "added": 0
   },
   {
