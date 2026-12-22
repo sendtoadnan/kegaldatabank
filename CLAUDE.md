@@ -42,6 +42,8 @@ Deployed by Netlify from `main`; every change goes through a branch and a pull r
 - `scripts/check_updates.mjs` — compares editions with regulator websites (weekly GitHub workflow). `--saved <folder>` reads listing pages saved from a browser.
 - `scripts/sync_folders.py` — gathers the newest edition of each PDF from Google Drive, OneDrive and `sources/pdf` into one OneDrive "Unified" folder (`docs/FOLDER_SYNC.md`).
 
+- **Weekly reading (23 Dec 2026):** `tools/new_laws_watch.py` reads official law lists (Pakistan Code, National Assembly Acts, Sindh Assembly Acts, KP Code) into `data/new-laws.json` (laws not in the library; shown in the digest; first run = "baseline"). `tools/notifications_reading.py queue|apply`: notices whose laws/sections the pattern reader could not find are read by Claude and recorded in `data/notifications-reading.json` (laws, origin, affects as [law, provision], one-line `gist`, `effect`, `from` pdf/title), merged by `apply` in the daily, weekly and local jobs; the weekly Claude cloud routine "Legal Databank weekly reader" does the new ones. `tools/browser/save-listing.js` (button page `docs/BROWSER_BUTTON.html`, rebuilt by `tools/browser/make_button.py`) saves SECP/CDC/State Bank listings and PDFs from the editor's Chrome into Downloads; the local job moves them to `~/Documents/notification-pages` and `notifications_enrich.py` reads saved PDFs. `tools/notifications_build.py` is safe to import (main is guarded).
+
 ## Commands
 - `npm test` (must pass before any PR), `npm run validate`, `npm run build`, `npm run serve` (http://localhost:8080)
 - `python3 scripts/extract_pdf.py <id>` then `python3 scripts/check_sequence.py` to check numbering

@@ -47,6 +47,7 @@ jobs:
         run: |
           pip install --quiet pymupdf
           python3 tools/notifications_enrich.py || echo "::warning::Could not read some new PDFs; they stay listed without section links."
+          python3 tools/notifications_reading.py apply || true
       - name: Test, then publish to main (or open a pull request if the tests fail)
         if: github.event_name != 'pull_request'
         env:

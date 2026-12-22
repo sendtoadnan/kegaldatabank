@@ -65,6 +65,8 @@ async function fetchText(url, tries = 3) {
 const DOC = /\.(pdf|docx?|xlsx?|zip)(\?|#|$)/i;
 function extract(html, pageUrl) {
   const out = []; const seen = new Set();
+  const bm = html.match(/<base\b[^>]*href\s*=\s*["']([^"']+)["']/i);   // a page's <base href> (PTA's) decides where relative links point
+  if (bm) { try { pageUrl = new URL(bm[1], pageUrl).toString(); } catch {} }
   const rx = /<a\b[^>]*?href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
   let m;
   while ((m = rx.exec(html))) {

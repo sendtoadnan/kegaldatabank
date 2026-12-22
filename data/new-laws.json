@@ -1,0 +1,1331 @@
+{
+ "checked": "2026-12-23",
+ "sources": [
+  {
+   "id": "pakistan-code",
+   "name": "Pakistan Code (latest laws)",
+   "url": "https://pakistancode.gov.pk/english/index.php",
+   "listed": 13
+  },
+  {
+   "id": "na-acts",
+   "name": "National Assembly: Acts of the current tenure",
+   "url": "https://na.gov.pk/en/acts-tenure.php",
+   "listed": 131
+  },
+  {
+   "id": "sindh-assembly-acts",
+   "name": "Provincial Assembly of Sindh: Acts",
+   "url": "https://www.pas.gov.pk/acts",
+   "listed": 74
+  },
+  {
+   "id": "kp-code",
+   "name": "Khyber Pakhtunkhwa Code (latest laws)",
+   "url": "https://kpcode.kp.gov.pk/",
+   "listed": 6
+  }
+ ],
+ "gaps": [
+  "Punjab Code (punjabcode.punjab.gov.pk): lists are built in the browser",
+  "Balochistan Code (balochistancode.gob.pk): lists are built in the browser",
+  "Senate of Pakistan (senate.gov.pk): Acts page names no year in its links",
+  "Sindh Gazette (sindhlaws.gov.pk): does not answer scripts"
+ ],
+ "items": [
+  {
+   "title": "Anti-Money Laundering (AMLA) Act, 2010",
+   "key": "anti money laundering amla act 2010",
+   "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npaplq-sg-jjjjjjjjjjjjj",
+   "kind": "act",
+   "source": "pakistan-code",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "Christian Marriage (Amendment) Act, 2024",
+   "key": "christian marriage amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/66ceed1c000bf_209.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "Constitution (Twenty-sixth Amendment) Act, 2024 (ACT No. XXVI of 2024)",
+   "key": "constitution twenty sixth amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/67bffcc9b1c95_762.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "Pakistan Army (Amendment) Act, 2023",
+   "key": "pakistan army amendment act 2023",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+   "kind": "act",
+   "source": "pakistan-code",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Adam Institute of Social and Management Sciences (AISMS) Act, 2025",
+   "key": "adam institute of social and management sciences aisms act 2025",
+   "url": "https://www.pas.gov.pk/acts/details/33/636",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Aga Khan Properties (Succession and Transfer) Act, 2025",
+   "key": "aga khan properties succession and transfer act 2025",
+   "url": "https://www.pas.gov.pk/acts/details/33/618",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Anti-Dumping Duties (Amendment) Act, 2025 (ACT NO. XXX OF 2025)",
+   "key": "anti dumping duties amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/68ca9e2868cbf_864.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Anti-terrorism (Amendmen) Act, 2025",
+   "key": "anti terrorism amendmen act 2025",
+   "url": "https://na.gov.pk/uploads/documents/68be5ee08d073_138.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Apostile Act, 2024 (Act No.XXI of 2024)",
+   "key": "apostile act 2024",
+   "url": "https://na.gov.pk/uploads/documents/66f1444bee3b7_242.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Archival Material (Preservation and Export Control) (Amendment) Act, 2026 (Act No. LVI of 2026)",
+   "key": "archival material preservation and export control amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6b112ba4ab103_993.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Aror University of Art, Architecture, Design and Heritage, Sukkur (Amendment) Act, 2025",
+   "key": "aror university of art architecture design and heritage sukkur amendment act 2025",
+   "url": "https://www.pas.gov.pk/acts/details/33/616",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Associated Press of Pakistan Corporation (Amendment) Act, 2026 (Act No. XXV of 2026)",
+   "key": "associated press of pakistan corporation amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69ccf2db12886_279.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Banking Companies (Amendment) Act, 2024 (Act No. XXIX of 2024)",
+   "key": "banking companies amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6729cfe698ea9_873.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Benazir Bhutto Shaheed Human Resource Research and Development Board (Amendment) Act, 2026",
+   "key": "benazir bhutto shaheed human resource research and development board amendment act 2026",
+   "url": "https://www.pas.gov.pk/acts/details/33/663",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Benazir Institute of Urology and Transplant, Nawabshah Act, 2026",
+   "key": "benazir institute of urology and transplant nawabshah act 2026",
+   "url": "https://www.pas.gov.pk/acts/details/33/647",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Cannabis Control and Regulatory Authority (Amendment) Act, 2026",
+   "key": "cannabis control and regulatory authority amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69d4e17704917_332.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Capital Development Authority (Amendment) Act, 2025",
+   "key": "capital development authority amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/695ba2196aed6_501.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Carriage by Air (Amendment) Act, 2026 (Act No. XL of 2026)",
+   "key": "carriage by air amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a3bac1c65502_430.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Centres of Excellence (Amendment) Act, 2026 (Act No. LV of 2026)",
+   "key": "centres of excellence amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6b112af5ddf1f_342.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Civil Courts (Amendment) Act, 2025",
+   "key": "civil courts amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/685112d61fdd1_581.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Civil Servants (Amendment) Act, 2025",
+   "key": "civil servants amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/68650062d07ed_679.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Civil Servants (Amendment) Act, 2026 (Act No. LIII of 2026)",
+   "key": "civil servants amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6adee7565f38c_404.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Code of Criminal Procedure (Amendment) Act, 2026 (Act No. XXXVI of 2026)",
+   "key": "code of criminal procedure amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a27b92def6c0_429.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Constitution (Twenty-Seventh Amendment) Act, 2025 (Act No. XXXII of 2025)",
+   "key": "constitution twenty seventh amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/691ec19a6a212_270.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Criminal Laws (Amendment) Act, 2025 (Act No. XXVII of 2025)",
+   "key": "criminal laws amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/692d5e68dcdd3_366.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Denning Institute of Technology and Entrepreneurship Act, 2025",
+   "key": "denning institute of technology and entrepreneurship act 2025",
+   "url": "https://www.pas.gov.pk/acts/details/33/609",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Deposit Protection Corporation (Amendment) Act 2024 (Act No. XXVII of 2024)",
+   "key": "deposit protection corporation amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6729ced968ef9_130.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Election (Third Amendment) Act, 2024 (Act No.XX of 2024)",
+   "key": "election third amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/672d96911a573_767.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Elections (Amendment) Act, 2024 (Act No. XI of 2024)",
+   "key": "elections amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/668cde32235b3_548.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Elections (Second Amendment) Act, 2024 (Act No. XV of 2024)",
+   "key": "elections second amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/66c430f23efb0_593.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library",
+   "amends": "elections-act-2017",
+   "amendsTitle": "The Elections Act, 2017"
+  },
+  {
+   "title": "The Emigration (Amendment) Act, 2025 (ACT NO. VIII of 2025)",
+   "key": "emigration amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/67fe3c8b54584_466.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Establishment of Telecommunication Appellate Tribunal Act, 2024",
+   "key": "establishment of telecommunication appellate tribunal act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6706a0c5581ba_490.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Explosives (Amendment) Act, 2025 (Act No. XVII of 2025)",
+   "key": "explosives amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/685113906c6c5_999.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Export Development Fund (Amendment) Act, 2026",
+   "key": "export development fund amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6979de7243e0d_572.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Export-Import Bank of Pakistan (Amendment) Act, 2026 (Act No. XLV of 2026)",
+   "key": "export import bank of pakistan amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a87f5c69e974_842.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Extradition (Amendment) Act, 2025",
+   "key": "extradition amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/68ac4f2750350_266.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Fatimiyah International University (FIU) at Karachi Act, 2026",
+   "key": "fatimiyah international university fiu at karachi act 2026",
+   "url": "https://www.pas.gov.pk/acts/details/33/664",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Federal Board of Inermediate and Secondary Eduacation (Amendment) Act, 2025 (Act No. XXII of 2025)",
+   "key": "federal board of inermediate and secondary eduacation amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/68ac4ea9811d3_752.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Federal Board of Intermediate and Secondary Education (Amendment) Act, 2026 (Act No. LVIII of 2026)",
+   "key": "federal board of intermediate and secondary education amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6b112d1973d02_525.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Federal Prosecution Service (Amendment) Act, 2026",
+   "key": "federal prosecution service amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6965f4d95d9a9_769.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Finance Act, 2024 (Act No. X of 2024)",
+   "key": "finance act 2024",
+   "url": "https://na.gov.pk/uploads/documents/668270341cc5f_331.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Finance Act, 2025 (Act No. XIX of 2025)",
+   "key": "finance act 2025",
+   "url": "https://na.gov.pk/uploads/documents/686771e38b954_171.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Finance Act, 2026 (Act No. XLIII of 2026)",
+   "key": "finance act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a422720f05a0_626.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Financial Institutions (Recovery of Finances) (Amendment) Act, 2026 (Act No. XLVI of 2026)",
+   "key": "financial institutions recovery of finances amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a87f616e19a1_320.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Fiscal Responsibility and Debt Limitation (Amendment) Act, 2026 (Act No. XLI of 2026)",
+   "key": "fiscal responsibility and debt limitation amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a3bac663218e_634.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Habib University (Amendment) Act, 2026",
+   "key": "habib university amendment act 2026",
+   "url": "https://www.pas.gov.pk/acts/details/33/666",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Import and Export (Control) (Amendment) Act, 2025 (Act No. V of 2025)",
+   "key": "import and export control amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/67bd9004100c1_381.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Income Tax (Amendment) Act, 2025",
+   "key": "income tax amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/684fdf39d1571_301.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Income Tax (Amendment) Act, 2026",
+   "key": "income tax amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69799f24a0777_361.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Institute of Business Administration (Amendment) Act, 2026",
+   "key": "institute of business administration amendment act 2026",
+   "url": "https://www.pas.gov.pk/acts/details/33/659",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Iqbal Academy (Amendment) Act, 2026 (Act No. XXXIX of 2026)",
+   "key": "iqbal academy amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a3babcae12d7_662.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Iqra University (Amendment) Act, 2026",
+   "key": "iqra university amendment act 2026",
+   "url": "https://www.pas.gov.pk/acts/details/33/662",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Islamabad Capital Territory (Prohibition of Plastic Book Covers) Act, 2026 (Act No. XXXV of 2026)",
+   "key": "islamabad capital territory prohibition of plastic book covers act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a27b8e0e2777_414.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Islamabad Capital Territory Charities Registration, Regulation and Facilitation (Amendment) Act, 2026 (Act No. XXXIII of 2026)",
+   "key": "islamabad capital territory charities registration regulation and facilitation amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a27b9a47ef6d_211.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Islamabad Capital Territory Local Government (Amendment) Act, 2024 (Act No. XVIII of 2024)",
+   "key": "islamabad capital territory local government amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6707578652373_630.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Islamabad High Court (Amendment) Act, 2024 (Act No. XXXII of 2024)",
+   "key": "islamabad high court amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6729fc66e2da8_516.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Jinnah Postgraduate Medical Center and National Institute of Child Health, Karachi (Regulation and Management) Act, 2026",
+   "key": "jinnah postgraduate medical center and national institute of child health karachi regulation and management act 2026",
+   "url": "https://www.pas.gov.pk/acts/details/33/653",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The KP Province Speaker and Deputy Speaker’s (Immunities, Privileges, Salaries and Allowances) Act, 2026",
+   "key": "kp province speaker and deputy speaker s immunities privileges salaries and allowances act 2026",
+   "url": "https://kpcode.kp.gov.pk/homepage/lawDetails/1623",
+   "kind": "act",
+   "source": "kp-code",
+   "jur": "kp",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Legal Aid and Justice Authority (Amendment) Act, 2024 (Act No. XXXIX of 2024)",
+   "key": "legal aid and justice authority amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/679866e0bce08_199.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Legal Practitioners and Bar Councils (Amendment) Act, 2021",
+   "key": "legal practitioners and bar councils amendment act 2021",
+   "url": "http://www.na.gov.pk/uploads/documents/1633963643_254.pdf",
+   "kind": "act",
+   "source": "pakistan-code",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Legal Practitioners and Bar Councils (Amendment) Act, 2025 (Act No. XXIV of 2025)",
+   "key": "legal practitioners and bar councils amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/68b53edaef636_140.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Life Insurance (Nationalisation) (Amendment) Act, 2026 (Act No. LIV of 2026)",
+   "key": "life insurance nationalisation amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6b29128122a62_301.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National Accountability (Amendment) Act, 2026 (Act No. XIV of 2026)",
+   "key": "national accountability amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69aae3c34958b_411.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National Archives (Amendment) Act, 2026 (Act No. XXIX of 2026)",
+   "key": "national archives amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69ccf45128e97_770.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National Assembly Secretariat Employees (Amendment) Act, 2026",
+   "key": "national assembly secretariat employees amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/697073a8d72c7_380.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National College of Arts Institute (Amendment) Act, 2026 (Act No. LIX of 2026)",
+   "key": "national college of arts institute amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6b112da2ad2c3_413.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National Command Authority (Amendment) Act, 2026 (Act No. XLVIII of 2026)",
+   "key": "national command authority amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a883f647d333_214.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National Commission for Human Rights (Amendment) Act, 2026",
+   "key": "national commission for human rights amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69799d7348bd1_215.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National Commission on the Status of Women (Amendment) Act, 2021 (Act No. XIX OF 2021)",
+   "key": "national commission on the status of women amendment act 2021",
+   "url": "https://www.na.gov.pk/uploads/documents/1635842672_580.pdf",
+   "kind": "act",
+   "source": "pakistan-code",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National Commission on the Status of Women (Amendment) Act, 2025 (Act No. III of 2025)",
+   "key": "national commission on the status of women amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/67dcf6e32b31e_929.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National Highway Authority (Amendment) Act, 2024",
+   "key": "national highway authority amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6686a026180c7_871.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National Institute of Cardiovascular Diseases (Sindh Administration) Act, 2014",
+   "key": "national institute of cardiovascular diseases sindh administration act 2014",
+   "url": "https://www.pas.gov.pk/acts/details/33/633",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National Institute of Folk and Traditional Heritage (Lok Virsa) (Amendment) Act, 2026 (Act No. L of 2026)",
+   "key": "national institute of folk and traditional heritage lok virsa amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6adee64c4dbce_555.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National Institute of Health (Re-Organization) (Amendment) Act, 2025 (ACT NO. XXIX OF 2025)",
+   "key": "national institute of health re organization amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/68ca64766a52d_543.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National School of Public Policy (Amendment) Act, 2025 (Act No. XXXVII)",
+   "key": "national school of public policy amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/692d428133b36_356.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National Tariff Commission (Amendment) Act, 2026 (Act No. XII of 2026)",
+   "key": "national tariff commission amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6979deb9ae639_991.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The National University of Technology (Amendment) Act, 2024 (Act No. XXIII of 2024)",
+   "key": "national university of technology amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/670757b2863a8_893.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Naturalization (Amendment) Act, 2025 (Act No. XVI)",
+   "key": "naturalization amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/68511245e66ad_222.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Naya Pakistan Housing and Development Authority (Amendment) Act, 2026",
+   "key": "naya pakistan housing and development authority amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69d4e8120d82d_384.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The News Paper Employees (Conditions of Service) (Amendment) Act, 2026",
+   "key": "news paper employees conditions of service amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69d4e5c43b261_209.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Nippon Institute of Advance Sciences Act, 2026 (Act No. XXI of 2026)",
+   "key": "nippon institute of advance sciences act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69d5f643858b5_157.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan (Names and Emblems) (Prevention of Unauthorized Use) (Amendment) Act, 2026 (Act No. XXXI of 2026)",
+   "key": "pakistan names and emblems prevention of unauthorized use amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a3b8388cf194_230.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Air Force (Amendment) Act, 2024 (Act No. XXXIV of 2024)",
+   "key": "pakistan air force amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6729fa22c20a7_359.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Air Force (Amendment) Act, 2025 (Act No. XXXIV of 2025)",
+   "key": "pakistan air force amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/691ec21d2735f_827.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Airports Authority (Amendment) Act, 2026 (Act No. XLII of 2026)",
+   "key": "pakistan airports authority amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a3baccd9b26e_823.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Army (Amendment) Act, 2024 (Act No. XXXIII of 2024)",
+   "key": "pakistan army amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6729f89f568ac_964.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Army (Amendment) Act, 2025 (Act No. XXXIII of 2025)",
+   "key": "pakistan army amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/691ec1e35a29c_984.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Broadcasting Corporation (Amendment) Act, 2024",
+   "key": "pakistan broadcasting corporation amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6686a9ea3d98d_402.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Citizenship (Amendmen) Act, 2025 (Act No. XXIII of 2025)",
+   "key": "pakistan citizenship amendmen act 2025",
+   "url": "https://na.gov.pk/uploads/documents/68a455e4ae25c_454.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Citizenship (Amendment) Act, 2026 (Act No. XXVII of 2026)",
+   "key": "pakistan citizenship amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69ccf33119e8e_822.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Electronic Media Regulatory Authority (Amendment) Act, 2026",
+   "key": "pakistan electronic media regulatory authority amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69d4e453c23cd_630.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan International Airlines Corporation (Conversion) Act, 2016",
+   "key": "pakistan international airlines corporation conversion act 2016",
+   "url": "https://na.gov.pk/uploads/documents/6a2bece77bea2_363.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Names and Emblems (Prevention of Unauthorised use) (Amendment) Act, 2026",
+   "key": "pakistan names and emblems prevention of unauthorised use amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69d4e6e4e3d5f_218.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan National Shipping Corporation (Amendment) Act, 2024",
+   "key": "pakistan national shipping corporation amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6686a888a12f4_467.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Navy (Amendment) Act, 2024 (Act No. XXXV of 2024)",
+   "key": "pakistan navy amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6729f99b3c5cc_790.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Postal Services Management Board (Amendment) Act, 2024",
+   "key": "pakistan postal services management board amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6686ac513255a_647.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Pakistan Study Centres (Amendment) Act, 2026 (Act No. LVII of 2026)",
+   "key": "pakistan study centres amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6b112c6355cdf_611.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Petroleum (Amendment) Act, 2025",
+   "key": "petroleum amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/68be5f3758399_127.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Prevention of Smuggling of Migrants (Amendment) Act, 2025 (ACT NO. X of 2025)",
+   "key": "prevention of smuggling of migrants amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/67fe3a186801b_894.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Prevention of Trafficking in Persons (Amendment) Act, 2025 (ACT NO. IX of 2025)",
+   "key": "prevention of trafficking in persons amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/67fe3bbbe6c70_543.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Privatization Commission (Amendment) Act, 2026 (Act No. XVIII of 2026)",
+   "key": "privatization commission amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69ccf3be7cdbe_300.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Provincial Assembly of the KP Province (Salaries and Allowances of Members) Act, 2026",
+   "key": "provincial assembly of the kp province salaries and allowances of members act 2026",
+   "url": "https://kpcode.kp.gov.pk/homepage/lawDetails/1622",
+   "kind": "act",
+   "source": "kp-code",
+   "jur": "kp",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Provincial Motor Vehicle Ordinance, 1965",
+   "key": "provincial motor vehicle ordinance 1965",
+   "url": "https://kpcode.kp.gov.pk/homepage/lawDetails/994",
+   "kind": "ordinance",
+   "source": "kp-code",
+   "jur": "kp",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Provincial Motor Vehicles (Amendment) Act, 2024",
+   "key": "provincial motor vehicles amendment act 2024",
+   "url": "https://www.pas.gov.pk/acts/details/33/594",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Provincial Motor Vehicles (Amendment) Act, 2025",
+   "key": "provincial motor vehicles amendment act 2025",
+   "url": "https://www.pas.gov.pk/acts/details/33/624",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Provincial Motor Vehicles (Amendment) Act, 2026 (Act No. XXXII of 2026)",
+   "key": "provincial motor vehicles amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a3b843ed07c1_732.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Provincial Motor Vehicles (Second Amendment) Act, 2026",
+   "key": "provincial motor vehicles second amendment act 2026",
+   "url": "https://www.pas.gov.pk/acts/details/33/658",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Publication of the Holy Quran (Elimination of Printing and Recording Errors) (Amendment) Act, 2024 (ACT No II of 2024)",
+   "key": "publication of the holy quran elimination of printing and recording errors amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/66fce2a701ca7_872.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Qalandar Shahbaz University of Modern Sciences (Amendment) Act, 2026",
+   "key": "qalandar shahbaz university of modern sciences amendment act 2026",
+   "url": "https://www.pas.gov.pk/acts/details/33/668",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Qanun-e-Shahadat (Amendment) Act, 2025",
+   "key": "qanun e shahadat amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/695ba2afb8295_297.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Saifee Burhani University Act, 2024",
+   "key": "saifee burhani university act 2024",
+   "url": "https://www.pas.gov.pk/acts/details/33/580",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Seed (Amendment) Act, 2024 (Act No. XXXVI of 2024)",
+   "key": "seed amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/673ae6c6f29fc_365.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Shaheed Benazir Bhutto Institute for Democracy and Federalism Act, 2024",
+   "key": "shaheed benazir bhutto institute for democracy and federalism act 2024",
+   "url": "https://www.pas.gov.pk/acts/details/33/593",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Shaheed Mohtarma Benazir Bhutto Medical University Larkana (Amendment) Act, 2025",
+   "key": "shaheed mohtarma benazir bhutto medical university larkana amendment act 2025",
+   "url": "https://www.pas.gov.pk/acts/details/33/641",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Sindh Criminal Prosecution Service (Constitution, Functions and Powers) (Second Amendment) Act, 2026",
+   "key": "sindh criminal prosecution service constitution functions and powers second amendment act 2026",
+   "url": "https://www.pas.gov.pk/acts/details/33/667",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library",
+   "amends": "sindh-the-sindh-criminal-prosecution-service-constitution-functions-and-powers-act-2",
+   "amendsTitle": "The Sindh Criminal Prosecution Service(Constitution Functions and Powers) Act, 2009"
+  },
+  {
+   "title": "The Societies Registration (Amendment) Act, 2024 (Act No, XXXVIII of 2024)",
+   "key": "societies registration amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/67723b06e14bd_797.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Societies Registration (Amendment) Act, 2025 (Act No. XXXI of 2025)",
+   "key": "societies registration amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/68da565343a2e_740.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Special Economic Zones (Amendment) Act, 2026 (Act No. XXXIV)",
+   "key": "special economic zones amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6a140bbda292e_114.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Standard Time (Interpretation of References) (Amendment) Act, 2026 (Act No. LI of 2026)",
+   "key": "standard time interpretation of references amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/6adee6aca2dc6_358.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The State-Owned Enterprises (Governance and Operations) (Amendment) Act, 2024 (Act No. XII of 2024)",
+   "key": "state owned enterprises governance and operations amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/66a34440eac46_693.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Supreme Court (Number of Judges) (Amendment) Act, 2024 (Act No. XXX of 2024)",
+   "key": "supreme court number of judges amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6729fbb602d98_375.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Supreme Court (Practice and Procedure) (Amendment) Act, 2024 (Act No. XXXI of 2024)",
+   "key": "supreme court practice and procedure amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/6729faf45edc6_598.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Supreme Court (Practice and Procedure) (Amendment) Act, 2025 (Act No. XXXVI of 2025)",
+   "key": "supreme court practice and procedure amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/691ec2ac5419b_328.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Tax Laws (Amendment) Act, 2024 (Act No.V of 2024)",
+   "key": "tax laws amendment act 2024",
+   "url": "https://na.gov.pk/uploads/documents/66838200c64d9_112.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Thar Coal and Energy Board (Amendment) Act, 2025",
+   "key": "thar coal and energy board amendment act 2025",
+   "url": "https://www.pas.gov.pk/acts/details/33/630",
+   "kind": "act",
+   "source": "sindh-assembly-acts",
+   "jur": "sindh",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Trade Organizations (Amendment) Act, 2025",
+   "key": "trade organizations amendment act 2025",
+   "url": "https://na.gov.pk/uploads/documents/68510efd45b6a_272.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Transfer of Railways (Amendment) Act, 2026",
+   "key": "transfer of railways amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69799ee944613_738.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Vitual Assets Act, 2026 (Act No. XIII of 2026)",
+   "key": "vitual assets act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69aae92ebf61c_955.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  },
+  {
+   "title": "The Zakat and Ushr (Amendment) Act, 2026 (Act No. XXIII of 2026)",
+   "key": "zakat and ushr amendment act 2026",
+   "url": "https://na.gov.pk/uploads/documents/69d4e02dea129_496.pdf",
+   "kind": "act",
+   "source": "na-acts",
+   "jur": "federal",
+   "firstSeen": "baseline",
+   "status": "not in library"
+  }
+ ]
+}

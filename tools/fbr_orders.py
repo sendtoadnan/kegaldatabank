@@ -3,7 +3,8 @@
 PDFs and keep, for each: the issuing office, the taxes and kinds of office it names, the places, and the operative sentence(s)
 (first 400 characters after the order's heading). Text is cached in $FBR_ORDER_CACHE (default ~/Library/Caches/kegaldatabank-fbr-orders).
 Writes data/fbr-orders.json for fbr-jurisdiction.html. Leads read from the order's wording: read the order for the taxpayers and areas.
-usage: python3 tools/fbr_orders.py [--limit N]"""
+usage: python3 tools/fbr_orders.py [--limit N]
+Scans (no text layer) are read with Apple Vision on the editor's Mac; a failed download is tried again on the next run."""
 import fitz, json, os, re, subprocess, sys, hashlib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -17,13 +18,16 @@ OFFICES = r"(Large Taxpayers?'? ?(?:Unit|Office)|Medium Taxpayers?'? ?Office|Cor
 def text_of(r):
     key = hashlib.md5(r["url"].encode()).hexdigest()
     c = CACHE / (key + ".txt")
-    if c.exists(): return c.read_text()
+    if c.exists() and len(c.read_text()) > 60: return c.read_text()
     p = CACHE / (key + ".pdf")
     x = subprocess.run(["curl", "-sL", "-m", "60", "-o", str(p), "-w", "%{http_code}", r["url"]], capture_output=True, text=True)
     t = ""
     try:
         if x.stdout == "200" and p.read_bytes()[:4] == b"%PDF":
             d = fitz.open(p); t = " ".join(d[i].get_text() for i in range(min(3, len(d))))
+            if len(t.split()) < 40:   # a scan: read the first pages with Apple Vision (tools/notifications_build.py read_text)
+                sys.path.insert(0, str(ROOT / "tools")); from notifications_build import read_text
+                t = read_text(p, "fbr-order-" + key, pages=3)
     except Exception: t = ""
     p.unlink(missing_ok=True)
     t = re.sub(r"\s+", " ", t).strip(); c.write_text(t); return t

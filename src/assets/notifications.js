@@ -38,7 +38,7 @@
     if (r.z) pdf = '<span class="muted">The regulator\'s file is not available right now.</span>';
     else pdf = '<a href="' + esc(href(r.u)) + '" target="_blank" rel="noopener">' + (remote ? 'Open on ' + esc(r.sl || 'the regulator\'s site') : 'Open PDF (our copy)') + '</a>';
     var official = r.s && r.s !== r.u ? ' <a href="' + esc(r.s) + '" target="_blank" rel="noopener">' + (r.r === 'secp' ? 'Official page on secp.gov.pk' : esc(r.sl || 'Official site')) + '</a>' : '';
-    return '<article class="nf-card" id="nf-' + esc(r.i) + '"><div class="nf-meta">' + meta + '</div><h3>' + (r.z ? esc(r.t) : '<a href="' + esc(href(r.u)) + '" target="_blank" rel="noopener">' + esc(r.t) + '</a>') + '</h3>' +
+    return '<article class="nf-card" id="nf-' + esc(r.i) + '"><div class="nf-meta">' + meta + '</div><h3>' + (r.z ? esc(r.t) : '<a href="' + esc(href(r.u)) + '" target="_blank" rel="noopener">' + esc(r.t) + '</a>') + '</h3>' + (r.gi ? '<p class="nf-gist small">' + esc(r.gi) + '</p>' : '') +
       '<div class="nf-links">' + chips(m, r, only) + tags + pct + refs + '</div><div class="nf-actions">' + pdf + official + ' <button type="button" class="linkish" data-cite="' + esc(r.i) + '">Cite</button></div></article>';
   }
   function cite(m, r) { return (KIND[r.k] || r.k) + (r.n ? ' ' + r.n : '') + (r.d ? ', dated ' + fmtDate(r.d) : '') + ', ' + ((m.regsFull && m.regsFull[r.r]) || (m.regs && m.regs[r.r]) || r.r) + ': ' + r.t; }
@@ -79,7 +79,7 @@
           if (state.status) { var ws = (r.x || []).some(function (x) { return x[2] === 'withdraws'; }), am = (r.x || []).some(function (x) { return x[2] === 'amends'; }); if (state.status === 'withdrawn' && !ws) return false; if (state.status === 'amended' && !am) return false; if (state.status === 'current' && (ws || am)) return false; }
           if (state.linked && !r.o.length && !r.a.length) return false;
           if (state.origin && !r.o.length) return false;
-          if (words.length) { var hay = (r.t + ' ' + r.n + ' ' + r.d + ' ' + r.o.concat(r.a).map(function (x) { return x[2]; }).join(' ') + ' ' + r.l.join(' ') + ' ' + (r.h || []).join(' ') + (texts && r.ti && texts[r.ti] ? ' ' + texts[r.ti] : '')).toLowerCase(); if (!words.every(function (w) { return hay.indexOf(w) > -1; })) return false; }
+          if (words.length) { var hay = (r.t + ' ' + r.n + ' ' + r.d + ' ' + r.o.concat(r.a).map(function (x) { return x[2]; }).join(' ') + ' ' + r.l.join(' ') + ' ' + (r.h || []).join(' ') + ' ' + (r.gi || '') + (texts && r.ti && texts[r.ti] ? ' ' + texts[r.ti] : '')).toLowerCase(); if (!words.every(function (w) { return hay.indexOf(w) > -1; })) return false; }
           return true;
         });
         count.textContent = hits.length.toLocaleString('en') + ' notification' + (hits.length === 1 ? '' : 's') + (hits.length > state.shown ? ', showing the newest ' + state.shown : '');

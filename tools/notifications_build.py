@@ -85,8 +85,11 @@ def read_text(pdf, key, pages=6):
         t = " ".join(d[i].get_text() for i in range(min(pages, len(d))))
         if len(t.split()) < 40 * min(2, len(d)) and not NO_OCR:
             o = CACHE / "ocr" / (key + ".txt"); o.parent.mkdir(parents=True, exist_ok=True)
-            subprocess.run([ocr_bin(), str(pdf), str(o), "1", str(min(2, len(d)))], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=300)
-            if o.exists(): t = re.sub(r"<<<page \d+>>>", " ", o.read_text())
+            try:   # Apple Vision exists only on the editor's Mac: elsewhere (GitHub, cloud) the text layer is kept
+                subprocess.run([ocr_bin(), str(pdf), str(o), "1", str(min(2, len(d)))], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=300)
+                if o.exists(): t = re.sub(r"<<<page \d+>>>", " ", o.read_text()) or t
+            except Exception:
+                pass
     except Exception as e:
         t = ""
     t = re.sub(r"\s+", " ", t).strip()
@@ -369,4 +372,5 @@ def main():
         linked = sum(1 for r in res if r["origin"] or r["affects"])
         print(reg, len(res), "records;", linked, "linked to sections;", sum(1 for r in res if r["origin"]), "with an enabling section")
 
-main()
+if __name__ == "__main__":   # importing it (tools/notifications_enrich.py, notifications_reading.py, fbr_orders.py) must not rebuild Notifications
+    main()
