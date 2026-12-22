@@ -159,3 +159,6 @@ i.jc { display: inline-block; width: 10px; height: 10px; border-radius: 3px; mar
 
 .fj-list { min-height: 60vh; }
 .fj-list-h { margin: 18px 0 6px; font-size: 1.05rem; }
+.fj-tax { font: 600 0.72rem/1 var(--sans); background: var(--surface-2); padding: 2px 6px; border-radius: 6px; }
+.fj-orders ul { padding-left: 18px; display: grid; gap: 8px; }
+.fj-ord-list { padding-left: 18px; display: grid; gap: 10px; max-width: 80ch; }

@@ -52,7 +52,20 @@ for o in offices:
             if ok and cc and city_code and (cc == city_code or CITY.get(cc) == o["city"]):
                 o["orders"].append(r["id"]); break
     o["orders"] = o["orders"][:40]
+# orders read from FBR's PDFs (tools/fbr_orders.py): taxes, places, offices named and the operative sentence
+ORD = {}
+_p = ROOT / "data/fbr-orders.json"
+if _p.exists():
+    for o in json.loads(_p.read_text())["orders"]: ORD[o["id"]] = o
+TYPE_TOKEN = {"Large Taxpayers' Office": r"large taxpayer", "Medium Taxpayers' Office": r"medium taxpayer", "Corporate Tax Office": r"corporate tax", "Regional Tax Office": r"regional tax|\bRTO\b"}
+for o in offices:
+    tok = TYPE_TOKEN.get(o["type"])
+    if not tok or not o["city"]: continue
+    hit = [r for r in ORD.values() if o["city"] in r.get("places", []) and any(re.search(tok, x, re.I) for x in r.get("offices", []) + [r.get("said", "")])]
+    for r in hit:
+        if r["id"] not in o["orders"]: o["orders"].append(r["id"])
+    o["orders"] = sorted(set(o["orders"]), key=lambda i: ORD.get(i, {}).get("date", ""), reverse=True)[:60]
 heads_note = datetime.date.today().isoformat()
-(ROOT / "data/fbr-offices.json").write_text(json.dumps(dict(source=URL, read=heads_note, note="Office list as printed on FBR's contact page. Orders are matched from the order's own reference (a lead): read the order for the taxpayers, areas and officers it covers.", offices=offices, orderIds={r["id"]: dict(no=r["no"], date=r["date"], title=r["title"], url=r["url"]) for r in orders}), ensure_ascii=False, indent=0) + "\n")
+(ROOT / "data/fbr-offices.json").write_text(json.dumps(dict(source=URL, read=heads_note, note="Office list as printed on FBR's contact page. Orders are matched from the order's own reference (a lead): read the order for the taxpayers, areas and officers it covers.", offices=offices, orderIds={r["id"]: dict(no=r["no"], date=r["date"], title=r["title"], url=r["url"], taxes=ORD.get(r["id"], {}).get("taxes", []), places=ORD.get(r["id"], {}).get("places", []), said=ORD.get(r["id"], {}).get("said", "")[:260]) for r in orders}), ensure_ascii=False, indent=0) + "\n")
 print(len(offices), "offices;", sum(1 for o in offices if o["orders"]), "with orders matched;", len(orders), "orders")
 import collections; print(collections.Counter(o["type"] for o in offices))

@@ -41,10 +41,18 @@
     } else basis.hidden = true;
     $('#fj-count').textContent = rows.length + ' office' + (rows.length === 1 ? '' : 's') + (st.city ? ' in ' + st.city : '');
     $('#fj-list').innerHTML = rows.slice(0, st.shown).map(card).join('') + (rows.length > st.shown ? '<li><button type="button" class="btn-sm" id="fj-more">Show more (' + (rows.length - st.shown) + ')</button></li>' : '');
+    var TAXMAP = { income: 'Income tax', sales: 'Sales tax', excise: 'Federal excise', customs: 'Customs' };
+    var ords = Object.keys(D.orderIds).map(function (k) { return D.orderIds[k]; }).filter(function (r) {
+      if (st.city && (r.places || []).indexOf(st.city) < 0) return false;
+      if (TAXMAP[st.topic] && (r.taxes || []).indexOf(TAXMAP[st.topic]) < 0) return false;
+      if (words.length) { var h = (r.title + ' ' + r.no + ' ' + (r.said || '') + ' ' + (r.places || []).join(' ')).toLowerCase(); if (!words.every(function (w) { return h.indexOf(w) >= 0; })) return false; }
+      return !!(st.city || TAXMAP[st.topic] || words.length);
+    }).sort(function (a, b) { return b.date < a.date ? -1 : 1; });
+    $('#fj-orders').innerHTML = ords.length ? '<h2 class="fj-list-h">Jurisdiction orders that fit (' + ords.length + ')</h2><ul class="fj-ord-list">' + ords.slice(0, 30).map(function (r) { return '<li><a href="' + esc(r.url) + '" rel="noopener" target="_blank">' + esc(r.date) + ' · ' + esc(r.no) + '</a>' + ((r.taxes || []).length ? ' <span class="fj-tax">' + esc(r.taxes.join(', ')) + '</span>' : '') + ((r.places || []).length ? ' <span class="fj-tax">' + esc(r.places.join(', ')) + '</span>' : '') + (r.said ? '<div class="small muted">' + esc(r.said) + '</div>' : '') + '</li>'; }).join('') + '</ul>' + (ords.length > 30 ? '<p class="small muted">Showing the newest 30. Narrow by city, subject or words.</p>' : '') : '';
     var m = $('#fj-more'); if (m) m.addEventListener('click', function () { st.shown += 40; run(); });
   }
   function card(o) {
-    var orders = (o.orders || []).map(function (id) { var r = D.orderIds[id]; return r ? '<li><a href="' + esc(r.url) + '" rel="noopener" target="_blank">' + esc(r.date) + ' · ' + esc(r.no) + '</a></li>' : ''; }).join('');
+    var orders = (o.orders || []).map(function (id) { var r = D.orderIds[id]; return r ? '<li><a href="' + esc(r.url) + '" rel="noopener" target="_blank">' + esc(r.date) + ' · ' + esc(r.no) + '</a>' + ((r.taxes || []).length ? ' <span class="fj-tax">' + esc(r.taxes.join(', ')) + '</span>' : '') + (r.said ? '<div class="small muted">' + esc(r.said) + '</div>' : '') + '</li>' : ''; }).join('');
     var q = encodeURIComponent((o.type.split(' ')[0] + ' ' + o.city).trim());
     return '<li class="fj-card"><span class="fj-type fj-' + o.kind + '">' + esc(o.type) + '</span><h3>' + esc(o.name) + '</h3>' +
       '<p class="fj-addr">' + esc(o.address) + (o.city ? ' · ' + esc(o.city) : '') + '</p>' +

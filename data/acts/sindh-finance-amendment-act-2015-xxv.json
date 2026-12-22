@@ -20,13 +20,31 @@
  "sourcePdf": "sindh-finance-amendment-act-2015-xxv.pdf",
  "verification": {
   "status": "verified",
-  "against": "the regulator's own file (downloaded from the official site), read into provisions by Claude; the official file remains the authority and is linked",
-  "verifiedBy": "Editor (declared; official download read by Claude)",
-  "verifiedOn": "2026-12-12"
+  "against": "the regulator's own PDF (sindh-finance-amendment-act-2015-xxv.pdf), read into sections by text recognition on 29 Nov 2026; the PDF remains the authority and is linked on every provision",
+  "verifiedBy": "Editor (declared; read by Claude from the official PDF)",
+  "verifiedOn": "2026-11-29"
  },
  "preamble": "",
- "parts": [],
- "pdfOnly": true,
- "caution": "",
- "jurisdiction": "Sindh"
+ "parts": [
+  {
+   "heading": "Provisions",
+   "sections": [
+    {
+     "no": "1",
+     "title": "The Sindh Finance (Amendment) Act, 2015 (Act XXV)",
+     "page": 1,
+     "text": [
+      "PROVINCIAL ASSEMBLY OF SINDH NOTIFICATION KARACHI, THE 18'H MAY, 2015 NO.PAS/Legis-B-20/2015- The Sindh Finance (Amendment) Bill, 2015 having been passed by the Provincial Assembly of Sindh on 04\" May, 2015 and assented to by the Governor of Sindh on 16\" May, 2015 is hereby published as an Act of the Legislature of Sindh. THE SINDH FINANCE (AMENDMENT) ACT, 2015. SINDH ACT NO. XXV OF 2015. AN ACT to further amend the Sindh Finance Act, 2014. WHEREAS it is expedient to amend the Sindh Finance Act, 2014 Preamble. in the manner hereinafter appearing; It is hereby enacted as follows:- 1. (1) This Act may be called the Sindh Finance (Amendment) Act, 2015. Short title and commencement.",
+      "(2) It shall come into force at once. 2. In the Schedule to the Stamp Act, 1899, in its application to the Amendment of Province of Sindh Act,2013, Schedule of Act II of 1899.",
+      ">(a) In clause (9) and (ii) of Article 16(A, for column 1 and 2, the following shall be substituted:- \"To and From Real \"2 percent in accordance with Estate Investment the valuation Table or 0.25 Trusts (REITs). percent on market whichever is higher\"",
+      ">(b) After clause (iii) of Article 21, the following shall be added:- \"(iv) Lease or Sub-lease \"1 percent in to and from Real Estate accordance with the Investment Trusts valuation Table or (TEITS). 0.25 percent on Market value whichever is higher\" 3. (1) In the Sindh Finance Act,2014, in Section 2, in sub-section (iii) Amendment of for clause (9) for the words \"one percent of the market value of the Sindh Finance Act, property\" the words \"rates as applicable under section 4 of the Finance XVII of 2014. Act, 2010 or 0.5 percent on market value whichever is higher\" shall be substituted;",
+      "(2) In the said Act, in Section 2, in sub-section (iii) for clause (10) for the words \"one percent of the market value of the property\" the words \"1 percent in accordance with the Valuation Table or 0.25 percent of the market value of the property whichever is higher\" shall be substituted. BY ORDER OF THE SPEAKER PROVINCIAL ASSEMBLY OF SINDH G.M.UMAR FAROOQ SECRETARY PROVINCIAL ASSEMBLY OF SINDH"
+     ]
+    }
+   ]
+  }
+ ],
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "jurisdiction": "Sindh",
+ "schedules": []
 }

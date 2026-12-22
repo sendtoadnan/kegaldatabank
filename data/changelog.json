@@ -2,6 +2,16 @@
  "_about": "What changed in the library, newest first. Shown on the Workspace page and the home page. Each entry: date (YYYY-MM-DD), kind (New | Updated | Checked | Forms), text, optional act (instrument id) to link to.",
  "entries": [
   {
+   "date": "2026-12-23",
+   "kind": "New",
+   "text": "62 more Sindh laws from the Sindh Code (all 66 listed as missing now fetched from sindhlaws.gov.pk; 4 were already held). Weekly digest now lists Acts passed on official sites that the library does not hold yet."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "Updated",
+   "text": "Notifications: 112 recent notices read and given a one-line summary and their laws and sections (AOB, PTA, PSX, FBR; SECP, CDC and State Bank from their titles). PTA files link correctly again. FBR jurisdiction orders: 1,010 of 1,023 read (scans read by text recognition)."
+  },
+  {
    "date": "2026-12-19",
    "kind": "Updated",
    "text": "New: weekly digest, FBR jurisdiction finder, State Bank circulars in Notifications, charts and icons on the home page, forms shown as printed, 195 more real tables."

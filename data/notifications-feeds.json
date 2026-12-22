@@ -354,6 +354,14 @@
    "url": "https://www.sbp.org.pk/circulars",
    "kind": "circular",
    "manual": true
+  },
+  {
+   "id": "sbp-notifications",
+   "reg": "sbp",
+   "name": "State Bank notifications (read through the editor's Chrome)",
+   "url": "https://www.sbp.org.pk/notification",
+   "kind": "notification",
+   "manual": true
   }
  ]
 }

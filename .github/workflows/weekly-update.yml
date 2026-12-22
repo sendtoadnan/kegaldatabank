@@ -2,7 +2,9 @@ name: Weekly update of laws, rules, regulations and offices
 
 # Every Monday: compare the editions in the library with the regulators' websites (scripts/check_updates.mjs, report in
 # data/update-check.json), refresh FBR's office directory (tools/fbr_offices.py) and complete the lifecycle of new notifications
-# (tools/notifications_enrich.py). If a data file changed, the tests run on the result and, if they pass, it is committed to main
+# (tools/notifications_enrich.py, then the readings in data/notifications-reading.json), watch the official law sites for Acts and
+# Ordinances not yet in the library (tools/new_laws_watch.py -> data/new-laws.json, shown in the digest) and re-run the lifecycle of
+# every instrument (tools/lifecycle.py) so new notifications reach the Inspector and the law pages. If a data file changed, the tests run on the result and, if they pass, it is committed to main
 # (the editor's instruction of 19 Dec 2026: update weekly); if they fail it goes to a pull request. The weekly digest page is built
 # from Notifications at every deploy. Sites that refuse scripts (SECP, CDC, State Bank) are not bypassed: they are read through the
 # editor's own browser (see docs/TODO.md task 191) and appear here once their saved pages are committed.
@@ -35,6 +37,12 @@ jobs:
           pip install --quiet pymupdf
           node scripts/update_notifications.mjs | tee weekly.log || true
           python3 tools/notifications_enrich.py || true
+          # readings written by the weekly Claude cloud routine, pushed to its own branch (no pull request)
+          if git fetch --quiet origin claude/weekly-reading 2>/dev/null; then
+            git show FETCH_HEAD:data/notifications-reading.json > /tmp/reading.json 2>/dev/null && python3 -c "import json,sys; a=json.load(open('data/notifications-reading.json')) if __import__('os').path.exists('data/notifications-reading.json') else {}; b=json.load(open('/tmp/reading.json')); a.update({k:v for k,v in b.items() if k not in a}); json.dump(a,open('data/notifications-reading.json','w'),ensure_ascii=False,indent=1)" || true
+          fi
+          python3 tools/notifications_reading.py apply || true
+          python3 tools/new_laws_watch.py || echo "::warning::The new-law watch could not read every site."
           python3 tools/fbr_offices.py || true
           npm run check-updates -- --json data/update-check.json || echo "::warning::Some editions could not be checked."
       - name: Test, then publish to main (or open a pull request if the tests fail)
