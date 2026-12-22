@@ -1,57 +1,33 @@
-# Sindh Code laws not yet in the library (18 Dec 2026)
+# Sindh Code laws not yet in the library (22 Dec 2026)
 
-Listed on the Sindh Code's year pages (Internet Archive copy of sindhlaws.gov.pk, `Act.aspx?MenuID=MID-000010&Act_Year=YYYY`) but not added: download refused (HTTP 429), a truncated file, or not yet attempted (PUB-14 files are pre-1947 Acts; PUB-15 to 17 are other publications). Where the list page printed only the heading "Download Acts" the title is unknown: open the PDF. Retry later with `tools/add_batch.py` (spec: base `sindh-the-sind-abolition-of-land-revenue-and-agriculture-income-tax-act-1977`, group `sindh-laws`, category `provincial-laws`, URL `http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/<PUB id>.pdf`).
+Listed on the Sindh Code's year pages (Internet Archive copy of sindhlaws.gov.pk) but not added: the Archive refused the download (HTTP 429), the file was cut short (Child Marriages Restraint Act 2014, Finance (Amendment) Act 2013, Sales Tax on Services Act 2011), or the list page printed no title ("Download Acts": open the PDF). Retry later with `tools/add_batch.py` (base `sindh-the-sind-abolition-of-land-revenue-and-agriculture-income-tax-act-1977`, group `sindh-laws`, category `provincial-laws`, URL `http://web.archive.org/web/2/http://sindhlaws.gov.pk/setup/publications/<PUB id>.pdf`). PUB-15 to 17 are other publications, not laws.
 
 | File | List year | Title as listed |
 |---|---|---|
 | PUB-13-000024 | 2008 | Download Acts |
 | PUB-13-000031 | 2009 | Download Acts |
-| PUB-13-000035 | 2009 | THE COLONIZATION OF GOVERNMENT LANDS (AMENDMENT) ACT, 2009 |
 | PUB-13-000044 | 2011 | Download Acts |
 | PUB-13-000055 | 2005 | Download Acts |
-| PUB-13-000056 | 2005 | The ZIAUDDIN Medical University ACT,2003 |
-| PUB-13-000060 | 2011 | THE SINDH SALES TAX ON SERVICES ACT, 2011 |
-| PUB-13-000061 | 2011 | THE SINDH PROTECTION OF HUMAN RIGHTS ACT, 2011 |
-| PUB-13-000064 | 2011 | THE SINDH CRIMINAL PROSECUTION SERVICE (AMENDMENT) ACT, 2011 |
 | PUB-13-000076 | 2012 | Download Acts |
 | PUB-13-000087 | 2006 | Download Acts |
 | PUB-13-000100 | 2003 | Download Acts |
 | PUB-13-000105 | 1998 | Download Acts |
-| PUB-13-000110 | 1997 | Download Acts |
-| PUB-13-000150 | 1994 | THE DR. ZIA-UD-DIN POST GRADUATE INSTITUTE OF MEDICAL SCIENCES, ACT 1994 |
-| PUB-13-000153 | 1994 | THE AGRICULTURAL PRODUCE MARKET (AMENDMENT) ACT, 1994 |
-| PUB-13-000154 | 1994 | THE SEHWAN DEVELOPMENT AUTHORITY ACT, 1994 |
 | PUB-13-000174 | 1994 | THE SINDH LOCAL GOVERNMENT (THIRD AMENDMENT) ACT, 1994 |
 | PUB-13-000364 | 1987 | Download Acts |
-| PUB-13-000411 | 1986 | THE SIND LOCAL GOVERNMENT (AMENDMENT) ACT, 1986 |
 | PUB-13-000495 | 1977 | Download Acts |
 | PUB-13-000666 | 2013 | THE SINDH FINANCE (AMENDMENT) ACT, 2013 |
-| PUB-13-000670 | 2013 | THE SINDH TENANCY (AMENDMENT) ACT, 2013 |
-| PUB-13-000695 | 2012 | THE COLONIZATION OF GOVERNMENT LANDS (SIND AMENDMENT)ACT,2012 |
 | PUB-13-000706 | 2013 | Download Acts |
 | PUB-13-000718 | 2013 | The Domestic Violence (Prevention and Protection Act, 2013 |
-| PUB-13-000749 | 1900 | THE SIND FINANCE ACT, 1975 |
-| PUB-13-000758 | 2013 | THE SINDH BUILDING CONTROL (AMENDMENT) ACT,2013 |
 | PUB-13-000771 | 1975 | The sindh finance Act, 1975 |
-| PUB-13-000773 | 1994 | The sindh judicial academy Act, 1994 |
 | PUB-14-000044 | 1931 | Download Acts |
 | PUB-14-000047 | 1948 | The Sind Finance act, 1948 |
-| PUB-14-000049 | 1948 | The Sind Home Guards Act, 1948 |
-| PUB-14-000053 | 1935 | THE IDENTIFICATION OF PRISONERS(SIND AMENDMENT)ACT, 1935 |
 | PUB-14-000055 | 1934 | Download Acts |
-| PUB-14-000056 | 1932 | THE PROVINCIAL SMALL CAUSE COURTS (SIND AMENDMENT) ACT,1932 |
-| PUB-14-000060 | 1926 | THE SIND COURTS ACT, 1926 |
-| PUB-14-000061 | 1935 | THE SIND CRIMINAL PROCEDURE (ELECTIONS OFFENCES) AMENDMENT ACT,1935 |
 | PUB-14-000076 | 1838 | Download Acts |
-| PUB-14-000077 | 1912 | THE COLONIZATION OF GOVERNMENT LANDS ACT,1912 |
 | PUB-14-000078 | 1863 | Download Acts |
 | PUB-14-000079 | 1900 | Download Acts |
-| PUB-14-000080 | 1912 | THE LIMITATION (AMENDMENT) ACT, 1912 |
 | PUB-14-000081 | 1906 | Download Acts |
 | PUB-14-000082 | 1923 | Download Acts |
 | PUB-14-000083 | 1878 | Download Acts |
-| PUB-14-000084 | 1879 | THE SIND AGRICULTURISTS' RELIEF ACT, 1879 |
-| PUB-14-000085 | 1925 | THE SINDH CO-OPERATIVE SOCIETIES ACT,1925 |
 | PUB-14-000086 | 1905 | Download Acts |
 | PUB-14-000087 | 1867 | Download Acts |
 | PUB-14-000088 | 1868 | Download Acts |
@@ -59,82 +35,27 @@ Listed on the Sindh Code's year pages (Internet Archive copy of sindhlaws.gov.pk
 | PUB-14-000090 | 1866 | Download Acts |
 | PUB-14-000091 | 1879 | Download Acts |
 | PUB-14-000092 | 1882 | Download Acts |
-| PUB-14-000093 | 1883 | THE SINDH PUBLIC AUTHORITIES SEALS ACT,1883 |
 | PUB-14-000094 | 1920 | Download Acts |
-| PUB-14-000095 | 1912 | THE SINDH RACE-COURSES LICENSING ACT,1912 |
 | PUB-14-000096 | 1876 | Download Acts |
-| PUB-14-000097 | 1912 | THE SINDH SMOKE-NUISANCES ACT,1912 |
 | PUB-14-000098 | 1864 | Download Acts |
 | PUB-14-000099 | 1915 | Download Acts |
 | PUB-14-000100 | 1912 | Download Acts |
 | PUB-14-000105 | 1948 | The Sind Provisional Collection of Taxes Act, 1948 |
 | PUB-14-000106 | 1948 | The Sind Drug Advertisement Control Act, 1948 |
 | PUB-14-000109 | 1948 | The Sind Cattle (Contagious Diseases) Act, 1948 |
-| PUB-14-000110 | 1948 | The Sind Home Guards Act, 1948 |
 | PUB-14-000111 | 1948 | The Sind Special Tribunal Act, 1948 |
-| PUB-14-000112 | 1948 | The Sind Urban Immovable Property Tax Act, 1948 |
 | PUB-14-000144 | 1937 | Download Acts |
-| PUB-14-000145 | 1937 | THE SINDH LEGISLATIVE ASSEMBLY(REMOVAL OF DISQUALIFICATIONS) ACT,1937 |
-| PUB-14-000146 | 1937 | THE SINDH FAMINE RELIEF FUND ACT,1937 |
 | PUB-14-000147 | 1938 | Download Acts |
-| PUB-14-000148 | 1938 | THE SINDH LEGISLATIVE ASSEMBLY MEMBERS SALARIES AND ALLOWANCE ACT,1938 |
-| PUB-14-000149 | 1938 | THE STAMP(SINDH AMENDMENT)ACT,1938 |
-| PUB-14-000150 | 1938 | THE SINDH BETTING TAX ACT,1938 |
 | PUB-14-000151 | 1939 | Download Acts |
-| PUB-14-000152 | 1939 | THE COURT FEES(SINDH AMENDMENT)ACT,1939 |
-| PUB-14-000153 | 1939 | THE TRANSFER OF PROPERTY AND THE REGISTRATION(SINDH AMENDMENT)ACT,1939 |
-| PUB-14-000154 | 1939 | THE SINDH SALES OF MOTOR SPIRIT TAXATION ACT,1939 |
-| PUB-14-000155 | 1939 | THE SINDH DETI LETI ACT,1939 |
-| PUB-14-000156 | 1939 | THE PROVINCIAL INSOLVENCY(SINDH AMENDMENT)ACT,1939 |
-| PUB-14-000157 | 1939 | THE SINDH MOTOR VEHICLES TAX ACT,1939 |
-| PUB-14-000158 | 1939 | THE SINDH LEGISLATIVE ASSEMBLY ELECTIONS(EXPENSES AND EMPLOYMENT OF PERSONS)ACT,1939 |
-| PUB-14-000159 | 1939 | THE SINDH NURSES,MIDWIVES AND HEALTH VISITORS REGISTRATION ACT,1939 |
 | PUB-14-000160 | 1940 | Download Acts |
-| PUB-14-000161 | 1940 | THE SINDH CONSUMPTION OF INTOXICANTS RESTRICTION ACT,1940. |
-| PUB-14-000162 | 1940 | THE SINDH ZAMINDARS CHILDREN EDUCATION ACT,1940 |
-| PUB-14-000163 | 1940 | THE SINDH AGRICULTURLSTS RELIEF ACT,1940 |
-| PUB-14-000164 | 1940 | THE SINDH AGRICULTURAL PRODUCE MARKETS ACT,1940 |
-| PUB-14-000165 | 1940 | THE SINDH HOLY QURAN ACT,1940 |
-| PUB-14-000166 | 1941 | THE SINDH OPIUM SMOKING ACT,1941 |
-| PUB-14-000167 | 1941 | THE LUNACY SINDH DISTRICT MUNICIPAL AND SINDH MUNICIPAL BROUGHS(AMENDMENT)ACT,1941 |
-| PUB-14-000168 | 1941 | THE SINDH SHOPS AND ESTABLISHMENTS ACT,1941 |
 | PUB-14-000169 | 1941 | Download Acts |
-| PUB-14-000170 | 1941 | THE SINDH DEBTCONCILIATION ACT,1941 |
-| PUB-14-000171 | 1941 | THE AGRICULTURISTS LOANS(SINDH AMENDMENT)ACT,1941. |
-| PUB-14-000172 | 1942 | 21.THE INLAND MECHANICALLY PROPELLED VESSELS(SINDH AMENDMENT)ACT,1942 |
 | PUB-14-000173 | 1942 | Download Acts |
 | PUB-14-000174 | 1943 | Download Acts |
-| PUB-14-000175 | 1943 | THE SINDH NURSES MIDWIVES AND HEALTH VISITORS REGISTRATION(AMENDMENT)ACT,1943 |
-| PUB-14-000176 | 1943 | THE SINDH POLICE RANGERS FORCE ACT,1943 |
-| PUB-14-000177 | 1943 | THE SINDH ABKARI(AMENDMENT)ACT,1943 |
-| PUB-14-000178 | 1943 | THE SINDH AGRICULTURISTS RELIEF(AMENDMENT)ACT,1943. |
 | PUB-14-000179 | 1944 | Download Acts |
 | PUB-14-000182 | 1946 | Download Acts |
-| PUB-14-000183 | 1946 | THE REGISTRATION(SINDH AMENDMENT)ACT,1946. |
-| PUB-14-000184 | 1946 | THE SINDH LEGISLATIVE ASSEMBLY(POWER AND PRIVILEGES)ACT,1945. |
-| PUB-14-000203 | 2014 | The Sindh Civil Servants(Regularization of Adhoc Appointments)(Amendment) Act,2014 |
-| PUB-14-000220 | 2013 | The Gorakh Hills Development Authority (Amendment) Act, 2013 |
-| PUB-14-000221 | 2013 | The Hyderabad Development Authority (Revival and Amending) Act, 2013 |
-| PUB-14-000222 | 2013 | The Larkana Development Authority (Revival and Amending) Act, 2013 |
-| PUB-14-000223 | 2013 | The Lyari Development Authority (Revival and Amending) Act, 2013 |
-| PUB-14-000224 | 2013 | The Malir development Authority (Revival and Amending) Act, 2013 |
-| PUB-14-000225 | 2013 | The Sehwan Development Authority (Revival and Amending) Act, 2013 |
-| PUB-14-000226 | 2013 | The Sindh Building Control (Amendment) Act, 2013 |
 | PUB-14-000228 | 2014 | Download Acts |
-| PUB-14-000229 | 2014 | The Sindh Service Tribunals(Amendment)Act, 2014 |
-| PUB-14-000230 | 2014 | The Sindh Environmental Protection Act, 2014 |
-| PUB-14-000232 | 2013 | The Sindh Witness Protection Act, 2013 |
-| PUB-14-000234 | 2014 | The Sindh Finance Act, 2014 |
-| PUB-14-000236 | 2014 | THE NIBD POST GRADUATE INSTITUTE OF LIFE SCIENCES ACT, 2014 |
-| PUB-14-000237 | 2014 | The Sindh building control (amendment) act, 2014 |
 | PUB-14-000238 | 2014 | The sindh child marriages restraint act, 2014 |
 | PUB-14-000240 | 2013 | The gorakh hills development authority(amendment) act, 2014 |
-| PUB-14-000241 | 2014 | The sindh criminal prosecution service(constitution, function & powers)(Amendment) act,2014 |
-| PUB-14-000242 | 2013 | The Gambat institute of medical sciences(amendment) Act, 2014 |
-| PUB-14-000243 | 2014 | The SIndh emergency procurement act, 2014 |
-| PUB-14-000244 | 2014 | The prevention of defacement of property act, 2014 |
-| PUB-14-000246 | 2013 | The Sindh Fund Management house Act, 2013 |
-| PUB-14-000250 | 2014 | The Sindh Local Government (Amendment) Act,2014 |
 | PUB-15-000001 | 2014 | The Sindh Solid Waste Management Board Act, 2014 |
 | PUB-15-000002 | 2014 | The Sindh Land Revenue (Amendment) Act, 2014 |
 | PUB-15-000003 | 2014 | The Registration (Sindh Amendment) Act, 2014 |

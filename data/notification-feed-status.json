@@ -62,7 +62,7 @@
    "url": "https://www.psx.com.pk/psx/regulations/legal-framework",
    "ok": true,
    "listed": 205,
-   "added": 1
+   "added": 0
   },
   {
    "id": "nepra-legal",
@@ -297,6 +297,15 @@
    "ok": true,
    "listed": 30,
    "added": 0
+  },
+  {
+   "id": "sbp-notifications",
+   "reg": "sbp",
+   "name": "State Bank notifications (read through the editor's Chrome)",
+   "url": "https://www.sbp.org.pk/notification",
+   "ok": true,
+   "listed": 3,
+   "added": 2
   }
  ]
 }

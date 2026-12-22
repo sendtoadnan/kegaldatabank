@@ -6,13 +6,13 @@ Made by `tools/lifecycle.py` on 2026-12-22 (shown on the site as the Inspector, 
 
 | State | Instruments |
 |---|---|
-| no amendment recorded | 3584 |
+| no amendment recorded | 3650 |
 | amended | 205 |
-| repealed | 43 |
+| repealed | 45 |
 
 | Issue | Instruments |
 |---|---|
-| edition-date-unknown | 3566 |
+| edition-date-unknown | 3634 |
 | amendments-pending | 9 |
 
 ## Instruments needing action
@@ -31,6 +31,7 @@ Made by `tools/lifecycle.py` on 2026-12-22 (shown on the site as the Inspector, 
 
 | Instrument | Made | Text up to | State | Amending instruments | Repealed by | Replaces |
 |---|---|---|---|---|---|---|
+| 21.The Inland Mechanically Propelled Vessels(Sindh Amendment)Act,1942 |  1942 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | ABWA University, Faisalabad Act 2025 (Punjab) | Punjab Act L of 2025 2025 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
 | AML/CFT Sanctions Rules, 2020 | S.R.O. 950(I)/2020 2020 | As published on the FMU's website (23 No | no amendment recorded | — | — | — |
 | Abaseen Construction Corporation Ordinance, 2002 (Khyber Pakhtunkhwa) |  2002-11-05 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
@@ -1112,6 +1113,7 @@ Made by `tools/lifecycle.py` on 2026-12-22 (shown on the site as the Inspector, 
 | The Agricultural Produce Markets (Amendment) Act, 2019 (Sindh) | Sindh Act I of 2019 2019 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Agricultural Produce Markets (Sind Amendment) Ordinance, 1984 (Sindh) | Sindh Ordinance L of 1984 1984-12-10 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Agriculturists Loans Act, 1884 | Act XII of 1884 1884-07-24 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
+| The Agriculturists Loans(Sindh Amendment)Act,1941 |  1941 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Air University Ordinance, 2002 | Ordinance CVII of 2002 2002-10-29 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The AirCraft (Removal of Danger to Safety) Ordinance, 1965 | Ordinance XII of 1965 1965-12-01 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Airports Security Force Act, 1975 | Act LXXVII of 1975 1975-12-13 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -1570,7 +1572,10 @@ Made by `tools/lifecycle.py` on 2026-12-22 (shown on the site as the Inspector, 
 | The Code of Criminal Procedure (khyber Pakhtunkhwa) (amendment) Act, 2019 (Khyber Pakhtunkhwa) |  2019-10-17 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
 | The Code of Criminal Procedure (khyber Pakhtunkhwa) (amendment) Act, 2025 (Khyber Pakhtunkhwa) |  2025-02-13 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
 | The Code of Criminal Procedure, 1898 Balochistan (Amendment) Act | Balochistan Act III of 2021 2021 | As published by Provincial Assembly of B | no amendment recorded | — | — | — |
+| The Colonization Of Government Lands (Amendment) Act, 2009 |  2009 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Colonization Of Government Lands (Amendment) Act, 2011 |  2011 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Colonization Of Government Lands (Sind Amendment)Act,2012 |  2012 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Colonization Of Government Lands Act,1912 |  1912 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Colonization of Government Lands (sindh Amendment) Act, 1995 (Sindh) | Sindh Act IV of 1996 1996-02-01 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Commecs Institute of Business and Emerging Sciences Act, 2010 (Sindh) | Sindh Act III of 2010 2010-02-18 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Commercial Documents Evidence Act, 1939 | Act XXX of 1939 1939-09-26 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -1611,6 +1616,7 @@ Made by `tools/lifecycle.py` on 2026-12-22 (shown on the site as the Inspector, 
 | The Court Fees (Sind Amendment) Ordinance, 1978 (Sindh) | Sindh Ordinance XIII of 1978 1978-08-02 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Court Fees (Sind Amendment) Ordinance, 1984 (Sindh) | Sindh Ordinance I of 1984 1984-03-05 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Court Fees Act, 1870 (Khyber Pakhtunkhwa) |  1870-03-11 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
+| The Court Fees(Sindh Amendment)Act,1939 |  1939 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Court-Fees (Sind Amendment) Act, 1952 (Sindh) | Sindh Act I of 1952 1952-01-31 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Court-Fees Act, 1870 | Act VII of 1870 1870-03-11 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Criminal Law (Special Provisions) (Amendment) (Balochistan) | Balochistan Act XVII of 1974 1974 | As published by Provincial Assembly of B | no amendment recorded | — | — | — |
@@ -1773,6 +1779,7 @@ Made by `tools/lifecycle.py` on 2026-12-22 (shown on the site as the Inspector, 
 | The Foundation University Ordinance, 2002 | Ordinance LXXXVIII of 2002 2002-10-25 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Frontier Corps Ordinance, 1959 | Ordinance XXVI of 1959 1959-04-29 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Funds Vesting in the President (Transfer) Act, 1973 | Act LX of 1973 1973-08-11 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
+| The Gambat Institute Of Medical Sciences(Amendment) Act, 2014 |  2014 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Gambat Institute of Medical Sciences (amendment) Act,2015 (Sindh) | Sindh Act XXXVII of 2015 2015-08-27 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Gambat Institute of Medical Sciences Act. 2005 (Sindh) | Sindh Act V of 2006 2006-12-18 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Gas (Theft Control and Recovery) Act. 2016 | Act XI of 2016 2016-03-23 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -1787,6 +1794,7 @@ Made by `tools/lifecycle.py` on 2026-12-22 (shown on the site as the Inspector, 
 | The Glanders and Farcy Act,1899 | Act XIII of 1899 1899-03-20 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Global Climate-Change Impact Studies Centre Act, 2013 | Act XVII of 2013 2013-03-22 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Good Conduct Prisoner's Probational Release Act, 1926. (Khyber Pakhtunkhwa) |  1926-08-27 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
+| The Gorakh Hills Development Authority (Amendment) Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Gorakh Hills Development Authority (Amendment) Act, 2024 (Sindh) | Sindh Act III of 2024 2024 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Gorakh Hills Development Authority Act, 2008 |  2008 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Government Buildings Act,1899 | Act IV of 1899 1899-02-03 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -1823,6 +1831,7 @@ Made by `tools/lifecycle.py` on 2026-12-22 (shown on the site as the Inspector, 
 | The Hindu Women s Rights to Property Act, 1937 | Act XVIII of 1937 1937-04-14 | As published on Pakistan Code (downloade | amended | — | The West Pakistan Hindu Women’s Rights to Agricultural Land Ordinance, 1959 (Khyber Pakhtunkhwa) 3 (part); Hindu Women's Rights to Agricultural Land Ordinance, 1959 (Punjab) 4 (part); The West Pakistan Hindu Women�s Rights to Agricultural Land Ordinance, 1959 4 (part) | — |
 | The Hindus Marriage Act, 2016 (Sindh) | Sindh Act IX of 2016 2016-04-12 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The House Building Finance Corporation (Repeal) Act, 2018 (Act No_XXV of 2018) | Act XXV of 2018 2018-03-14 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
+| The Hyderabad Development Authority (Revival And Amending) Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Hyderabad Development Authority Act, 1976 (Sindh) | Sindh Act XIII of 1976 1976-08-04 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Hyderabad Institute Of Arts, Science And Technology Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Hyderabad Institute for Technology and Management Sciences Act, 2021 | Act XXXI of 2021 2021-12-01 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -1834,6 +1843,7 @@ Made by `tools/lifecycle.py` on 2026-12-22 (shown on the site as the Inspector, 
 | The ISRA University (Amendment) Act, 2023 (Sindh) | Sindh Act XVI of 2023 2023 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Ibadat International University, Islamabad Act, 2021 | Act XVIII of 2021 2021-10-06 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Ibe-e-Sina University, Mirpurkhas Act, 2021 (Sindh) | Sindh Act VIII of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
+| The Identification Of Prisoners(Sind Amendment)Act, 1935 |  1935 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Illegal Dispossession Act, 2005 | Act XI of 2005 2005 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Import of Goods (Development Surcharge) Ordinance, 1984. | Ordinance VII of 1984 1984-02-05 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Import of Goods (Price Equalization Surcharge) Act, 1967 | Act III of 1967 1967-06-03 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -2227,6 +2237,7 @@ Made by `tools/lifecycle.py` on 2026-12-22 (shown on the site as the Inspector, 
 | The Land Rerforms (Balochistan Pat-feeder Canal) Regulation, 1972 (Validation of Applications for the Grant of Resumed Lands) | Balochistan II of 1973 1973 | As published by Provincial Assembly of B | no amendment recorded | — | — | — |
 | The Lansdowne Bridge Act, 1892 | Act VIII of 1892 1892-10-22 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Larkana Development Authority (Amendment) Act, 2015 (Sindh) | Sindh Act VI of 2015 2015-01-09 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Larkana Development Authority (Revival And Amending) Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Larkana Development Authority Act, 1994 (Sindh) | Sindh Act XXI of 1994 1994-08-23 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Larkana Development Authority(Revival And Amending) Act, 2009 |  2009 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Larkana Water and Sewerage Corporation Act, 2023 (Sindh) | Sindh Act L of 2023 2023 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
@@ -2247,6 +2258,7 @@ Made by `tools/lifecycle.py` on 2026-12-22 (shown on the site as the Inspector, 
 | The Liaquat and Dow Medical and Health Sciences Universities (amendment) Act, 2006 (Sindh) | Sindh Act VII of 2006 2006-12-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Life Insurance (Nationalisation) Order, 1972 | 10 of 1972 1972-03-18 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Lighthouse Act, 1927 | Act XVII of 1927 1927-09-21 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
+| The Limitation (Amendment) Act, 1912 |  1912 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Limitation (Balochistan Amendment) | Balochistan Act VII of 2019 2019 | As published by Provincial Assembly of B | no amendment recorded | — | — | — |
 | The Limitation (Emergency and War Conditions) Act, 1965 | Act XVIII of 1965 1965-12-02 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Limitation Act, 1908 | Act IX of 1908 1908-08-07 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -2255,11 +2267,14 @@ Made by `tools/lifecycle.py` on 2026-12-22 (shown on the site as the Inspector, 
 | The Loans for Agricultural, Commercial and Industrial Purposes Act, 1973 | Act XLII of 1973 1973-06-27 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Local Authorities Loans Act, 1914 | Act IX of 1914 1914-02-28 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Local Authorities Pensions and Gratuities Act, 1919 | Act I of 1919 1919-02-26 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
+| The Lunacy Sindh District Municipal And Sindh Municipal Broughs(Amendment)Act,1941 |  1941 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Lyari Development Authority (Revival And Amending) Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Lyari Development Authority Act, 1994 (Sindh) | Sindh Act X of 1994 1994-04-11 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The M.H. Panhwar Institute of Sindh Studies Act, 2025 |  2025 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Maintenance Orders Enforcement Act, 1921 | Act XVIII of 1921 1921-10-05 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Majority Act, 1875 | Act IX of 1875 1875-03-02 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Malaria Eradication Board (Repeal) Act, 1975 | Act LXIV of 1975 1975-07-24 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
+| The Malir Development Authority (Revival And Amending) Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Malir Development Authority Act. 1994 (Sindh) | Sindh Act XI of 1994 1994-04-11 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Malir University of Science and Technology Karachi Act, 2015 (Sindh) | Sindh Act XLIII of 2015 2015-10-29 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Managed Cement Establishments (Payment to Corporation) Ordinance, 1979 | Ordinance II of 1979 1979-01-15 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -2390,6 +2405,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Newborn Screening (sindh) Ordinance, 2013 (Sindh) | Sindh Ordinance XI of 2013 2013-06-13 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Newspaper Employees (Conditions of Service) Act, 1973 | Act LVIII of 1973 1973-08-11 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Newsprint Control Ordinance, 1971 | Ordinance XI of 1971 1971-04-26 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
+| The Nibd Post Graduate Institute Of Life Sciences Act, 2014 |  2014 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Nibd Post Graduate Institute of Life Sciences Ordinance,2013 (Sindh) | Sindh Ordinance VIII of 2013 2013-11-20 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Nippon Institute of Advanced Sciences Act, 2026 | Act XXI of 2026 2026-03-06 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Non-Performing Assets and Rehabilitation of Industrial Undertaking (Legal Proceedings) Ordinance, 2000 | Ordinance LVIII of 2000 2000-11-17 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -2559,6 +2575,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Press Newspapers, News Agencies and Books Registration Ordinance, 2002 | Ordinance XCVIII of 2002 2002-10-26 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Press and Registration of Books (Sind Amendment) Act, 1949 (Sindh) | Sindh Act X of 1949 1949-05-12 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Preston University Act, 1999 (Sindh) | Sindh Act V of 2004 2004-03-15 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Prevention Of Defacement Of Property Act, 2014 |  2014 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Prevention Of Smuggling Of Migrants Act, 2018 | Act XVII of 2018 2018-03-14 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Prevention of Anti-National Activities Act, 1974 | Act VII of 1974 1974-02-09 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Prevention of Corruption Act (West Pakistan Extension) Ordinance, 1958 (Khyber Pakhtunkhwa) |  1958-12-20 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
@@ -2612,6 +2629,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Provincial Employees' Social Security Ordinance, 1965 | Ordinance X of 1965 1965-05-17 | As published on Pakistan Code (downloade | amended | — | The Balochistan Employees' Social Security Act No. XXIX, 2022 4 (part); The Khyber Pakhtunkhwa Employees Social Security Act, 2021 78 (part) | — |
 | The Provincial Industrial Development Corporation (West Pakistan) Ordinance, 1962 | Ordinance XXXVIII of 1962 1962-06-04 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Provincial Insolvency Act, 1920 | Act V of 1920 1920-02-20 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
+| The Provincial Insolvency(Sindh Amendment)Act,1939 |  1939 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Provincial Law Officers (Amendment) (Balochistan) | Balochistan Act I of 2005 2005 | As published by Provincial Assembly of B | no amendment recorded | — | — | — |
 | The Provincial Motor Vehicle Ordinance, 1965. (Khyber Pakhtunkhwa) |  1965-06-08 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
 | The Provincial Motor Vehicles (Amendment) (Balochistan) | Balochistan Act VIII of 1989 1989 | As published by Provincial Assembly of B | no amendment recorded | — | — | — |
@@ -2630,6 +2648,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Provincial Motor Vehicles Ordinance, 1965 | Ordinance XIX of 1965 1965-06-08 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Provincial Service Tribunals (Extension of Provisions of the Constitution) Act, 1974 | Act XXXII of 1974 1974-05-02 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Provincial Services Academy (Khyber Pakhtunkhwa) Act, 2013. |  2013-01-28 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
+| The Provincial Small Cause Courts (Sind Amendment) Act,1932 |  1932 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Provincial Small Causes Courts (sind Amendment) Act, 1985 (Sindh) | Sindh Act VIII of 1985 1985-12-31 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Provincial Small Causes Courts (sindh Amendment) Act, 1994 (Sindh) | Sindh Act I of 1994 1994-02-20 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Provincially Administered Tribal Areas (Application of Laws) Regulation, 1974 (Khyber Pakhtunkhwa) |  1974-05-20 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
@@ -2693,6 +2712,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Registration Act, 1908 | Act XVI of 1908 1908-12-18 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Registration Act, 1908 (Khyber Pakhtunkhwa) |  1909-01-01 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
 | The Registration of Foreigners Act, 1939 | Act XVI of 1939 1939-04-08 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
+| The Registration(Sindh Amendment)Act,1946 |  1946 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Regulation of Generation, Transmission and Distribution of Electric Power Act, 1997 (NEPRA Act) |  1997-12-13 | NEPRA's updated copy, all amendments inc | no amendment recorded | — | — | — |
 | The Regulation of Mines and Oil Fields and Mineral Development (Federal Control) Act, 1948 | Act XXIV of 1948 1948 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Regulation of Mines and Oilfield and Mineral Development (Government Control) Amendment (Balochistan) | Balochistan XVI of 2022 2022 | As published by Provincial Assembly of B | no amendment recorded | — | — | — |
@@ -2731,6 +2751,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Security of Pakistan Act, 1952 | Act XXXV of 1952 1952-05-05 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Seed Act, 1976 | Act XXIX of 1976 1976-05-11 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Sehwan Development Authority (Amendment) Ordinance, 2001 (Sindh) | Sindh Ordinance XIII of 2001 2001-04-06 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sehwan Development Authority (Revival And Amending) Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Senate Secretariat Services Act, 2017 | Act XX of 2017 2017-02-17 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Service Tribunals Act, 1973 | Act LXX of 1973 1973-09-26 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Settlement Commissioners (Validation of Orders) Act, 1972 | Act VI of 1972 1972-09-07 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -2764,6 +2785,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sind Agricultural Supplies Organization Act, 1973 (Sindh) | Sindh Act X of 1973 1973-06-29 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Agriculture University (amendment) Act, 1986 (Sindh) | Sindh Act IX of 1986 1986-11-26 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Agriculture University Act, 1977 (Sindh) | Sindh Act V of 1977 1977-05-30 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sind Agriculturists' Relief Act, 1879 |  1879 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Amendment of Laws Act, 1976 (Sindh) | Sindh Act V of 1976 1976-03-31 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Arid Zone Development Authority Act, 1985 (Sindh) | Sindh Act II of 1985 1985-08-05 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Assembly Members (salaries and Allowances) (amendment) Act, 1985 (Sindh) | Sindh Act IX of 1985 1985-12-31 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -2786,7 +2808,9 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sind Co-operative Societies Act, 1925 | Act VII of 1925 1925-12-04 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Sind Corporative Societies (amendment) Act, 1977 (Sindh) | Sindh Act VI of 1977 1977-06-28 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Court of Wards (amendment) Act, 1974 (Sindh) | Sindh Act XIX of 1974 1974-11-09 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sind Courts Act, 1926 |  1926 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Criminal Law (amendment) (valuation of Transfer of Cases) Act, 1972 (Sindh) | Sindh Act XII of 1972 1972-07-18 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sind Criminal Procedure (Elections Offences) Amendment Act,1935 |  1935 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Darul-atfal (supervision and Control) Act, 1976 (Sindh) | Sindh Act VII of 1976 1976-04-15 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Drug Advertisment Control Act, 1948 (Sindh) | Sindh Act II of 1948 1948-03-16 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Employees Special Allowance (payment) Act, 1986 (Sindh) | Sindh Act X of 1986 1986-11-26 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -2809,6 +2833,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sind Foodgrains Nationalization Board Act,1955 (Sindh) | Sindh Act XV of 1955 1955-07-11 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Goth-abad (housing Scheme) Act, 1987 (Sindh) | Sindh Act VII of 1987 1987-08-16 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Historical Mosques And Shrines Fund Cess (Amendment) Ordinance, 1979 (Sindh) | Sindh Ordinance VI of 1979 1979-03-11 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sind Home Guards Act, 1948 |  1948 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Industrial Trading Estate Recovery of Dues Act, 1973 (Sindh) | Sindh Act VIII of 1973 1973-06-29 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Industrial and Mineral Development Corporation Act, 1988 (Sindh) | Sindh Act VII of 1988 1988-04-08 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Irrigation (Amendment) Ordinance, 2000 (Sindh) | Sindh Ordinance XIV of 2000 2000-11-15 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -2818,6 +2843,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sind Land Revenue First Draft Assessment Lists (validation) Act, 1974 (Sindh) | Sindh Act XVII of 1974 1974-11-09 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Law (amendment) Act, 1985 (Sindh) | Sindh Act VI of 1985 1985-12-16 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Loans for Agricultural Purposes Act, 1974 (Sindh) | Sindh Act XXII of 1974 1974-11-23 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sind Local Government (Amendment) Act, 1986 |  1986 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Local Government (amendment) Act, 1987 (Sindh) | Sindh Act IV of 1987 1987-06-03 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Local Government (fifth Amendment) Act, 1988 (Sindh) | Sindh Act IV of 1988 1988-02-23 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Local Government (fourth Amendment) Act, 1988 (Sindh) | Sindh Act III of 1988 1988-02-03 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -2880,6 +2906,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sind Urban Immovable Property Tax (amendment) Act, 1974 (Sindh) | Sindh Act VIII of 1974 1974-04-05 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Urban Immovable Property Tax (amendment) Act, 1987 (Sindh) | Sindh Act VIII of 1987 1987-12-10 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Urban Immovable Property Tax (second Amendment) Act, 1974 (Sindh) | Sindh Act XII of 1974 1974-06-25 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sind Urban Immovable Property Tax Act, 1948 |  1948 | As published by Sindh Code (sindhlaws.go | repealed | — | The West Pakistan Urban Immovable Property Tax Act, 1958 11 | — |
 | The Sind Urban Immovable Property Tax Act, 1948 (Sindh) | Sindh Act IX of 1948 1948-03-16 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind Wildlife Protection (amendment) Act, 1972 (Sindh) | Sindh Act X of 1972 1972-07-18 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sind local Government (Amendment) Ordinance, 1979 (Sindh) | Sindh Ordinance III of 1979 1979-01-21 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -2898,14 +2925,18 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh (polutry Vaccine Centre) Act, 1995 | Sindh Act V of 1995 1995-09-27 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Abkari (Amendment) Act, 2026 |  2026 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Abkari (Amendment) Ordinance, 1984 | Sindh Ordinance XIX of 1984 1984-09-27 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Abkari(Amendment)Act,1943 |  1943 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Advisors (Appointments, Powers, Functions, Salaries, Allowances and Privileges)(Amendment) Act, 2019 | Sindh Act XXIX of 2019 2019 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Agricultural Income Tax (Amendment) Act, 2025 |  2025 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Agricultural Income Tax (Amendment) Ordinance, 2000 | Sindh Ordinance II of 2000 2000-05-17 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Agricultural Income Tax Act, 1994 | Sindh Act XXII of 1994 1994-10-04 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Agricultural Income Tax Act, 2025 |  2025 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
+| The Sindh Agricultural Produce Markets Act,1940 |  1940 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Agricultural Supplies Organization (Amendment) Ordinance, 1981 | Sindh Ordinance II of 1981 1981-01-06 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Agricultural Supplies Organization (amendment) Act, 1989 | Sindh Act XII of 1989 1989-08-07 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Agricultural Supplies Organization (amendment)ordinance,1984 | Sindh Act LXI of 1984 1984-12-12 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Agriculturists Relief(Amendment)Act,1943 |  1943 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Agriculturlsts Relief Act,1940 |  1940 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Allopathic System (prevention of Unauthorized Use) Act, 2014 | Sindh Act XVIII of 2015 2015-04-10 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Animals Slaughter Control (amendment) Act, 2004 | Sindh Act III of 2006 2006-04-03 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Apprenticeship Act, 2023 | Sindh Act XXV of 2023 2023 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
@@ -2919,6 +2950,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Assembly Members (salaries and Allowances) (amendment) Act, 1989 | Sindh Act V of 1989 1989-05-04 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Assembly Members (salaries and Allowances) (amendment) Act, 1990 | Sindh Act V of 1990 1990-07-16 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Bank Act, 1995 | Sindh Act XII of 1995 1995-10-30 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Betting Tax Act,1938 |  1938 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Board of Intermediate and Secondary Education (amendment) Act, 2015 | Sindh Act V of 2016 2016-03-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Board of Technical Education (Amendment) Ordinance, 1981 | Sindh Ordinance XIV of 1981 1981-08-27 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Board of Technical Education (Amendment) Ordinance, 1982 | Sindh Ordinance XV of 1982 1982-11-06 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -2931,6 +2963,8 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Boards of Intermediate and Secondary Education (Second Amendment) Act, 2025 |  2025 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Boards of Intermediate and Secondary Education (amendment) Act, 1995 | Sindh Act III of 1996 1996-01-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Borstal Schools Act,1955 | Sindh Act X of 1955 1955-05-02 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Building Control (Amendment) Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Building Control (Amendment) Act, 2014 |  2014 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Building Control (Amendment) Ordinance, 2001 | Sindh Ordinance XXXVII of 2001 2001-12-03 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Building Control (amendment) Act, 1998 | Sindh Act III of 1998 1998-05-30 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Building Control (second Amendment) Act, 1990 | Sindh Act VII of 1990 1990-12-23 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -2961,9 +2995,11 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Civil Servants Act,2004 |  2004 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Civil Servants Housing Foundation Act, 2005 | Sindh Act X of 2006 2006-12-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Civil Servants Welfare Fund (Amendment) Ordinance, 1984 | Sindh Ordinance XIV of 1984 1984-09-17 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Civil Servants(Regularization Of Adhoc Appointments)(Amendment) Act,2014 |  2014 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Civil Servants(Second Amendment) Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Civil Servents (Amendment) Ordinance, 2001 | Sindh Ordinance XXI of 2001 2001-06-26 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Civil Servents (Assessment of Suitability of Appointment) (Repeal) Ordinance,2001 | Sindh Ordinance XX of 2001 2001-06-15 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Co-Operative Societies Act,1925 |  1925 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Co-operative Societies (Amendment) Ordinance, 1984 | Sindh Ordinance XXII of 1984 1984-09-27 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Co-operative Societies Act, 2020 | Sindh Act XXVIII of 2020 2020 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Co-operative Societies and Co-operative Banks (Payment of Loans) (Amendment) Ordinance, 1984 | Sindh Ordinance XVII of 1984 1984-09-27 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -2979,6 +3015,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Condominium Act, 2015 | Sindh Act XI of 2015 2015-02-04 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Consumer Protection Act, 2015 | Sindh Act XVII of 2015 2015-03-18 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Consumers Council (Dissolution) Ordinance, 1979 | Sindh Ordinance VII of 1979 1979-03-14 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Consumption Of Intoxicants Restriction Act,1940 |  1940 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Consumption of Intoxicants Restriction (Amendment) | Sindh Act LII of 1984 1984-12-10 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Control Of Goondas Act, 1952 | Sindh Act XXVIII of 1952 1952-01-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Control of Narcotic Substances (Amendment) Act, 2025 |  2025 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
@@ -2993,13 +3030,17 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Councils (Validation of Tax) Ordinance, 1982 | Sindh Ordinance VIII of 1982 1982-07-05 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Courts of Wards (Amendment) ordinance, 1984 | Sindh Act VI of 1984 1984-08-27 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Crimes Control Act,1975 | Sindh Act IV of 1975 1975-03-27 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Criminal Prosecution Service (Amendment) Act, 2011 |  2011 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Criminal Prosecution Service (Constitution, Functions And Powers) (Amendment) Act, 2025 |  2025 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Criminal Prosecution Service (Constitution, Functions and Powers) (Amendment) Act, 2026 |  2026 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Criminal Prosecution Service Constitution, Function and Power (amendment) Act, 2015 | Sindh Act II of 2016 2016-02-04 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Criminal Prosecution Service(Constitution Functions and Powers) Act, 2009 | Sindh Act IX of 2010 2010-04-30 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Criminal Prosecution Service(Constitution, Function & Powers)(Amendment) Act,2014 |  2014 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Cultural Advancement Board (Amendment) Ordinance, 1984 | Sindh Ordinance LXV of 1984 1984-12-12 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Cultural Advancement Board Act,1955 | Sindh Act XVI of 1955 1955-08-05 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Cultural Heritage (preservation) Act, 1994 | Sindh Act XII of 1994 1994-04-30 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Debtconciliation Act,1941 |  1941 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Deti Leti Act,1939 |  1939 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Development and Maintenance of Infrastructure Cess (Amendment) Act, 2026 |  2026 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Development and Maintenance of Infrastructure Cess (Second Amendment) Act, 2026 |  2026 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Differently Able Persons (employment, Rehabilitation and Welfare) Act, 2015 | Sindh Act XVI of 2015 2015-03-18 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -3009,6 +3050,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Domestic Workers Welfare Act, 2025 |  2025 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Education Foundation Act, 1992 | Sindh Act VII of 1992 1992-12-01 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Electricity ControlAct,1952 | Sindh Act XXXI of 1953 1953-03-11 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Emergency Procurement Act, 2014 |  2014 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Employees Social Security (Amendment) Act, 2021 | Sindh Act XIX of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Employees Special Allowance (payment) (amendment) Act, 1991 | Sindh Act V of 1992 1992-02-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Employees Special Allowance (payment)(amendment) Act, 1995 | Sindh Act VIII of 1995 1995-10-25 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -3016,6 +3058,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Employees, Social Security Act, 2016 | Sindh Act VI of 2016 2016-04-12 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Enquiries and Anti-corruption Act, 1991 | Sindh Act IV of 1992 1992-02-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Entertainments Duty (amendment) Act, 1992 | Sindh Act II of 1993 1993-03-04 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Environmental Protection Act, 2014 |  2014 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Epidemic Diseases (Amendment) Act, 2020 | Sindh Act XI of 2020 2020 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Essential Commodities Price Contorol and Prevention of Profiteering and Hoarding Act, 2005 | Sindh Act IX of 2006 2006-12-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Essential Commodities Price Control Act,2008 |  2008 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -3027,6 +3070,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Factories (Amendment) Act, 2022 | Sindh Act V of 2022 2022 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Factories (Amendment) Act, 2026 |  2026 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Factories (Second Amendment) Act, 2021 | Sindh Act XXXVIII of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
+| The Sindh Famine Relief Fund Act,1937 |  1937 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Fertilizer (control) Act, 1994 | Sindh Act XXV of 1994 1994-10-04 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Finance (Amendment) Act, 2009 |  2009 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Finance (Amendment) Act, 2015 (Act XXV) | Sindh Act No. XXV of 2015 2015-05-18 | As enacted — as published by the Provinc | no amendment recorded | — | — | — |
@@ -3076,7 +3120,8 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Fisheries(Amendment) Act,2011 |  2011 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Food Fortification Act, 2021 | Sindh Act XXXIII of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Freedom of Information Act, 2006 | Sindh Act XIV of 2006 2006-12-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
-| The Sindh Fund Management House Act, 2021 | Sindh Act IV of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
+| The Sindh Fund Management House Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | repealed | — | The Sindh Fund Management House Act, 2021 4 | — |
+| The Sindh Fund Management House Act, 2021 | Sindh Act IV of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | The Sindh Fund Management House Act, 2013 |
 | The Sindh Goth-Abad (Amendment) Act, 2008 |  2008 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Goth-Abad (Housing Scheme) (Amendment) Act, 2023 | Sindh Act LIII of 2023 2023 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Government Servants Benevolent Fund (Amendment) Act, 2011 |  2011 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -3089,6 +3134,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh High Density Development Board Act, 2010 | Sindh Act X of 2010 2010-06-24 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Higher Education Commission Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Hiv and Aids Control Treatment and Protection Ordinance,2013 | Sindh Ordinance VII of 2013 2013-05-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Holy Quran Act,1940 |  1940 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Immunization and Epidemics Control Act, 2023 | Sindh Act XLV of 2023 2023 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Incumbered Estates (Amendment) Ordinance, 1984 | Sindh Ordinance LIV of 1984 1984-12-10 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Incumbered Estates Act, 1896 | Act XX of 1896 1896-10-16 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -3132,6 +3178,10 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Laws (Amendment) Ordinance, 2001 | Sindh Ordinance XXXVI of 2001 2001-11-28 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Laws(Second Amendment) Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Lawyers Welfare and Protection Act, 2021 | Sindh Act IX of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
+| The Sindh Legislative Assembly Elections(Expenses And Employment Of Persons)Act,1939 |  1939 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Legislative Assembly Members Salaries And Allowance Act,1938 |  1938 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Legislative Assembly(Power And Privileges)Act,1945 |  1945 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Legislative Assembly(Removal Of Disqualifications) Act,1937 |  1937 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Lepers (repeal) Act, 1989 | Sindh Act IV of 1989 1989-04-05 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Letters of Administration and Succession Certificates (Amendment) Act, 2025 |  2025 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Letters of Administration and Succession Certificates Act, 2021 | Sindh Act VII of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
@@ -3147,6 +3197,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Local Government (Amendment) Act, 2021 | Sindh Act XXXI of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Local Government (Amendment) Act, 2023 | Sindh Act XI of 2023 2023 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Local Government (Amendment) Act, 2026 |  2026 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
+| The Sindh Local Government (Amendment) Act,2014 |  2014 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Local Government (Amendment) Ordinance, 1980 | Sindh Ordinance IV of 1980 1980-02-04 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Local Government (Amendment) Ordinance, 1981 | Sindh Ordinance I of 1981 1981-01-04 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Local Government (Amendment) Ordinance, 1982 | Sindh Ordinance VII of 1982 1982-07-05 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -3203,16 +3254,21 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Minister’s (salaries, Allowances and Privileges) (second Amendment) Act, 1996 | Sindh Act XIII of 1996 1996-04-24 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Mosque and Hostels fund cess (Amendment) Act, 1952 | Sindh Act VIII of 1952 1952-05-09 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Motion Pictures Act, 2012 | Sindh Act IV of 2012 2012-02-14 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Motor Vehicles Tax Act,1939 |  1939 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Motor Vehicles Taxation (Amendment) Act, 2021 | Sindh Act XIII of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Motor Vehicles Taxation (Amendment) Act, 2025. |  2025 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Muslim Marraiges And Divorces Registration Act,1955 | Sindh Act VIII of 1955 1955-04-30 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh National Calamities (Amendment) Ordinance, 1984 | Sindh Ordinance V of 1984 1984-08-27 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Nurses Midwives And Health Visitors Registration(Amendment)Act,1943 |  1943 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Nurses,Midwives And Health Visitors Registration Act,1939 |  1939 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Opium Smoking Act,1941 |  1941 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Orghanages (Supervision and Control) (Amendment) Ordinance, 1984 | Sindh Ordinance LXVI of 1984 1984-12-12 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Parliamentary Secretaries (Salaries, Allowances And Privileges) (Amendment) Act, 1996 |  1996 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Parliamentary Secretaries (Salaries, Allowances and Privileges)(Amendment) Act, 2021 | Sindh Act II of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Peoples Local Government Act,2012 | Sindh Act XVII of 2012 2012-10-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Peoples Local Government(amendment) Act, 1975 | Sindh Act I of 1975 1975-03-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Physiotherapy Council, Act 2022 | Sindh Act XIII of 2022 2022 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
+| The Sindh Police Rangers Force Act,1943 |  1943 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Prevention and Control of Thalassemia Ordinance,2013 | Sindh Ordinance II of 2013 2013-05-09 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Prevention of Gambling (Amendment) Ordinance, 1979 | Sindh Ordinance XIII of 1979 1979-08-20 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Prevention of Gambling Ordinance, 1978 | Sindh Ordinance V of 1978 1978-03-15 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -3242,6 +3298,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Province Persion Fund (amendment) Act, 2006 | Sindh Act VI of 2006 2006-12-18 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Provincial Assembly (Members) Privileges (Amendment) Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Provincial Assembly(members)privileges Act,1975 | Sindh Act XI of 1975 1975-06-25 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Public Authorities Seals Act,1883 |  1883 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Public Conveyances (Amendment) Ordinance, 1984 | Sindh Ordinance XLIII of 1984 1984-11-15 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Public Conveyances (amendment) Act, 1996 | Sindh Act XII of 1996 1996-04-24 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Public Finance Administration Act, 2020 | Sindh Act X of 2020 2020 | As published by Provincial Assembly of S | no amendment recorded | — | — | The Sindh Financial Management And Accountability Act, 2011 |
@@ -3270,6 +3327,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Pure Food (amendment) Act, 1995 | Sindh Act IV of 1995 1995-09-27 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Qaumi Razakars (Amendment) Ordinance, 1984 | Sindh Ordinance XII of 1984 1984-09-12 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Race-Courses Licensing (Amendment) Ordinance, 1984 | Sindh Ordinance XV of 1984 1984-09-17 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Race-Courses Licensing Act,1912 |  1912 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Race-courses Licensing (amendment) Act, 2003 | Sindh Act VII of 2004 2004-06-11 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Regional Plan Organization (repeal) Act, 2006 | Sindh Act XIII of 2006 2006-12-22 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Registration (Amendment) Act, 2026 |  2026 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
@@ -3298,6 +3356,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Safe Blood Transfusion (Amendment) Act, 2026 |  2026 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Safe Cities Authority (Amendment) Act, 2025 |  2025 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Safe Cities Authority Act, 2019 | Sindh Act XXI of 2019 2019 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
+| The Sindh Sales Of Motor Spirit Taxation Act,1939 |  1939 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Sales Tax Ordinance, 2000 | Sindh Ordinance VIII of 2000 2000-07-15 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Sales Tax on Services (Amendment) Act, 2021 | Sindh Act VII of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Sales Tax on Services (amendment) Act, 2012 | Sindh Act II of 2012 2012-01-27 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -3318,10 +3377,13 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Service Tribunals (second Amendment) Act, 1994 | Sindh Act XXXII of 1994 1994-12-31 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Service Tribunals (second Amendment) Act, 2015 | Sindh Act XXVIII of 2015 2015-05-20 | As published by Sindh Code (sindhlaws.go | amended | — | The Sindh Service Tribunals (fourth Amendment) Act, 2015 2 (part) | — |
 | The Sindh Service Tribunals (third Amendment) Act, 2015 | Sindh Act XXX of 2015 2015-06-04 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Service Tribunals(Amendment)Act, 2014 |  2014 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Shaheed Recognition and Compensation (Amendment) Act, 2023 | Sindh Act XXII of 2023 2023 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
+| The Sindh Shops And Establishments Act,1941 |  1941 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Shops and Commercial Establishment (Amendment) Act, 2021 | Sindh Act XXV of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Small Industries Corporation (Amendment) Ordinance, 1979 | Sindh Ordinance XIV of 1979 1979-08-29 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Small Industries Corporation (amendment) Act, 1989 | Sindh Act I of 1990 1990-01-08 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
+| The Sindh Smoke-Nuisances Act,1912 |  1912 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Social Protection Authority (Amendment) Act, 2023 | Sindh Act LII of 2023 2023 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Solid Waste Management Act, 2021 | Sindh Act XL of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Solid Waste Management Board Ordinance, 2013 | Sindh Ordinance I of 2014 2014-01-08 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -3347,6 +3409,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Technical Education and Vocational Training Authority (Amendment) Act, 2026 |  2026 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Technical Education and Vocational Training Authority Act, 2009 | Sindh Act VIII of 2010 2010-11-12 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Telemedicine and Telehealth Act, 2021 | Sindh Act XXXVI of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
+| The Sindh Tenancy (Amendment) Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Tenancy (Amendment) Ordinance, 1984 | Sindh Ordinance XXVIII of 1984 1984-09-30 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Terms of Employment (Standing Orders) (Amendment) Act, 2021 | Sindh Act XXVIII of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Terms of Employment (standing Orders) Act, 2015 | Sindh Act XI of 2016 2016-04-29 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -3386,6 +3449,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Wildlife Protection (amendment) Act, 1990 | Sindh Act VI of 1990 1990-07-17 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Wildlife Protection (amendment) Act, 1994 | Sindh Act III of 1994 1994-02-20 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Wildlife Protection, Preservation, Conservation and Management Act, 2020 |  2020 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
+| The Sindh Witness Protection Act, 2013 |  2013 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Workers Compensation Act, 2015 | Sindh Act VII of 2016 2016-04-12 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Workers Welfare Fund (Amendment) Act, 2021 | Sindh Act XV of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Workers Welfare Fund (Amendment) Act, 2023 | Sindh Act XXI of 2023 2023 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
@@ -3395,6 +3459,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Sindh Zakat And Ushr Act, 2011 |  2011 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh Zakat and Ushr (Amendment) Act, 2018 | Sindh Act I of 2018 2018 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Sindh Zakat and Ushr (Amendment) Act, 2021 | Sindh Act XXVI of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
+| The Sindh Zamindars Children Education Act,1940 |  1940 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh e-Stamp Rules, 2020 | No. CIS/R&T-13-II(2019)/BOR/2020 2020-09-29 | As given in the 2026 printed edition | no amendment recorded | — | — | — |
 | The Sindh laws(Amending and Repealing) Act, 1994 | Sindh Act II of 1994 1994-02-20 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Sindh(Repeal Of The Sindh Peoples Local Governement Act,2012 And Revival Of The Sindh Local Government Ordinance,1979)Act,2013 |  2012 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
@@ -3457,6 +3522,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Stamp Act, 1899 (Sindh edition) | Act II of 1899 1899-01-27 | As given in the 2026 printed edition, th | amended | The Sind Finance Act, 1975 (Sindh Act No. XV of 1975) (1975-06-28), The Sind Finance Act, 1977 (Sindh Act No. VII of 1977) (1977-06-29), The Sindh Finance Ordinance, 1980 (Sindh Ordinance No. X of 1980) (1980-06-30), The Sindh Finance Ordinance, 1981 (Sindh Ordinance No. XII of 1981) (1981-06-29), The Stamp (Sind Amendment) Ordinance, 1981 (Sindh Ordinance No. XVI of 1981) (1981-10-28), The Sindh Finance Ordinance, 1982 (Sindh Ordinance No. VI of 1982) (1982-06-30), The Stamp (Sind Amendment) Ordinance, 1984 (Sindh Ordinance No. XXXI of 1984) (1984-10-18), The Stamp (Sind Amendment) Act, 1985 (Sindh Act No. VII of 1985) (1985-12-16), The Sind Finance Act, 1986 (Sindh Act No. III of 1986) (1986-06-30), The Sindh Finance Act, 1989 (Sindh Act No. XIV of 1989) (1989-08-26), The Sindh Finance Act, 1990 (Sindh Act No. IV of 1990) (1990-07-08), The Sindh Finance Act, 1993 (Sindh Act No. III of 1993) (1993-07-07) … +27 | — | — |
 | The Stamp Act, 1899 (federal edition) | Act II of 1899 1899-01-27 | As published on Pakistan Code (downloade | amended | Federal Laws (Revision and Declaration) Ordinance, 1981 (Ordinance No. XXVII of 1981) (1981), Finance Act, 2019 (Act No. V of 2019), as in force in the Islamabad Capital Territory (2019), Finance Act, 2021 (Act No. VIII of 2021) (2021), Finance Act, 2025 (Act No. XIX of 2025) (2025) | — | — |
 | The Stamp Act, 1899 in Balochistan: guide to the amendments | Act II of 1899 (as it applies in Balochistan) 1899-01-27 | Amending instruments in this library, up | no amendment recorded | — | — | — |
+| The Stamp(Sindh Amendment)Act,1938 |  1938 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Stamps (Balochistan Amendment) Ordinance, 2001 | Balochistan Ordinance IV of 2001 2001-03-09 | As enacted — as published on the Balochi | no amendment recorded | — | — | — |
 | The Standard Time (Interpretation of References) Ordinance, 1943 | Ordinance VI of 1943 1943-01-20 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Standards of Weight Act, 1939 | Act IX of 1939 1939-03-28 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -3504,6 +3570,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Traffic Offences (Special Courts) Ordinance, 1981 | Ordinance XXXIX of 1981 1981-12-29 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Trained Paramedical Staff Facility Act, 2023 | Act XXX of 2023 2023-06-20 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Tramways Act, 1886 | Act XI of 1886 1886-03-12 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
+| The Transfer Of Property And The Registration(Sindh Amendment)Act,1939 |  1939 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Transfer of Evacuee Deposits Act, 1956 | Act XLV of 1956 1956-11-12 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Transfer of Evacuee Land (Katchi Abadi) Act, 1972 | Act XIII of 1972 1972-09-17 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The Transfer of Offenders Ordinance, 2002 | Ordinance XXXVII of 2002 2002-08-03 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -3700,7 +3767,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The West Pakistan Tribunals of Inquiry Ordinance, 1969 (Khyber Pakhtunkhwa) |  1969-04-14 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
 | The West Pakistan Undesirable Companies Ordinance, 1959 | Ordinance XXII of 1959 1959-04-22 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
 | The West Pakistan Undesirable Companies Ordinance, 1959 (Khyber Pakhtunkhwa) |  1959-04-22 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
-| The West Pakistan Urban Immovable Property Tax Act, 1958 | Act V of 1958 1958-04-08 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
+| The West Pakistan Urban Immovable Property Tax Act, 1958 | Act V of 1958 1958-04-08 | As published on Pakistan Code (downloade | no amendment recorded | — | — | The Sind Urban Immovable Property Tax Act, 1948 |
 | The West Pakistan Urban Immovable Property Tax Act, 1958 (Khyber Pakhtunkhwa) |  1958-04-10 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
 | The West Pakistan Urban Rent Restriction Ordinance, 1959 (Khyber Pakhtunkhwa) |  1959-02-23 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |
 | The West Pakistan Usurious Loans Ordinance, 1959 | Ordinance XVIII of 1959 1959-04-01 | As published on Pakistan Code (downloade | no amendment recorded | — | — | — |
@@ -3723,6 +3790,7 @@ WAPD) Ordinance, 1983 | Ordinance I of 1983 1983 | As published on Pakistan Code
 | The Zakat and Ushr Ordinance, 1980 | Ordinance XVIII of 1980 1980-06-20 | As published on Pakistan Code (downloade | amended | — | The Khyber Pakhtunkhwa Zakat and Ushr Act, 2011 29 (part); Zakat and Ushr Act 2018 (Punjab) 27 (part); The Sindh Zakat And Ushr Act, 2011 11 (part) | — |
 | The Ziarat Valley Development Authority (Balochistan) | Balochistan Act VIII of 1992 1992 | As published by Provincial Assembly of B | no amendment recorded | — | — | — |
 | The Ziarat Valley Development Authority Act, 2023 (Balochistan) | Balochistan Act II of 2023 2023 | As published by Provincial Assembly of B | no amendment recorded | — | — | — |
+| The Ziauddin Medical University Act,2003 |  2003 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Ziauddin Medical University, Act, 1995 (Sindh) | Sindh Act VI of 1995 1995-10-08 | As published by Sindh Code (sindhlaws.go | no amendment recorded | — | — | — |
 | The Ziauddin University (Amendment) Act, 2020 (Sindh) | Sindh Act XXII of 2020 2020 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |
 | The Ziauddin University (Amendment) Act, 2021 (Sindh) | Sindh Act XXII of 2021 2021 | As published by Provincial Assembly of S | no amendment recorded | — | — | — |

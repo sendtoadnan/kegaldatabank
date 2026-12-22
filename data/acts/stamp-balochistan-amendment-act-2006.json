@@ -20,13 +20,29 @@
  "sourcePdf": "stamp-balochistan-amendment-act-2006.pdf",
  "verification": {
   "status": "verified",
-  "against": "the regulator's own file (downloaded from the official site), read into provisions by Claude; the official file remains the authority and is linked",
-  "verifiedBy": "Editor (declared; official download read by Claude)",
-  "verifiedOn": "2026-12-12"
+  "against": "the regulator's own PDF (stamp-balochistan-amendment-act-2006.pdf), read into sections by text recognition on 29 Nov 2026; the PDF remains the authority and is linked on every provision",
+  "verifiedBy": "Editor (declared; read by Claude from the official PDF)",
+  "verifiedOn": "2026-11-29"
  },
  "preamble": "",
- "parts": [],
- "pdfOnly": true,
- "caution": "",
- "jurisdiction": "Balochistan"
+ "parts": [
+  {
+   "heading": "Provisions",
+   "sections": [
+    {
+     "no": "1",
+     "title": "The Stamp (Balochistan Amendment) Act, 2006",
+     "page": 1,
+     "text": [
+      "THE STAMP (BALOCHISTAN AMENDMENT) ACT, 2006 (Baln Act II of 2006) CONTENTS SECTIONS Preamble. Short title and Commencement. 2. Amendment of Act II of 1899. 'THE STAMP (BALOCHISTAN AMENDMENT) ACT, 2006 (Balochistan Act II of 2006) [13'h November, 2006] An Act further to amend the Stamp Act, 18992 (II of 1899). Preamble WHEREAS it is expedient further to amend the Stamp Act, 1899, in the manner hereinafter appearing; It is hereby enacted as follows:— Short title 1.",
+      "(1) This Act may be called the Stamp (Balochistan and Amendment) Act, 2006. Commencement.",
+      "(2) It shall come into force at once. Amendment of Act In the Stamp Act, 1899, in Schedule I, Article 10 and II of 1899 Article 39 shall be deleted. 1 This Act was passed by the Provincial Assembly of Balochistan on 1s November, 2006; assented to by the Governor of Balochistan; and z Published in the Balochistan Gazette (Extraordinary) No. 178, dated 131h November, 2006. The Stamp Act 1899 (Act II of 1899), adapted by the Balochistan Laws (Adaptation) Order, 1975; for adaptation see the Balochistan Gazette (Extraordinary) No. 17, dated 9th May, 1975."
+     ]
+    }
+   ]
+  }
+ ],
+ "caution": "Text read from the official PDF by text recognition (the PDF is a scan): check it against the PDF, linked on each provision, before quoting. Footnotes are not separated.",
+ "jurisdiction": "Balochistan",
+ "schedules": []
 }

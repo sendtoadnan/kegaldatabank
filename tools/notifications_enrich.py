@@ -24,9 +24,11 @@ for f in sorted((ROOT / "data/notifications").glob("*.json")):
     for r in rows:
         if not r.get("feed") or r.get("enriched") or r.get("origin") or r.get("affects"): continue
         url = r.get("url") or ""
-        if not url.lower().split("?")[0].endswith(".pdf") or BLOCKED.search(url): continue
+        by_title = bool(BLOCKED.search(url)) or not url.lower().split("?")[0].endswith(".pdf")   # sites that refuse scripts are never fetched: the title alone is read
         if LIMIT and done >= LIMIT: break
-        with tempfile.TemporaryDirectory() as td:
+        text = ""
+        if not by_title:
+          with tempfile.TemporaryDirectory() as td:
             p = Path(td) / "n.pdf"
             c = subprocess.run(["curl", "-sL", "-m", "90", "-o", str(p), "-w", "%{http_code}", url], capture_output=True, text=True)
             if c.stdout != "200" or not p.exists() or p.read_bytes()[:4] != b"%PDF":
@@ -41,7 +43,7 @@ for f in sorted((ROOT / "data/notifications").glob("*.json")):
         for t in a["tags"]:
             if t not in r.get("tags", []): r.setdefault("tags", []).append(t)
         r["tags"] = [t for t in r.get("tags", []) if t != "Added automatically"] or ["Added automatically"]
-        r["enriched"] = True
+        r["enriched"] = "title" if by_title else True
         done += 1; changed = True
         print("ok", r["id"], len(r["origin"]), "origin,", len(r["affects"]), "affects,", len(r["refs"]), "refs")
     if changed and "--dry" not in sys.argv:

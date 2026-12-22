@@ -1407,6 +1407,7 @@ ${body}
       <p class="muted small" id="fj-count" aria-live="polite">Loading…</p>
       <h2 class="fj-list-h">Offices</h2>
       <ol id="fj-list" class="fj-list"></ol>
+      <section id="fj-orders" aria-live="polite"></section>
       <p class="small muted">Which office a taxpayer is assigned to is fixed by the Board’s jurisdiction orders (by turnover, sector, area and kind of taxpayer): the list of orders under each office is a lead taken from the order’s own reference, so read the order itself. Offices are recorded as FBR prints them, including its spellings.</p>
     </section>
   </div>
