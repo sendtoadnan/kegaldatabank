@@ -1,6 +1,6 @@
 # Lifecycle of the laws, rules and regulations
 
-Made by `tools/lifecycle.py` on 2026-12-23 (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.
+Made by `tools/lifecycle.py` on 2026-12-24 (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.
 
 ## Summary
 
