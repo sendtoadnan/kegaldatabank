@@ -1,6 +1,6 @@
 # Lifecycle of the laws, rules and regulations
 
-Made by `tools/lifecycle.py` on 2026-12-24 (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.
+Made by `tools/lifecycle.py` on 2026-12-25 (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.
 
 ## Summary
 
@@ -23,7 +23,7 @@ Made by `tools/lifecycle.py` on 2026-12-24 (shown on the site as the Inspector, 
 - **Customs Rules, 2001** (amended): 6 amending notification(s) newer than the text
 - **Export Oriented Units and Small and Medium Enterprises Rules, 2008** (amended): 6 amending notification(s) newer than the text
 - **Federal Excise Rules, 2005** (amended): 1 amending notification(s) newer than the text
-- **Income Tax Rules, 2002** (amended): 6 amending notification(s) newer than the text
+- **Income Tax Rules, 2002** (amended): 7 amending notification(s) newer than the text
 - **Sales Tax Rules, 2006** (amended): 9 amending notification(s) newer than the text
 - **Sales Tax Special Procedure (Withholding) Rules, 2007** (amended): 1 amending notification(s) newer than the text
 
@@ -542,7 +542,7 @@ Made by `tools/lifecycle.py` on 2026-12-24 (shown on the site as the Inspector, 
 | Imperial College of Business Studies, Lahore, Ordinance, 2002 (Punjab) | Punjab Ordinance XIX of 2002 2002 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
 | Imperial Tutorial College University Act 2025 (Punjab) | Punjab Act XLVIII of 2025 2025 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
 | Income Tax Ordinance, 2001 | Ordinance No. XLIX of 2001 2001-09-13 | 30 June 2026 | amended | S.R.O. 633(I)/2002 (2002-09-14), Finance Act, 2004 (2004-06-24), Finance (Amendment) Ordinance, 2009 (2010-06-05), Finance Act, 2010 (2010-06-05), 92 (2011-02-07), 357(I)/2011 (2011-05-04), 715(I)/2011 (2011-07-20), 977(I)2011 (2011-10-19), 990(I)/2011 (2011-10-27), 2012SRO64 (2012-02-08), 2012SRO383 (2012-04-18), 2012SRO569 (2012-05-26) … +67 | — | — |
-| Income Tax Rules, 2002 | S.R.O. 428(I)/2002 2002-07-01 | 15 September 2026 | amended | S.R.O. 67(I)/2003 (2003-01-11), S.R.O. 861(I)/2003 (2003-09-01), S.R.O. 1015(I)/2003 (2003-11-05), S.R.O. 541(I)/2003 (2003-11-05), S.R.O. 130(I)/2004 (2004-02-27), S.R.O. 590(I)/2004 (2004-07-07), S.R.O. 651(I)/2004 (2004-07-30), S.R.O. 745(I)/2004 (2004-08-30), S.R.O. 595(I)/2005 (2005-06-02), S.R.O. 608(I)/2005 (2005-06-13), S.R.O. 641(I)/2005 (2005-06-27), S.R.O. 1209(I)/2005 (2005-12-06) … +146 | — | — |
+| Income Tax Rules, 2002 | S.R.O. 428(I)/2002 2002-07-01 | 15 September 2026 | amended | S.R.O. 67(I)/2003 (2003-01-11), S.R.O. 861(I)/2003 (2003-09-01), S.R.O. 1015(I)/2003 (2003-11-05), S.R.O. 541(I)/2003 (2003-11-05), S.R.O. 130(I)/2004 (2004-02-27), S.R.O. 590(I)/2004 (2004-07-07), S.R.O. 651(I)/2004 (2004-07-30), S.R.O. 745(I)/2004 (2004-08-30), S.R.O. 595(I)/2005 (2005-06-02), S.R.O. 608(I)/2005 (2005-06-13), S.R.O. 641(I)/2005 (2005-06-27), S.R.O. 1209(I)/2005 (2005-12-06) … +148 | — | — |
 | Indian Companies Act, 1913 | Act No. VII of 1913 1913-03-27 | As published on the Nasir Law Site (page | repealed | — |   | — |
 | Industrial Development Board Act, 1973 (Punjab) | Punjab Act XXIII of 1973 1973 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
 | Industrial Relations Act 2010 (Punjab) | Punjab Act XIX of 2010 2010 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |

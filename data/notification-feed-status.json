@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "feeds": [
   {
    "id": "fmu-circulars",
@@ -62,7 +62,7 @@
    "url": "https://www.psx.com.pk/psx/regulations/legal-framework",
    "ok": true,
    "listed": 205,
-   "added": 2
+   "added": 0
   },
   {
    "id": "nepra-legal",
@@ -134,7 +134,7 @@
    "url": "https://www.fbr.gov.pk/sros",
    "ok": true,
    "listed": 627,
-   "added": 0
+   "added": 1
   },
   {
    "id": "fbr-orders",
@@ -142,8 +142,8 @@
    "name": "FBR circulars, general orders and jurisdiction orders",
    "url": "https://www.fbr.gov.pk/orders",
    "ok": true,
-   "listed": 2190,
-   "added": 0
+   "listed": 2191,
+   "added": 1
   },
   {
    "id": "ipo-notifications",
