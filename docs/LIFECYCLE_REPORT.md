@@ -1,6 +1,6 @@
 # Lifecycle of the laws, rules and regulations
 
-Made by `tools/lifecycle.py` on 2026-12-25 (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.
+Made by `tools/lifecycle.py` on 2026-12-28 (shown on the site as the Inspector, `inspector.html`). For every instrument: how it was made, each amending instrument found (with where the evidence is), and its repeal. Evidence comes from the amendment notes printed in the official text, the amending notifications held in Notifications, notifications newer than the text, and the repeal provisions of other instruments in the library.
 
 ## Summary
 
@@ -20,7 +20,7 @@ Made by `tools/lifecycle.py` on 2026-12-25 (shown on the site as the Inspector, 
 - **Companies (Further Issue of Shares) Regulations, 2018** (repealed): 1 amending notification(s) newer than the text
 - **Companies (Registration Offices) Regulations, 2003** (repealed): 1 amending notification(s) newer than the text
 - **Companies Regulations, 2024** (amended): 1 amending notification(s) newer than the text
-- **Customs Rules, 2001** (amended): 6 amending notification(s) newer than the text
+- **Customs Rules, 2001** (amended): 7 amending notification(s) newer than the text
 - **Export Oriented Units and Small and Medium Enterprises Rules, 2008** (amended): 6 amending notification(s) newer than the text
 - **Federal Excise Rules, 2005** (amended): 1 amending notification(s) newer than the text
 - **Income Tax Rules, 2002** (amended): 7 amending notification(s) newer than the text
@@ -297,7 +297,7 @@ Made by `tools/lifecycle.py` on 2026-12-25 (shown on the site as the Inspector, 
 | Customs Act, 1969 | Act No. IV of 1969 1969 | 30 June 2026 | amended | Finance Ordinance, 1972 (1972-06-17), Finance Act, 1973 (1975-06-07), Finance Act, 1975 (1975-06-07), Finance Ordinance, 1979 (1979-06-28), Finance Act, 2017 (2021-09-15), Finance Act, 2018 (2021-09-15), Finance Act, 2019 (2021-09-15), Finance Act, 2020 (2021-09-15), Finance Act, 2021 (2021-09-15), S.R.O. 102(I)/83 (2023-03-13), S.R.O. 1380(I)/2023 (2023-11-27), Customs (Amendment) Act, 1999 … +58 | — | — |
 | Customs Export Processing Zones Rules, 1981 | S.R.O. 249(1)/81 1981 | As published on the Authority's website  | no amendment recorded | — | — | — |
 | Customs Reward Rules, 2012 | S.R.O. 1386(I)/2012 2012-11-27 | As made (S.R.O. 1386(I)/2012, 27 Novembe | amended | 638(I)/2019 (2019-06-20), S.R.O. 1386(I)/2012 (2021-10-20), 2326(I)/2022 (2022-12-28), 1885(I)/2023 (2023-12-26), 576(I)/2025 (2025-04-07) | — | — |
-| Customs Rules, 2001 | S.R.O. 450(I)/2001 2001 | 31 July 2026 (FBR consolidated edition) | amended | 10(I)/2012 (2012-01-02), 18(I)/2012 (2012-01-05), 204(I)/2012 (2012-02-27), 22(I)/2013 (2013-01-18), 47(I)/2013 (2013-01-24), 48(I)/2013 (2013-01-30), 54(I)/2013 (2013-01-31), ---(I)/2015 (2015-07-08), 11(I)/2017 (2017-01-04), 831(I)/2018 (2018-07-02), 1540(I)/2018 (2019-01-14), 445(I)/2019 (2019-04-09) … +103 | — | Tracking and Monitoring of Cargo Rules, 2012 |
+| Customs Rules, 2001 | S.R.O. 450(I)/2001 2001 | 31 July 2026 (FBR consolidated edition) | amended | 10(I)/2012 (2012-01-02), 18(I)/2012 (2012-01-05), 204(I)/2012 (2012-02-27), 22(I)/2013 (2013-01-18), 47(I)/2013 (2013-01-24), 48(I)/2013 (2013-01-30), 54(I)/2013 (2013-01-31), ---(I)/2015 (2015-07-08), 11(I)/2017 (2017-01-04), 831(I)/2018 (2018-07-02), 1540(I)/2018 (2019-01-14), 445(I)/2019 (2019-04-09) … +105 | — | Tracking and Monitoring of Cargo Rules, 2012 |
 | DNFBPs (Regulatory Powers and Functions) Regulations, 2020 | S.R.O. 1319(I)/2020 2020-12-10 | As made (S.R.O. 1319(I)/2020, FBR) | no amendment recorded | — | — | — |
 | Daanish Schools and Centers of Excellence Authority Act 2010 (Punjab) | Punjab Act V of 2010 2010 | As published by Punjab Laws Online (punj | no amendment recorded | — | — | — |
 | Dadar Tuberculosis Sanatorium (Prohibition of Buildings) Act, 1939. (Khyber Pakhtunkhwa) |  1939-05-17 | As published by KP Code (kpcode.kp.gov.p | no amendment recorded | — | — | — |

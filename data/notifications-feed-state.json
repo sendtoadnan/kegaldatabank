@@ -2,7 +2,7 @@
  "feeds": {
   "fmu-circulars": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "fmu.gov.pk/docs/2021/circular-02-2021.pdf",
     "fmu.gov.pk/docs/2021/circular-no-1-2021.pdf",
@@ -69,7 +69,7 @@
   },
   "fmu-notifications": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "fmu.gov.pk/docs/2021/gazettenotificationforfmuestablishment.pdf",
     "fmu.gov.pk/docs/2021/sros-656-i-2021.pdf",
@@ -97,7 +97,7 @@
   },
   "fmu-guidelines": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "fmu.gov.pk/docs/2021/reporting-suspicious-transactions-strs-leas-inquiry.pdf",
     "fmu.gov.pk/docs/2024/national-risk-assessment-guidelines-reporting-strs.pdf",
@@ -119,7 +119,7 @@
   },
   "fmu-other-guidelines": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "fmu.gov.pk/docs/2020-10-02-gazette-ppod-aml-and-cft-supervisory-final.pdf",
     "fmu.gov.pk/docs/202092917976805sro9242020.pdf",
@@ -137,7 +137,7 @@
   },
   "fmu-other-circulars": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "fmu.gov.pk/docs/2020/notification-addition-predicate-offences-insider-trading-market-manipulation-002.pdf",
     "fmu.gov.pk/docs/2025/extension-of-closing-date-dec25.pdf",
@@ -157,7 +157,7 @@
   },
   "epza-sros": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "epza.gov.pk/wp-content/uploads/2020/07/sros-1.pdf",
     "epza.gov.pk/wp-content/uploads/2023/09/e-commerce-policy-2019-24.pdf",
@@ -170,7 +170,7 @@
   },
   "psx-legal": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/circulars/mandatorycertificationfortheprofessionals.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/circulars/riskdisclsrespecmn.pdf",
@@ -182,7 +182,9 @@
     "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/clarificaiton-and-guidelines/sec-amlcft-regu2018/annexure_1.xlsx",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/clarificaiton-and-guidelines/sec-amlcft-regu2018/annexure_2.xlsx",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/clarificaiton-and-guidelines/sec-amlcft-regu2018/guidelines secp-aml&amp;cft regu.2018.pdf",
+    "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/clarificaiton-and-guidelines/sec-amlcft-regu2018/guidelines secp-aml&cft regu.2018.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/eligibility-criteria/criteriaforselectionofauditors.pdf",
+    "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/other-notices/all-investors-&-trec-exchange(cms)/all_investorsexchangecms march 20,2015.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/other-notices/all-investors-&amp;-trec-exchange(cms)/all_investorsexchangecms march 20,2015.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/other-notices/amend-ksereg-to-crit-aud-firms/criteriaselectionauditfirms-july-28-2015.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/other-notices/bmc-requirement/baseminimumcapital may 3,2013.pdf",
@@ -212,14 +214,18 @@
     "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/other-notices/trading-in-listed-tfc-during-bc/tradinglistedtfcs nov 2,2002.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/psx/guidelines-criterion-and-notices/procedures/formatofbankguarantee.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/act/stock-exch-demut-&amp;inte-act-2012/demutualize_act.pdf",
+    "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/act/stock-exch-demut-&inte-act-2012/demutualize_act.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/orders/integrationorder_secp.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/regulations/access-to-insider-information-regu-2016/inside_info_regulation2016.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/regulations/futures-exchanges-(l&amp;o)-regu-2017/future-exchange-(l-&amp;-o)-regulations-2017.pdf",
+    "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/regulations/futures-exchanges-(l&o)-regu-2017/future-exchange-(l-&-o)-regulations-2017.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/regulations/joint-inspection-regu-2015/jointinspecreg2015.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/regulations/research-analyst-regu-2015/resrchanalystreg2015.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/regulations/secp-(aml-and-cft)-regu-2018/secexg_licensingoperations_reg16.pdf",
+    "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/regulations/securities-&-futures-advisers-regu-2017/securitiesfuturesadvisersreg2017.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/regulations/securities-&amp;-futures-advisers-regu-2017/securitiesfuturesadvisersreg2017.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/regulations/securities-broker-(l&amp;o)-regu-2016/amen-to-sec-broker-(l&amp;o)-regu.2016/smc-reg.pdf",
+    "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/regulations/securities-broker-(l&o)-regu-2016/amen-to-sec-broker-(l&o)-regu.2016/smc-reg.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/rules/ccpf-rules-2016/customer-compensation-fund-rules2016.pdf",
     "psx.com.pk/psx/themes/psx/documents/legal-framework/secp/rules/securities-(l-m-and-p)-rules-2011/secp-rules-(leverage-markets-and-pledging-rules-2011).zip",
     "psx.com.pk/psx/themes/psx/uploads/04._april_19,_2023_-_cgp_(4_.15.5)_.pdf",
@@ -389,7 +395,7 @@
   },
   "nepra-legal": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "nepra.org.pk/legislation/2-rules/2.1 nepra tariff standards and procedure rules, 1998/2nd amendment (notifications sro 732).pdf",
     "nepra.org.pk/legislation/2-rules/2.13 nepra the eligibility criteria (distribution licenses) rules, 2023/the eligibility criteria (distribution licenses) rules, 2023 (sro 1110(i)-2023).pdf",
@@ -726,7 +732,7 @@
   },
   "fbr-sros": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "download1.fbr.gov.pk/sros/201112212142207032010sro217.pdf",
     "download1.fbr.gov.pk/sros/201131614359323432011sro165.pdf",
@@ -1165,6 +1171,7 @@
     "download1.fbr.gov.pk/sros/202612161712249402sro2388.pdf",
     "download1.fbr.gov.pk/sros/2026121713124523992sro2394.pdf",
     "download1.fbr.gov.pk/sros/2026122415121758603sro242824.12.2026.pdf",
+    "download1.fbr.gov.pk/sros/2026122814122550519sro2433(i)2026.pdf",
     "download1.fbr.gov.pk/sros/202612314122951902sro2341of2026.pdf",
     "download1.fbr.gov.pk/sros/202612314125415401sro2340(i)2026incometaxreturn2027.pdf",
     "download1.fbr.gov.pk/sros/2026181115543198sro14(i)2026condonation.pdf",
@@ -1363,7 +1370,7 @@
   },
   "fbr-orders": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "download1.fbr.gov.pk/docs/2010112310114932502010stgo01.pdf",
     "download1.fbr.gov.pk/docs/20101123101154109212008fgo02.pdf",
@@ -3560,7 +3567,7 @@
   },
   "ipo-notifications": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "ipo.gov.pk/system/files",
     "ipo.gov.pk/system/files/(112)patentsordinance2000_amendmentsfinal_0.pdf",
@@ -3609,7 +3616,7 @@
   },
   "ipo-copyright-notifications": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "ipo.gov.pk/system/files/(112)patentsordinance2000_amendmentsfinal_0.pdf",
     "ipo.gov.pk/system/files/03-trade marks ordinance 2001 (as amended in 2023).pdf",
@@ -3659,7 +3666,7 @@
   },
   "ccp-notifications": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "cc.gov.pk/assets/images/notifications/conduct_of_business_25_dec_2016.pdf",
     "cc.gov.pk/assets/images/notifications/conduct_of_business_30_oct_2008.pdf",
@@ -3711,7 +3718,7 @@
   },
   "ccp-regulations": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "cc.gov.pk/assets/images/notifications/duties_and_responsibilities_of_registrar_25_dec_2016.pdf",
     "cc.gov.pk/assets/images/regulations/competition_exemption_regulations_gazette_2020.pdf",
@@ -3733,7 +3740,7 @@
   },
   "ccp-rules": {
    "first": "2026-12-14",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "cc.gov.pk/assets/images/rules/appellate_tribunal_2015.pdf",
     "cc.gov.pk/assets/images/rules/cc_appeal_rules_2007.pdf",
@@ -3839,7 +3846,7 @@
   },
   "icap-regulations": {
    "first": "2026-12-17",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "icap.org.pk/files/per/aml/icapamlcftregulations.pdf",
     "icap.org.pk/view"
@@ -3847,7 +3854,7 @@
   },
   "icmap-laws": {
    "first": "2026-12-17",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "seen": [
     "icmainternational.com/downloads/aml/aml-cft-sanction-rules-2020-sro-no-950i-2020.pdf",
     "icmainternational.com/downloads/aml/antimoneylaundering_act2010_amended-uptosep2020.pdf",
