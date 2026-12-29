@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "feeds": [
   {
    "id": "fmu-circulars",
@@ -146,7 +146,7 @@
    "url": "https://www.fbr.gov.pk/sros",
    "ok": true,
    "listed": 627,
-   "added": 1
+   "added": 0
   },
   {
    "id": "fbr-orders",
@@ -154,8 +154,8 @@
    "name": "FBR circulars, general orders and jurisdiction orders",
    "url": "https://www.fbr.gov.pk/orders",
    "ok": true,
-   "listed": 2191,
-   "added": 0
+   "listed": 2196,
+   "added": 6
   },
   {
    "id": "ipo-notifications",
